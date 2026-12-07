@@ -1,0 +1,20 @@
+id: antDanceSetBonus
+label: Ant Dance Set Bonus
+description: "+25% DEF from very sturdy Chitin armor."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: ":antDance:"
+
+onApply:
+  - action: scaleStats
+    stat: def
+    factor: 1.25
+  - action: log
+    text: "You do a little dance as your defense hardens."
+
+onExpire:
+  - action: restoreStats
+    stat: def
+  - action: log
+    text: "Your dance ends, and your defenses return to normal."

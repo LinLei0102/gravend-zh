@@ -1,0 +1,65 @@
+key: "Paladin"
+name: "Paladin"
+type: "combat"
+description: |
+  A holy warrior dedicated to self-righteousness.
+abilities:
+  - id: "shiningAura"
+    type: "Passive"
+    cost: 750
+  - id: "blindingAura"
+    type: "Passive"
+    cost: 1500
+  - id: "paladinConsecration"
+    type: "Active"
+    cost: 800
+  - id: "holyDistillation"
+    type: "Active"
+    cost: 3000
+  - id: "anointFlesh"
+    type: "Active"
+    cost: 500000
+  - id: "martyris"
+    type: "Active"
+    cost: 1
+statGrowth:
+  str: 4
+  mag: 0
+  sta: 5
+  agi: 0
+  def: 20
+  mdef: 5
+  eva: 0
+  meva: 0
+
+upgrades:
+  - to: Crusader
+    label: Crusader
+    statGrowthDelta:
+      str: 6996
+    grantsAbility: "crusaderUltimate"
+
+    realityGateOverride:
+      mode: "consume"
+      blocksXP: true
+      blocksCombatAP: false
+      blocksNoncombatAP: false
+      spendPerXP: 1
+      maxSpendPerAward: 2000
+      logKey: "paladinCrusaderGate"
+
+  - to: Faithful
+    label: Faithful
+    statGrowthDelta:
+      def: 9980
+      mdef: 3995
+    grantsAbility: "faithfulUltimate"
+
+    realityGateOverride:
+      mode: "consume"
+      blocksXP: true
+      blocksCombatAP: false
+      blocksNoncombatAP: false
+      spendPerXP: 1
+      maxSpendPerAward: 2000
+      logKey: "paladinFaithfulGate"

@@ -1,0 +1,6 @@
+id: jobChangerChef
+name: 炉火记忆
+description: 一段让你回忆起在勇气枯竭时那些维持身体运转的餐食的记忆。它似乎能帮助你成为厨师，无论你是否已解锁该职业。
+use:
+- message: 你成为了厨师。
+  lockedMessage: 你还无法理解那道符印的含义。

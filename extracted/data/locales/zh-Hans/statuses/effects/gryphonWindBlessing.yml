@@ -1,0 +1,9 @@
+id: gryphonWindBlessing
+onApply:
+- null
+- text: 你差不多是在飞了！你感到风在护佑着你。
+onExpire:
+- null
+- text: 风的护佑消退了。
+label: 狮鹫鸥之祝福
+description: 你的防御提升一百倍。

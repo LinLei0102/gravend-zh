@@ -1,0 +1,17 @@
+name: 凯姆镇
+description: '一座由毛虫和其他昆虫居住的小镇。它们看起来相当友好。
+
+  到处都有标志，宣传着这里制造的护甲。'
+exits:
+  North:
+    unlockedLabel: 前往外围屏障
+  South:
+    unlockedLabel: 前往死寂电站
+  East:
+    unlockedLabel: 前往为你闪耀
+  West:
+    unlockedLabel: 前往凯姆镇以西
+shops:
+- name: 凯姆剩余物资
+npcs:
+- name: 艾米

@@ -1,0 +1,470 @@
+[
+{
+"i": 282,
+"en": "The air stops resisting you. Something in the dark lets go."
+},
+{
+"i": 283,
+"en": "The West exhales. The lie loosens."
+},
+{
+"i": 284,
+"en": "No eligible pet found."
+},
+{
+"i": 285,
+"en": "You're not currently in combat."
+},
+{
+"i": 286,
+"en": "You reach for the seam, but you have no tailored gear to rip apart."
+},
+{
+"i": 287,
+"en": "You rip at the seams, but your tailored gear was already bare."
+},
+{
+"i": 288,
+"en": "No towns currently have upkeep enabled."
+},
+{
+"i": 289,
+"en": "You haven't visited any tiles yet."
+},
+{
+"i": 290,
+"en": "There are no traps to unmake."
+},
+{
+"i": 291,
+"en": "You have not made the required decision."
+},
+{
+"i": 292,
+"en": "You lack the required capability."
+},
+{
+"i": 293,
+"en": "You cut the thread and respawn."
+},
+{
+"i": 294,
+"en": "You can't anchor spores inside a dungeon!"
+},
+{
+"i": 295,
+"en": "You draw the lancet free and disperse your Spore Anchor."
+},
+{
+"i": 296,
+"en": "The Church’s power prevents the spores from taking root here."
+},
+{
+"i": 297,
+"en": "The lancet’s spores are not welcome here."
+},
+{
+"i": 298,
+"en": "The Deathcap Lancet binds your respawn to this tile."
+},
+{
+"i": 299,
+"en": "The Flexible Scythe cannot reap Lurkers."
+},
+{
+"i": 300,
+"en": "The Fusion Cannon cannot be used on Lurkers."
+},
+{
+"i": 301,
+"en": "You need 1K Power to fire the Fusion Cannon."
+},
+{
+"i": 302,
+"en": "You don't have enough Reality and Plancks to pay the troll toll."
+},
+{
+"i": 303,
+"en": "You pay the troll toll (-100 Reality, -100 Plancks) and receive 100 Lengths."
+},
+{
+"i": 304,
+"en": "You need 100M gold to use Regal Judgment."
+},
+{
+"i": 305,
+"en": "The world tallies +250 on {tileCoord}."
+},
+{
+"i": 306,
+"en": "The staff hums once, indifferent. The world tallies +250. (+10 Corruption)"
+},
+{
+"i": 307,
+"en": "You must first prove your Cruelty."
+},
+{
+"i": 308,
+"en": "You can't use Smoke Bomb in a dungeon!"
+},
+{
+"i": 309,
+"en": "You flee from the priest and stumble all the way back to the Nevergrave."
+},
+{
+"i": 310,
+"en": "You escape the encounter."
+},
+{
+"i": 311,
+"en": "You need to be inside a dungeon to use this."
+},
+{
+"i": 312,
+"en": "You must be at exactly 1 HP to use this."
+},
+{
+"i": 313,
+"en": "You enter a berserk rage, but beware: you will die when it ends."
+},
+{
+"i": 314,
+"en": "You raise a structure so stubborn that death itself has trouble clearing it away. (-10k Noncombat Scrolls, -100M Real Wood, -100M Oak Logs, -100M Maple Logs)"
+},
+{
+"i": 315,
+"en": "You need a steady hand to mix explosives."
+},
+{
+"i": 316,
+"en": "You need a steady hand to pack explosives into fish."
+},
+{
+"i": 317,
+"en": "You need a steady hand to mix memory into explosives."
+},
+{
+"i": 318,
+"en": "You need a steady hand to bottle pressure into explosives."
+},
+{
+"i": 319,
+"en": "You need a steady hand to tie feathers to dynamite."
+},
+{
+"i": 320,
+"en": "You need a steady hand to pack maple into dynamite."
+},
+{
+"i": 321,
+"en": "You need a steady hand to pack panic into dynamite."
+},
+{
+"i": 322,
+"en": "You need a steady hand to pack iron into dynamite."
+},
+{
+"i": 323,
+"en": "You need a steady hand to pack fungus into dynamite."
+},
+{
+"i": 324,
+"en": "You need a steady hand to wrap grenades in weaponized indifference."
+},
+{
+"i": 325,
+"en": "You need a steady hand to crack a Planck Egg into a grenade."
+},
+{
+"i": 326,
+"en": "You need a very steady hand to build around a live explosive."
+},
+{
+"i": 327,
+"en": "You need a steady hand to reinforce a grenade with steel."
+},
+{
+"i": 328,
+"en": "You flush your system with a burning clarity. All effects removed."
+},
+{
+"i": 329,
+"en": "You need Clean Water, Dirty Water, or a lake nearby."
+},
+{
+"i": 330,
+"en": "You distill 2× Wraith Essence into a Memory Fragment."
+},
+{
+"i": 331,
+"en": "You revise the causal chain. The traps vanish."
+},
+{
+"i": 332,
+"en": "You release your hold on the world. Time begins again."
+},
+{
+"i": 333,
+"en": "You need 10 Reality."
+},
+{
+"i": 334,
+"en": "You stop time for {timeStopSeconds}s. (-10 Reality)"
+},
+{
+"i": 335,
+"en": "You move funds, promises, and paperwork through the proper channels. {townCount} towns set to {influenceValue} Influence. (-1 Diamond, -1 Noncombat Scroll)"
+},
+{
+"i": 336,
+"en": "You move funds, promises, and paperwork through the proper channels. 1 town set to {influenceValue} Influence. (-1 Diamond, -1 Noncombat Scroll)"
+},
+{
+"i": 337,
+"en": "You don't have 100M gold to move through these channels."
+},
+{
+"i": 338,
+"en": "You send an unthinkable sum of gold to a very discreet contact. A crate arrives, heavy and disturbingly damp; inside is a fresh Blank Golem."
+},
+{
+"i": 339,
+"en": "You strike a bargain with the forest. It gives freely and takes the same."
+},
+{
+"i": 340,
+"en": "You are already at full health. Your retainers look offended at the wasted paperwork."
+},
+{
+"i": 341,
+"en": "You don't have 100M gold to mobilize your personal physicians."
+},
+{
+"i": 342,
+"en": "You are restored to full health."
+},
+{
+"i": 343,
+"en": "You sign a single order and a retinue of healers descends on you. {lastMessage}"
+},
+{
+"i": 344,
+"en": "You burn 100M gold to walk away without a scratch."
+},
+{
+"i": 345,
+"en": "You set yourself against dissolution. (-100k Noncombat Scrolls, -1 Cornerstone)"
+},
+{
+"i": 346,
+"en": "You still your breath. Time opens for {timeStopSeconds} seconds."
+},
+{
+"i": 347,
+"en": "You don't have enough HP to use Pressure Point."
+},
+{
+"i": 348,
+"en": "You don't have enough HP to use Ten Thousand Steps."
+},
+{
+"i": 349,
+"en": "You disperse your Spore Anchor."
+},
+{
+"i": 350,
+"en": "The Church’s power prevents you from placing spores here."
+},
+{
+"i": 351,
+"en": "Your spores are not welcome here."
+},
+{
+"i": 352,
+"en": "Your spores bind your respawn to this tile."
+},
+{
+"i": 353,
+"en": "Your Spore Anchor is now active."
+},
+{
+"i": 354,
+"en": "You need 2,000,000 AP, 1,000 Blank Scrolls, and 10 Special Leather to commission an AP Manual."
+},
+{
+"i": 355,
+"en": "You bind 2,000,000 AP into an AP Manual, banking 200,000 AP for later use."
+},
+{
+"i": 356,
+"en": "You commission an AP Manual, storing a portion of your mastery within its pages."
+},
+{
+"i": 357,
+"en": "You need 2,000,000 XP, 1,000 Blank Scrolls, and 10 Special Leather to commission an XP Manual."
+},
+{
+"i": 358,
+"en": "You do not have enough XP to commission this manual."
+},
+{
+"i": 359,
+"en": "You bind 2,000,000 XP into a heavy XP Manual, saving 200,000 XP for later."
+},
+{
+"i": 360,
+"en": "You commission an XP Manual, bottling a portion of your experience for future use."
+},
+{
+"i": 361,
+"en": "You can only issue Officer orders while in Main mode."
+},
+{
+"i": 362,
+"en": "You cannot issue Officer orders from inside a dungeon."
+},
+{
+"i": 363,
+"en": "You open the Officer Mission console."
+},
+{
+"i": 364,
+"en": "You need 1 combat golem to give that order."
+},
+{
+"i": 365,
+"en": "You need {combatGolemsSpent} combat golems to give that order."
+},
+{
+"i": 366,
+"en": "You anchor your nature in a permanent-seeming truth. (-100k Noncombat Scrolls, -27k Immutable Slabs)"
+},
+{
+"i": 367,
+"en": "You must first prove your faith."
+},
+{
+"i": 368,
+"en": "You anoint your flesh with ordered life. Every wound remembers how to close."
+},
+{
+"i": 369,
+"en": "You distill the ingredients into a Giga Potion!"
+},
+{
+"i": 370,
+"en": "You consume 1M Blank Scrolls and become a Paper Tiger."
+},
+{
+"i": 371,
+"en": "You need at least 100 Philosopher golems."
+},
+{
+"i": 372,
+"en": "You bind a tome: Metaphysics of Materialism. It is, unavoidably, about you."
+},
+{
+"i": 373,
+"en": "You bind 1 Metaphysical Tome."
+},
+{
+"i": 374,
+"en": "You cannot Cleanse Temple during combat."
+},
+{
+"i": 375,
+"en": "There is nothing here to cleanse."
+},
+{
+"i": 376,
+"en": "The temple cannot be cleansed until its Priest is defeated."
+},
+{
+"i": 377,
+"en": "You need 1,000 Reality."
+},
+{
+"i": 378,
+"en": "You perform the final rite. The temple is cleansed, and the corruption loses its hold."
+},
+{
+"i": 379,
+"en": "You cannot Consecrate Ground during combat."
+},
+{
+"i": 380,
+"en": "There is nothing here to consecrate."
+},
+{
+"i": 381,
+"en": "The rite finds no purchase here."
+},
+{
+"i": 382,
+"en": "You pour yourself into the ground, consecrating this place against corruption. The earth feels lighter beneath your feet."
+},
+{
+"i": 383,
+"en": "You cannot Worship Self during combat."
+},
+{
+"i": 384,
+"en": "There is nothing here to sanctify."
+},
+{
+"i": 385,
+"en": "You need 1 Reality."
+},
+{
+"i": 386,
+"en": "You turn inward. The Barrier is cleansed here."
+},
+{
+"i": 387,
+"en": "You draft a flawless paper trail. (-1 Noncombat Scroll, -50M MP)"
+},
+{
+"i": 388,
+"en": "You seamrip the false shape from your gear. {tailoredGearCount} tailored pieces stripped of all tailored stats. (-{mpSpent} MP)"
+},
+{
+"i": 389,
+"en": "There's nothing here worth lifting."
+},
+{
+"i": 390,
+"en": "You cannot Burn the Path while in combat."
+},
+{
+"i": 391,
+"en": "There is nowhere left to run."
+},
+{
+"i": 392,
+"en": "You burn your lifeforce and tear forward through the world."
+},
+{
+"i": 393,
+"en": "You stride like a true Nomad, blazing forward without spending HP."
+},
+{
+"i": 394,
+"en": "You need a forest to get lost in."
+},
+{
+"i": 395,
+"en": "You brace yourself and expand your limits."
+},
+{
+"i": 396,
+"en": "You need a scrounger tile to search through."
+},
+{
+"i": 397,
+"en": "There's nothing here worth turning over."
+},
+{
+"i": 398,
+"en": "You need a mining tile to find the right rock."
+}
+]

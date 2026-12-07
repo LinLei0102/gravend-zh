@@ -1,0 +1,6 @@
+id: jobChangerForester
+name: 绿枝记忆
+description: 一段让你回忆起树木已然知晓的事物的记忆。它似乎能帮助你成为护林员，无论你是否已解锁该职业。
+use:
+- message: 你成为了护林员。
+  lockedMessage: 你还无法理解那道符印的含义。

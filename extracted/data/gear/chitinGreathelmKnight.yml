@@ -1,0 +1,14 @@
+id: chitinGreathelmKnight
+name: Chitin Greathelm
+heartWeight: 8
+slot: head
+description: >-
+  The merchant insisted it was an “heirloom-grade” helm and doubled the price when they saw your crest.
+allowedJobs:
+  - Knight
+statBonus:
+  def: 1000
+setId: mycelialSeizureSet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

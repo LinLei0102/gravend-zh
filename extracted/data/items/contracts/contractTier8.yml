@@ -1,0 +1,12 @@
+id: contractTier8
+name: "Contract, Tier 8"
+description: >
+  Seals a contract with a random Tier 8 foe. While the contract is active, you deal 10× damage to that target. You will receive a reward of 640 Assassin Tokens upon completion. You cannot accept another contract until this one is fulfilled.
+category: consumable
+tags:
+  - contract
+basePrice: 200000
+use:
+  - action: startContract
+    tier: 8
+    message: "You sign a Tier 8 contract. The ink crawls toward a distant name..."

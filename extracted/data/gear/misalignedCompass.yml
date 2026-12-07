@@ -1,0 +1,29 @@
+id: misalignedCompass
+name: Misaligned Compass
+heartWeight: 8
+slot: weapon
+description: >-
+  This compass allegedly points the way to one's true desires, but it seems to be a bit... off. Every step counts for 1000 towards the Wanderer Step Count. Deals 100x Wanderer Step Bonus Damage on glances (hits that don't penetrate).
+
+grantsAbilities:
+  - misalignedCompassWrongDirection
+
+allowedJobs:
+  - Wanderer
+
+combatMods:
+  procs:
+    - trigger: onGlance
+      chance: 0.5
+      label: "Wrong Direction"
+      effect:
+        kind: dealWandererFlatBonusDamage
+        mult: 100
+        min: 1
+        label: "Compass Bite"
+        requireWanderer: true
+
+cosmicEffects:
+  - vaultSpecial
+grants:
+  - wandererStepsMultiplied

@@ -1,0 +1,141 @@
+topics:
+  - id: questOffer:denWizardLaser
+    label: "How's the Compute going?"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: jobIs
+            args: { job: Wizard }
+          - name: questCompleted
+            args: { id: denWizardMachine, type: side }
+          - name: questNotActive
+            args: { id: denWizardLaser, type: side }
+          - name: questNotCompleted
+            args: { id: denWizardLaser, type: side }
+
+  - id: quest:denWizardLaser
+    label: "Rubies huh?"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: jobIs
+            args: { job: Wizard }
+          - name: questActive
+            args: { id: denWizardLaser, type: side }
+          - name: or
+            args:
+              conditions:
+                - name: and
+                  args:
+                    conditions:
+                      - name: questStageNotComplete
+                        args: { id: denWizardLaser, stageId: showRuby }
+                      - name: inventoryLessThan
+                        args: { item: ruby, count: 1 }
+                - name: and
+                  args:
+                    conditions:
+                      - name: questStageComplete
+                        args: { id: denWizardLaser, stageId: showRuby }
+                      - name: questStageNotComplete
+                        args: { id: denWizardLaser, stageId: cutRubies }
+                - name: and
+                  args:
+                    conditions:
+                      - name: questStageComplete
+                        args: { id: denWizardLaser, stageId: cutRubies }
+                      - name: inventoryLessThan
+                        args: { item: rubyCylinder, count: 1 }
+
+  - id: questTurnIn:denWizardLaser
+    label: "A ruby."
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: jobIs
+            args: { job: Wizard }
+          - name: questActive
+            args: { id: denWizardLaser, type: side }
+          - name: questNotCompleted
+            args: { id: denWizardLaser, type: side }
+          - name: or
+            args:
+              conditions:
+                - name: and
+                  args:
+                    conditions:
+                      - name: questStageNotComplete
+                        args: { id: denWizardLaser, stageId: showRuby }
+                      - name: inventoryAtLeast
+                        args: { item: ruby, count: 1 }
+                - name: and
+                  args:
+                    conditions:
+                      - name: questStageComplete
+                        args: { id: denWizardLaser, stageId: cutRubies }
+                      - name: inventoryAtLeast
+                        args: { item: rubyCylinder, count: 1 }
+
+  - id: questOffer:denWizardLaserProfessor
+    label: "Need Cutting"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 7, y: 7 }
+          - name: questActive
+            args: { id: denWizardLaser, type: side }
+          - name: questStageComplete
+            args: { id: denWizardLaser, stageId: showRuby }
+          - name: questStageNotComplete
+            args: { id: denWizardLaser, stageId: askProfessor }
+
+  - id: quest:denWizardLaserProfessor
+    label: "The rubies"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 7, y: 7 }
+          - name: questActive
+            args: { id: denWizardLaser, type: side }
+          - name: questStageComplete
+            args: { id: denWizardLaser, stageId: askProfessor }
+          - name: questStageNotComplete
+            args: { id: denWizardLaser, stageId: cutRubies }
+          - name: inventoryLessThan
+            args: { item: ruby, count: 10 }
+
+  - id: questTurnIn:denWizardLaserProfessor
+    label: "Ten rubies"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 7, y: 7 }
+          - name: questActive
+            args: { id: denWizardLaser, type: side }
+          - name: questStageComplete
+            args: { id: denWizardLaser, stageId: askProfessor }
+          - name: questStageNotComplete
+            args: { id: denWizardLaser, stageId: cutRubies }
+          - name: inventoryAtLeast
+            args: { item: ruby, count: 10 }

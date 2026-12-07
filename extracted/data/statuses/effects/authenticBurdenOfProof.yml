@@ -1,0 +1,13 @@
+id: authenticBurdenOfProof
+label: Burden of Proof
+description: Each second, incontrovertible evidence costs you 5% of current and maximum HP. But there is no escaping what you know to be true.
+duration: 5
+isPositive: true
+icon: "¿"
+onTick:
+  - action: percentCurrentHpDamage
+    percent: 5
+    icon: ":wither:"
+  - action: percentHpDamage
+    percent: 5
+    icon: ":wither:"

@@ -1,0 +1,40 @@
+topics:
+  - id: questOffer:firstGolemWarElder
+    label: "A New Pattern"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: questNotActive
+            args: { id: firstGolemWar, type: main }
+          - name: questNotCompleted
+            args: { id: firstGolemWar, type: main }
+          - name: lurkerDefeated
+            args: { id: emptyPriest }
+          - name: questNotActive
+            args: { id: firstAssassination, type: side }
+          - name: questNotCompleted
+            args: { id: firstAssassination, type: side }
+
+  - id: questTurnIn:firstGolemWarElder
+    label: "A Broken Pattern"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+
+          - name: flagTrue
+            args: { id: elder.crackdownAssassinations }
+
+          - name: questActive
+            args: { id: firstGolemWar, type: main }
+          - name: questStageComplete
+            args: { id: firstGolemWar, stageId: breakThePattern }
+          - name: questStageNotComplete
+            args: { id: firstGolemWar, stageId: reportToPatron }

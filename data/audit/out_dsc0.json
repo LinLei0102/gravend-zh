@@ -1,0 +1,478 @@
+[
+{
+"en": "+100 DEF, +2 HP per step. You feel warm and fashionable.",
+"zh": "+100 DEF，每步 +2 HP。你感觉温暖又时髦。"
+},
+{
+"en": "+20% AGI, dirty cops know how to party.",
+"zh": "+20% AGI，黑警也知道怎么开派对。"
+},
+{
+"en": "+25% DEF from very sturdy Chitin armor.",
+"zh": "+25% DEF，来自非常坚固的甲壳护甲。"
+},
+{
+"en": "+50% DEF, you also look like a promiscuous statue.",
+"zh": "+50% DEF，你看起来还像一尊放荡的雕像。"
+},
+{
+"en": "15% chance to afflict the enemy with venom each combat turn, you must penetrate enemy defense.",
+"zh": "每个战斗回合有 15% 几率使敌人染上毒液，你必须击穿敌方防御。"
+},
+{
+"en": "15% chance to apply Toxic on hit, you must penetrate enemy defense. Far deadlier than ordinary poison.",
+"zh": "命中时有 15% 几率施加剧毒，你必须击穿敌方防御。远比普通中毒致命。"
+},
+{
+"en": "15% chance to poison enemies on attack. You must penetrate enemy defense.",
+"zh": "攻击时有 15% 几率使敌人中毒。你必须击穿敌方防御。"
+},
+{
+"en": ":fear: You freeze in terror!",
+"zh": ":fear: 你吓得僵在原地！"
+},
+{
+"en": ":perdition: You freeze in repentance!",
+"zh": ":perdition: 你在悔恨中僵住！"
+},
+{
+"en": "A Chitin stiletto, hollowed to a capillary edge.",
+"zh": "一把甲壳短剑，被掏空出毛细般的锋刃。"
+},
+{
+"en": "A Determinist believes that all events, including moral choices, are determined completely by previously existing causes.",
+"zh": "决定论者相信，一切事件——包括道德抉择——都完全由先前存在的原因所决定。"
+},
+{
+"en": "A Form {code}.",
+"zh": "一份形态 {code}。"
+},
+{
+"en": "A Heartwood from the Forest, a REAL Heartwood.",
+"zh": "来自森林的一段心木，一段货真价实的心木。"
+},
+{
+"en": "A Heartwood from the Western Forest.",
+"zh": "来自西部森林的一段心木。"
+},
+{
+"en": "A License to remember.  On use, allows you to choose a Perk to make permanent.",
+"zh": "一份铭记许可。使用时，可让你选择一个特长并将其永久化。"
+},
+{
+"en": "A Martyr's Memory.",
+"zh": "一段殉道者的记忆。"
+},
+{
+"en": "A Real acknowledgement of something important to someone, somewhere.",
+"zh": "对某人、某处某件重要之事的真实确认。"
+},
+{
+"en": "A Real fragment of testimony offered as proof of something, to someone, somewhere.",
+"zh": "一块真实的证词碎片，献给某人、在某处、用以证明某事。"
+},
+{
+"en": "A Real message of welcome from someone, somewhere.",
+"zh": "一条真实的欢迎讯息，来自某人、某处。"
+},
+{
+"en": "A Real, and rather extravagant diplomatic gift from someone, somewhere.",
+"zh": "一份真实且相当奢华的外交礼物，来自某人、某处。"
+},
+{
+"en": "A Real, but very simple object gifted to an emissary, from someone, somewhere.",
+"zh": "一件真实却非常朴素的物品，赠予使节，来自某人、某处。"
+},
+{
+"en": "A bag filled with a fine, shimmering white powder.",
+"zh": "一个装满细腻闪光白色粉末的袋子。"
+},
+{
+"en": "A bar of smelted iron, ready for shaping.",
+"zh": "一根冶炼好的铁锭，可以塑形了。"
+},
+{
+"en": "A bar of smelted steel, ready for shaping.",
+"zh": "一根冶炼好的钢锭，可以塑形了。"
+},
+{
+"en": "A basic but reliable sword.",
+"zh": "一把基础但可靠的剑。"
+},
+{
+"en": "A battered wooden chest that’s seen more of the world than you have. [Loot Possible: Stone [50-200], Coal [25-500], Oak Wood [25-100], Ear Plugs orWanderer Regalia pieces (Odds ~1/100)]",
+"zh": "一个破旧的木箱，它见过的世面比你还多。[可能掉落：石头 [50-200]、煤 [25-500]、橡木 [25-100]、耳塞或流浪者套装部件（概率约 1/100）]"
+},
+{
+"en": "A bell preserved beneath the frozen desert. Its note carries the weight of old coin. Holding this bell multiplies Challenge awards by Depth.",
+"zh": "一口保存在冰冻沙漠之下的钟。它的钟声带着旧钱币的分量。持有此钟时，挑战奖励乘以深度。"
+},
+{
+"en": "A belt lined with tiny vials that clink ominously with each step.",
+"zh": "一条缀满小药瓶的腰带，每走一步都发出不祥的叮当声。"
+},
+{
+"en": "A billion points of every combat stat, bought at a price of 60% maximum and current HP every second.",
+"zh": "每种战斗属性十亿点，代价是每秒扣除 60% 的最大与当前 HP。"
+},
+{
+"en": "A bitter, final brew. Once swallowed, the world stops pretending.",
+"zh": "一剂苦涩的最终之酿。一旦吞下，世界便不再伪装。"
+},
+{
+"en": "A black hole claims 5% of current and maximum HP each second.",
+"zh": "一个黑洞每秒吞噬 5% 的当前与最大 HP。"
+},
+{
+"en": "A blackened shield that turns aside spells and nuance alike.",
+"zh": "一面焦黑的盾牌，能挡开法术，也能挡开言外之意。"
+},
+{
+"en": "A blade from the dark. It strikes with the power of your shadow.",
+"zh": "一把来自黑暗的刀刃。它以你暗影的力量挥击。"
+},
+{
+"en": "A bloodscale packed with firecrackers. Deals 25 base damage. Each STA adds 75 damage. Heals you for the actual damage dealt. Max damage 25M under normal circumstances. Chemists only.",
+"zh": "一条塞满爆竹的血鳞。造成 25 基础伤害。每点 STA 增加 75 伤害。按实际造成的伤害为你治疗。正常情况下最大伤害 25M。仅限化学家。"
+},
+{
+"en": "A board used to connect electronic components in a circuit.",
+"zh": "一块用于在电路中连接电子元件的板子。"
+},
+{
+"en": "A book containing Combat Magic, will automatically be used by  any Combat Job to cast spells when you attack in combat.",
+"zh": "一本载有战斗魔法的书，任何战斗职业在战斗中攻击时都会自动用它施法。"
+},
+{
+"en": "A bouncy green cap made from a slime.",
+"zh": "一顶用史莱姆制成的弹性绿帽。"
+},
+{
+"en": "A box clinking with glass bottles that really shouldn’t be shaking this much. [Loot Possible: Stone [50-200], Coal [25-500], Oak Wood [25-100], Ear Plugs or Chemist Regalia pieces (Odds ~1/100)]",
+"zh": "一个玻璃瓶叮当作响的箱子，它本不该晃得这么厉害。[可能掉落：石头 [50-200]、煤 [25-500]、橡木 [25-100]、耳塞或化学家套装部件（概率约 1/100）]"
+},
+{
+"en": "A broad shard of fused carapace, edge set with serrated mandibles.",
+"zh": "一块宽大的融合甲壳碎片，边缘嵌着锯齿状的颚。"
+},
+{
+"en": "A buckler engraved with binding runes.  Forged to turn sorcery aside.",
+"zh": "一面刻着束缚符文的圆盾。为挡开巫术而锻造。"
+},
+{
+"en": "A bundle of firecrackers packed into a wad of toxic slime. Deals 25 base damage. Each MAG adds 50 damage. Poisons the enemy for 5 seconds. Max damage 25M under normal circumstances. Chemists only.",
+"zh": "一捆塞进有毒黏液里的爆竹。造成 25 基础伤害。每点 MAG 增加 50 伤害。使敌人中毒 5 秒。正常情况下最大伤害 25M。仅限化学家。"
+},
+{
+"en": "A burst of steam obscures you, greatly increasing your chance to dodge enemy attacks. Chemist only.",
+"zh": "一阵蒸汽遮蔽了你，大幅提高你闪避敌人攻击的几率。仅限化学家。"
+},
+{
+"en": "A cape you bought with your own silence.",
+"zh": "一件用你自己的沉默买来的披风。"
+},
+{
+"en": "A charismatic performer who uses music to inspire allies and demoralize foes.",
+"zh": "一位魅力十足的表演者，用音乐鼓舞盟友、瓦解敌人斗志。"
+},
+{
+"en": "A charm etched with a dozen tiny prohibitions. You agree with all of them, loudly.",
+"zh": "一枚刻着十几条微小禁忌的护符。你大声地赞同其中每一条。"
+},
+{
+"en": "A cheap plastic watch, it's always accurate though.  Grants complete immunity to status effects, good and bad.",
+"zh": "一块廉价的塑料手表，但它始终准确。赋予对状态效果的完全免疫，无论好坏。"
+},
+{
+"en": "A cloak woven from cursed burlap and corn husk.",
+"zh": "一件用被诅咒的粗麻与玉米壳织成的斗篷。"
+},
+{
+"en": "A cold memory of a long forgotten meal, wrapped in a tattered piece of cloth. Reduces Wraithbound Shade cooldown by 30 minutes.",
+"zh": "一段早已遗忘的餐食的冰冷记忆，裹在一块破布里。使幽缚暗影的冷却时间减少 30 分钟。"
+},
+{
+"en": "A cold quality representing emotional distance and separation. Someone in the deepest shadows might want this.",
+"zh": "一种代表情感疏离与隔阂的冷漠特质。最深处阴影中的某人或许想要它。"
+},
+{
+"en": "A cold, flickering shard of something long dead.",
+"zh": "一块冰冷而闪烁的碎片，属于某种早已死去之物。"
+},
+{
+"en": "A comfy robe for sitting around in while you wait. DEF increases by 0.5% per Waiting Room clear.",
+"zh": "一件舒适的袍子，供你在等待时闲坐。每通关一次等候室，DEF 提升 0.5%。"
+},
+{
+"en": "A common lake fish. Slimy, but edible.",
+"zh": "一条常见的湖鱼。黏滑，但能吃。"
+},
+{
+"en": "A communal gathering space for meals and socializing.",
+"zh": "一个用于用餐和社交的公共聚集场所。"
+},
+{
+"en": "A communal space for the River Dwarves to gather and share ideas.  And pay dues",
+"zh": "一个供河矮人聚集、交流想法的公共空间。顺便缴会费"
+},
+{
+"en": "A compact fission reactor for your home. Runs on Uranium Fuel Rods. Produces enormous power.",
+"zh": "一台为你的家准备的紧凑型裂变反应堆。以铀燃料棒运转。产生巨大的电力。"
+},
+{
+"en": "A cornmeal-crusted fish glazed with honey. It tastes remarkably Real.",
+"zh": "一条裹玉米粉、淋蜂蜜的鱼。尝起来出奇地真实。"
+},
+{
+"en": "A coronal blast grants 1,000,000,000 of each combat stat while consuming 48% of current and maximum HP each second.",
+"zh": "一次日冕冲击赋予每种战斗属性 1,000,000,000 点，同时每秒消耗 48% 的当前与最大 HP。"
+},
+{
+"en": "A cracked ironbound chest, faintly warm from residual holy fire. [Loot Possible: Stone [50-200], Coal [25-500], Oak Wood [25-100], Ear Plugs or Witch Hunter Regalia pieces (Odds ~1/100)]",
+"zh": "一个开裂的铁箍箱，因残留的圣火而微微发暖。[可能掉落：石头 [50-200]、煤 [25-500]、橡木 [25-100]、耳塞或猎巫人套装部件（概率约 1/100）]"
+},
+{
+"en": "A crate reeking of ink and dried blood. [Loot Possible: Stone [50-200], Coal [25-500], Oak Wood [25-100], Temporary Tattoos (~1/500 each)]",
+"zh": "一个散发着墨水和干血臭味的木箱。[可能掉落：石头 [50-200]、煤 [25-500]、橡木 [25-100]、临时纹身（每个约 1/500）]"
+},
+{
+"en": "A crate that feels heavier than it should, like it contains proof. [Possible loot: 1000 of a random Real item • Rare: Troll Skin Hat (14/1400) • Ultra Rare: Troll Club (1/1400)]",
+"zh": "一个手感比应有的更沉的箱子，仿佛里面装着证据。[可能掉落：随机真实物品 x1000 • 稀有：巨魔皮帽（14/1400）• 超稀有：巨魔棍棒（1/1400）]"
+},
+{
+"en": "A crate with a lock that’s already been picked… several times. [Loot Possible: Stone [50-200], Coal [25-500], Oak Wood [25-100], Ear Plugs orThief Regalia pieces (Odds ~1/100)]",
+"zh": "一个锁已经被撬过……好几次的箱子。[可能掉落：石头 [50-200]、煤 [25-500]、橡木 [25-100]、耳塞或盗贼套装部件（概率约 1/100）]"
+},
+{
+"en": "A crested helm that announces your status long before you speak.",
+"zh": "一顶带冠饰的头盔，在你开口之前就宣告了你的身份。"
+},
+{
+"en": "A crisp white hat that says 'I know what I'm doing.' +10 Cooking Bonus.",
+"zh": "一顶笔挺的白帽，写着“我知道自己在做什么。”+10 烹饪加成。"
+},
+{
+"en": "A cursed printer that endlessly reprints memories of purchases from a mall that no longer exists. Papermaker golems can turn its output into strange, restorative Fake Memories.",
+"zh": "一台被诅咒的打印机，无休止地重印一座已不存在商场的购物记忆。造纸魔像能把它的产出变成奇怪的、具有恢复效果的虚假记忆。"
+},
+{
+"en": "A damp, translucent blade pulled from the swamp’s shadowy depths.",
+"zh": "一把从沼泽阴暗深处捞出的潮湿半透明刀刃。"
+},
+{
+"en": "A dark purple flower. Nothing suspicious about this at all.",
+"zh": "一朵深紫色的花。这一点都不值得怀疑。"
+},
+{
+"en": "A deeply unnecessary writing desk for transcribing Wizard's Brains into Noncombat Scrolls. Built from real wood, lined with rabbit skin, and a nice little lamp.",
+"zh": "一张讲究得毫无必要的书桌，用于把巫师之脑转录成非战斗卷轴。以真木制成，内衬兔皮，还配有一盏精致的小灯。"
+},
+{
+"en": "A delicate wreath of living blooms that turns hostile magic aside.  You always dodge magic attacks while wearing this, unless the attacker is accurate.",
+"zh": "一顶由活花编成的精致花环，能挡开敌意魔法。佩戴时你总能闪避魔法攻击，除非攻击者足够精准。"
+},
+{
+"en": "A delicious baked potato. Restores 100k HP and applies a hefty “fullness” buff.",
+"zh": "一个美味的烤土豆。恢复 100k HP 并施加厚重的“饱腹”增益。"
+},
+{
+"en": "A dense Officer-commissioned manual containing crystallized experience. Reading it restores 200,000 XP to your character.",
+"zh": "一本军官委托编写的厚实手册，内含结晶化的经验。阅读它为你的角色恢复 200,000 XP。"
+},
+{
+"en": "A dense camouflage wrap that blends perfectly into the surroundings. You always dodge physical attacks while wearing this, unless the attacker is accurate.",
+"zh": "一件厚实的伪装披裹，能完美融入周围环境。佩戴时你总能闪避物理攻击，除非攻击者足够精准。"
+},
+{
+"en": "A dense, radioactive metal. Dangerous in its raw form.",
+"zh": "一种致密的放射性金属。以原矿形态存在时很危险。"
+},
+{
+"en": "A distant tidal force claims 5% of current HP each second.",
+"zh": "一股遥远的潮汐之力每秒夺取 5% 的当前 HP。"
+},
+{
+"en": "A distilled biofuel made from fermented corn. Can be burned in generators.",
+"zh": "一种由发酵玉米制成的蒸馏生物燃料。可在发电机中燃烧。"
+},
+{
+"en": "A dubious combination of fish and potato.  What could possibly go wrong?",
+"zh": "鱼和土豆的可疑组合。能出什么岔子呢？"
+},
+{
+"en": "A dubious combination of fish and potato. Restores 1M HP and applies a supreme “fullness” buff.",
+"zh": "鱼和土豆的可疑组合。恢复 1M HP 并施加极品的“饱腹”增益。"
+},
+{
+"en": "A feather from a powerful creature. Might be useful later.",
+"zh": "一根来自强大生物的羽毛。之后或许有用。"
+},
+{
+"en": "A field projector that arrests hostile motion. Prevents enemy actions by consuming 500 Power per attempt. Fails under time compression.",
+"zh": "一台能阻停敌意动作的力场投射器。每次尝试消耗 500 电力来阻止敌人行动。在时间压缩下会失效。"
+},
+{
+"en": "A fighting pit carved from living maple. Only Tier 3 enemies and previously defeated Tier 3 lurkers may be challenged here.",
+"zh": "一座由活枫木雕成的格斗坑。此处只可挑战 Tier 3 敌人及此前击败过的 Tier 3 潜伏者。"
+},
+{
+"en": "A fighting pit carved from living oak. Only Tier 1 enemies and previously defeated Tier 1 lurkers may be challenged here.",
+"zh": "一座由活橡木雕成的格斗坑。此处只可挑战 Tier 1 敌人及此前击败过的 Tier 1 潜伏者。"
+},
+{
+"en": "A fighting pit carved from solid stone. Only Tier 2 enemies and previously defeated Tier 2 lurkers may be challenged here.",
+"zh": "一座由实心石料雕成的格斗坑。此处只可挑战 Tier 2 敌人及此前击败过的 Tier 2 潜伏者。"
+},
+{
+"en": "A fighting pit reinforced with iron and soaked in the blood of fallen foes. Only Tier 4 enemies and previously defeated Tier 4 lurkers may be challenged here.",
+"zh": "一座以铁加固、浸透败敌之血的格斗坑。此处只可挑战 Tier 4 敌人及此前击败过的 Tier 4 潜伏者。"
+},
+{
+"en": "A fighting pit with electrified walls to keep combatants contained. Only Tier 5 enemies and previously defeated Tier 5 lurkers may be challenged here.  Fights in this arena consume power from your home.",
+"zh": "一座墙壁带电以禁锢战斗者的格斗坑。此处只可挑战 Tier 5 敌人及此前击败过的 Tier 5 潜伏者。在此竞技场战斗会消耗你家的电力。"
+},
+{
+"en": "A finely crafted gold watch that runs a little slower than normal.  Makes enemies attack more slowly.",
+"zh": "一块做工精细的金表，走得比正常稍慢。使敌人攻击更慢。"
+},
+{
+"en": "A finely crafted silver watch that runs a little faster than normal.  Allows any job to bypass the speed limit.",
+"zh": "一块做工精细的银表，走得比正常稍快。允许任何职业突破速度上限。"
+},
+{
+"en": "A firecracker packed with cleaner water. It erupts into scalding steam. Deals 5 base damage. Each MAG adds 15 damage. Max damage 5M under normal circumstances. Burns the enemy for 5 seconds. Obscures you with Steam Veil for 10 seconds. Chemists only.",
+"zh": "一枚灌满更洁净之水的爆竹。它会炸成灼热的蒸汽。造成 5 基础伤害。每点 MAG 增加 15 伤害。正常情况下最大伤害 5M。使敌人燃烧 5 秒。以蒸汽帷幕遮蔽你 10 秒。仅限化学家。"
+},
+{
+"en": "A firecracker packed with memories, you'll be able to inhale some. Deals 5 base damage. Each MAG adds 10 damage. Max damage 5M under normal circumstances. Increases MAG by 25% for 60 seconds. Chemists only.",
+"zh": "一枚塞满记忆的爆竹，你能吸入其中一些。造成 5 基础伤害。每点 MAG 增加 10 伤害。正常情况下最大伤害 5M。60 秒内 MAG 提升 25%。仅限化学家。"
+},
+{
+"en": "A firecracker-stuffed trout hurled with worrying confidence. Deals 50 base damage. Each AGI adds 25 damage. Max damage 50M under normal circumstances. Chemists only.",
+"zh": "一条塞满爆竹的鳟鱼，被以令人担忧的自信掷出。造成 50 基础伤害。每点 AGI 增加 25 伤害。正常情况下最大伤害 50M。仅限化学家。"
+},
+{
+"en": "A fitted stone boundary, engraved with warding grooves. It doesn't feel like an arena. It feels like a pen.  Half of the Tier 7 arena, built with real materials.",
+"zh": "一道严丝合缝的石质边界，刻有结界凹槽。它不像竞技场，更像畜栏。Tier 7 竞技场的一半，以真实材料建成。"
+},
+{
+"en": "A flask containing a volatile, magical liquid. It spills flames that damage enemies over time.",
+"zh": "一只装有易挥发魔法液体的烧瓶。它洒出火焰，持续对敌人造成伤害。"
+},
+{
+"en": "A forbidden volume passed hand-to-hand in alley shadows. Reading it grants 10k AP to your current job.",
+"zh": "一本在小巷阴影中手手相传的禁书。阅读它为你的当前职业提供 10k AP。"
+},
+{
+"en": "A fragment of a martyr, aching to be whole again.",
+"zh": "一名殉道者的碎片，渴望重归完整。"
+},
+{
+"en": "A freezing expanse consumes 5% of current HP each second.",
+"zh": "一片极寒之地每秒吞噬 5% 的当前 HP。"
+},
+{
+"en": "A fresh ear of corn. Can be eaten raw to heal 5 HP or cooked.",
+"zh": "一根新鲜的玉米。可生吃恢复 5 HP，也可煮熟。"
+},
+{
+"en": "A fresh potato. Can be eaten raw to heal 5 HP or cooked.",
+"zh": "一个新鲜的土豆。可生吃恢复 5 HP，也可煮熟。"
+},
+{
+"en": "A fully dried paper sheet, ready for cutting.",
+"zh": "一张完全干燥的纸页，可以裁剪了。"
+},
+{
+"en": "A furious warrior who channels rage into devastating attacks, sacrificing defense for raw power.",
+"zh": "一名狂暴的战士，将怒火化为毁灭性的攻击，以防御换取纯粹的力量。"
+},
+{
+"en": "A giant block of solid stone, quarried and ready for construction.",
+"zh": "一大块实心石料，已开采完毕，可用于建造。"
+},
+{
+"en": "A glob of cold, flickering, sticky goo. Might be useful later.",
+"zh": "一团冰冷、闪烁、黏稠的胶状物。之后或许有用。"
+},
+{
+"en": "A glob of sticky goo. Might be useful later.",
+"zh": "一团黏稠的胶状物。之后或许有用。"
+},
+{
+"en": "A glove crusted with rot and blood.",
+"zh": "一只结满腐肉与血痂的手套。"
+},
+{
+"en": "A glowing pendant of purified fungal spores.",
+"zh": "一枚由净化真菌孢子制成的发光吊坠。"
+},
+{
+"en": "A grand finale of music and magic. The culmination of your performance.",
+"zh": "音乐与魔法的盛大终章。你表演的顶点。"
+},
+{
+"en": "A grenade folded around a Planck Egg. Breakfast is cancelled. Deals 10m base damage. Each MAG adds 100m damage. Max damage 1Q under normal circumstances. Ignores defense. Chemists only.",
+"zh": "一枚包裹着普朗克蛋的手榴弹。早餐取消了。造成 10m 基础伤害。每点 MAG 增加 100m 伤害。正常情况下最大伤害 1Q。无视防御。仅限化学家。"
+},
+{
+"en": "A grenade reinforced with dense steel, turning the blast into a focused impact. Deals 10m base damage. Each MAG adds 1,000 damage. Max damage 1Q under normal circumstances. Ignores defense. Chemists only.",
+"zh": "一枚以高密度钢加固的手榴弹，把爆炸变成集中的冲击。造成 10m 基础伤害。每点 MAG 增加 1,000 伤害。正常情况下最大伤害 1Q。无视防御。仅限化学家。"
+},
+{
+"en": "A grenade sealed inside an unreasonable amount of reinforced concrete. If you need to bust a bunker, sometimes you need to provide the bunker to bust. Adds 10 kills to the current tile, then kills you. Chemists only.",
+"zh": "一枚封在过量钢筋混凝土里的手榴弹。若你要炸开地堡，有时就得先备好一座地堡。为当前地块增加 10 次击杀，然后杀死你。仅限化学家。"
+},
+{
+"en": "A grenade wrapped in real weasel skins. Grants Don’t Care for 12 seconds, making immune to Negative Status Effects. Chemists only.",
+"zh": "一枚裹着真雪貂皮的手榴弹。赋予“不在乎”12 秒，使其免疫负面状态效果。仅限化学家。"
+},
+{
+"en": "A grimy pamphlet of practical technique. It barely counts as education. Reading it grants 100 AP to your current job.",
+"zh": "一本污迹斑斑的实用技术小册子。它勉强算得上教育。阅读它为你的当前职业提供 100 AP。"
+},
+{
+"en": "A grisly trophy of river limbs, woven into a charm of dreadful power.",
+"zh": "一件由河中肢体编成的骇人战利品，化作威力可怖的护符。"
+},
+{
+"en": "A half-burned receipt from a mall that no longer exists.",
+"zh": "一张来自已不存在商场的半烧毁收据。"
+},
+{
+"en": "A hard, solid substance found in the ground.",
+"zh": "一种在地里发现的坚硬固体物质。"
+},
+{
+"en": "A hat made from the skin of a troll. It smells faintly of a hat made from the skin of a troll.",
+"zh": "一顶用巨魔皮做的帽子。它隐约散发着巨魔皮帽子的气味。"
+},
+{
+"en": "A hat that keeps the sun out of your eyes while you're tracking prey.  Allows passive abilities like counterattack to trigger even if you take no damage.",
+"zh": "一顶在追踪猎物时替你挡住阳光的帽子。使反击等被动能力即使你未受到伤害也能触发。"
+},
+{
+"en": "A heavily insured crate, plastered with noble house seals and customs stamps. [Loot Possible: Stone [50-200], Coal [25-500], Oak Wood [25-100], Ear Plugs or Knight Regalia pieces (Odds ~1/100)]",
+"zh": "一个投保额极高的箱子，贴满贵族家徽与海关印章。[可能掉落：石头 [50-200]、煤 [25-500]、橡木 [25-100]、耳塞或骑士套装部件（概率约 1/100）]"
+},
+{
+"en": "A heavy bundle that clinks when you tilt it. Whoever packed this wanted the world to move faster.",
+"zh": "一个沉重的包裹，倾斜时会叮当作响。打包它的人希望这世界运转得更快。"
+},
+{
+"en": "A heavy chest bound in scorched leather and bad ideas. [Loot Possible: Stone [50-200], Coal [25-500], Oak Wood [25-100], Ear Plugs or Wizard Regalia pieces (Odds ~1/100)]",
+"zh": "一个厚重的箱子，用烧焦的皮革和糟糕的主意捆扎而成。[可能掉落：石头 [50-200]、煤 [25-500]、橡木 [25-100]、耳塞或巫师套装部件（概率约 1/100）]"
+},
+{
+"en": "A heavy cloak you can wear over your other gear to prevent it from being lost in combat.",
+"zh": "一件厚重斗篷，可披在你的其他装备外面，防止它们在战斗中丢失。"
+},
+{
+"en": "A heavy plate of rolled steel, useful for advanced construction.",
+"zh": "一块厚重的轧制钢板，可用于高级建造。"
+},
+{
+"en": "A heavy robe lined with fur.",
+"zh": "一件内衬毛皮的厚重长袍。"
+}
+]

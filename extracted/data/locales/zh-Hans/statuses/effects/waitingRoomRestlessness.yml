@@ -1,0 +1,9 @@
+id: waitingRoomRestlessness
+description: 每次通关等候室，敏捷提升 0.5%。
+onExpire:
+- null
+- text: 你终于坐了下来。那股不安的能量消散了。
+onApply:
+- null
+- text: 你无法静坐。你的双腿已准备好移动。
+label: 等候室之躁

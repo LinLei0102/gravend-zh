@@ -1,0 +1,10 @@
+id: chemicalPatch
+name: Chemical Patch
+heartWeight: 9
+slot: accessory
+description: >-
+  This is a large chemical patch.  You wear it glued to your skin.  Doubles your STR.
+allowedJobs:
+  - Chemist
+grantsStatuses:
+  - chemicalPatchStatus

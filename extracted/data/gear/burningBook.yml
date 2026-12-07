@@ -1,0 +1,20 @@
+id: burningBook
+name: Burning Book
+heartWeight: 18
+slot: shield
+description: >-
+  Whether you want to burn books, or burn your enemies with fiery spells, this tome has got you covered.  This book sets you on fire, and yet your enemies are the ones who burn.
+
+allowedJobs:
+  - WitchHunter
+  - Wizard
+
+combatMods:
+  procs:
+    - trigger: onHit
+      chance: 0.25
+      label: "Burning Book"
+      effect:
+        kind: applyStatus
+        statusId: witchFireEnemy
+        duration: 5

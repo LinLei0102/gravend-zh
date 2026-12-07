@@ -1,0 +1,9 @@
+id: strengthUp
+onExpire:
+- null
+- text: 力量增益消退了。
+label: 力量提升
+description: 你的力量提升 5 点。
+onApply:
+- null
+- text: ':strengthUp: 你感到一股力量涌来！'

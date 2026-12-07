@@ -1,0 +1,26 @@
+id: tarnishedSilverTemple
+name: Tarnished City, Silver Temple
+description: |
+  I'm not right, as you said. I'm not right, as you said. I'm not right, as you said. I'm not right, as you said. I'm not sure if I'll be able to do it.
+
+npcs:
+  - id: lowPriest
+    name: Low Priest
+    dialogueStarter: background
+    condition:
+      type: flagFalse
+      params: { id: lowPriest.dead }
+
+propertiesForSale:
+  - id: indulgenceDesk
+    name: Indulgence Desk
+    description: "A sanctioned counter where sins are 'resolved.' The Temple takes its tithe. You keep the rest."
+    cost: 1000000000
+    currency: silver
+    dividendPerTick: 25000
+    maxOwned: 10
+
+exits:
+  - direction: South
+    unlockedLabel: Back to the Streets
+    destinationCoord: "7,7"

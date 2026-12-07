@@ -1,0 +1,7 @@
+id: blackHoleSun
+name: 黑洞太阳
+heartWeight: 99
+slot: weapon
+description: 而我会再次听见你的呼喊。
+grantsAbilities:
+- indisposed

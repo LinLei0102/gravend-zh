@@ -1,0 +1,7 @@
+id: ambassadorZero
+name: 零
+description: 加个小数点就是它的用途之一。
+category: consumable
+basePrice: 0
+use:
+- action: openZeroStatModal

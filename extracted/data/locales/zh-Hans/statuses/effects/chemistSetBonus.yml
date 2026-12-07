@@ -1,0 +1,7 @@
+id: chemistSetBonus
+onApply:
+- text: 你感到一种可疑的、令人愉悦的化学性温热。
+onExpire:
+- text: 实验配方的效果消退了。
+description: 穿戴全套化学家盛装时，每秒恢复最大生命值的 6%。
+label: 实验性再生

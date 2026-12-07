@@ -1,0 +1,10 @@
+id: corpsed
+label: Corpsed
+description: "You will be made into a corpse. Takes 50% of max HP each second."
+duration: 5
+isPositive: false
+icon: ":corpsed:"
+
+onTick:
+  - action: percentHpDamage
+    percent: 50

@@ -1,0 +1,11 @@
+id: sporeDynamite
+name: 孢子炸药
+description: '炸药中塞满了蕈鱼肉泥。
+
+  不造成直接伤害，但施加灼烧、剧毒和中毒效果，持续 3 秒。
+
+  仅限化学家使用。'
+use:
+- message: ':burn: 孢子炸药以燃烧的真菌蒸汽覆盖敌人。'
+- message: ':toxic: 剧毒孢子渗入敌人体内。'
+- message: ':poison: 有毒真菌在敌人体内扎根。'

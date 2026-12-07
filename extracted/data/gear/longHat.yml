@@ -1,0 +1,8 @@
+id: longHat
+name: Long Hat
+heartWeight: 29
+slot: head
+description: This is a hat, it has a long, piebald side.
+setId: longRoadSet
+cosmicEffects:
+  - vaultSetPieces

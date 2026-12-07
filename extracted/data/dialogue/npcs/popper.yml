@@ -1,0 +1,38 @@
+npcId: popper
+entries:
+  - topicId: background
+    text: |
+      Popper smiles, it does not reach his eyes.
+
+      But there is a hunger in his gaze.
+
+  - topicId: popper:work
+    condition:
+      name: popperTransportServicesEnabled
+    text: |
+      {{popperJobTownName}}
+    acceptButtonText: "Take me there."
+    effect:
+      - name: acceptPopperJob
+      - name: transportToPopperJob
+      - name: closeDialogue
+
+  - topicId: popper:work
+    text: |
+      {{popperJobTownName}}
+    acceptButtonText: "Understood."
+    effect:
+      - name: acceptPopperJob
+      - name: closeDialogue
+
+  - topicId: popper:turnInLoot
+    text: |
+      Popper holds out his hand.
+    acceptButtonText: "Fence the loot."
+    effect:
+      - name: turnInPopperLoot
+      - name: closeDialogue
+
+  - topicId: popper:jobReminder
+    text: |
+      {{popperJobTownName}}

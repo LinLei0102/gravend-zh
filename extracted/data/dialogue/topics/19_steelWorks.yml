@@ -1,0 +1,199 @@
+topics:
+  - id: power:rumors
+    label: "Power?"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: or
+            args:
+              conditions:
+                - name: atPosition
+                  args: { x: -4, y: -5 }
+                - name: atPosition
+                  args: { x: -4, y: 5 }
+
+  - id: steel:rumors
+    label: "Armament?"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: or
+            args:
+              conditions:
+                - name: atPosition
+                  args: { x: -4, y: -5 }
+                - name: atPosition
+                  args: { x: -4, y: 5 }
+          - name: flagFalse
+            args: { id: blacksmith.steel.unlocked }
+
+  - id: questOffer:steelWorksKem
+    label: "A Question of Steel"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: -5 }
+          - name: questNotActive
+            args: { id: steelWorks, type: side }
+          - name: questNotCompleted
+            args: { id: steelWorks, type: side }
+          - name: flagFalse
+            args: { id: blacksmith.steel.unlocked }
+          - name: flagTrue
+            args: { id: dwarfQueen.invested }
+
+  - id: questOffer:steelWorksKern
+    label: "A Question of Steel"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: 5 }
+          - name: questNotActive
+            args: { id: steelWorks, type: side }
+          - name: questNotCompleted
+            args: { id: steelWorks, type: side }
+          - name: flagFalse
+            args: { id: blacksmith.steel.unlocked }
+          - name: flagTrue
+            args: { id: dwarfQueen.invested }
+
+  - id: quest:steelWorks
+    label: "About Steel"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: steelWorks, type: side }
+          - name: or
+            args:
+              conditions:
+                - name: atPosition
+                  args: { x: -4, y: -5 }
+                - name: atPosition
+                  args: { x: -4, y: 5 }
+
+  - id: steelWorks:queenIntro
+    label: "Ask about Steel"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: -3 }
+          - name: questActive
+            args: { id: steelWorks, type: side }
+          - name: questStageNotComplete
+            args: { id: steelWorks, stageId: speakToQueen }
+          - name: flagFalse
+            args: { id: blacksmith.steel.unlocked }
+
+  - id: steelWorks:queenTribute
+    label: "Pay Tribute (10,000 Shards)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: -3 }
+          - name: questActive
+            args: { id: steelWorks, type: side }
+
+          - name: questStageComplete
+            args: { id: steelWorks, stageId: speakToQueen }
+          - name: questStageNotComplete
+            args: { id: steelWorks, stageId: payTribute }
+
+          - name: flagFalse
+            args: { id: blacksmith.steel.unlocked }
+          - name: inventoryAtLeast
+            args: { item: memoryShard, count: 10000 }
+
+  - id: steelWorks:queenNeedShards
+    label: "Tribute?"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: -3 }
+          - name: questActive
+            args: { id: steelWorks, type: side }
+
+          - name: questStageComplete
+            args: { id: steelWorks, stageId: speakToQueen }
+          - name: questStageNotComplete
+            args: { id: steelWorks, stageId: payTribute }
+
+          - name: flagFalse
+            args: { id: blacksmith.steel.unlocked }
+          - name: inventoryLessThan
+            args: { item: memoryShard, count: 10000 }
+
+  - id: steelWorks:queenAfter
+    label: "Steel, remembered"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: -3 }
+          - name: questActive
+            args: { id: steelWorks, type: side }
+          - name: flagTrue
+            args: { id: blacksmith.steel.unlocked }
+          - name: questStageComplete
+            args: { id: steelWorks, stageId: payTribute }
+          - name: questStageNotComplete
+            args: { id: steelWorks, stageId: returnToTowns }
+
+  - id: questTurnIn:steelWorksKem
+    label: "Return with Steel"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: -5 }
+          - name: questActive
+            args: { id: steelWorks, type: side }
+          - name: flagTrue
+            args: { id: blacksmith.steel.unlocked }
+          - name: questStageComplete
+            args: { id: steelWorks, stageId: payTribute }
+          - name: questStageNotComplete
+            args: { id: steelWorks, stageId: returnToTowns }
+
+  - id: questTurnIn:steelWorksKern
+    label: "Return with Steel"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: 5 }
+          - name: questActive
+            args: { id: steelWorks, type: side }
+          - name: flagTrue
+            args: { id: blacksmith.steel.unlocked }
+          - name: questStageComplete
+            args: { id: steelWorks, stageId: payTribute }
+          - name: questStageNotComplete
+            args: { id: steelWorks, stageId: returnToTowns }

@@ -1,0 +1,142 @@
+npcId: hermit
+entries:
+  - topicId: background
+    text: |
+      "Oh, sinnerman, where you gonna run to?"
+
+      The hermit looks up at you from her seat by the fire.
+
+      "Well got to run to the rock..."
+
+      She chuckles to herself.
+
+      "But the rock cried out, 'I can't hide you.'"
+
+  - topicId: aDeeperDeath_hermit
+    text: |
+      You tell the Hermit that the Low Priest sent you, that you need to become Real.
+
+      The hermit listens without blinking.
+
+      "If he's wiping out my debt, I'll help you," she says finally.
+    acceptButtonText: Find out what becoming Real entails.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 2, y: 7 }
+          - name: questActive
+            args: { id: "aDeeperDeath", type: "main" }
+          - name: questStageNotComplete
+            args: { id: "aDeeperDeath", stageId: "speakToHermit" }
+    effect:
+      - name: completeQuestStage
+        args: { id: "aDeeperDeath", stageId: "speakToHermit" }
+      - name: completeQuest
+        args: { id: "aDeeperDeath", outcome: "hermitTeaUnlocked" }
+      - name: setFlag
+        args: { id: "aDeeperDeath.hermitTeaUnlocked", value: true }
+      - name: addStepLog
+        args:
+          msg: "The hermit will brew the ritual tea if you bring 100 of each dying flower."
+      - name: closeDialogue
+
+  - topicId: hermit:deathTea
+    text: |
+      "You ready to die, Sinnerman?"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 2, y: 7 }
+          - name: flagTrue
+            args: { id: "aDeeperDeath.hermitTeaUnlocked" }
+
+  - topicId: harmonyRewards
+    text: |
+      "Birds flying high, you know how I feel"
+
+      "Sun in the sky, you know how I feel"
+
+      "Breeze driftin' on by, you know how I feel"
+
+      "It's a new dawn, 
+       it's a new day, 
+       it's a new life for me"
+
+      "And I'm feeling good."
+
+      She smiles serenely, and offers you three choices.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 2, y: 7 }
+          - name: inventoryAtLeast
+            args: { item: harmony, count: 1 }
+          - name: flagFalse
+            args: { id: hermit.harmonyRewards.rewardClaimed }
+    choices:
+      - label: "Take the Flower Crown"
+        effect:
+          - name: removeItem
+            args: { item: harmony, count: 1 }
+          - name: giveGear
+            args: { gearId: flowerCrown }
+          - name: setFlag
+            args: { id: hermit.harmonyRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You gave Harmony to the hermit and received a Flower Crown." }
+          - name: closeDialogue
+
+      - label: "Take the Ghillie Suit"
+        effect:
+          - name: removeItem
+            args: { item: harmony, count: 1 }
+          - name: giveGear
+            args: { gearId: ghillieSuit }
+          - name: setFlag
+            args: { id: hermit.harmonyRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You gave Harmony to the hermit and received a Ghillie Suit." }
+          - name: closeDialogue
+
+      - label: "Take the Teapot"
+        effect:
+          - name: removeItem
+            args: { item: harmony, count: 1 }
+          - name: giveGear
+            args: { gearId: teapot }
+          - name: setFlag
+            args: { id: hermit.harmonyRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You gave Harmony to the hermit and received a Teapot." }
+          - name: closeDialogue
+
+  - topicId: harmonyRewards
+    text: |
+      "Go be peaceful somewhere else."
+    condition:
+      name: flagTrue
+      args: { id: hermit.harmonyRewards.rewardClaimed }
+
+  - topicId: hermit:lifeTea
+    text: |
+      For they'll rock you and roll you
+
+      And shove you into bed
+
+      And if they steal your nuclear secret
+
+      You'll wish you were dead
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 2, y: 7 }
+          - name: flagTrue
+            args: { id: "aDeeperDeath.hermitTeaUnlocked" }

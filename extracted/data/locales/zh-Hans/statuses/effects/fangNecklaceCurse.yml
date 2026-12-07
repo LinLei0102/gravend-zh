@@ -1,0 +1,7 @@
+id: fangNecklaceCurse
+onCombatTurn:
+- then:
+  - null
+  - text: 敌人的伤口感染了毒液！
+label: 尖牙项链毒素
+description: 每回合战斗有 15% 的概率使敌人中毒，你必须穿透敌人防御。

@@ -1,0 +1,8 @@
+id: emptyGravityShear
+label: 引力剪切
+description: 差异重力撕扯着你。每秒夺取 28% 最大生命与 35% 当前生命；你无法行动。
+onTick:
+- null
+- null
+onBeforeAction:
+- null

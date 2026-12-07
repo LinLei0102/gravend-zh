@@ -1,0 +1,5 @@
+id: ore
+name: Ore
+description: This dirt seems better than normal dirt.
+category: material
+basePrice: 250

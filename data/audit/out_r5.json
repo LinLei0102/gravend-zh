@@ -1,0 +1,490 @@
+[
+  {
+    "en": "Watchtower Coverage",
+    "zh": "瞭望塔覆盖"
+  },
+  {
+    "en": "Fort Defenses",
+    "zh": "堡垒防御"
+  },
+  {
+    "en": "Pillbox Support",
+    "zh": "碉堡支援"
+  },
+  {
+    "en": "Causal Anchor Field",
+    "zh": "因果锚定场"
+  },
+  {
+    "en": "Rising Sun Casino",
+    "zh": "旭日赌场"
+  },
+  {
+    "en": "A Coward's Way Out",
+    "zh": "懦夫的退路"
+  },
+  {
+    "en": "The Only Way Out",
+    "zh": "唯一的出路"
+  },
+  {
+    "en": "Special / mixed",
+    "zh": "特殊／混合"
+  },
+  {
+    "en": "Overlay: Steps",
+    "zh": "叠加层：步数"
+  },
+  {
+    "en": "Current road:",
+    "zh": "当前道路："
+  },
+  {
+    "en": "Build structures on this tile",
+    "zh": "在此格建造建筑"
+  },
+  {
+    "en": "Construction in progress",
+    "zh": "建造进行中"
+  },
+  {
+    "en": "Hunt this tile continuously",
+    "zh": "持续狩猎此格"
+  },
+  {
+    "en": "Redefine reality",
+    "zh": "重定义现实"
+  },
+  {
+    "en": "Restored persistent additive stats after tile hard-set.",
+    "zh": "在该格被硬性锁定后，已恢复持久叠加属性。"
+  },
+  {
+    "en": "Contract Rewards",
+    "zh": "契约奖励"
+  },
+  {
+    "en": "The screen is black for the eye test.",
+    "zh": "视力测试时画面为黑屏。"
+  },
+  {
+    "en": "Element already at target scroll position",
+    "zh": ""
+  },
+  {
+    "en": "Scroll cancelled",
+    "zh": ""
+  },
+  {
+    "en": "Expected an object",
+    "zh": ""
+  },
+  {
+    "en": "Open the dialog",
+    "zh": "打开对话框"
+  },
+  {
+    "en": "Temporal drift: active abilities are suppressed in this zone",
+    "zh": "时间漂移：此区域内的主动技能被压制"
+  },
+  {
+    "en": "Unknown target",
+    "zh": "未知目标"
+  },
+  {
+    "en": "Use or edit your hotbar abilities",
+    "zh": "使用或编辑快捷栏技能"
+  },
+  {
+    "en": "Inventory, gear, quests, recipes",
+    "zh": "背包、装备、任务、配方"
+  },
+  {
+    "en": "Dock action bar to bottom",
+    "zh": "将动作栏停靠到底部"
+  },
+  {
+    "en": "Dock action bar to top",
+    "zh": "将动作栏停靠到顶部"
+  },
+  {
+    "en": "Manage Abilities",
+    "zh": "管理技能"
+  },
+  {
+    "en": "Distance layers",
+    "zh": "距离层级"
+  },
+  {
+    "en": "Out to lunch",
+    "zh": "外出用餐"
+  },
+  {
+    "en": "Fuel count",
+    "zh": "燃料数量"
+  },
+  {
+    "en": "Hoard Integrity",
+    "zh": "囤积完整度"
+  },
+  {
+    "en": "Combat overview",
+    "zh": "战斗概览"
+  },
+  {
+    "en": "Steal (Loot Only Stolen If YOU Are In The West)",
+    "zh": "偷窃（只有你身处西区时，战利品才会被偷走）"
+  },
+  {
+    "en": "Bound to ",
+    "zh": "绑定至 "
+  },
+  {
+    "en": "Start Hunt",
+    "zh": "开始狩猎"
+  },
+  {
+    "en": "Encounter Chance: ",
+    "zh": "遭遇几率： "
+  },
+  {
+    "en": "Cleanse Tile",
+    "zh": "净化此格"
+  },
+  {
+    "en": "Select an Enemy",
+    "zh": "选择敌人"
+  },
+  {
+    "en": "Chain Lurker",
+    "zh": "连锁潜伏者"
+  },
+  {
+    "en": "Fight Lurker",
+    "zh": "与潜伏者战斗"
+  },
+  {
+    "en": "Golems could handle this, but only if you",
+    "zh": "魔像本可应付，但前提是你"
+  },
+  {
+    "en": "UPKEEP ENABLED",
+    "zh": "维护已开启"
+  },
+  {
+    "en": "ENABLE UPKEEP",
+    "zh": "开启维护"
+  },
+  {
+    "en": "This shop still has gear you do not own",
+    "zh": "这家店还有你尚未拥有的装备"
+  },
+  {
+    "en": "Deed already purchased",
+    "zh": "契约已购买"
+  },
+  {
+    "en": "Deed available",
+    "zh": "契约可购买"
+  },
+  {
+    "en": "Exit burglary fullscreen",
+    "zh": "退出入室盗窃全屏"
+  },
+  {
+    "en": "BREAK IN",
+    "zh": "闯入"
+  },
+  {
+    "en": "Not enough loot.",
+    "zh": "战利品不足。"
+  },
+  {
+    "en": "You already own that gear.",
+    "zh": "你已拥有那件装备。"
+  },
+  {
+    "en": "You already own that perk.",
+    "zh": "你已拥有那项特长。"
+  },
+  {
+    "en": "You already own that service.",
+    "zh": "你已拥有那项服务。"
+  },
+  {
+    "en": "Loot to exchange for gold",
+    "zh": "用于兑换金币的战利品"
+  },
+  {
+    "en": "Turn Off",
+    "zh": "关闭"
+  },
+  {
+    "en": "Full Prestige refund for the queued rank decrease",
+    "zh": "撤销已排队的降级，可全额返还声望"
+  },
+  {
+    "en": "Cost of adding one more rank after your queued edits",
+    "zh": "在你已排队的调整之后，再增加一级的费用"
+  },
+  {
+    "en": "Close True Memory Recall",
+    "zh": "关闭真实记忆回溯"
+  },
+  {
+    "en": "Convert character XP to Prestige",
+    "zh": "将角色经验转化为声望"
+  },
+  {
+    "en": "Allocate permanent stat ranks",
+    "zh": "分配永久属性等级"
+  },
+  {
+    "en": "Prestige allocation actions",
+    "zh": "声望分配操作"
+  },
+  {
+    "en": "Not enough materials",
+    "zh": "材料不足"
+  },
+  {
+    "en": "Perform the ritual again to refresh its duration",
+    "zh": "再次举行仪式以刷新其持续时间"
+  },
+  {
+    "en": "Perform the ritual",
+    "zh": "举行仪式"
+  },
+  {
+    "en": "Cleansed and listening",
+    "zh": "已净化，静候回音"
+  },
+  {
+    "en": "Dormant until re-cleansed",
+    "zh": "沉寂，需再次净化"
+  },
+  {
+    "en": "Empty Cosmic Postbox",
+    "zh": "清空宇宙邮筒"
+  },
+  {
+    "en": "Seal Item into Cosmic Post",
+    "zh": "将物品封入宇宙邮件"
+  },
+  {
+    "en": "Need 1 Weapon Rack",
+    "zh": "需要 1 个武器架"
+  },
+  {
+    "en": "Click Again to Install Rack and Weapon",
+    "zh": "再次点击以安装武器架与武器"
+  },
+  {
+    "en": "Install Rack and Weapon",
+    "zh": "安装武器架与武器"
+  },
+  {
+    "en": "Cleansed and ready",
+    "zh": "已净化，准备就绪"
+  },
+  {
+    "en": "Empty Temple Armory",
+    "zh": "清空神殿军械库"
+  },
+  {
+    "en": "ODD DEPTH: EMPTY STATUSES",
+    "zh": "奇数深度：状态清空"
+  },
+  {
+    "en": "ODD DEPTH: DAMAGING STATUSES HEAL ENEMIES",
+    "zh": "奇数深度：伤害类状态会治疗敌人"
+  },
+  {
+    "en": "Start Fishing",
+    "zh": "开始钓鱼"
+  },
+  {
+    "en": "Auto Active",
+    "zh": "自动进行中"
+  },
+  {
+    "en": "Auto Ready",
+    "zh": "自动就绪"
+  },
+  {
+    "en": "Start Chopping",
+    "zh": "开始砍伐"
+  },
+  {
+    "en": "B / Circle",
+    "zh": "B／圆圈"
+  },
+  {
+    "en": "X / Square",
+    "zh": "X／方块"
+  },
+  {
+    "en": "Y / Triangle",
+    "zh": "Y／三角"
+  },
+  {
+    "en": "Left Bumper",
+    "zh": "左肩键"
+  },
+  {
+    "en": "Right Bumper",
+    "zh": "右肩键"
+  },
+  {
+    "en": "Left Trigger",
+    "zh": "左扳机"
+  },
+  {
+    "en": "Right Trigger",
+    "zh": "右扳机"
+  },
+  {
+    "en": "Back / Select",
+    "zh": "返回／选择"
+  },
+  {
+    "en": "Start / Menu",
+    "zh": "开始／菜单"
+  },
+  {
+    "en": "Left Stick",
+    "zh": "左摇杆"
+  },
+  {
+    "en": "Right Stick",
+    "zh": "右摇杆"
+  },
+  {
+    "en": "Home / Guide",
+    "zh": "Home／指南"
+  },
+  {
+    "en": "WEB STABILIZED",
+    "zh": "网体已稳定"
+  },
+  {
+    "en": "CONTAINMENT LOST",
+    "zh": "收容失效"
+  },
+  {
+    "en": "East / West or drag to guide containment",
+    "zh": "向东／向西，或拖动以引导收容"
+  },
+  {
+    "en": "Drag to guide containment",
+    "zh": "拖动以引导收容"
+  },
+  {
+    "en": "Exit minigame fullscreen",
+    "zh": "退出小游戏全屏"
+  },
+  {
+    "en": "Drag to guide the containment membrane",
+    "zh": "拖动以引导收容薄膜"
+  },
+  {
+    "en": "Tap to reveal",
+    "zh": "点击揭示"
+  },
+  {
+    "en": "Hidden pebble",
+    "zh": "隐藏的卵石"
+  },
+  {
+    "en": "Reset Scrounging",
+    "zh": "重置拾荒"
+  },
+  {
+    "en": "Toggle automatic swings/restarts",
+    "zh": "切换自动挥击／自动重启"
+  },
+  {
+    "en": "Requires Auto Mining passive",
+    "zh": "需要「自动采矿」被动"
+  },
+  {
+    "en": "Type here… (Enter for newline, Enter on empty line to submit)",
+    "zh": "在此输入……（回车换行，空行回车提交）"
+  },
+  {
+    "en": "Locked in",
+    "zh": "已锁定"
+  },
+  {
+    "en": "Keep steady",
+    "zh": "保持稳定"
+  },
+  {
+    "en": "Signal pierced.",
+    "zh": "信号刺穿。"
+  },
+  {
+    "en": "Signal abandoned.",
+    "zh": "信号放弃。"
+  },
+  {
+    "en": "Signal collapsed.",
+    "zh": "信号崩塌。"
+  },
+  {
+    "en": "Signal ended.",
+    "zh": "信号终止。"
+  },
+  {
+    "en": "Start depth for the next breach",
+    "zh": "下次突破的起始深度"
+  },
+  {
+    "en": "Depth goal reached",
+    "zh": "已达深度目标"
+  },
+  {
+    "en": "Run abandoned",
+    "zh": "本轮放弃"
+  },
+  {
+    "en": "Stability collapsed",
+    "zh": "稳定度崩溃"
+  },
+  {
+    "en": "Run ended",
+    "zh": "本轮结束"
+  },
+  {
+    "en": "L 0 0 L ",
+    "zh": "L 0 0 L "
+  },
+  {
+    "en": "Mouse.create: element was undefined, defaulting to document.body",
+    "zh": ""
+  },
+  {
+    "en": "Matter.Engine.update: delta argument is recommended to be less than or equal to",
+    "zh": ""
+  },
+  {
+    "en": "Matter.Runner: runner reached runner.maxUpdates, see docs.",
+    "zh": ""
+  },
+  {
+    "en": "Matter.Runner: runner reached runner.maxFrameTime, see docs.",
+    "zh": ""
+  },
+  {
+    "en": "Svg.pathToVertices: SVGPathSeg not defined, a polyfill is required.",
+    "zh": ""
+  },
+  {
+    "en": "Rynn's Recollection memory board",
+    "zh": "琳恩的回忆记忆板"
+  },
+  {
+    "en": "Requirements not met",
+    "zh": "未满足条件"
+  }
+]

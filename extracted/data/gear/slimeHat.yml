@@ -1,0 +1,14 @@
+id: slimeHat
+name: Slime Hat
+heartWeight: 6
+slot: head
+description: A bouncy green cap made from a slime.
+allowedJobs:
+  - Chemist
+statBonus:
+  sta: 10
+  def: 12
+grantsAbilities:
+  - toxicBody
+cosmicEffects:
+  - vaultStats

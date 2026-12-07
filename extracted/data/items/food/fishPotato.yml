@@ -1,0 +1,13 @@
+id: fishPotato
+name: Fish Potato
+description: A dubious combination of fish and potato. Restores 1M HP and applies a supreme “fullness” buff.
+category: food
+basePrice: 6000
+healAmount: 1000000
+nutritionValue: 1000000
+use:
+  - action: heal
+    amount: 1000000
+  - action: addStatus
+    statusId: sated6
+    message: "You feel ultimately full after eating the fish potato. Truly full..."

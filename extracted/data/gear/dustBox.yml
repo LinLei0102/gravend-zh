@@ -1,0 +1,9 @@
+id: dustBox
+name: Dust Box
+heartWeight: 8
+slot: accessory
+description: A tiny box of dust.
+statBonus:
+  mag: 500
+cosmicEffects:
+  - vaultStats

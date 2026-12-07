@@ -1,0 +1,83 @@
+key: "Berserker"
+name: "Berserker"
+type: "combat"
+description: |
+  A furious warrior who channels rage into devastating attacks, sacrificing defense for raw power.
+abilities:
+  - id: "lockedInHereWithMe"
+    type: "Active"
+    cost: 10000
+  - id: "allOutOfBubblegum"
+    type: "Active"
+    cost: 50000
+  - id: "sayWhatAgain"
+    type: "Active"
+    cost: 1000000
+  - id: "oneWhoKnocks"
+    type: "Active"
+    cost: 10000000000
+  - id: "tookYouLongEnough"
+    type: "Active"
+    cost: 100000000000000000
+  - id: "rage"
+    type: "Active"
+    cost: 500000
+  - id: "tooAngryToDie"
+    type: "Passive"
+    cost: 50000
+  - id: "berserkerFrenzy"
+    type: "Passive"
+    cost: 100000
+  - id: "seriouslyDontCare"
+    type: "Passive"
+    cost: 150000
+  - id: "whatHappensInTheDungeon"
+    type: "Passive"
+    cost: 1000000
+  - id: "eclipse"
+    type: "Passive"
+    cost: 300000
+  - id: "bleedingEdge"
+    type: "Passive"
+    cost: 5000000000
+statGrowth:
+  str: 20
+  mag: 0
+  sta: 5
+  agi: 0
+  def: -30
+  mdef: 0
+  eva: 0
+  meva: 0
+
+upgrades:
+  - to: Shaman
+    label: Shaman
+    statGrowthDelta:
+      str: 9980
+    grantsAbility: "shamanUltimate"
+
+    realityGateOverride:
+      mode: "consume"
+      blocksXP: true
+      blocksCombatAP: false
+      blocksNoncombatAP: false
+      spendPerXP: 1
+      maxSpendPerAward: 2000
+      logKey: "berserkerShamanGate"
+
+  - to: Feral
+    label: Feral
+    statGrowthDelta:
+      str: 39980
+      def: -270
+    grantsAbility: "feralUltimate"
+
+    realityGateOverride:
+      mode: "consume"
+      blocksXP: true
+      blocksCombatAP: false
+      blocksNoncombatAP: false
+      spendPerXP: 1
+      maxSpendPerAward: 2000
+      logKey: "berserkerFeralGate"

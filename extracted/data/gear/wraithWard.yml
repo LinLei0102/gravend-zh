@@ -1,0 +1,10 @@
+id: wraithWard
+name: Wraith Ward
+heartWeight: 4
+slot: accessory
+description: A wooden sphere that wards off evil spirits. Allows you to damage intangible enemies.
+statBonus:
+  mag: 1
+cosmicEffects:
+  - vaultStats
+  - vaultSpecial

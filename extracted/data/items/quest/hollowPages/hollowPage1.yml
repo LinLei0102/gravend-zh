@@ -1,0 +1,16 @@
+id: hollowPage1
+name: Hollow Page I
+description: The first page of Hollow's journal, ripped out of time and space.
+category: quest
+basePrice: 0
+consumeOnUse: false
+use:
+  - action: openItemNote
+    message: "You unfold the page."
+    title: "Hollow Page I"
+    note: |
+      What better thing to take on a plane than a new book to document my travels? This practice of commonplace bookkeeping is an asset to an exploratory mind.
+
+      The world need make space for me to echo my weary journey into the future. That it may treat it with calfskin and oil and save it as a treasure. The pages marked by such hands as these. How to do it?
+
+      By devotion? How to believe, I wonder? To force a faith. Contrary principals. Yet, my heart is not swayed.

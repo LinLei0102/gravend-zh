@@ -1,0 +1,8 @@
+id: emptyDeadStar
+label: 死星
+description: 垂死的恒星侵蚀你的属性，并每秒消耗 3% 最大生命。
+onExpire:
+- null
+onTick:
+- null
+- null

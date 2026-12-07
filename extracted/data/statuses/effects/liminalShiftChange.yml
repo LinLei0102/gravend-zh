@@ -1,0 +1,13 @@
+id: liminalShiftChange
+label: Shift Change
+description: "Your shift is over. You can't cast spells."
+duration: 9999
+isPositive: true
+icon: "¿"
+
+tags:
+  - suppressSpells
+
+onApply:
+  - action: log
+    text: "The clock punches you out. No more spells."

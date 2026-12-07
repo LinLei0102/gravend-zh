@@ -1,0 +1,14 @@
+id: wolfBoneWalkingStick
+name: Wolf Bone Walking Stick
+heartWeight: 6
+slot: weapon
+description: Crafted from the remains of a predator.
+allowedJobs:
+  - Wanderer
+statBonus:
+  str: 12
+  agi: 15
+grantsAbilities:
+  - wolfboneThwack
+cosmicEffects:
+  - vaultStats

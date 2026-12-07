@@ -1,0 +1,13 @@
+topics:
+- id: powerPlant:plainSecondHeart_amie
+  label: 问她在建造什么
+- id: powerPlant:plainSecondHeart_amieProfessor
+  label: 询问关于不可能材料的事
+- id: powerPlant:plainSecondHeartTurnIn_amie
+  label: 把不可能金属带给她
+- id: powerPlant:plainSecondHeart_arnie
+  label: 问他在制作什么
+- id: powerPlant:plainSecondHeart_arnieProfessor
+  label: 询问关于不可能材料的事
+- id: powerPlant:plainSecondHeartTurnIn_arnie
+  label: 把不可能金属带给他

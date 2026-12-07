@@ -1,0 +1,14 @@
+id: anesthetization
+label: Anesthetization
+description: "You are put under.  You die."
+duration: 1
+isPositive: true
+icon: "💉"
+
+onApply:
+  - action: log
+    text: "💉 You have been anesthetized!"
+
+onTick:
+  - action: killPlayer
+    immediateRespawn: false

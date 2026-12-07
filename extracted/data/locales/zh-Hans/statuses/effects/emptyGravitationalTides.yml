@@ -1,0 +1,10 @@
+id: emptyGravitationalTides
+label: 引力潮
+description: 极端重力使闪避降低 95%，并每秒消耗 6% 当前生命。
+onApply:
+- null
+- text: ':milky_way: 重力碾碎了你闪避的能力。'
+onExpire:
+- null
+onTick:
+- null

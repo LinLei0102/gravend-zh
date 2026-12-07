@@ -1,0 +1,10 @@
+id: earPlugs
+name: Ear Plugs
+heartWeight: 1
+slot: accessory
+description: |
+  These foam ear plugs block out annoying sales pitches.
+grantsImmunities:
+  - salesPitch
+cosmicEffects:
+  - vaultImmunities

@@ -1,0 +1,9 @@
+id: petaPotion
+name: Peta Potion
+description: Restores 10M HP.
+category: consumable
+basePrice: 10000000
+
+use:
+  - action: heal
+    amount: 10000000

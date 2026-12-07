@@ -1,0 +1,7 @@
+id: emptySpaghettification
+label: 意面化
+description: 虚空一秒一秒地拆解你的属性。
+onExpire:
+- null
+onTick:
+- null

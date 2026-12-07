@@ -1,0 +1,834 @@
+npcId: snowBunny
+entries:
+  - topicId: quest:desertSanctum
+    text: "Well I hope you found what you were looking for, and I hope this pocket change helps you out. I suppose I could have given it to you in the first place."
+    acceptButtonText: "Report back"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questStageComplete
+            args:
+              id: desertSanctum
+              stageId: defeatPriest
+          - name: questNotCompleted
+            args:
+              id: desertSanctum
+              type: main
+    effect:
+      - name: completeQuest
+        args:
+          id: desertSanctum
+      - name: addStepLog
+        args:
+          msg: "You told Monica what you discovered in the Sanctum."
+  - topicId: quest:desertSanctum
+    text: |
+      "Wait, you’ve already been down to the Sanctum?"
+
+      "Huh. So you just… saw a haunted desert temple and went in anyway."
+
+      "Respect."
+
+      "I hope you found what you were looking for down there."
+    acceptButtonText: "It’s taken care of."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: lurkerDefeated
+            args:
+              id: desertedPriest
+          - name: questNotCompleted
+            args:
+              id: desertSanctum
+              type: main
+    effect:
+      - name: addQuest
+        args:
+          id: desertSanctum
+          suppressModal: true
+
+      - name: revealQuestStage
+        args:
+          id: desertSanctum
+          stageId: reachSanctum
+      - name: completeQuestStage
+        args:
+          id: desertSanctum
+          stageId: reachSanctum
+
+      - name: revealQuestStage
+        args:
+          id: desertSanctum
+          stageId: defeatPriest
+      - name: completeQuestStage
+        args:
+          id: desertSanctum
+          stageId: defeatPriest
+
+      - name: completeQuest
+        args:
+          id: desertSanctum
+
+      - name: addStepLog
+        args:
+          msg: "You retroactively accepted ‘Desert Sanctum’ and reported back to Monica."
+
+  - topicId: quest:desertSanctum
+    text: |
+      "So I was skiing, right?"
+
+      "Do you ski?"
+
+      "Probably not."
+
+      "I know not everyone can afford it."
+
+      "Sometimes I forget my privilege."
+
+      "Oh, you're wondering about the Priest?"
+
+      "Well when we got here, and by we, I mean the whole town."
+
+      "He said he had been abandoned."
+
+      "He said he was going to the Temple to the South East to set things right."
+
+      "Just make sure you leave out the South Gate, and NOT the East one, okay?"
+    acceptButtonText: "Count me in"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questNotActive
+            args:
+              id: desertSanctum
+              type: main
+          - name: questNotCompleted
+            args:
+              id: desertSanctum
+              type: main
+    effect:
+      - name: addQuest
+        args:
+          id: desertSanctum
+      - name: revealQuestStage
+        args:
+          id: desertSanctum
+          stageId: reachSanctum
+      - name: addStepLog
+        args:
+          msg: "You agreed to explore the Desert Sanctum for Monica."
+
+  - topicId: quest:desertSanctum
+    text: "The Sanctum’s just south-east of here."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: desertSanctum
+              type: main
+          - name: questStageNotComplete
+            args:
+              id: desertSanctum
+              stageId: reachSanctum
+
+  - topicId: quest:desertSanctum
+    text: "See this is why I don't go in for organized religion."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questStageComplete
+            args:
+              id: desertSanctum
+              stageId: reachSanctum
+          - name: questStageNotComplete
+            args:
+              id: desertSanctum
+              stageId: defeatPriest
+
+  - topicId: quest:desertSanctum
+    text: |
+      "I’m glad you were able to help I guess?"
+
+      "I mean I don’t know if what you did constitutes helping, but I guess it was better than not doing anything."
+
+      "I suppose I should offer you some advice about what to do with your life, but that's not really my style."
+    condition:
+      name: questCompleted
+      args:
+        id: desertSanctum
+        type: main
+
+  - topicId: diplomacy:mirage
+    text: |
+      "You think I'm in charge around here?"
+
+      "Wait..."
+
+      "AM I in charge around here?"
+    acceptButtonText: "Begin Negotiations"
+  - topicId: valorSecrets
+    text: |
+      "I don’t need more."
+
+
+      "I want more, but I don’t *need* more."
+    condition:
+      name: questCompleted
+      args: { id: valorSecrets, type: side }
+
+  - topicId: valorSecrets
+    text: |
+      "There's something about the way you walk!"
+
+      "What have you been up to?"
+
+      "It's like your pockets are too full for your britches."
+
+      She pats her hips meaningfully.
+
+      "I know that feeling."
+
+      She raises an eyebrow.
+
+      "But I think you may be new to it."
+
+      "I would never accuse you of stealing Valor."
+
+      She winks.
+
+      "If you happened upon 250 Valor, I might be able to get you into the country club, if you know what I mean."
+    acceptButtonText: "Agree to Steal more Valor"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questNotActive
+            args: { id: valorSecrets, type: side }
+          - name: questNotCompleted
+            args: { id: valorSecrets, type: side }
+    effect:
+      - name: addQuest
+        args: { id: valorSecrets }
+      - name: revealQuestStage
+        args: { id: valorSecrets, stageId: gatherValor }
+      - name: addStepLog
+        args:
+          msg: "Monica offered you a trade: Valor for something ‘regal.’"
+
+  - topicId: valorSecrets
+    text: |
+      "Can I have it?"
+
+      She puts a hand out, and strokes your back before sliding it into your pocket.
+    acceptButtonText: "Turn in Valor"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: valorSecrets, type: side }
+          - name: inventoryAtLeast
+            args: { item: valor, count: 250 }
+    effect:
+      - name: removeItem
+        args: { item: valor, count: 250 }
+      - name: giveGear
+        args: { gearId: regalScepter }
+
+      - name: completeQuest
+        args: { id: valorSecrets }
+
+      - name: addStepLog
+        args:
+          msg: "You turned in 250 Valor to Monica."
+
+  - topicId: valorSecrets
+    text: |
+      "Is the market hitting you too?"
+
+      "Don't worry, you'll get there, bring me back 250 and I'll make it worth your while."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: valorSecrets, type: side }
+          - name: inventoryLessThan
+            args: { item: valor, count: 250 }
+
+  - topicId: monica:dayDreaming
+    text: |
+      "It's funny."
+
+      "Actually it's not funny, but let's pretend it is."
+
+      She pouts.
+
+      "I feel sometimes, like I can put the pieces of my thoughts together."
+
+      Her eyes glaze over, and she looks off into the distance.
+
+      "Like, have you ever broken a mirror?"
+
+      "You look at the pieces, and you can see the whole reflection in each shard."
+
+      "But, even if you could put the pieces back together, it'd still have cracks."
+
+      "And the pieces, they each hold the whole reflection, sure, but they can't go back together."
+
+      "If you put them back together, you have less of yourself than you did in the pieces."
+
+      "But maybe the pieces are enough?"
+
+      "Maybe we don't need to have the whole reflection."
+
+      "You should probably take this, I thought I needed it for something."
+
+      "I think maybe I had a plan?"
+
+      "I don't know."
+    acceptButtonText: "Take the Day Dream"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: snowBunny.dayDream.claimed }
+          - name: exactGearEquipped
+            args:
+              gear:
+                - { slot: accessory, gearId: cashmereScarf }
+                - { slot: head, gearId: chitinMask }
+                - { slot: legs, gearId: pumpkinPants }
+                - { slot: weapon, gearId: woodenStick }
+                - { slot: body, gearId: tatteredShirt }
+              emptySlots:
+                - shield
+    effect:
+      - name: giveItem
+        args: { item: dayDream, count: 1 }
+      - name: setFlag
+        args: { id: snowBunny.dayDream.claimed }
+      - name: addStepLog
+        args: { msg: "Monica gave you a Day Dream." }
+      - name: closeDialogue
+
+  - topicId: providenceSecrets
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: inventoryAtLeast
+            args: { item: providence, count: 1 }
+          - name: flagFalse
+            args: { id: snowBunny.providenceSecrets.handedProvidence }
+          - name: flagFalse
+            args: { id: snowBunny.providenceSecrets.rewardClaimed }
+
+    text: |
+      "Now you're really getting places."
+
+      "Feels like you can see the whole world from up here doesn't it?"
+
+      She puts out her hand, and wiggles her fingers.
+
+      "I still won't be able to get you into the country club, but we can reminisce for a while."
+
+    acceptButtonText: "Hand over the Providence"
+    effect:
+      - name: removeItem
+        args: { item: providence, count: 1 }
+
+      - name: setFlag
+        args: { id: snowBunny.providenceSecrets.handedProvidence, value: true }
+
+      - name: addStepLog
+        args: { msg: "You handed Providence to Monica." }
+  - topicId: providenceSecrets
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: snowBunny.providenceSecrets.handedProvidence }
+          - name: flagFalse
+            args: { id: snowBunny.providenceSecrets.rewardClaimed }
+
+    text: |
+      "You know what separates us from poor people?"
+
+      She grins.
+
+      "It's not the gold, or the ski trips, or the fancy clothes."
+
+      She leans in close.
+
+      "It's the sole of a boot."
+
+    acceptButtonText: "Remember how to rule."
+    effect:
+      - name: offerJobUpgrade
+        args:
+          baseJob: Knight
+          text: "✨ Monica showed you how to rule.  Knight upgrades are now available. ✨"
+
+      - name: setFlag
+        args: { id: snowBunny.providenceSecrets.rewardClaimed, value: true }
+
+      - name: clearFlag
+        args: { id: snowBunny.providenceSecrets.handedProvidence }
+
+      - name: addStepLog
+        args: { msg: "Monica unlocked a job upgrade." }
+
+      - name: closeDialogue
+
+  - topicId: crownSecrets
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: inventoryAtLeast
+            args: { item: cruelty, count: 1 }
+          - name: inventoryAtLeast
+            args: { item: mercy, count: 1 }
+          - name: inventoryAtLeast
+            args: { item: salvation, count: 1 }
+          - name: inventoryAtLeast
+            args: { item: damnation, count: 1 }
+          - name: flagFalse
+            args: { id: snowBunny.crownSecrets.handedOfferings }
+          - name: flagFalse
+            args: { id: snowBunny.crownSecrets.rewardClaimed }
+
+    text: |
+      "You're carrying around a lot of things that people would kill for."
+
+      She smiles.  Her teeth are very straight.
+
+      "Damnation, Salvation, Mercy, Cruelty."
+
+      She holds out her hands.
+
+    acceptButtonText: "Hand them over"
+    effect:
+      - name: removeItem
+        args: { item: cruelty, count: 1 }
+      - name: removeItem
+        args: { item: mercy, count: 1 }
+      - name: removeItem
+        args: { item: salvation, count: 1 }
+      - name: removeItem
+        args: { item: damnation, count: 1 }
+
+      - name: setFlag
+        args: { id: snowBunny.crownSecrets.handedOfferings, value: true }
+
+      - name: addStepLog
+        args: { msg: "You gave Monica the four offerings." }
+  - topicId: crownSecrets
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: snowBunny.crownSecrets.handedOfferings }
+          - name: flagFalse
+            args: { id: snowBunny.crownSecrets.rewardClaimed }
+
+    text: |
+      She turns away for a moment.
+
+      When she faces you again, she's holding something shiny.
+
+      "Here. Still can't get you into the country club, but this should help you feel like you belong."
+
+    acceptButtonText: "Take the Crown"
+    effect:
+      - name: giveGear
+        args: { gearId: crown }
+
+      - name: setFlag
+        args: { id: snowBunny.crownSecrets.rewardClaimed, value: true }
+
+      - name: clearFlag
+        args: { id: snowBunny.crownSecrets.handedOfferings }
+
+      - name: addStepLog
+        args: { msg: "Monica gave you the Crown." }
+
+      - name: closeDialogue
+
+  - topicId: quest:previousTenantDebt_collect
+    text: |
+      "Oh my god."
+
+      "He actually sent you."
+
+      Monica reaches down her snowsuit and pulls out a sack.
+
+      "Yeah, okay. Fine."
+
+      She tosses it up in the air a few times.
+
+      "You know, where I come from, a man takes you on a date, he pays."
+
+      "He didn't say anything about splitting the bill, but whatever."
+    acceptButtonText: "Take the money"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: previousTenantDebt, type: main }
+          - name: questStageNotComplete
+            args: { id: previousTenantDebt, stageId: collectFromMonica }
+    effect:
+      - name: addGold
+        args: { amount: 100000 }
+
+      - name: completeQuestStage
+        args: { id: previousTenantDebt, stageId: collectFromMonica }
+      - name: revealQuestStage
+        args: { id: previousTenantDebt, stageId: returnToScarecrow }
+
+      - name: addStepLog
+        args:
+          msg: "Monica paid the Scarecrow’s debt: +100,000 gold."
+      - name: closeDialogue
+
+  - topicId: questTurnIn:scarecrowFavors
+    text: |
+      "That awful rumbling finally stopped."
+
+      She looks at you, like she's trying to decide if you had something to do with it.
+
+      "Oh."
+
+      "He sent you to take care of it... and you already did."
+
+      "How efficient of you."
+
+      "Tell him I said..."
+
+      "You know. Whatever you think I would say."
+
+      She pulls a small token out of the top of her snowsuit and presses it into your hand.
+    acceptButtonText: "Take the Token."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: scarecrowFavors, type: main }
+          - name: questNotCompleted
+            args: { id: scarecrowFavors, type: main }
+
+          - name: lurkerDefeated
+            args: { id: sandworm }
+
+          - name: questStageNotComplete
+            args: { id: scarecrowFavors, stageId: talkToMonica }
+    effect:
+      - name: completeQuestStage
+        args: { id: scarecrowFavors, stageId: travelToMirage }
+      - name: completeQuestStage
+        args: { id: scarecrowFavors, stageId: talkToMonica }
+
+      - name: completeQuestStage
+        args: { id: scarecrowFavors, stageId: defeatSandworm }
+
+      - name: revealQuestStage
+        args: { id: scarecrowFavors, stageId: reportBack }
+      - name: completeQuestStage
+        args: { id: scarecrowFavors, stageId: reportBack }
+
+      - name: giveItem
+        args: { item: wandererToken, count: 1 }
+
+      - name: completeQuest
+        args: { id: scarecrowFavors }
+
+      - name: addStepLog
+        args:
+          msg: "You reported back to Monica. The Oasis has gone quiet."
+
+      - name: closeDialogue
+
+  - topicId: quest:scarecrowFavors
+    text: |
+      “He sent you?”
+
+      Monica snorts.
+
+      “Of course he did.”
+
+      “I mean, I guess I should be flattered that he cared enough to send you.”
+
+      She looks you up and down.
+
+      "But when I sent him the letter saying I was having trouble sleeping because of the noise, I was sort of hoping to see him.  Not you."
+
+      She pouts for a moment, then shrugs.
+
+      "Anyway, just west of here, something has been making an awful rumbling noise, and I don't think it's the goats."
+    acceptButtonText: "I’ll handle it."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: scarecrowFavors, type: main }
+          - name: questStageNotComplete
+            args: { id: scarecrowFavors, stageId: talkToMonica }
+          - name: lurkerNotDefeated
+            args: { id: sandworm }
+    effect:
+      - name: completeQuestStage
+        args: { id: scarecrowFavors, stageId: travelToMirage }
+      - name: completeQuestStage
+        args: { id: scarecrowFavors, stageId: talkToMonica }
+
+      - name: revealQuestStage
+        args: { id: scarecrowFavors, stageId: defeatSandworm }
+
+      - name: addStepLog
+        args:
+          msg: "Monica told you to investigate the Eastern Oasis."
+
+      - name: closeDialogue
+
+  - topicId: quest:scarecrowFavors
+    text: |
+      “Still here, I mean I get it, but I thought you were here to take care of that rumbling noise?”
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: scarecrowFavors, type: main }
+          - name: questStageComplete
+            args: { id: scarecrowFavors, stageId: talkToMonica }
+          - name: lurkerNotDefeated
+            args: { id: sandworm }
+
+  - topicId: quest:scarecrowFavors
+    text: |
+      Monica pauses.
+
+      “...Quiet.”
+
+      She narrows her eyes.
+
+      “So you did it.”
+
+      “Good.”
+
+      “Now say it properly so I can pretend I’m grateful.”
+    acceptButtonText: "Report back."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: scarecrowFavors, type: main }
+          - name: questStageComplete
+            args: { id: scarecrowFavors, stageId: talkToMonica }
+          - name: lurkerDefeated
+            args: { id: sandworm }
+          - name: questStageNotComplete
+            args: { id: scarecrowFavors, stageId: defeatSandworm }
+    effect:
+      - name: completeQuestStage
+        args: { id: scarecrowFavors, stageId: defeatSandworm }
+      - name: revealQuestStage
+        args: { id: scarecrowFavors, stageId: reportBack }
+      - name: closeDialogue
+
+  - topicId: questTurnIn:scarecrowFavors
+    text: |
+      Monica squints at you.
+
+      “What rumbling noise?”
+
+      "Oh right, I asked you to do something, didn't I?"
+
+      She rummages around in the top of her snowsuit for a moment, then pulls out a small token and presses it into your hand.
+
+      "Can you tell him I said..."
+
+      "You know. Whatever you think I would say."
+    acceptButtonText: "Report back"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: scarecrowFavors, type: main }
+          - name: questNotCompleted
+            args: { id: scarecrowFavors, type: main }
+
+          - name: lurkerDefeated
+            args: { id: sandworm }
+
+          - name: questStageComplete
+            args: { id: scarecrowFavors, stageId: talkToMonica }
+    effect:
+      - name: completeQuestStage
+        args: { id: scarecrowFavors, stageId: defeatSandworm }
+
+      - name: revealQuestStage
+        args: { id: scarecrowFavors, stageId: reportBack }
+      - name: completeQuestStage
+        args: { id: scarecrowFavors, stageId: reportBack }
+
+      - name: giveItem
+        args: { item: wandererToken, count: 1 }
+
+      - name: completeQuest
+        args: { id: scarecrowFavors }
+
+      - name: addStepLog
+        args:
+          msg: "You told Monica what happened at the Oasis."
+
+      - name: closeDialogue
+
+  - topicId: quest:scarecrowArmyIntro_monica
+    text: |
+      Monica frowns, it doesn't suit her face.
+
+      "Stupid, stupid, stupid, I thought my brother was dead.  But of course he's not."
+
+      "Those boys, and their ideals, we could have been happy."
+
+      "All three of us, we could have been happy."
+
+      She turns away from you, her voice hitching.
+
+      "Oh sure, of course, of course he wants ME to teach you."
+
+      She turns back and pushes you hard in the chest.
+
+      "Fine, whatever, it doesn't matter anymore."
+
+      She explains everything she knows to you about logistics and supply lines.
+
+      It is not military strategy, it's something else, and her voice is flat when she talks about it, but you can tell it's important.
+
+      She doesn't sound like herself, and you get faint visions of her in boardrooms making supplies move, making the world move.
+
+      "That's everything I know."
+
+      Her voice bubbles back up to its usual cheerfulness when she says it, but you can tell she's holding something back.
+
+      "Tell Anthony I said... just tell him I still..."
+
+      Her voice cracks hard, and the tears drown whatever she had left to say.
+
+    acceptButtonText: "I'll tell him."
+    effect:
+      - name: setFlag
+        args: { id: monica.armyIntro.perkUnlocked, value: true }
+      - name: completeQuestStage
+        args: { id: scarecrowArmyIntro, stageId: talkToMonica }
+      - name: revealQuestStage
+        args: { id: scarecrowArmyIntro, stageId: returnToScarecrow }
+      - name: addStepLog
+        args:
+          msg: "Monica taught you that an army is not for surviving. It's for ruling."
+      - name: closeDialogue
+      - name: grantPerk
+        args: { id: supplyLines }
+
+  - topicId: hollowPage4:monica
+    text: |
+      The fourth Hollow page shifts.
+
+      Two strangers wait for a ski lift.
+    acceptButtonText: "Eavesdrop through the page"
+    hollowConversationId: "hollow-monica-ski-lift"
+
+  - topicId: quorum:dayDream_monica
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: quorum.dayDream.anthony }
+          - name: flagTrue
+            args: { id: quorum.dayDream.maeve }
+    text: |
+      "I think I might have already been planning on a trip to Dreams."
+
+      "Hard to say why, but I'll be there I guess."
+    acceptButtonText: "Give the Day Dream"
+    effect:
+      - name: removeItem
+        args: { item: dayDream, count: 1 }
+      - name: setFlag
+        args: { id: quorum.dayDream.monica, value: true }
+      - name: addStepLog
+        args:
+          msg: "You gave Monica a Day Dream."
+      - name: addQuest
+        args: { id: theQuorum }
+      - name: closeDialogue
+
+  - topicId: quorum:dayDream_monica
+    condition:
+      name: or
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: quorum.dayDream.anthony }
+          - name: flagFalse
+            args: { id: quorum.dayDream.maeve }
+    text: |
+      "I think I might have already been planning on a trip to Dreams."
+
+      "Hard to say why, but I'll be there I guess."
+    acceptButtonText: "Give the Day Dream"
+    effect:
+      - name: removeItem
+        args: { item: dayDream, count: 1 }
+      - name: setFlag
+        args: { id: quorum.dayDream.monica, value: true }
+      - name: addStepLog
+        args:
+          msg: "You gave Monica a Day Dream."
+      - name: closeDialogue
+
+  - topicId: quorum:waiting
+    text: |
+      "Why wouldn't I be?"
+
+  - topicId: shareTrauma:monica
+    condition:
+      name: hasActiveResonanceBattle
+    text: |
+      "Already have a game?  I guess I can just play with myself."
+
+  - topicId: shareTrauma:monica
+    condition:
+      name: hasPlayableResonanceDeck
+    text: |
+      "I don't really know how to play, do you want to shuffle for me?"
+
+      She winks.
+    acceptButtonText: "Share Trauma"
+    effect:
+      - name: startResonanceChallenge
+        args: { challengeId: monica }
+
+  - topicId: shareTrauma:monica
+    text: |
+      "It's ok, not everyone can afford everything."
+
+      (You need a complete Trauma Game deck to challenge Monica.)

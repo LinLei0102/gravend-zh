@@ -1,0 +1,14 @@
+id: witchHunterRegaliaGreaves
+name: Witch Hunter Regalia Greaves
+heartWeight: 18
+slot: legs
+description: Heavy greaves that make every step sound like a verdict.
+allowedJobs:
+  - WitchHunter
+statBonus:
+  str: 50
+  def: 2000
+setId: witchHunterRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

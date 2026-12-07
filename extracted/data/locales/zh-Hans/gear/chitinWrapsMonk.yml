@@ -1,0 +1,6 @@
+id: chitinWrapsMonk
+name: 甲壳缠手带
+description: 由多层蚁丝与甲壳板层叠而成，在受到攻击时会硬化。
+combatMods:
+  extraAttacks:
+    label: 左刺拳

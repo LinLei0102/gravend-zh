@@ -1,0 +1,11 @@
+id: wandererBuckler
+name: Wanderer's Buckler
+heartWeight: 1
+slot: shield
+description: A lightweight buckler.
+allowedJobs:
+  - Wanderer
+statBonus:
+  def: 5
+cosmicEffects:
+  - vaultStats

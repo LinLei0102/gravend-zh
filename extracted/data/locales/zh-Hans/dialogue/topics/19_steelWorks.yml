@@ -1,0 +1,23 @@
+topics:
+- id: power:rumors
+  label: 电力？
+- id: steel:rumors
+  label: 军备？
+- id: questOffer:steelWorksKem
+  label: 钢铁之问
+- id: questOffer:steelWorksKern
+  label: 钢铁之问
+- id: quest:steelWorks
+  label: 关于钢铁
+- id: steelWorks:queenIntro
+  label: 询问关于钢铁的事
+- id: steelWorks:queenTribute
+  label: 献上贡品（10,000 结晶）
+- id: steelWorks:queenNeedShards
+  label: 贡品？
+- id: steelWorks:queenAfter
+  label: 钢铁已记起
+- id: questTurnIn:steelWorksKem
+  label: 带着钢铁归来
+- id: questTurnIn:steelWorksKern
+  label: 带着钢铁归来

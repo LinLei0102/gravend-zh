@@ -1,0 +1,50 @@
+combatLog:
+  blowFizzlesAfterDefense: 你的攻击打在 {enemyName} 上，毫无效果（加成前 {afterDefense}，加成后 0）。
+  confiscateNotEnoughDamage: '{prefix} 距离不足，无法缴获（需本回合造成 {requiredDamage} 伤害）。'
+  confiscateNothingWorthTaking: '{prefix} 你没找到值得拿的物品。'
+  confiscateSwipeItem: '{prefix} 你偷到了 {itemName}。'
+  confiscateSwipeItemQuantity: '{prefix} 你偷到了 {itemName} × {quantity}。'
+  criticalDetails: （x{critMultiplier}，{critChancePercent}% 概率）
+  criticalPrefix: ':mushroom: 暴击！{label}'
+  enemyAdaptsToLegend: '{enemyName} 适应了你的传说。（+{kills} 击杀）'
+  enemyAppears: '{enemyName} 出现了！'
+  enemyAttacksDistortReality: '{enemyName} 的攻击扭曲了现实本身。'
+  enemyCounterattacks: '{enemyName} 反击造成 {counterDamage} 点伤害（原始 {rawPower} - {mitigationLabel} 减免 {reduction}）'
+  enemyDefeated: 你击败了 {enemyName}！
+  enemyEnforcesLegendLaw: '{enemyName} 强制执行你传说的法则。'
+  enemyEvades: '{enemyNameNoThe} 闪避了你的攻击！（{dodgeChancePercent}% 概率）'
+  enemyFeelsSolid: '{enemyName} 感觉异常坚实。（×{multiplier} 非现实之力）'
+  enemyGrowthSlows: '{enemyName} 的成长速度因传说相互交融而减缓。'
+  enemyHesitatesNewFace: '{enemyName} 犹豫了。你的新面孔模糊了它的认知。'
+  enemyIgnoresSorcery: '{enemyName} 无视了你的巫术。'
+  enemyIgnoresTricks: '{enemyName} 无视了你的诡计。'
+  enemyMovesWrong: '{enemyName} 的步伐变得错乱。（速度锁定为 100）'
+  enemyRejectsAffliction: '{enemyName} 拒绝了异常状态。'
+  enemyRejectsSorcery: '{enemyName} 拒绝了巫术。'
+  extraAttackHitsEnemy: '{label} 击中了 {enemyName}'
+  gearRemovedJobRestriction: '{gearName} 已移除（职业限制）。'
+  hitLine: '{label} 造成 {damage} 点伤害。'
+  hitLineIncreased: '{label} 造成 {damage} 点伤害（由 {rawBase} 提升）。'
+  hitLineReduced: '{label} 造成 {damage} 点伤害（由 {rawBase} 减免）。'
+  jobBonusDidNotTrigger: 你的 {job} 伤害加成在护甲减免之后计算。由于防御后的伤害为 0，该加成未能触发。
+  longWayHomeAddsHour: 漫漫长路 为 {statusLabel} 增加了一小时。
+  offhandStrike: 副手攻击
+  physicalImmune: 你的攻击在 {enemyName} 身上发出一声脆响，未能造成任何伤害。
+  playerDefeated: 你被 {enemyName} 击败了……
+  playerStrikeEnemy: 你攻击了 {enemyName}
+  procFallbackLabel: 触发
+  procHitsEnemy: '{prefix} {label} 击中了 {enemyName}，造成 {damage} 点伤害。'
+  procTearsThroughEnemy: '{prefix} {label} 撕裂了 {enemyName}，造成 {damage} 点伤害。'
+  redactedBookFreeSpell: 📕 已编辑 使法术未消耗任何资源！
+  removedMissingGear: 从 {slot} 移除了缺失的装备。
+  removedUnknownGear: 从 {slot} 移除了未知的装备（{gearId}）。
+  rynnDeniesCounter: 琳恩之名抵消了反击。
+  soulHarvest: 💀 你的灵魂收割瞬间收割了 {enemyName}！
+  spellFizzlesImmune: 你的法术在 {enemyName} 面前失效了。它免疫法术！
+  statusAfflictsEnemy: '{prefix} 对 {enemyName} 施加了 {statusId}。'
+  statusSurges: '{prefix} {statusLabel} 涌动。'
+  strikeCannotPenetrateDefense: 你的攻击未能击穿 {enemyName} 的护甲（原始伤害 {rawBase}，抵消后 0）。
+  tooEnragedToCast: 你过于愤怒，以至于无法集中注意力施法！
+  wandererBonusLabel: 旅者加成
+  witchFireDirectsRage: 🔥 巫火引导着你的愤怒！你重获了施法的意志！
+  wizardManaSurge: 你的法力在吟唱中涌动（巫师 ×{multiplier}）。

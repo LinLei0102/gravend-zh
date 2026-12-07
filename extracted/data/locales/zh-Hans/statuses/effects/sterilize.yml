@@ -1,0 +1,5 @@
+id: sterilize
+onApply:
+- text: 你已被净化。所有效果已被移除。
+label: 已消毒 
+description: 所有效果已被移除。你已准备好接受检查。

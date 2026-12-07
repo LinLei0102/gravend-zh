@@ -1,0 +1,9 @@
+id: ambassadorOff
+name: "Off"
+description: "The opposite of On. Kills anything instantly. Some exceptions may apply, but not very many."
+category: consumable
+basePrice: 0
+use:
+  - action: instantKillEnemy
+    message: "You turned the {enemyName} off."
+    blockedMessage: "That would hardly be an Authentic way to kill."

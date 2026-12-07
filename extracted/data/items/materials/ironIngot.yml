@@ -1,0 +1,5 @@
+id: ironIngot
+name: Iron Ingot
+description: A bar of smelted iron, ready for shaping.
+category: material
+basePrice: 600

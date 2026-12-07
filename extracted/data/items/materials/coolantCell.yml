@@ -1,0 +1,10 @@
+id: coolantCell
+name: Coolant Cell
+description: >
+  A sample of still living cells from the Nuclear Trolls, used in advanced cooling systems. When consumed, it rapidly cools the user's body, allowing one ability cooldown to be cleared instantly.
+category: consumable
+basePrice: 15000
+use:
+  - action: abilityCooldownAuto
+    mode: clear
+    message: "Your body cools, something is ready again."

@@ -1,0 +1,10 @@
+id: realTreaty
+name: Real Treaty
+description: >-
+  An almost inconceivably rare agreement returned by Diplomat Golems from the other side of the fracture.
+category: consumable
+basePrice: 0
+tags:
+  - teleport
+use:
+  - action: enterAbsoluteTruths

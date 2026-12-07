@@ -1,0 +1,470 @@
+[
+  {
+    "en": "The argument must be a React element, but you passed ",
+    "zh": ""
+  },
+  {
+    "en": "The : indicator must be at most 1024 chars after the start of an implicit block mapping key",
+    "zh": ""
+  },
+  {
+    "en": "The : indicator must be at most 1024 chars after the start of an implicit flow sequence key",
+    "zh": ""
+  },
+  {
+    "en": "The Body Smith's is just a pattern in the soil now.  You snatch up some of his tokens.  What a chump.",
+    "zh": "尸匠的工坊如今只是泥土里的一道纹样。你顺手拈走了他的一些代币。真是个蠢货。"
+  },
+  {
+    "en": "You can now fish at lakes and rivers if you change your job to Angler.",
+    "zh": "把职业换成钓客后，你便可在湖泊与河流垂钓。"
+  },
+  {
+    "en": "You can now cook food in town if you change your job to Chef.",
+    "zh": "把职业换成厨师后，你便可在城镇里烹煮食物。"
+  },
+  {
+    "en": "The Cosmic Postman vanishes into folded space. Somewhere nearby, another bag rustles.",
+    "zh": "宇宙邮差没入折叠的空间。近处某处，又一只邮袋沙沙作响。"
+  },
+  {
+    "en": "You feel the weight of the Ecclesial Company's judgment pressing down on you. A sense of impending doom settles in.",
+    "zh": "教团商号的裁断沉沉压在你身上。大难将至的预感就此落定。"
+  },
+  {
+    "en": "The Ecclesial Loyalist's forces you to endure the Clean Room Protocol. They swear it's a good thing and company policy.",
+    "zh": "教团忠仆逼你熬过那套「洁净室规程」。他们一口咬定这是好事，也是公司政策。"
+  },
+  {
+    "en": "You defeated the Empty Priest. What did you place in the void?",
+    "zh": "你击败了空无祭司。你在那片虚空里放下了什么？"
+  },
+  {
+    "en": "The Wraith Slime slaps you with a gooey appendage! You’re slowed!",
+    "zh": "怨灵黏菌用黏腻的附肢抽中了你！你的速度被拖慢了！"
+  },
+  {
+    "en": "The foothills are calm once more.",
+    "zh": "山麓重归平静。"
+  },
+  {
+    "en": "You have defeated the Sandworm lurking in the Eastern Oasis. You cut out its Heart as proof of your victory.",
+    "zh": "你击败了潜伏在东洲绿洲的沙虫，剖出它的心脏作为胜利的凭据。"
+  },
+  {
+    "en": "The Bigger Fungal Fish collapses into a heap. The air grows still.",
+    "zh": "巨菌鱼瘫成一堆。空气凝滞下来。"
+  },
+  {
+    "en": "The fungal infection seems to recede from the lake as the Bigger Fungal Fish falls.",
+    "zh": "巨菌鱼倒下后，湖面的菌染似乎正在退去。"
+  },
+  {
+    "en": "Your gear is swallowed up along with the hay!",
+    "zh": "你的装备连同干草一起被吞没了！"
+  },
+  {
+    "en": "The Cordyceps Possum collapses into a heap. The air grows still.",
+    "zh": "虫草负鼠瘫成一堆。空气凝滞下来。"
+  },
+  {
+    "en": "The mycelium web recedes.",
+    "zh": "菌丝之网退去了。"
+  },
+  {
+    "en": "The buzzing fades to silence.",
+    "zh": "嗡鸣渐熄，归于寂静。"
+  },
+  {
+    "en": "The Flannel Man collapses into corn husks. The air grows still.",
+    "zh": "法兰绒人塌成一地玉米壳。空气凝滞下来。"
+  },
+  {
+    "en": "The corn ceases its whispering.",
+    "zh": "玉米停止了低语。"
+  },
+  {
+    "en": "The Hogweed Matron collapses, her umbels scattering like pale stars.",
+    "zh": "豚草主母倒下，她的伞形花序四散如苍白的星屑。"
+  },
+  {
+    "en": "The bells stop tolling. The weeds loosen their grip.",
+    "zh": "钟声止歇。杂草松开了手。"
+  },
+  {
+    "en": "The sky clears as the last buzz fades.",
+    "zh": "最后一声嗡鸣消散，天色转清。"
+  },
+  {
+    "en": "You have defeated the Pebbles lurking in the Pile of Pebbles.",
+    "zh": "你击败了潜伏在卵石堆里的卵石群。"
+  },
+  {
+    "en": "The Pebbles have been cleansed.",
+    "zh": "卵石已被净化。"
+  },
+  {
+    "en": "The tide falls silent.",
+    "zh": "潮声寂了下去。"
+  },
+  {
+    "en": "The ripples smooth out to glass.",
+    "zh": "涟漪抚平，静如镜面。"
+  },
+  {
+    "en": "The eddies lose their hunger.",
+    "zh": "涡流失了它的饥意。"
+  },
+  {
+    "en": "The water settles as the severed limb sinks below.",
+    "zh": "断肢沉入水下，水面渐渐安定。"
+  },
+  {
+    "en": "The shallows stop their pounding.",
+    "zh": "浅滩不再擂击。"
+  },
+  {
+    "en": "The swarm envelops you in flashing teeth, devouring all of your equipped gear!",
+    "zh": "虫群以闪烁的利齿将你吞没，啃尽了你身上所有装备！"
+  },
+  {
+    "en": "The shadows scatter; the water clears.",
+    "zh": "阴影四散；水色转清。"
+  },
+  {
+    "en": "The current loosens its grip. The undertow fades.",
+    "zh": "水流松了劲。暗涌退去。"
+  },
+  {
+    "en": "The silt settles; the pull relents.",
+    "zh": "淤泥沉定；那股牵扯松了下来。"
+  },
+  {
+    "en": "The mud settles; the pressure lifts.",
+    "zh": "泥浆沉定；压力散去。"
+  },
+  {
+    "en": "The Arch Wizard disarms you with a cheap spell he seems to use too often, causing you to drop all your equipped gear!",
+    "zh": "大巫师用一道廉价得不像话、偏又屡屡使出的法术卸了你的武装，你所有装备尽数脱手！"
+  },
+  {
+    "en": "You have defeated the Arch Wizard and cleansed the area of his influence.",
+    "zh": "你击败了大巫师，清除了此地受他影响的一切。"
+  },
+  {
+    "en": "The Bull Rhino stumbles off the rails, and the field grows quiet.",
+    "zh": "公牛犀跌出轨道，旷野静了下来。"
+  },
+  {
+    "en": "The thunder of hooves fades. The sleepers rest again.",
+    "zh": "蹄声如雷渐远。沉眠者重新安睡。"
+  },
+  {
+    "en": "You have defeated the Veteran General and cleansed the area of his influence.",
+    "zh": "你击败了宿将，清除了此地受他影响的一切。"
+  },
+  {
+    "en": "The Howling collapses into dust and breathless quiet.",
+    "zh": "嚎叫坍成尘土，与一片屏息的静。"
+  },
+  {
+    "en": "The fumes thin, and the worst reactions sputter out.",
+    "zh": "毒雾稀薄下去，最烈的那几道反应嗤嗤灭了。"
+  },
+  {
+    "en": "The Unpayable Debt crumbles, its books finally closed.",
+    "zh": "那笔偿不清的债崩解了，账册终于合上。"
+  },
+  {
+    "en": "The pressure lifts. For the first time in a long while, you breathe freely.",
+    "zh": "压力散去。许久以来第一次，你能顺畅地呼吸。"
+  },
+  {
+    "en": "The shadow bows once, then unravels.",
+    "zh": "那道影子鞠了一躬，随后散作无形。"
+  },
+  {
+    "en": "The hollow radiance gutters out, leaving only honest darkness behind.",
+    "zh": "空洞的光晕渐渐熄尽，只余下诚实的黑暗。"
+  },
+  {
+    "en": "The Fallen Beacon crumbles, its judgment scattered like ash.",
+    "zh": "堕落的灯塔崩塌，它的裁决散若飞灰。"
+  },
+  {
+    "en": "The heat in your tracks fades. The barrier here grows thinner.",
+    "zh": "你足迹上的余热散去。此处的屏障愈发稀薄。"
+  },
+  {
+    "en": "The knot of paths loosens, and the barrier thins.",
+    "zh": "纠缠的路径松开，屏障随之变薄。"
+  },
+  {
+    "en": "The fire gutters low, leaving only the smell of incense and ash.",
+    "zh": "火焰低低地熄下去，只留下香与灰的气味。"
+  },
+  {
+    "en": "The Burning Tribunal passes its last judgment and falls silent.",
+    "zh": "燃烧的法庭落下最后一次判决，归于沉寂。"
+  },
+  {
+    "en": "You force the spell to conclude, breaking its endless loop.",
+    "zh": "你强行让那道法术收束，打断了它无休止的循环。"
+  },
+  {
+    "en": "You have defeated the Real Elephant and cleansed the area of its influence.",
+    "zh": "你击败了真象，清除了此地受其影响的一切。"
+  },
+  {
+    "en": "You have defeated the Real Grizzly and cleansed the area of its influence.",
+    "zh": "你击败了真灰熊，清除了此地受其影响的一切。"
+  },
+  {
+    "en": "The ground finally stills. Something ancient has decided to stop.",
+    "zh": "大地终于静止。某个古老的存在决定停下。"
+  },
+  {
+    "en": "The Real Hound bites you with rabies! That's not good!",
+    "zh": "真犬一口咬下，染了你狂犬病！这可不太妙！"
+  },
+  {
+    "en": "You have defeated the Real Hound and cleansed the area of its influence.",
+    "zh": "你击败了真犬，清除了此地受其影响的一切。"
+  },
+  {
+    "en": "You have defeated the Real Raven and cleansed the area of its influence.",
+    "zh": "你击败了真渡鸦，清除了此地受其影响的一切。"
+  },
+  {
+    "en": "You have defeated the Real Spider and cleansed the area of its influence.",
+    "zh": "你击败了真蜘蛛，清除了此地受其影响的一切。"
+  },
+  {
+    "en": "You have defeated the Real Viper and cleansed the area of his influence.",
+    "zh": "你击败了真蝰蛇，清除了此地受他影响的一切。"
+  },
+  {
+    "en": "You have defeated the Real Wolf and cleansed the area of his influence.",
+    "zh": "你击败了真狼，清除了此地受他影响的一切。"
+  },
+  {
+    "en": "The Accounting Bird slumps off its branch. The forest's scrutiny lifts, and your breathing feels like it counts again.",
+    "zh": "清算之鸟从枝头坠下。森林的审视退去，你的呼吸仿佛又算得上一回事了。"
+  },
+  {
+    "en": "The clicking stops. The woods return to being trees instead of tallies.",
+    "zh": "咔哒声止。林间又变回了树木，而不是一笔笔账目。"
+  },
+  {
+    "en": "The Acorn Man topples backward into the leaf-muck. The trees stop watching you.",
+    "zh": "橡果人向后倒进腐叶泥里。树木不再注视你。"
+  },
+  {
+    "en": "The chittering dies away. The forest feels like a place again, not a mouth.",
+    "zh": "吱喳声渐消。森林重新像一处地方，而不是一张嘴。"
+  },
+  {
+    "en": "The Hiking Club drags you into the chorus, forcing you to drop all your equipped gear!",
+    "zh": "远足社把你拖进他们的合唱，逼得你所有装备尽数脱手！"
+  },
+  {
+    "en": "The producer shouts 'release forms!' You sign under duress and drop all your equipped gear!",
+    "zh": "制片人大喊「免责书拿来」！你被迫签了字，所有装备尽数脱手！"
+  },
+  {
+    "en": "The cameras cut. The boom mic rises. The swamp finally stops performing.",
+    "zh": "镜头熄灭，挑杆麦收起。沼泽终于不再表演。"
+  },
+  {
+    "en": "The bayou exhales. Even the insects sound less judgmental.",
+    "zh": "沼泽吐出一口气。连虫鸣都不再那么挑剔了。"
+  },
+  {
+    "en": "The Apprentice Witch casts a deadly curse upon you...",
+    "zh": "学徒女巫向你投下致命的诅咒……"
+  },
+  {
+    "en": "The Bare Owl averts its eyes and vanishes into the dark. The forest exhales.",
+    "zh": "赤裸的猫头鹰移开视线，没入黑暗。森林吐出一口气。"
+  },
+  {
+    "en": "You probably weren't supposed to see that.",
+    "zh": "那东西，你本不该看见的。"
+  },
+  {
+    "en": "The team scatters. The contract flutters to the ground, unsigned.",
+    "zh": "队伍四散。契约飘落在地，始终没有落款。"
+  },
+  {
+    "en": "You break their formation, then their nerve. The canyon breathes again.",
+    "zh": "你破了他们的阵形，再破了他们的胆。峡谷重新呼吸。"
+  },
+  {
+    "en": "The Cougar slinks away into the shadows. The forest feels safer now.",
+    "zh": "美洲狮悄然退入阴影。森林显得安全了些。"
+  },
+  {
+    "en": "The Croco Gator slides off the rock and disappears into the depths. The mountain feels less judgmental.",
+    "zh": "鳄甲兽滑下岩石，没入深处。山峦不再那样挑剔。"
+  },
+  {
+    "en": "No one is going to believe you.",
+    "zh": "不会有人信你。"
+  },
+  {
+    "en": "Your sins line up and demand accounting. You can’t move, you can only regret.",
+    "zh": "你的罪愆列队而来，索要清算。你动弹不得，只剩悔恨。"
+  },
+  {
+    "en": "The Patriarch slumps into the water and sinks without a ripple. The lake finally exhales.",
+    "zh": "族长瘫入水中，沉下时未起一丝波纹。湖泊终于吐出一口气。"
+  },
+  {
+    "en": "The water clears. The quiet stops feeling hostile.",
+    "zh": "水色转清。那份寂静不再怀着敌意。"
+  },
+  {
+    "en": "The Warden cracks, hollow and quiet. The forest stops watching you quite so closely.",
+    "zh": "守望者开裂，空落而无声。森林不再那样贴着你注视。"
+  },
+  {
+    "en": "The trees stand down. The air feels less… owned.",
+    "zh": "树木退让。空气不再那样……像是被人占有。"
+  },
+  {
+    "en": "The Hemorrhage Horse shudders, then dissolves into drifting red petals that refuse to land.",
+    "zh": "溢血之马一阵颤抖，随后散作飘浮的红瓣，迟迟不肯落地。"
+  },
+  {
+    "en": "The summit stops judging you. The light softens. You can breathe again.",
+    "zh": "山巅不再审判你。光线柔和下来。你又能呼吸了。"
+  },
+  {
+    "en": "The Lounge Lizard slips beneath the water with a lazy sigh. The swamp stops appraising you.",
+    "zh": "闲居蜥蜴懒懒一叹，滑入水下。沼泽不再掂量你。"
+  },
+  {
+    "en": "The swamp goes quiet again. It feels like a place, not an audience.",
+    "zh": "沼泽重归安静。它像一处地方，而不是一群看客。"
+  },
+  {
+    "en": "The Embodiment of Mercy gently removes memories she thinks burden you. She doesn’t ask which ones.",
+    "zh": "慈悲的化身轻柔地取走她认为拖累你的记忆。她没有问是哪些。"
+  },
+  {
+    "en": "The Mire-Elder unravels into mist and sinking roots. The swamp finally goes still.",
+    "zh": "沼长老散作雾气与下沉的根须。沼泽终于静止。"
+  },
+  {
+    "en": "The buzzing hushes. The mire’s malice breaks.",
+    "zh": "嗡鸣噤了声。泥沼的恶意就此崩断。"
+  },
+  {
+    "en": "The oppressive quiet eases. The halls no longer feel like they’re judging you.",
+    "zh": "压迫般的寂静松动。厅堂不再像在审视你。"
+  },
+  {
+    "en": "The Chemical Toad deflates with a wet hiss. Rainbow slick drains into the mud, and the air finally thins.",
+    "zh": "化学蟾蜍伴着一声湿响瘪了下去。油膜般的虹彩淌进泥里，空气终于稀薄下来。"
+  },
+  {
+    "en": "The buzzing eases. The mire’s chemical fever breaks.",
+    "zh": "嗡鸣渐缓。泥沼的化学高热退去。"
+  },
+  {
+    "en": "You break their timing, then their nerve. The bayou breathes again.",
+    "zh": "你打乱了他们的节拍，再击溃了他们的胆气。沼泽重新呼吸。"
+  },
+  {
+    "en": "You break their formation, then their certainty. The canyon breathes again.",
+    "zh": "你破了他们的阵形，再碎了他们的笃定。峡谷重新呼吸。"
+  },
+  {
+    "en": "The petals soften.",
+    "zh": "花瓣软了下去。"
+  },
+  {
+    "en": "The darkness recedes.",
+    "zh": "黑暗退去。"
+  },
+  {
+    "en": "The bloom finally yields.",
+    "zh": "那场盛放终于让步。"
+  },
+  {
+    "en": "The Sky Harpy’s chilling wind sweeps over you, cleansing you of all effects. You are STERILIZED!",
+    "zh": "天穹鹰身女妖的寒风掠过你身，涤净了你身上所有效果。你被「灭菌」了！"
+  },
+  {
+    "en": "You break her dominance.",
+    "zh": "你击碎了她的统御。"
+  },
+  {
+    "en": "You found the body.",
+    "zh": "你找到了尸首。"
+  },
+  {
+    "en": "The Heart unspools into fog and scum. The swamp exhales. Its dream thinning, its hunger quieter.",
+    "zh": "那颗心散作雾与浮沫。沼泽吐出一口气。它的梦渐薄，它的饥饿渐静。"
+  },
+  {
+    "en": "The water stills. The shadow’s memory fades back into mud.",
+    "zh": "水面静止。影子的记忆退回了泥里。"
+  },
+  {
+    "en": "The witch traces a dead sigil in the air. Your pulse forgets the rhythm...",
+    "zh": "女巫在空中划下一枚死去的符印。你的脉搏忘了节拍……"
+  },
+  {
+    "en": "The witch exhales, and the swamp loosens its grip on the world.",
+    "zh": "女巫吐出一口气，沼泽松开了对这个世界的钳握。"
+  },
+  {
+    "en": "The air stops buzzing. The reeds stop listening.",
+    "zh": "空气不再嗡鸣。芦苇不再倾听。"
+  },
+  {
+    "en": "You defeated the Immutable High Priest.  The Liminal High Priest has fled.",
+    "zh": "你击败了不变的大祭司。临界的大祭司已逃遁而去。"
+  },
+  {
+    "en": "You defeated the Liminal High Priest.  The Immutable High Priest has fled.",
+    "zh": "你击败了临界的大祭司。不变的大祭司已逃遁而去。"
+  },
+  {
+    "en": "The Acting General cleanses the battlefield. Your effects are wiped clean. You are STERILIZED!",
+    "zh": "代理将军净化了战场。你身上的效果被一扫而空。你被「灭菌」了！"
+  },
+  {
+    "en": "The air releases. The dark stops insisting.",
+    "zh": "空气松懈下来。黑暗不再执意纠缠。"
+  },
+  {
+    "en": "The drawers slide shut. Your case is marked CLOSED, but you don't feel safe.",
+    "zh": "抽屉滑合。你的案卷被盖上「已结」，你却并不觉得安全。"
+  },
+  {
+    "en": "You hold the line until the chorus settles into a calm, steady refrain.",
+    "zh": "你守住阵线，直到那场和声沉为一段平静而稳定的复句。"
+  },
+  {
+    "en": "The world feels closer, and easier to endure.",
+    "zh": "世界重新贴近了些，也更容易熬了。"
+  },
+  {
+    "en": "Your mind is picked clean like a carcass. Something important is *missing*.",
+    "zh": "你的心智被啄食得干干净净，像一具残骸。有什么重要的东西*不见了*。"
+  },
+  {
+    "en": "The rot releases its grip.",
+    "zh": "腐朽松开了它的手。"
+  },
+  {
+    "en": "You withstand the chorus until it breaks apart into quiet fragments.",
+    "zh": "你抵住那场和声，直到它碎成安静的片段。"
+  },
+  {
+    "en": "The Twisted Phantom points at you like an accusation. Your heartbeat forgets its next step...",
+    "zh": "扭曲的幻影指向你，如同一条控诉。你的心跳忘了下一步……"
+  }
+]

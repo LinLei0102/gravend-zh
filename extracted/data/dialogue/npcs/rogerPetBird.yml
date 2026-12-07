@@ -1,0 +1,29 @@
+npcId: rogerPetBird
+entries:
+  - topicId: background
+    text: |
+      The bird watches you from its perch, head tilted.
+
+      One eye. Then the other.
+
+      It doesn't seem like the kind of bird that can talk.
+
+      But you get the feeling it has a story to tell.
+
+  - topicId: petTricks
+    text: |
+      The look in the bird's eye sharpens at the question.
+
+      It puffs up its feathers, then suddenly spreads its wings wide.
+
+      Head tilted back, it emits a loud squawk.
+    acceptButtonText: "Maybe it can fly me somewhere?"
+    effect:
+      - name: addStepLog
+        args:
+          msg: "The bird is obviously too small to carry you, but it does seem magically inclined."
+      - name: teleportToCoord
+        args:
+          x: 7
+          y: 7
+      - name: closeDialogue

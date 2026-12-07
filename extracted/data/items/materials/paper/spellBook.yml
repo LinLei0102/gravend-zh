@@ -1,0 +1,6 @@
+id: spellBook
+name: Spell Book
+description: >
+  A book containing Combat Magic, will automatically be used by  any Combat Job to cast spells when you attack in combat.
+category: material
+basePrice: 200000

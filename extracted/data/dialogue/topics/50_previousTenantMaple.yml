@@ -1,0 +1,64 @@
+topics:
+  - id: questOffer:previousTenantMaple
+    label: "A New Post"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questCompleted
+            args: { id: previousTenantDebt, type: main }
+          - name: questNotActive
+            args: { id: previousTenantMaple, type: main }
+          - name: questNotCompleted
+            args: { id: previousTenantMaple, type: main }
+
+  - id: quest:previousTenantMaple_inProgress
+    label: "About that log..."
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: previousTenantMaple, type: main }
+          - name: questStageNotComplete
+            args: { id: previousTenantMaple, stageId: installPost }
+          - name: inventoryLessThan
+            args: { item: mapleWood, count: 1 }
+
+  - id: quest:previousTenantMaple_install
+    label: "Install the post"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: previousTenantMaple, type: main }
+          - name: questStageNotComplete
+            args: { id: previousTenantMaple, stageId: installPost }
+          - name: inventoryAtLeast
+            args: { item: mapleWood, count: 1 }
+
+  - id: quest:previousTenantMaple_turnIn
+    label: "All set."
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: previousTenantMaple, type: main }
+          - name: questStageComplete
+            args: { id: previousTenantMaple, stageId: installPost }
+          - name: questStageNotComplete
+            args: { id: previousTenantMaple, stageId: returnToScarecrow }

@@ -1,0 +1,223 @@
+title: 一场仍在进行的对话
+eyebrow: 第一页
+speakers:
+  rose: 罗丝
+  maeve: 梅芙
+  healer: 治疗师
+actions:
+  previous: 上一段
+  next: 聆听
+  skipToEnd: 跳到结尾
+  replay: 再听一遍
+  close: 关闭
+progress:
+  fragment: 片段 {current} / {total}
+scene:
+  id: hollow-maeve-rose-shadow
+  completion:
+    flag: perk.poshAccent
+    effects:
+    - name: triggerScreenShatter
+      args:
+        variant: explosive
+        intensity: 3
+        durationMs: 1300
+    - name: addStepLog
+      args:
+        msg: 已解锁特长：上流腔调。无需身为外交官，也能谈条款。
+    - name: grantPerk
+      args:
+        id: poshAccent
+  beats:
+  - id: rose-always-questioning
+    speaker: rose
+    ink: silver
+    text: '我并非一向虔诚，但我一向追问。
+
+      '
+  - id: maeve-offers-drink
+    speaker: maeve
+    ink: rust
+    text: '我知道，亲爱的，请把它喝下去。
+
+      '
+  - id: healer-weaker-yesterday
+    speaker: healer
+    ink: plain
+    text: '她比昨天更虚弱了。
+
+      '
+  - id: rose-children
+    speaker: rose
+    ink: silver
+    text: '对不起，我没能给你孩子，梅芙。
+
+      '
+  - id: maeve-please-a-sip
+    speaker: maeve
+    ink: rust
+    text: '亲爱的，求你了，啜一口。
+
+      '
+  - id: healer-stays-again
+    speaker: healer
+    ink: plain
+    text: '今晚我还是留下。
+
+      '
+  - id: healer-maeve-sleep
+    speaker: healer
+    ink: plain
+    text: '梅芙，你得睡觉。
+
+      '
+  - id: maeve-just-sips
+    speaker: maeve
+    ink: rust
+    text: '好了，就这样，一小口一小口。
+
+      '
+  - id: rose-the-shadow
+    speaker: rose
+    ink: silver
+    text: '那道影子……
+
+      '
+  - id: maeve-beautiful
+    speaker: maeve
+    ink: rust
+    text: '我知道，我知道，请把它喝完。真好。
+
+      '
+  - id: healer-arrangements
+    speaker: healer
+    ink: plain
+    text: '你该开始安排了，那些仪式……
+
+      '
+  - id: maeve-getting-stronger-first
+    speaker: maeve
+    ink: rust
+    text: '我们不需要那些，她在好转。
+
+      '
+  - id: rose-my-shadow
+    speaker: rose
+    ink: silver
+    text: '我的影子……
+
+      '
+  - id: maeve-save-strength
+    speaker: maeve
+    ink: rust
+    text: '嘘，亲爱的，留着点力气。
+
+      '
+  - id: rose-mother-apology
+    speaker: rose
+    ink: silver
+    text: '我母亲那样待你，我很抱歉。
+
+      '
+  - id: maeve-one-more-drink
+    speaker: maeve
+    ink: rust
+    text: '再喝一口。
+
+      '
+  - id: healer-potions
+    speaker: healer
+    ink: plain
+    text: '药水不管用了。
+
+      '
+  - id: rose-mother-good-enough
+    speaker: rose
+    ink: silver
+    text: '她本来就觉得谁都配不上。
+
+      '
+  - id: healer-rites-again
+    speaker: healer
+    ink: plain
+    text: '梅芙，我知道你虔诚，那些仪式是……
+
+      '
+  - id: maeve-water
+    speaker: maeve
+    ink: rust
+    text: '这就对了，亲爱的。我去打点水，好把药送下去。
+
+      '
+  - id: rose-look-shadow
+    speaker: rose
+    ink: silver
+    text: '我的影子！求你，看啊！
+
+      '
+  - id: healer-delusion
+    speaker: healer
+    ink: plain
+    text: '幻觉越来越重了。
+
+      '
+  - id: healer-ease-passing
+    speaker: healer
+    ink: plain
+    text: '我有样东西，能让她走得安宁些。
+
+      '
+  - id: maeve-strength-to-fight
+    speaker: maeve
+    ink: rust
+    text: '不，她需要力气去抗争。
+
+      '
+  - id: healer-cannot-fight
+    speaker: healer
+    ink: plain
+    text: '这她抗不过去。
+
+      '
+  - id: maeve-getting-stronger-second
+    speaker: maeve
+    ink: rust
+    text: '她很强，她在变强。
+
+      '
+  - id: rose-listen
+    speaker: rose
+    ink: silver
+    text: '梅芙！听我说！
+
+      '
+  - id: rose-at-first
+    speaker: rose
+    ink: silver
+    text: '起初我以为……
+
+      '
+  - id: maeve-fever
+    speaker: maeve
+    ink: rust
+    text: '只是发烧而已。
+
+      '
+  - id: rose-posh-accent
+    speaker: rose
+    ink: silver
+    text: '他的腔调很上流。
+
+      '
+  - id: maeve-dreams
+    speaker: maeve
+    ink: rust
+    text: '是梦，亲爱的，你只需要几天。
+
+      '
+  - id: rose-dont-let-him-take-you
+    speaker: rose
+    ink: silver
+    text: '求你，梅芙，别让他把你带走。
+
+      '

@@ -1,0 +1,61 @@
+topics:
+  - id: questOffer:drownedSanctumIntro
+    label: "Across the River"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+
+          - name: questCompleted
+            args: { id: scarecrowFavors, type: main }
+
+          - name: lurkerNotDefeated
+            args: { id: drownedPriest }
+
+          - name: questNotActive
+            args: { id: drownedSanctumIntro, type: main }
+          - name: questNotCompleted
+            args: { id: drownedSanctumIntro, type: main }
+
+  - id: questOffer:drownedSanctumIntro_fast
+    label: "Across the River"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+
+          - name: questCompleted
+            args: { id: scarecrowFavors, type: main }
+
+          - name: lurkerDefeated
+            args: { id: drownedPriest }
+
+          - name: questNotActive
+            args: { id: drownedSanctumIntro, type: main }
+          - name: questNotCompleted
+            args: { id: drownedSanctumIntro, type: main }
+
+  - id: questTurnIn:drownedSanctumIntro
+    label: "Report Back"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: drownedSanctumIntro, type: main }
+          - name: or
+            args:
+              conditions:
+                - name: lurkerDefeated
+                  args: { id: drownedPriest }
+                - name: questStageComplete
+                  args: { id: drownedSanctumIntro, stageId: defeatDrownedPriest }

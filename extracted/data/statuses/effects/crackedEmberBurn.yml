@@ -1,0 +1,29 @@
+id: crackedEmberBurn
+label: Sacred Oil
+description: "Sacred oil anoints your body with power. Gain 100,000 to every combat stat, but lose 8% of your current HP each second."
+duration: 8
+isPositive: true
+icon: ":burn:"
+
+onApply:
+  - action: modifyStats
+    deltas:
+      str: 100000
+      mag: 100000
+      sta: 100000
+      agi: 100000
+      def: 100000
+      mdef: 100000
+      eva: 100000
+      meva: 100000
+
+  - action: log
+    text: ":burn: The Cracked Temple anoints you with sacred oil. Power surges through your anointed body!"
+
+onTick:
+  - action: percentCurrentHpDamage
+    percent: 8
+
+onExpire:
+  - action: log
+    text: ":burn: The sacred oil dries up, taking its borrowed power with it."

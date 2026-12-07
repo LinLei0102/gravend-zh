@@ -1,0 +1,168 @@
+id: retailFranchiseCache
+name: 零售加盟藏匿点
+description: 关于这个世界曾经多么看重便利与消费主义，还是有些话可说的。那当然不是什么好事，但它确实起过某种作用吧？一种人们可以共同信奉的集体理想？[可能掉落：最可能是银尘。极罕见情况下还会有另一件采集物。]
+category: loot
+basePrice: 0
+use:
+- action: rollLoot
+  rolls: 1
+  dryProtection: true
+  maxRerollsPerPick: 20
+  banner: ':sparkles: Useless stuff spills out of the cache.  Probably useless.'
+  table:
+  - kind: item
+    id: silverDust
+    weight: 249975
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: circuitBoard
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: copperWire
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: cpu
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: goldWire
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: pebble
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: shinyPebble
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: silverBracelet
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: stone
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: strangeReceipt
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: coal
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: ore
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: realStone
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: uranium
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: charcoal
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: firewood
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: oakWood
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: realHeart
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: realWood
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: westernHeart
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: babySandworm
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: fungalFish
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: moonfish
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: realRawFish
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: trout
+    weight: 1
+    qty:
+      min: 1
+      max: 1
+  - kind: item
+    id: mycelium
+    weight: 1
+    qty:
+      min: 1
+      max: 1

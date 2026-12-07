@@ -1,0 +1,13 @@
+id: knightRegaliaShield
+name: Knight Regalia Shield
+heartWeight: 18
+slot: shield
+description: A shield large enough to hide you from the peasantry.
+allowedJobs:
+  - Knight
+statBonus:
+  def: 4000
+setId: knightRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

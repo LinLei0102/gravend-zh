@@ -1,0 +1,18 @@
+topics:
+  - id: crownSecrets
+    label: "Crown"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: inventoryAtLeast
+            args: { item: cruelty, count: 1 }
+          - name: inventoryAtLeast
+            args: { item: mercy, count: 1 }
+          - name: inventoryAtLeast
+            args: { item: salvation, count: 1 }
+          - name: inventoryAtLeast
+            args: { item: damnation, count: 1 }
+          - name: atPosition
+            args: { x: 4, y: 1 }

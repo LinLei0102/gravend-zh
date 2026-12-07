@@ -1,0 +1,9 @@
+id: firecracker
+name: 爆竹
+description: '一种小型爆炸装置，扔出时会发出响亮的爆裂声。
+
+  造成 10 点伤害。有 90% 的几率点燃你自己。仅限化学家使用。'
+use:
+- message: 🧨 爆竹炸响！造成 10 点伤害。
+- then:
+  - message: 🔥 你投掷失误，点燃了自己！

@@ -1,0 +1,1700 @@
+npcId: stranger
+entries:
+  - topicId: intro:stranger
+    text: |
+      The Stranger sniffs.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: rynnVowActive
+
+  - topicId: intro:stranger
+    text: |
+      "You walk quiet."
+
+      "That’s rare."  
+
+      "I’ve got something for someone like you… later." 
+
+      "But not here." 
+
+      "If you can get through that North gate, we can talk."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: rynnVowInactive
+          - name: jobCanPickLocks
+
+  - topicId: intro:stranger
+    text: |
+      The Stranger barely acknowledges your presence. 
+
+      You get the feeling he’s waiting for someone else. 
+
+      Perhaps he's waiting for a different You.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: rynnVowInactive
+          - name: jobCannotPickLocks
+
+  - topicId: strangerReveal
+    text: |
+      The Stranger sniffs.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: rynnVowActive
+
+  - topicId: strangerReveal
+    text: |
+      "You did it."  
+
+      "I knew you would."  
+
+      "You’re not like the others."  
+
+      "You’re… different."  
+
+      "There will be more work for you in the future, in the mean time, you might want to talk to some of my associates."  
+
+      "They have things for sale for people like us."  
+
+      "People of taste."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questCompleted
+            args: { id: firstAssassination, type: side }
+          - name: questNotActive
+            args: { id: secondAssassination, type: side }
+          - name: questNotCompleted
+            args: { id: secondAssassination, type: side }
+
+  - topicId: strangerReveal
+    text: "It's done, then. I can see it in your eyes. You didn't even hesitate did you?"
+    acceptButtonText: "Accept reward"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args:
+              id: firstAssassination
+              type: side
+          - name: questStageComplete
+            args:
+              id: firstAssassination
+              stageId: killRynn
+    effect:
+      - name: completeQuest
+        args:
+          id: firstAssassination
+          outcome: killedRynn
+
+  - topicId: strangerReveal
+    text: |
+      "You made it." 
+
+      "Good." 
+
+      "That gate doesn’t open for just anyone."
+
+      "There’s someone you need to kill." 
+
+      "Quietly."
+
+      "Acolyte Rynn." 
+
+      "She embarrassed me in front of the elder." 
+
+      "Mocked me." 
+
+      "Like she thought I couldn’t hear."
+
+      "She’s not as sweet as she looks." 
+
+      "No one is."
+    acceptButtonText: "Accept the job (You'll have to decide if you want to go through with it or not later.)"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: rynnVowInactive
+          - name: and
+            args:
+              conditions:
+                - name: questNotActive
+                  args:
+                    id: firstAssassination
+                    type: side
+                - name: questNotCompleted
+                  args:
+                    id: firstAssassination
+                    type: side
+    effect:
+      - name: addQuest
+        args:
+          id: firstAssassination
+      - name: addStepLog
+        args:
+          msg: "You accepted a job from the Stranger."
+
+  - topicId: strangerReveal
+    text: |
+      "They thought it was funny."
+
+      "Laughing with the Elder, like I wasn’t there."
+
+      "I want her gone." 
+
+      "Quietly." 
+
+      "No one needs to know it was you."
+
+      "You can find her in Threshold, tending to the sick." 
+
+      "She’s a healer, but she’s not as sweet as she looks."
+    condition:
+      name: questActive
+      args:
+        id: firstAssassination
+        type: side
+
+  - topicId: corpseFlies
+    text: |
+      "Some absolute moron would-be do-gooder has been taking out the fly nests in the corpse fields."
+
+      He takes a swig from a water bottle, then wipes his mouth with the back of his hand, before throwing the half empty bottle to the ground.
+
+      "I don't know what sort of person thinks thay can just move through the world and do whatever they want."
+
+      He lights up a cigarette, and takes a step towards you.
+
+      "Some people don't know their place."
+
+      He blows smoke in your face.
+
+      "Some people need to be taught a lesson."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: lurkerDefeated
+            args: { id: northFlyNest }
+          - name: lurkerDefeated
+            args: { id: eastFlyNest }
+          - name: lurkerDefeated
+            args: { id: westFlyNest }
+
+  - topicId: corpseFlies
+    text: |
+      The Stranger glances toward the corpse fields.
+
+      "Less buzzing than before, I'm looking into it."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: or
+            args:
+              conditions:
+                - name: lurkerDefeated
+                  args: { id: northFlyNest }
+                - name: lurkerDefeated
+                  args: { id: eastFlyNest }
+                - name: lurkerDefeated
+                  args: { id: westFlyNest }
+          - name: or
+            args:
+              conditions:
+                - name: lurkerNotDefeated
+                  args: { id: northFlyNest }
+                - name: lurkerNotDefeated
+                  args: { id: eastFlyNest }
+                - name: lurkerNotDefeated
+                  args: { id: westFlyNest }
+
+  - topicId: corpseFlies
+    text: |
+      The Stranger sniffs.
+    condition:
+      name: atPosition
+      args: { x: 0, y: 1 }
+
+  - topicId: corpseFlies
+    text: |
+      "Yeah, they're a problem, but not for me."
+
+      "If anything I'd consider them a resource."
+
+      "They keep people from getting into the Den."
+
+      "You might want to just head back the way you came."
+    condition:
+      name: atPosition
+      args: { x: 0, y: 2 }
+
+  - topicId: questOffer:secondAssassination
+    text: |
+      "There’s another name."
+
+      "The one with the coffee."
+
+      "Once upon a time he messed up my order."
+
+      "Do I look like the kind of man that takes three pumps of syrup?"
+
+      "He's not in the Silver City anymore, he found himself in the snow, but the snow seems to have found itself in the Desert."
+
+      "You know what to do."
+    acceptButtonText: "Accept the job"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questCompleted
+            args: { id: firstAssassination, type: side }
+          - name: questStageComplete
+            args: { id: firstAssassination, stageId: killRynn }
+          - name: questNotActive
+            args: { id: secondAssassination, type: side }
+          - name: questNotCompleted
+            args: { id: secondAssassination, type: side }
+    effect:
+      - name: addQuest
+        args: { id: secondAssassination }
+      - name: addStepLog
+        args: { msg: "You accepted another job from the Stranger." }
+
+  - topicId: strangerReveal
+    text: |
+      "Mirage. The barista."
+
+      "Quiet work is the best kind."
+    condition:
+      name: questActive
+      args: { id: secondAssassination, type: side }
+
+  - topicId: questTurnIn:secondAssassination
+    text: "You do good work."
+    acceptButtonText: "Accept reward"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: secondAssassination, type: side }
+          - name: questStageComplete
+            args: { id: secondAssassination, stageId: killBarista }
+    effect:
+      - name: completeQuest
+        args: { id: secondAssassination }
+      - name: addStepLog
+        args: { msg: "You reported back to the Stranger." }
+  - topicId: strangerReveal
+    text: |
+      "There’s always another name, somewhere."
+      "When I find it, you’ll hear from me."
+
+      "Enjoy the quiet while it lasts."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: firstAssassination, type: side }
+          - name: questCompleted
+            args: { id: secondAssassination, type: side }
+          - name: questNotCompleted
+            args: { id: thirdAssassination, type: side }
+          - name: atPosition
+            args: { x: 0, y: 2 }
+
+  - topicId: questOffer:thirdAssassination
+    text: |
+      "Another name."
+
+      "Do you like the taste of sauteed mushrooms?"
+
+      "I do.  There is a particular variety that grows in Spore, the Red-Capped Mushroom."
+
+      "You know what to do."
+    acceptButtonText: "Accept the job"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questCompleted
+            args: { id: secondAssassination, type: side }
+          - name: questStageComplete
+            args: { id: secondAssassination, stageId: killBarista }
+          - name: questNotActive
+            args: { id: thirdAssassination, type: side }
+          - name: questNotCompleted
+            args: { id: thirdAssassination, type: side }
+    effect:
+      - name: addQuest
+        args: { id: thirdAssassination }
+      - name: addStepLog
+        args: { msg: "You accepted a third job from the Stranger." }
+
+  - topicId: quest:thirdAssassination
+    text: |
+      "The Red-Capped Mushroom in Spore."
+
+      "I'm still waiting for that snack..."
+    condition:
+      name: questActive
+      args: { id: thirdAssassination, type: side }
+
+  - topicId: questTurnIn:thirdAssassination
+    text: "You carry the forest’s silence with you. Good."
+    acceptButtonText: "Accept reward"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: thirdAssassination, type: side }
+          - name: questStageComplete
+            args: { id: thirdAssassination, stageId: killMushroom }
+    effect:
+      - name: completeQuest
+        args: { id: thirdAssassination }
+      - name: addStepLog
+        args: { msg: "You reported back to the Stranger." }
+
+  - topicId: strangerReveal
+    text: |
+      "Three names. Three silences."
+
+      "The world is quieter now."
+
+      "You’ve done well."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: firstAssassination, type: side }
+          - name: questCompleted
+            args: { id: secondAssassination, type: side }
+          - name: questCompleted
+            args: { id: thirdAssassination, type: side }
+          - name: atPosition
+            args: { x: 0, y: 2 }
+
+  - topicId: questOffer:firstGolemWarStranger
+    text: |
+      "There is a problem."
+
+      "Not mine, yours."
+
+      "Maybe everyone’s."
+
+      "A contact of mine seems to think that it has something to do with circles."
+
+      "He's like everyone else around here, speaking in riddles."
+      "I hate riddles.  To be fair, I hate my contact too."
+
+      "He said this: 'Three lengths of the diameter, and a sliver more.  The first half first, then the second half for sure.'"
+
+      "If you can make sense of that, go look into it."
+
+    acceptButtonText: "Uh, sure that makes sense. I'll help."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questNotActive
+            args: { id: firstGolemWar, type: main }
+          - name: questNotCompleted
+            args: { id: firstGolemWar, type: main }
+    effect:
+      - name: addQuest
+        args: { id: firstGolemWar }
+      - name: addStepLog
+        args: { msg: "You accepted the New Pattern quest from the Stranger." }
+
+  - topicId: questTurnIn:firstGolemWarStranger
+    text: |
+      "My people tell me that the pattern is broken."
+
+      "You want to tell me what happened plain so I can actually understand it?"
+    acceptButtonText: "Tell him what you found"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args:
+              id: firstGolemWar
+              type: main
+          - name: questStageComplete
+            args:
+              id: firstGolemWar
+              stageId: breakThePattern
+          - name: questStageNotComplete
+            args:
+              id: firstGolemWar
+              stageId: reportToPatron
+    effect:
+      - name: completeQuest
+        args:
+          id: firstGolemWar
+      - name: addStepLog
+        args:
+          msg: "You reported the broken pattern back to the Stranger."
+      - name: closeDialogue
+
+  - topicId: questOffer:strangerMallErasure
+    text: |
+      "You made a mess of things lately, didn’t you?"
+
+      He pats his pocket, and pulls out a pack of cigarettes.
+
+      "Yeah, I heard, you broke the barrier.  Game's changed, now, huh?"
+
+      He lights one, inhales deeply, then exhales a long plume of smoke.
+
+      "I don't care about that.  What I care about is the Mall."
+
+      "That place is a cancer on the land.  A blight on the soul."
+
+      He stares off into the distance, eyes half-closed.
+
+      "Last time I was there, one of those schmucks sprayed perfume in my face."
+
+      He blows smoke directly in your face.
+
+      "Oh, you're worried about what was released with the destruction of the barrier and the impending collapse of the Outside?"
+
+      He throws the cigarette butt to the ground, crushing it with his boot.
+
+      "I'm worried about things that matter, like getting rid of that damn Mall."
+
+      He reveals a strange, unmarked receipt from his pocket.
+
+      "This here is a special receipt.  In fact, some people say it's not even a receipt. It's more like a... bomb."
+
+      "You know where the Mall is, right?  Go there, use this thing, and poof.  Gone."
+
+    acceptButtonText: "Take the receipt"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questCompleted
+            args: { id: firstGolemWar, type: main }
+          - name: barrierCleared
+            args: { barrierId: outerRing }
+          - name: questNotActive
+            args: { id: strangerMallFallout, type: side }
+          - name: questNotCompleted
+            args: { id: strangerMallFallout, type: side }
+          - name: flagFalse
+            args: { id: stranger.mallBombGiven }
+
+    effect:
+      - name: addQuest
+        args: { id: strangerMallFallout }
+      - name: revealQuestStage
+        args:
+          id: strangerMallFallout
+          stageId: hearOffer
+      - name: revealQuestStage
+        args:
+          id: strangerMallFallout
+          stageId: decideFate
+      - name: giveItem
+        args:
+          item: strangerMallBomb
+          count: 1
+      - name: setFlag
+        args:
+          id: stranger.mallBombGiven
+          value: true
+      - name: addStepLog
+        args:
+          msg: "The Stranger gave you a heavy, unmarked receipt. It hums in your hand."
+
+  - topicId: strangerMallFallout:inProgress
+    text: |
+      He notices you before you speak.
+
+      His eyes flick to your hand, where the receipt isn’t, but might as well be.
+
+      "The Mall is still there."
+
+      "The music is still playing. The lights are still on. The samples are still free."
+
+      "You’re here."
+
+      "They’re there."
+
+      "What does that tell me?  You stop scratching my back, I stop scratching yours."
+
+      "Go to the mall, and use that bomb I gave you to destroy it.  It's not a hard job, and you know how to do it.  Just go do it."
+
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: strangerMallFallout, type: side }
+          - name: tileVariantIsNot
+            args:
+              coord: "-1,3"
+              variantId: mallRubble
+          - name: flagTrue
+            args: { id: stranger.mallBombGiven }
+
+    choices:
+      - label: "I’ll take care of it. (Promise to go blow up the Mall, you already have the Bomb in your inventory, this is just a formality)"
+        effect:
+          - name: addStepLog
+            args:
+              msg: "You promised the Stranger you would deal with the Mall."
+          - name: closeDialogue
+
+      - label: "I’m not doing this (Refusing is a permanent choice, and will lock you into Half-Viable Path for the rest of the game)"
+        effect:
+          - name: addStepLog
+            args:
+              msg: "You tell the Stranger you won’t erase the Mall."
+          - name: consumeItem
+            args:
+              item: strangerMallBomb
+              count: 1
+          - name: clearFlag
+            args:
+              id: stranger.mallBombGiven
+          - name: completeQuestStage
+            args:
+              id: strangerMallFallout
+              stageId: decideFate
+          - name: completeQuest
+            args:
+              id: strangerMallFallout
+              outcome: mallSpared
+
+  - topicId: questOffer:strangerMallFallout
+    text: |
+      He doesn’t ask if you did it.
+
+      He doesn’t have to.
+
+      "Good.  You do good work."
+
+    acceptButtonText: "Tell him what happened."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args:
+              id: strangerMallFallout
+              type: side
+          - name: tileVariantIs
+            args:
+              coord: "-1,3"
+              variantId: mallRubble
+          - name: questStageNotComplete
+            args:
+              id: strangerMallFallout
+              stageId: decideFate
+
+    effect:
+      - name: completeQuestStage
+        args:
+          id: strangerMallFallout
+          stageId: decideFate
+
+      - name: completeQuestStage
+        args:
+          id: strangerMallFallout
+          stageId: eraseMall
+
+      - name: completeQuest
+        args:
+          id: strangerMallFallout
+          outcome: mallErased
+      - name: clearFlag
+        args:
+          id: stranger.mallBombGiven
+      - name: consumeItem
+        args:
+          item: strangerMallBomb
+          count: 1
+      - name: addStepLog
+        args:
+          msg: "You told the Stranger what became of the Mall."
+
+  - topicId: questOffer:silversJustAsGoodAsGold
+    text: |
+      "You look like you have a lot of stupid questions.  About what you did, and why everyone hates you, but mostly about what’s next."
+
+      He lights a fresh cigarette.
+
+      "I don't have time for that, and honestly neither do you, if you wanted to waste time talking, you shouldn't murder people for me."
+
+      His hand goes to his sunglasses.
+
+      "Speaking of which, that last job was a doozy.  You never actually got paid did you."
+
+      "Here, don't spend this.  You're going to need it to go after our next target."
+    acceptButtonText: "Accept the 30 Silver"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questOutcome
+            args: { id: strangerMallFallout, outcome: mallErased, type: side }
+          - name: questNotActive
+            args: { id: silversJustAsGoodAsGold, type: side }
+          - name: questNotCompleted
+            args: { id: silversJustAsGoodAsGold, type: side }
+    effect:
+      - name: addQuest
+        args: { id: silversJustAsGoodAsGold, suppressModal: true }
+
+      - name: giveSilver
+        args: { amount: 30 }
+
+      - name: addStepLog
+        args:
+          msg: "The Stranger paid you in silver. He said not to spend it."
+
+      - name: completeQuest
+        args:
+          id: silversJustAsGoodAsGold
+
+  - topicId: questOffer:aNewLook
+    text: |
+      "You know, I talk a lot about quiet work."
+
+      He lights a cigarette, and takes a long drag.
+
+      "And usually, you deliver."
+
+      He exhales a thin stream of smoke.
+
+      "But this business with breaking the thirty-six barriers..."
+
+      It's hard to tell where he's looking, with the sunglasses.
+
+      "Anyway, I think it's time for you to get a new face, one from Outside, that should help with the things you released trying to hunt you down."
+
+    acceptButtonText: "…a new face?"
+    effect:
+      - name: addQuest
+        args: { id: aNewLook }
+      - name: revealQuestStage
+        args: { id: aNewLook, stageId: talkToProphet }
+      - name: closeDialogue
+      - name: addStepLog
+        args: { msg: "Accepted: A New Look." }
+
+  - topicId: quest:aNewLook
+    text: |
+      "Don’t overthink it."
+
+      "You’re shopping."
+
+      He smiles.
+      "I'd keep it simple."
+    condition:
+      name: questActive
+      args: { id: aNewLook, type: side }
+
+  - topicId: questTurnIn:aNewLook
+    text: |
+      "Well?"
+
+      He watches your face like he’s waiting for it to change.
+
+      "Did any of them fit?"
+    acceptButtonText: "Report back"
+    effect:
+      - name: completeQuestStage
+        args: { id: aNewLook, stageId: returnToStranger }
+      - name: completeQuest
+        args: { id: aNewLook }
+      - name: closeDialogue
+
+  - topicId: powerPlant:letterWriter_stranger
+    text: |
+      The Stranger scans the draft once, and lets it fall to the ground.
+
+      "This is all fluff, you'll never get a ransom with this."
+
+      He ashes his cigarette on the letter.  
+
+      "Let me see what I can do."
+
+      He pulls out a pair of scissors and a newspaper.
+    acceptButtonText: 'Let him "rewrite it"'
+    effect:
+      - name: transmuteItem
+        args:
+          from: arnieLetter_draft
+          to: arnieLetter_mall
+          fromCount: 1
+          toCount: 1
+          okMsg: "The Stranger rewrites the letter with brutal clarity."
+          failMsg: "You need Arnie’s draft letter first."
+      - name: completeQuestStage
+        args: { id: powerPlantFuelRods, stageId: getLetterWritten }
+      - name: closeDialogue
+
+  - topicId: crueltySecrets
+    text: |
+      "You always do what needs to be done."
+
+      He reaches for your Cruelty.
+
+      "Here, take this.  It’s not much, but it should help you do more of what you do best."
+    acceptButtonText: "Let him take the Cruelty"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: inventoryAtLeast
+            args: { item: cruelty, count: 1 }
+          - name: atPosition
+            args: { x: 0, y: 2 }
+
+          - name: or
+            args:
+              conditions:
+                - name: questOutcome
+                  args: { id: strangerMallFallout, outcome: mallErased, type: side }
+                - name: tileVariantIs
+                  args:
+                    coord: "-1,3"
+                    variantId: mallRubble
+
+          - name: flagFalse
+            args: { id: stranger.crueltySecrets.rewardClaimed }
+    effect:
+      - name: removeItem
+        args: { item: cruelty, count: 1 }
+      - name: giveGear
+        args: { gearId: flexibleScythe }
+      - name: setFlag
+        args: { id: stranger.crueltySecrets.rewardClaimed, value: true }
+      - name: addStepLog
+        args: { msg: "You offered Cruelty. The Stranger paid you in steel." }
+      - name: closeDialogue
+
+  - topicId: crueltySecrets
+    text: |
+      "You don't really understand that, do you?"
+
+      He reaches for your Cruelty.
+
+      "I'll just get rid of it for you."
+    acceptButtonText: "Let him take the Cruelty"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: inventoryAtLeast
+            args: { item: cruelty, count: 1 }
+          - name: atPosition
+            args: { x: 0, y: 2 }
+
+          - name: questOutcome
+            args: { id: strangerMallFallout, outcome: mallSpared, type: side }
+
+          - name: flagFalse
+            args: { id: stranger.crueltySecrets.refusedSpent }
+    effect:
+      - name: removeItem
+        args: { item: cruelty, count: 1 }
+      - name: setFlag
+        args: { id: stranger.crueltySecrets.refusedSpent, value: true }
+      - name: addStepLog
+        args: { msg: "You offered Cruelty. The Stranger had nothing for you." }
+      - name: closeDialogue
+
+  - topicId: damnationSecrets
+    text: |
+      "You do what needs to be done, no questions asked."
+
+      He reaches for your Damnation.
+
+      "I'll help you remember why."
+    acceptButtonText: "Let him take the Damnation"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: inventoryAtLeast
+            args: { item: damnation, count: 1 }
+          - name: atPosition
+            args: { x: 0, y: 2 }
+
+          - name: or
+            args:
+              conditions:
+                - name: questOutcome
+                  args: { id: strangerMallFallout, outcome: mallErased, type: side }
+                - name: tileVariantIs
+                  args:
+                    coord: "-1,3"
+                    variantId: mallRubble
+
+          - name: flagFalse
+            args: { id: stranger.damnationSecrets.rewardClaimed }
+    effect:
+      - name: removeItem
+        args: { item: damnation, count: 1 }
+      - name: offerJobUpgrade
+        args:
+          baseJob: Assassin
+          text: "✨ The Stranger teaches you a cleaner way. New Assassin upgrade paths are now available. ✨"
+      - name: setFlag
+        args: { id: stranger.damnationSecrets.rewardClaimed, value: true }
+      - name: addStepLog
+        args: { msg: "You offered Damnation. The Stranger showed you a higher craft." }
+      - name: closeDialogue
+
+  - topicId: damnationSecrets
+    text: |
+      "You're still doing most of what needs to be done, but not all of it."
+
+      He reaches for your Damnation.
+
+      "I'll just get rid of it for you."
+    acceptButtonText: "Let him take the Damnation"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: inventoryAtLeast
+            args: { item: damnation, count: 1 }
+          - name: atPosition
+            args: { x: 0, y: 2 }
+
+          - name: questOutcome
+            args: { id: strangerMallFallout, outcome: mallSpared, type: side }
+
+          - name: flagFalse
+            args: { id: stranger.damnationSecrets.refusedSpent }
+    effect:
+      - name: removeItem
+        args: { item: damnation, count: 1 }
+      - name: setFlag
+        args: { id: stranger.damnationSecrets.refusedSpent, value: true }
+      - name: addStepLog
+        args: { msg: "You offered Damnation. The Stranger had nothing for you." }
+      - name: closeDialogue
+
+  - topicId: questAction:lowPriestKillStranger_attempt
+    text: |
+      "I don't have a job for you right now, get lost."
+
+      He takes a long drag from his cigarette, and exhales slowly.
+    acceptButtonText: "Go for the throat"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: lowPriestKillStranger, type: side }
+          - name: questStageNotComplete
+            args: { id: lowPriestKillStranger, stageId: killLowPriest }
+          - name: flagFalse
+            args: { id: stranger.killAttempt.01 }
+    effect:
+      - name: addStepLog
+        args:
+          msg: "The Stranger’s agents rough you up and leave you in the dirt."
+      - name: setFlag
+        args: { id: stranger.killAttempt.01, value: true }
+      - name: teleportToCoord
+        args: { x: 0, y: 0, ignoreGates: true }
+      - name: healToFull
+      - name: closeDialogue
+
+  - topicId: questAction:lowPriestKillStranger_attempt
+    text: |
+      "You're not a very quick learner, are you?"
+
+      He flicks his cigarette to the ground, crushing it under his boot.
+
+    acceptButtonText: "Try again"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: lowPriestKillStranger, type: side }
+          - name: questStageNotComplete
+            args: { id: lowPriestKillStranger, stageId: killLowPriest }
+          - name: flagTrue
+            args: { id: stranger.killAttempt.01 }
+          - name: flagFalse
+            args: { id: stranger.killAttempt.02 }
+    effect:
+      - name: addStepLog
+        args:
+          msg: "The Stranger’s agents grab you, laugh, and throw you in a river."
+      - name: setFlag
+        args: { id: stranger.killAttempt.02, value: true }
+      - name: teleportToCoord
+        args: { x: 3, y: -3, ignoreGates: true }
+      - name: healToFull
+      - name: closeDialogue
+
+  - topicId: questAction:lowPriestKillStranger_attempt
+    text: |
+      "Third time’s the charm, right?"
+
+      He takes a sip out of a flask.
+    acceptButtonText: "Kill the bastard, seriously this time."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: lowPriestKillStranger, type: side }
+          - name: questStageNotComplete
+            args: { id: lowPriestKillStranger, stageId: killLowPriest }
+          - name: flagTrue
+            args: { id: stranger.killAttempt.02 }
+          - name: flagFalse
+            args: { id: stranger.killAttempt.03 }
+    effect:
+      - name: addStepLog
+        args:
+          msg: "The Stranger’s agents toss you into the Desert.  They make you dig your own grave, but they don't make you stay in it."
+      - name: setFlag
+        args: { id: stranger.killAttempt.03, value: true }
+      - name: teleportToCoord
+        args: { x: 5, y: 1, ignoreGates: true }
+      - name: healToFull
+      - name: closeDialogue
+
+  - topicId: questAction:lowPriestKillStranger_attempt
+    text: |
+      "You know this is fun, I didn't have anything going on this afternoon."
+
+      He offers you a cigarette from his pack.
+
+    acceptButtonText: "Take the cigarette and then kill him."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: lowPriestKillStranger, type: side }
+          - name: questStageNotComplete
+            args: { id: lowPriestKillStranger, stageId: killLowPriest }
+          - name: flagTrue
+            args: { id: stranger.killAttempt.03 }
+          - name: flagFalse
+            args: { id: stranger.killAttempt.04 }
+    effect:
+      - name: addStepLog
+        args:
+          msg: "The Stranger’s agents drag you out to the woods and hang you from a tree.  After a while you fall."
+      - name: setFlag
+        args: { id: stranger.killAttempt.04, value: true }
+      - name: teleportToCoord
+        args: { x: 6, y: -7, ignoreGates: true }
+      - name: healToFull
+      - name: closeDialogue
+
+  - topicId: questAction:lowPriestKillStranger_attempt
+    text: |
+      "You just don’t get it, do you?"
+
+      He lifts up his sunglasses, and there is nothing but death in his eyes.
+
+      "You want to start a street fight with me bring it on but you're gonna be surprised by how ugly it gets, you don't even know my real name."
+
+    acceptButtonText: "I don't need to know your name to kill you."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: lowPriestKillStranger, type: side }
+          - name: questStageNotComplete
+            args: { id: lowPriestKillStranger, stageId: killLowPriest }
+          - name: flagTrue
+            args: { id: stranger.killAttempt.04 }
+          - name: flagFalse
+            args: { id: stranger.killAttempt.05 }
+    effect:
+      - name: addStepLog
+        args:
+          msg: "The Stranger’s agents dump you in a swamp. Something touches your ankle. You don’t look down."
+      - name: setFlag
+        args: { id: stranger.killAttempt.05, value: true }
+      - name: teleportToCoord
+        args: { x: 7, y: 3, ignoreGates: true }
+      - name: healToFull
+      - name: closeDialogue
+
+  - topicId: questAction:lowPriestKillStranger_attempt
+    text: |
+      "You don't seem to understand."
+
+      He blows a smoke ring.
+
+      "Things like you work for people like me."
+
+      "I've been very patient with you."
+
+    acceptButtonText: "This thing is going to kill you."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: lowPriestKillStranger, type: side }
+          - name: questStageNotComplete
+            args: { id: lowPriestKillStranger, stageId: killLowPriest }
+          - name: flagTrue
+            args: { id: stranger.killAttempt.05 }
+          - name: flagFalse
+            args: { id: stranger.killAttempt.06 }
+    effect:
+      - name: addStepLog
+        args:
+          msg: "The Stranger’s agents toss you into a canyon, maybe it's time to try a different approach."
+      - name: setFlag
+        args: { id: stranger.killAttempt.06, value: true }
+      - name: teleportToCoord
+        args: { x: 3, y: 7, ignoreGates: true }
+      - name: healToFull
+      - name: closeDialogue
+
+  - topicId: questAction:lowPriestKillStranger_seventh
+    text: |
+      "For a moment there, I thought you might get close enough, but it ain’t gonna happen."
+
+      He adjusts his hat.
+
+      "I have eyes and ears everywhere."
+
+      "The minute you chose to spill blood for me, you became my property."
+
+      He frowns.
+
+      "No one else is giving you orders.  You go back and murder that priest."
+
+      He frowns harder.
+
+      "I don't like people messing with my stuff.
+
+      When he's dead, I'll even pay you, because you work for me."
+
+      His frown turns into a scowl.
+
+      "Don't you?"
+    acceptButtonText: "…yes."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: lowPriestKillStranger, type: side }
+          - name: questStageNotComplete
+            args: { id: lowPriestKillStranger, stageId: killLowPriest }
+          - name: flagTrue
+            args: { id: stranger.killAttempt.06 }
+    effect:
+      - name: completeQuestStage
+        args: { id: lowPriestKillStranger, stageId: attemptStranger }
+      - name: revealQuestStage
+        args: { id: lowPriestKillStranger, stageId: killLowPriest }
+      - name: addStepLog
+        args:
+          msg: "New objective: Kill the Low Priest at (7,7)."
+      - name: closeDialogue
+
+  - topicId: questTurnIn:lowPriestKillStranger
+    text: |
+      "I guess you can be useful sometimes."
+
+      "I'm glad to see our business relationship is solidified."
+
+      "These are for you."
+    acceptButtonText: "Take the pants."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: lowPriestKillStranger, type: side }
+          - name: questStageComplete
+            args: { id: lowPriestKillStranger, stageId: killLowPriest }
+          - name: questStageNotComplete
+            args: { id: lowPriestKillStranger, stageId: reportBack }
+    effect:
+      - name: completeQuestStage
+        args: { id: lowPriestKillStranger, stageId: reportBack }
+      - name: completeQuest
+        args: { id: lowPriestKillStranger, outcome: lowPriestKilled }
+      - name: addStepLog
+        args: { msg: "Completed: A Loud Request." }
+      - name: closeDialogue
+
+  - topicId: questOffer:giantFingerJob
+    text: |
+      “Oh look, it thinks it’s people.”
+
+      He flicks ash to the ground.
+
+      “You can drink all the tea you want and pray for death. Doesn’t make you any less of what you are.”
+
+      He studies you for a moment.
+
+      “But maybe, in that form, you can still be useful to me.”
+
+      “Some schmuck project manager thinks bigger is better, and they’re trying to replace elegance with brute strength.”
+
+      “If this kind of thing takes off, it’ll be a nightmare for quiet operators.”
+
+      He smiles, just a little.
+
+      “But it’s not going to take off.”
+
+      “I need samples of their work.”
+
+      “My people tell me they’ve got the defective prototypes guarding some little pissant out west.”
+
+      “Go there and get me some of their fingers.”
+
+      “Snag them off the hands. Be quick about it. Everything out there self-destructs when it dies.”
+
+    acceptButtonText: "Accept the job"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: isRealMode
+          - name: questCompleted
+            args: { id: lowPriestKillStranger, type: side }
+          - name: questNotActive
+            args: { id: giantFingerJob, type: side }
+          - name: questNotCompleted
+            args: { id: giantFingerJob, type: side }
+    effect:
+      - name: addQuest
+        args: { id: giantFingerJob }
+      - name: addStepLog
+        args:
+          msg: "Accepted: A Better Introduction. The Stranger wants 10 Giant Fingers stolen from a Pontifical Giant at Third Pass."
+      - name: closeDialogue
+
+  - topicId: quest:giantFingerJob
+    text: |
+      "You waiting for a kiss on the lips or something?"
+
+      "Get out there and get me some fingers."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: giantFingerJob, type: side }
+          - name: inventoryLessThan
+            args: { item: giantFinger, count: 10 }
+
+  - topicId: questTurnIn:giantFingerJob
+    text: |
+      "This is why I keep you around, you get the job done."
+
+      He reaches for the fingers, and pulls back.
+
+      "I always pay for work, here."
+
+      He offers you a translucent shirt.
+
+      "You should wear this, so everyone can see what you are."
+    acceptButtonText: "Give him the fingers and take the shirt"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: giantFingerJob, type: side }
+          - name: inventoryAtLeast
+            args: { item: giantFinger, count: 10 }
+          - name: questStageNotComplete
+            args: { id: giantFingerJob, stageId: returnToStranger }
+    effect:
+      - name: removeItem
+        args: { item: giantFinger, count: 10 }
+      - name: completeQuestStage
+        args: { id: giantFingerJob, stageId: stealFingers }
+      - name: revealQuestStage
+        args: { id: giantFingerJob, stageId: returnToStranger }
+      - name: completeQuestStage
+        args: { id: giantFingerJob, stageId: returnToStranger }
+      - name: completeQuest
+        args: { id: giantFingerJob }
+      - name: addStepLog
+        args:
+          msg: "You gave the Stranger 10 Giant Fingers. He gave you a Ghost Shirt."
+      - name: closeDialogue
+
+  - topicId: questOffer:labGiantJob
+    text: |
+      "You can believe whatever you want.
+
+      "You still work for me."
+
+      "And there's no rest for my wicked dogs."
+
+      "One of my more useful agents managed to break the lock on a Lab."
+
+      He pulls the cigarette from his mouth and inhales the smoke streaming off it through his nostrils.
+
+      "Problem is, that agent can't work without a body."
+
+      He looks you up and down.
+
+      "But you can."
+
+      "Get in there and send a message."
+    acceptButtonText: "Accept the job"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questCompleted
+            args: { id: giantFingerJob, type: side }
+          - name: questNotActive
+            args: { id: labGiantJob, type: side }
+          - name: questNotCompleted
+            args: { id: labGiantJob, type: side }
+    effect:
+      - name: addQuest
+        args: { id: labGiantJob }
+      - name: addStepLog
+        args:
+          msg: "Accepted: A Controlled Demolition. The Stranger wants you to wreck the Ecclesial Lab and return after 50 clears."
+      - name: closeDialogue
+
+  - topicId: quest:labGiantJob
+    text: |
+      "Why are you here?"
+
+      He squints at you through the smoke.
+
+      "You need to do enough damage to send a message."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: labGiantJob, type: side }
+          - name: deathQuestClearsLessThan
+            args: { id: ecclesialLabDQD, clears: 50 }
+
+  - topicId: questTurnIn:labGiantJob
+    text: |
+      "Can't actually destroy a place like that."
+
+      "That's why they built it in the first place, but I think we're getting through to them."
+    acceptButtonText: "Take whatever nonesense he's paying you for this"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: labGiantJob, type: side }
+          - name: deathQuestClearsAtLeast
+            args: { id: ecclesialLabDQD, clears: 50 }
+          - name: questStageNotComplete
+            args: { id: labGiantJob, stageId: returnToStranger }
+    effect:
+      - name: completeQuestStage
+        args: { id: labGiantJob, stageId: wreckTheLab }
+      - name: revealQuestStage
+        args: { id: labGiantJob, stageId: returnToStranger }
+      - name: completeQuestStage
+        args: { id: labGiantJob, stageId: returnToStranger }
+      - name: completeQuest
+        args: { id: labGiantJob }
+      - name: addStepLog
+        args:
+          msg: "You reported back after wrecking the Ecclesial Lab."
+      - name: closeDialogue
+
+  - topicId: questOffer:cruelArtillery
+    text: |
+      "At least I have plans."
+
+      The Stranger reaches into his coat and produces something small,
+      wet, and red around the edges.
+
+      "You are an instrument. A tool. A weapon."
+
+      He sniffs the glob in his hand.
+
+      "Do you like the taste of sauteed mushrooms?"
+
+      He doesn't wait for an answer.
+
+      "Well, it's raw, but I don't think that matters to you."
+
+      He studies you for a long moment, and reaches for a cigarette.
+
+      Hand to coat, cigarette to mouth, it hangs from the moisture of his bottom lip.
+
+      Hand to coat again, a lighter.
+
+      You watch the spark become a flame, and the flame is swallowed into the tip of the dangling cigarette.
+
+      "This is the eye of a MycoFolk."
+
+      "The details don't matter to a tool, but you're going to eat it."
+
+      "And do a quiet job for me."
+
+      The smoke streams from his nostrils, and he exhales slowly.
+
+      "They can replace bodies. They can replace memories. They can't replace ideas that never happened."
+
+      "Eat the eye, and go to the Death of Dreams, this will allow you access."
+
+      "Every idea they will ever have, will be in there.  Good or bad, it doesn't matter."
+
+      "End the ideas, and they won't be able to innovate."
+
+      "I own yesterday.  I own today.  I own tomorrow."
+
+      "I own you."
+
+      He extends his hand.  The eye is throbbing.
+
+    acceptButtonText: "Eat the eye."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+
+          - name: questCompleted
+            args: { id: labGiantJob, type: side }
+
+          - name: questNotActive
+            args: { id: cruelArtillery, type: side }
+
+          - name: questNotCompleted
+            args: { id: cruelArtillery, type: side }
+
+          - name: lacksPerk
+            args: { id: cruelDoctrine }
+
+    effect:
+      - name: addQuest
+        args:
+          id: cruelArtillery
+
+      - name: addStepLog
+        args:
+          msg: "Accepted: No New Ideas. You ate the eye of a red-capped mushroom."
+
+      - name: closeDialogue
+
+  - topicId: questOffer:cruelArtilleryFastPath
+    text: |
+      The Stranger doesn't even look at you.
+
+      He stares at the smoke curling from his cigarette, and the ash falling to the ground.
+
+      "I did what I had to do, and you did what you had to do."
+
+      "I can't allow a world to exist that doesn't need me."
+
+      "Let us keep going through the motions."
+
+    acceptButtonText: "I'm still going to kill you."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+
+          - name: questCompleted
+            args: { id: labGiantJob, type: side }
+
+          - name: questNotActive
+            args: { id: cruelArtillery, type: side }
+
+          - name: questNotCompleted
+            args: { id: cruelArtillery, type: side }
+
+          - name: hasPerk
+            args: { id: cruelDoctrine }
+
+    effect:
+      - name: addQuest
+        args:
+          id: cruelArtillery
+          suppressModal: true
+
+      - name: completeQuestStage
+        args:
+          id: cruelArtillery
+          stageId: learnCruelDoctrine
+          suppressModal: true
+
+      - name: revealQuestStage
+        args:
+          id: cruelArtillery
+          stageId: returnToStranger
+
+      - name: completeQuestStage
+        args:
+          id: cruelArtillery
+          stageId: returnToStranger
+          suppressModal: true
+
+      - name: completeQuest
+        args:
+          id: cruelArtillery
+
+      - name: addStepLog
+        args:
+          msg: "You made another promise, but after what you've done, does it matter?"
+
+      - name: closeDialogue
+
+  - topicId: questTurnIn:cruelArtillery
+    text: |
+      "It changed nothing, yet."
+
+      He isn't smoking.  He isn't even holding a cigarette.
+
+      "You have to accept it, and then..."
+
+      The hesitation is unlike him.
+
+      "Do you accept it?"
+
+    acceptButtonText: "Accept the doctrine"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+
+          - name: questActive
+            args: { id: cruelArtillery, type: side }
+
+          - name: or
+            args:
+              conditions:
+                - name: cruelArtilleryUpgradeLevelAtLeast
+                  args:
+                    id: cruelDoctrine
+                    level: 1
+
+                - name: hasPerk
+                  args: { id: cruelDoctrine }
+
+          - name: questStageNotComplete
+            args:
+              id: cruelArtillery
+              stageId: returnToStranger
+
+    effect:
+      - name: completeQuestStage
+        args:
+          id: cruelArtillery
+          stageId: learnCruelDoctrine
+
+      - name: revealQuestStage
+        args:
+          id: cruelArtillery
+          stageId: returnToStranger
+
+      - name: completeQuestStage
+        args:
+          id: cruelArtillery
+          stageId: returnToStranger
+
+      - name: setFlag
+        args:
+          id: perk.cruelDoctrine
+          value: true
+
+      - name: completeQuest
+        args:
+          id: cruelArtillery
+
+      - name: addStepLog
+        args:
+          msg: "Unlocked: Cruel Doctrine. Enemy passive abilities never activate."
+
+      - name: closeDialogue
+      - name: grantPerk
+        args: { id: cruelDoctrine }
+
+  - topicId: questOffer:heldSpace
+    text: |-
+      "Two names."
+
+      "Barely names."
+
+      He flicks ash onto the empty bed. There's a hole torn in the mattress where the feathers used to be.
+
+      "They left."
+
+      He looks at you, just long enough.
+
+      "You know what to do."
+    acceptButtonText: Accept the job
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: heldSpace.left }
+          - name: questNotActive
+            args: { id: heldSpace, type: side }
+          - name: questNotCompleted
+            args: { id: heldSpace, type: side }
+    effect:
+      - name: addQuest
+        args: { id: heldSpace }
+      - name: revealQuestStage
+        args: { id: heldSpace, stageId: killTraitors }
+      - name: closeDialogue
+
+  - topicId: quest:heldSpace
+    text: |-
+      The Stranger sniffs.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: heldSpace, type: side }
+          - name: questStageNotComplete
+            args: { id: heldSpace, stageId: killTraitors }
+
+  - topicId: questTurnIn:heldSpace
+    text: |-
+      The feather bed is burning.
+
+      No one in the Den is trying to put it out.
+
+      The Stranger stands close enough to light a cigarette from it.
+
+      He does.
+
+      "Sloppy."
+
+      Bohemia.
+
+      "Loud."
+
+      The Slums.
+
+      The mattress sags and folds in on itself. Feathers lift on the heat and come apart in the air.
+
+      "Feathers burn fast."
+
+      He looks at you, just long enough.
+    acceptButtonText: Lots of things burn fast
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: heldSpace, type: side }
+          - name: questStageComplete
+            args: { id: heldSpace, stageId: killTraitors }
+          - name: questNotCompleted
+            args: { id: heldSpace, type: side }
+    effect:
+      - name: completeQuestStage
+        args: { id: heldSpace, stageId: returnToStranger }
+      - name: setFlag
+        args: { id: perk.fusedFeathers, value: true }
+      - name: completeQuest
+        args: { id: heldSpace }
+      - name: closeDialogue
+      - name: grantPerk
+        args: { id: fusedFeathers }

@@ -1,0 +1,7 @@
+id: flying
+label: Flying
+description: >
+  You rise above the ground. Physical attacks struggle to reach you.
+duration: 5
+isPositive: true
+icon: "🜂"

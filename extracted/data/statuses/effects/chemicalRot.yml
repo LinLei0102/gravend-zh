@@ -1,0 +1,17 @@
+id: chemicalRot
+label: Chemical Rot
+description: "The chemical runoff causes a corrosive rot that eats away at your vitality."
+duration: 0
+isPositive: false
+isPersistent: true
+icon: ":bleed:"
+
+onTick:
+  - action: bleedTick
+    statusId: chemicalRot
+    args:
+      power: 50
+
+onExpire:
+  - action: restoreBleedStats
+    statusId: chemicalRot

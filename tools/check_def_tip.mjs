@@ -1,0 +1,21 @@
+import { createRequire } from "node:module";
+const require = createRequire("file:///C:/Users/Administrator/AppData/Local/npm-cache/_npx/e41f203b7505f1fb/node_modules/");
+const { chromium } = require("playwright");
+const browser = await chromium.launch();
+const ctx = await browser.newContext({ viewport: { width: 900, height: 600 } });
+const page = await ctx.newPage();
+await page.addInitScript(() => localStorage.setItem("gravend.locale", "zh-Hans"));
+await page.goto("http://127.0.0.1:8900/", { waitUntil: "load" });
+await page.waitForTimeout(2500);
+const res = await page.evaluate(async () => {
+  const wrap = document.createElement("div");
+  wrap.setAttribute("data-radix-popper-content-wrapper", "");
+  const tip = document.createElement("div");
+  tip.className = "z-[900009] max-w-xs w-max";
+  tip.innerHTML = '<div class="space-y-1"><div class="font-semibold">防御</div><span>Each <span class="tabular-nums" tabindex="-1">10</span> DEF reduces incoming physical damage by <span class="tabular-nums" tabindex="-1">1</span></span></div>';
+  wrap.appendChild(tip); document.body.appendChild(wrap);
+  await new Promise(r => setTimeout(r, 1800));
+  return { text: tip.innerText.replace(/\n/g, " | ") };
+});
+console.log(JSON.stringify(res));
+await browser.close();

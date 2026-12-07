@@ -1,0 +1,11 @@
+id: wandererSetBonus
+label: 道路之重
+onExpire:
+- null
+- null
+- text: 道路的力量从你肩头滑落。
+onApply:
+- null
+- null
+- text: 你走过的每一段路，都沉淀在了你的肌肉里。
+description: 穿戴全套旅者盛装时，力量与耐力提升两倍。

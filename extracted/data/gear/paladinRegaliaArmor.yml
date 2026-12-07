@@ -1,0 +1,14 @@
+id: paladinRegaliaArmor
+name: Paladin Regalia Armor
+heartWeight: 18
+slot: body
+description: This armor is the shining example of a haughty self righteous...  Well it's shiny anyway.
+allowedJobs:
+  - Paladin
+statBonus:
+  str: 50
+  def: 2000
+setId: paladinRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

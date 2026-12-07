@@ -1,0 +1,8 @@
+id: devoured
+onApply:
+- text: 你的装备已被吞噬！
+description: 你的装备被吞噬了……你不得不等着它被重新找回来。
+label: 装备吞噬
+onExpire:
+- null
+- text: 一番翻找后，你找回了你的装备！

@@ -1,0 +1,12 @@
+id: miningLantern
+name: Miner's Lantern
+heartWeight: 50
+slot: shield
+description: >-
+  Being able to see what you're mining might help. 10 loot rolls per cracked vein while mining.
+allowedJobs:
+  - Miner
+cosmicEffects:
+  - vaultSpecial
+grants:
+  - extraMiningRolls

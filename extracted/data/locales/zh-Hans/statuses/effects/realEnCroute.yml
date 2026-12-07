@@ -1,0 +1,5 @@
+id: realEnCroute
+label: 真·酥皮鱼
+description: 尝到一点无可否认的真实。每秒获得 25 现实。
+onTick:
+- null

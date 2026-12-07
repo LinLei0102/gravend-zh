@@ -1,0 +1,21 @@
+id: thiefGoldBonus
+label: Weight of the Purse
+description: >-
+  Gain up to +35% to all stats based on how much gold you hoard.
+duration: 0
+isPositive: true
+isPersistent: true
+icon: "💰"
+
+onApply:
+  - action: log
+    text: "You fight better when your purse is heavy."
+
+onTick:
+  - action: modifyStatsByGoldPercent
+    goldPerPercent: 100000000
+    maxPercent: 35
+    statusId: thiefGoldBonus
+onExpire:
+  - action: log
+    text: "You stop indexing your combat ability to your bank balance."

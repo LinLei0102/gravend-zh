@@ -1,0 +1,14 @@
+id: pestle
+name: Pestle
+heartWeight: 2
+slot: weapon
+description: A sturdy pestle, you could use it to hit things.
+allowedJobs:
+  - Chemist
+statBonus:
+  str: 3
+  mag: 3
+grantsAbilities:
+  - pestleConcoctionSmash
+cosmicEffects:
+  - vaultStats

@@ -1,0 +1,6 @@
+key: Thief
+name: 盗贼
+description: 敏捷而狡诈，能从敌人身上偷取物品。
+upgrades:
+- label: 飞贼
+- label: 扒手

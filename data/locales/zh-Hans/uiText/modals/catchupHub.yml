@@ -1,0 +1,46 @@
+header:
+  eyebrow: "离线收益"
+  title: "离线期间"
+
+summary:
+  awayFor: "你离开了 {duration}"
+  tickDetail: "（总计 {ticks} 帧，最多积累 {tickCap} 帧）。"
+
+stats:
+  resonance: "共鸣"
+  kills: "击杀"
+  xp: "经验值（XP）"
+  ap: "技能点（AP）"
+
+sections:
+  newResonanceSingular: "新获得的共鸣"
+  newResonancePlural: "新获得的共鸣"
+  golems: "魔像"
+  blankGolems: "空白魔像"
+  workerStash: "工人储藏"
+  items: "物品"
+
+labels:
+  typesPrefix: "类型："
+
+actions:
+  close: "关闭"
+  acknowledge: "不错！"
+
+duration:
+  hours: "{count} 小时"
+  minutes: "{count} 分钟"
+  seconds: "{count} 秒"
+  zero: "0 秒"
+
+accessibility:
+  ticks: "帧"
+  tickCap: "帧上限"
+  resonancesCaptured: "获得的共鸣数量"
+  killsGained: "获得的击杀数"
+  xpGained: "获得的经验值"
+  apGained: "获得的技能点"
+  blanksGained: "获得的空白魔像"
+  stashItemTypes: "储藏物品类型"
+  itemTypes: "物品类型"
+  quantity: "数量"

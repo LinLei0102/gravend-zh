@@ -1,0 +1,15 @@
+id: assassinRegaliaCoat
+name: Assassin Regalia Coat
+heartWeight: 18
+slot: body
+description: You could be hiding anything under a coat like that.
+allowedJobs:
+  - Assassin
+statBonus:
+  def: 2000
+setId: assassinRegalia
+critChance: 0.01
+critMultBonus: 20
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

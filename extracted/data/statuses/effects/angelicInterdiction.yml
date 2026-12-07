@@ -1,0 +1,10 @@
+id: angelicInterdiction
+label: Angelic Interdiction
+description: >
+  The Destroying Angel denies your attempts to use active abilities or items.
+duration: 9999
+isPositive: true
+icon: "🚫"
+
+tags:
+  - suppressCombatActions

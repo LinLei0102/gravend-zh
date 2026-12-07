@@ -1,0 +1,9 @@
+id: ironLungs
+label: 铁肺
+description: 你的耐力提升 10 点。
+onExpire:
+- null
+- text: ':ironLungs: 你的呼吸恢复正常。'
+onApply:
+- null
+- text: ':ironLungs: 你以坚毅与决心充盈你的肺。'

@@ -1,0 +1,122 @@
+topics:
+  - id: quorum:dayDream_anthony
+    label: "We need to talk"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: flagTrue
+            args: { id: perk.poshAccent }
+          - name: flagTrue
+            args: { id: perk.impossibleLogistics }
+          - name: flagTrue
+            args: { id: perk.welcomeToAcademia }
+          - name: flagTrue
+            args: { id: perk.betweenTheCovers }
+          - name: flagTrue
+            args: { id: perk.authorityOnPropriety }
+          - name: flagTrue
+            args: { id: perk.anthonyConvictions }
+          - name: flagTrue
+            args: { id: dwarfQueen.hollowConversationHeard }
+          - name: inventoryAtLeast
+            args: { item: dayDream, count: 1 }
+          - name: flagFalse
+            args: { id: quorum.dayDream.anthony }
+          - name: questNotActive
+            args: { id: theQuorum, type: main }
+          - name: questNotCompleted
+            args: { id: theQuorum, type: main }
+
+  - id: quorum:dayDream_monica
+    label: "We need to talk"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 4, y: 1 }
+          - name: flagTrue
+            args: { id: perk.poshAccent }
+          - name: flagTrue
+            args: { id: perk.impossibleLogistics }
+          - name: flagTrue
+            args: { id: perk.welcomeToAcademia }
+          - name: flagTrue
+            args: { id: perk.betweenTheCovers }
+          - name: flagTrue
+            args: { id: perk.authorityOnPropriety }
+          - name: flagTrue
+            args: { id: perk.anthonyConvictions }
+          - name: flagTrue
+            args: { id: dwarfQueen.hollowConversationHeard }
+          - name: inventoryAtLeast
+            args: { item: dayDream, count: 1 }
+          - name: flagFalse
+            args: { id: quorum.dayDream.monica }
+          - name: questNotActive
+            args: { id: theQuorum, type: main }
+          - name: questNotCompleted
+            args: { id: theQuorum, type: main }
+
+  - id: quorum:dayDream_maeve
+    label: "We need to talk"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: flagTrue
+            args: { id: perk.poshAccent }
+          - name: flagTrue
+            args: { id: perk.impossibleLogistics }
+          - name: flagTrue
+            args: { id: perk.welcomeToAcademia }
+          - name: flagTrue
+            args: { id: perk.betweenTheCovers }
+          - name: flagTrue
+            args: { id: perk.authorityOnPropriety }
+          - name: flagTrue
+            args: { id: perk.anthonyConvictions }
+          - name: flagTrue
+            args: { id: dwarfQueen.hollowConversationHeard }
+          - name: inventoryAtLeast
+            args: { item: dayDream, count: 1 }
+          - name: flagFalse
+            args: { id: quorum.dayDream.maeve }
+          - name: questNotActive
+            args: { id: theQuorum, type: main }
+          - name: questNotCompleted
+            args: { id: theQuorum, type: main }
+
+  - id: quorum:waiting
+    label: "Are you ok?"
+    unlockedByDefault: false
+    exclusive: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -3, y: 0 }
+          - name: questActive
+            args: { id: theQuorum, type: main }
+
+  - id: quorum:nightOwl
+    label: "Everyone's here."
+    unlockedByDefault: false
+    exclusive: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -3, y: 0 }
+          - name: questActive
+            args: { id: theQuorum, type: main }

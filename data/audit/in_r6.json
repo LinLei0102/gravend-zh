@@ -1,0 +1,490 @@
+[
+{
+"i": 0,
+"en": "Close upgrades"
+},
+{
+"i": 1,
+"en": "Run complete"
+},
+{
+"i": 2,
+"en": "In motion"
+},
+{
+"i": 3,
+"en": "Release memory"
+},
+{
+"i": 4,
+"en": "Start another run"
+},
+{
+"i": 5,
+"en": "Start 60s run"
+},
+{
+"i": 6,
+"en": "Play Rynn's Recollection fullscreen"
+},
+{
+"i": 7,
+"en": "Unknown hireling type."
+},
+{
+"i": 8,
+"en": "Decrease quantity"
+},
+{
+"i": 9,
+"en": "Increase quantity"
+},
+{
+"i": 10,
+"en": "Set to max affordable"
+},
+{
+"i": 11,
+"en": "Last contract:"
+},
+{
+"i": 12,
+"en": "Underground Fighting (Risky)"
+},
+{
+"i": 13,
+"en": "Quick Gauntlet"
+},
+{
+"i": 14,
+"en": "Let the broker “remove your arms”"
+},
+{
+"i": 15,
+"en": "Let the broker “remove your legs”"
+},
+{
+"i": 16,
+"en": "Let the broker “remove your head”"
+},
+{
+"i": 17,
+"en": "Let the broker “remove your skin”"
+},
+{
+"i": 18,
+"en": "Auto-continue OFF"
+},
+{
+"i": 19,
+"en": "Three by three slot-machine grid"
+},
+{
+"i": 20,
+"en": "Choose an owned token"
+},
+{
+"i": 21,
+"en": "You don't have any of that token."
+},
+{
+"i": 22,
+"en": "Slot-machine wager"
+},
+{
+"i": 23,
+"en": "Pass Line bet"
+},
+{
+"i": 24,
+"en": "Active Odds:"
+},
+{
+"i": 25,
+"en": "Come-out rules apply"
+},
+{
+"i": 26,
+"en": "Roulette wheel"
+},
+{
+"i": 27,
+"en": "Choose your wager"
+},
+{
+"i": 28,
+"en": "Straight bet number"
+},
+{
+"i": 29,
+"en": "Roulette bet"
+},
+{
+"i": 30,
+"en": "Roulette result"
+},
+{
+"i": 31,
+"en": "How Slots Work"
+},
+{
+"i": 32,
+"en": "How Craps Works"
+},
+{
+"i": 33,
+"en": "How Roulette Works"
+},
+{
+"i": 34,
+"en": "Needs cleansing"
+},
+{
+"i": 35,
+"en": "Carpenters and"
+},
+{
+"i": 36,
+"en": "Upgrade to Level "
+},
+{
+"i": 37,
+"en": "Missing requirements."
+},
+{
+"i": 38,
+"en": "Quest missing: findRealEstateAgent"
+},
+{
+"i": 39,
+"en": "You don't own this land yet. Finish the real estate quest."
+},
+{
+"i": 40,
+"en": "Click to attempt lock"
+},
+{
+"i": 41,
+"en": "Move away, then return to match again"
+},
+{
+"i": 42,
+"en": "Raise to match again"
+},
+{
+"i": 43,
+"en": "Lower to match again"
+},
+{
+"i": 44,
+"en": "Close ledger"
+},
+{
+"i": 45,
+"en": "Ready to file"
+},
+{
+"i": 46,
+"en": "Nine ledger entries"
+},
+{
+"i": 47,
+"en": "Match again"
+},
+{
+"i": 48,
+"en": "Ledger controls"
+},
+{
+"i": 49,
+"en": "File the Books"
+},
+{
+"i": 50,
+"en": "Ledger rules and special entries"
+},
+{
+"i": 51,
+"en": "Drink the Wine"
+},
+{
+"i": 52,
+"en": "Combat exchange rate:"
+},
+{
+"i": 53,
+"en": "Confirm purchase"
+},
+{
+"i": 54,
+"en": "Major Prize"
+},
+{
+"i": 55,
+"en": "Pet Treats"
+},
+{
+"i": 56,
+"en": "Hide vaulted"
+},
+{
+"i": 57,
+"en": "Not enough currency."
+},
+{
+"i": 58,
+"en": "Not enough items."
+},
+{
+"i": 59,
+"en": "One recipe"
+},
+{
+"i": 60,
+"en": "Loot Boxes"
+},
+{
+"i": 61,
+"en": "Total Stats"
+},
+{
+"i": 62,
+"en": "Heart Weight"
+},
+{
+"i": 63,
+"en": "Build (missing blueprint)"
+},
+{
+"i": 64,
+"en": "Add cycles amount"
+},
+{
+"i": 65,
+"en": "Already writing"
+},
+{
+"i": 66,
+"en": "Desk not built"
+},
+{
+"i": 67,
+"en": "Only Scribes can use this desk"
+},
+{
+"i": 68,
+"en": "Modify Tailored Piece"
+},
+{
+"i": 69,
+"en": "Craft Tailored Piece"
+},
+{
+"i": 70,
+"en": "Tailored bonuses use"
+},
+{
+"i": 71,
+"en": "Tailored gear modified!"
+},
+{
+"i": 72,
+"en": "Tailored gear created!"
+},
+{
+"i": 73,
+"en": "Auto-continue arena fights"
+},
+{
+"i": 74,
+"en": "Collapse section"
+},
+{
+"i": 75,
+"en": "Expand section"
+},
+{
+"i": 76,
+"en": "Lock mode"
+},
+{
+"i": 77,
+"en": "Special Leather."
+},
+{
+"i": 78,
+"en": "Move all worker loot to inventory"
+},
+{
+"i": 79,
+"en": "Nothing to collect yet"
+},
+{
+"i": 80,
+"en": "Collect All ("
+},
+{
+"i": 81,
+"en": "Gathering efficiency:"
+},
+{
+"i": 82,
+"en": "Claim AP for "
+},
+{
+"i": 83,
+"en": "Arm to enable Imprint Max"
+},
+{
+"i": 84,
+"en": "Imprint Max "
+},
+{
+"i": 85,
+"en": "DQDs require "
+},
+{
+"i": 86,
+"en": "Send Golems"
+},
+{
+"i": 87,
+"en": "Spend 100 HP over time to create Blank Golems (auto-chains)"
+},
+{
+"i": 88,
+"en": "Not enough HP to begin"
+},
+{
+"i": 89,
+"en": "Heart Home "
+},
+{
+"i": 90,
+"en": "Group by Combat/Noncombat"
+},
+{
+"i": 91,
+"en": "Group by Job Type"
+},
+{
+"i": 92,
+"en": "Food quantity to add to the Mess Hall"
+},
+{
+"i": 93,
+"en": "Claim AP"
+},
+{
+"i": 94,
+"en": "Make Blank ("
+},
+{
+"i": 95,
+"en": "Start Puzzle"
+},
+{
+"i": 96,
+"en": "Can Afford"
+},
+{
+"i": 97,
+"en": "Main Quests"
+},
+{
+"i": 98,
+"en": "Side Quests"
+},
+{
+"i": 99,
+"en": "Quest filters"
+},
+{
+"i": 100,
+"en": "Unknown Location"
+},
+{
+"i": 101,
+"en": "Timber Enclosure"
+},
+{
+"i": 102,
+"en": "Heavy timbers, iron braces, and reinforced gates. Whatever goes in here is not meant to leave.  Half of the Tier 7 arena, built with real materials."
+},
+{
+"i": 103,
+"en": "Cooking Fire"
+},
+{
+"i": 104,
+"en": "Maple Palisade"
+},
+{
+"i": 105,
+"en": "Starter Shelter"
+},
+{
+"i": 106,
+"en": "Hollow Nursery"
+},
+{
+"i": 107,
+"en": "River Dam Segment"
+},
+{
+"i": 108,
+"en": "A peculiar duplicating apparatus for copying Noncombat Scrolls onto blank scrolls. Fueled by Ethanol and held together by questionable engineering."
+},
+{
+"i": 109,
+"en": "Coal-Burning Generator"
+},
+{
+"i": 110,
+"en": "Ethanol Generator"
+},
+{
+"i": 111,
+"en": "Wood-Burning Generator"
+},
+{
+"i": 112,
+"en": "Restore Soil"
+},
+{
+"i": 113,
+"en": "Nature Trail"
+},
+{
+"i": 114,
+"en": "Restore Temple Altar"
+},
+{
+"i": 115,
+"en": "A fighting pit reinforced with iron and soaked in the blood of fallen foes. Only Tier 4 enemies and previously defeated Tier 4 lurkers may be challenged here."
+},
+{
+"i": 116,
+"en": "Stone Ring"
+},
+{
+"i": 117,
+"en": "Steel Reminiscence Press"
+},
+{
+"i": 118,
+"en": "Lessens Aura penalties. A tall, severe monument that teaches the land to whisper.  Increases the Reality Cap by 1000 and doubles Command Tower limit."
+},
+{
+"i": 119,
+"en": "Negates all Aura penalties. A monumental structure built to honor yourself. Increases the Reality Cap by 100,000 and vigintuples Command Tower limit."
+},
+{
+"i": 120,
+"en": "Causal Anchor"
+},
+{
+"i": 121,
+"en": "Ontological Press"
+}
+]

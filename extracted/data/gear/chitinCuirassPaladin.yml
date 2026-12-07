@@ -1,0 +1,14 @@
+id: chitinCuirassPaladin
+name: Sprouting Carapace
+heartWeight: 8
+slot: body
+allowedJobs:
+  - Paladin
+description: >-
+  No one else would be able to wear this without becoming infected by the cordyceps fungus growing on it. But as a Paladin, your righteous indignation has already made you insane.  So it works out.
+statBonus:
+  def: 450
+setId: mycelialSeizureSet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

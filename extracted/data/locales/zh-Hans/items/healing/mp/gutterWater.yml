@@ -1,0 +1,8 @@
+id: gutterWater
+name: 沟渠水
+description: 你知道的，喝下这个不会让你的人生感觉好一点。恢复 50% 魔力。
+category: consumable
+basePrice: 50000
+use:
+- action: restoreMPPercent
+  percent: 50

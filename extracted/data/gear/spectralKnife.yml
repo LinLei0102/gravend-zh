@@ -1,0 +1,15 @@
+id: spectralKnife
+name: Spectral Knife
+heartWeight: 6
+slot: weapon
+description: |
+  A translucent dagger that passes through armor and logic.
+allowedJobs:
+  - Thief
+statBonus:
+  agi: 20
+  eva: 20
+grantsAbilities:
+  - spectralStrike
+cosmicEffects:
+  - vaultStats

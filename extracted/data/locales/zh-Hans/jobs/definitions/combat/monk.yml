@@ -1,0 +1,6 @@
+key: Monk
+name: 武僧
+description: 用拳脚和精神战斗。
+upgrades:
+- label: 苦修者
+- label: 宗师

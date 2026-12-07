@@ -1,0 +1,10 @@
+id: thirstTrap
+onApply:
+- text: 你感到一种前所未有的强烈干渴。
+description: 你感到异常干渴——这很奇怪，因为你从未体验过这种感觉。每秒受到 200 点伤害，直到你离开此区域。
+label: 干渴陷阱
+onTick:
+- null
+- text: ':thirstTrap: 你的喉咙因干渴而灼烧。-200 生命值'
+onExpire:
+- text: ':thirstTrap: 那股强烈的干渴感消退了，你感到一阵轻松。'

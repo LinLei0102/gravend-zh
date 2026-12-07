@@ -1,0 +1,11 @@
+id: thousandEnemyLegs
+name: Thousand-Enemy Legs
+heartWeight: 8
+slot: legs
+description: Bottom, be strength and warning and speed forever and save the life of your master.
+statBonus:
+  agi: 100
+setId: thousandEnemySet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

@@ -1,0 +1,9 @@
+id: ignorance
+onExpire:
+- null
+- text: 你从无知中挣脱，恢复了你的魔法能力。
+onApply:
+- null
+- text: 你佯作不知。魔法降低 90%。
+description: 魔法降低 90%。
+label: 佯作不知

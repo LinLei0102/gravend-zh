@@ -1,0 +1,6 @@
+id: emptyIrradiatedCloud
+label: 辐照云
+description: 该云每秒消耗 9% 最大生命与 15% 当前生命。
+onTick:
+- null
+- null

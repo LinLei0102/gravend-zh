@@ -1,0 +1,9 @@
+id: memoryFragment
+name: Memory Fragment
+description: Restores 30 MP.
+category: consumable
+basePrice: 20
+
+use:
+  - action: restoreMP
+    amount: 30

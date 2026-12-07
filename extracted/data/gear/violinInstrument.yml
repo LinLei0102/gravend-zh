@@ -1,0 +1,24 @@
+id: violinInstrument
+name: Violin
+heartWeight: 76
+slot: weapon
+isInstrument: true
+description: They say playing a violin can help you think.  Some detectives swear by it.
+statBonus:
+  agi: 20000
+grantsAbilities:
+  - violinEncore
+combatMods:
+  procs:
+    - trigger: onHit
+      chance: 1
+      label: Perfect Tempo
+      effect:
+        kind: dealScaledDamage
+        stat: agi
+        mult: 100
+        flat: 0
+        min: 1
+        label: Resonant Strike
+cosmicEffects:
+  - vaultStats

@@ -1,0 +1,11 @@
+id: strangeLeaf
+name: 奇叶
+description: 将你传送至叶之巢。地牢中无效。
+category: consumable
+basePrice: 1
+tags:
+- teleport
+use:
+- action: escapeEncounter
+- action: teleportTo
+  coord: 0,2

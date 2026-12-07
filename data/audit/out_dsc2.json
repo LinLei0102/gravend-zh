@@ -1,0 +1,478 @@
+[
+ {
+  "en": "A small explosive device that pops loudly when thrown. Deals 10 damage. 90% chance to set yourself on fire. Can only be used by Chemists.",
+  "zh": "一枚小小的爆炸装置，投掷时会发出响亮的爆鸣。造成 10 点伤害。90% 几率点燃自己。只有化学家才能使用。"
+ },
+ {
+  "en": "A small hut in the woods, inhabited by a reclusive hermit.",
+  "zh": "林中的一间小屋，住着一位离群索居的隐士。"
+ },
+ {
+  "en": "A small splash of acid. Not very impressive, but it gets the job done.",
+  "zh": "一小泼酸液。不怎么起眼，但确实管用。"
+ },
+ {
+  "en": "A small town populated by caterpillars and other insects.  They seem friendly enough. There are signs everywhere advertising armor manufactured here.",
+  "zh": "一座小镇，居民是毛虫和其他昆虫。他们看起来还挺友善。到处都挂着宣传此地出产护甲的招牌。"
+ },
+ {
+  "en": "A small town populated by caterpillars and other insects.  They seem friendly enough. There are signs everywhere advertising weapons manufactured here.",
+  "zh": "一座小镇，居民是毛虫和其他昆虫。他们看起来还挺友善。到处都挂着宣传此地出产武器的招牌。"
+ },
+ {
+  "en": "A small town, the faces of its people familiar. You wonder how many tried to leave.",
+  "zh": "一座小镇，镇上人们的面孔似曾相识。你想知道有多少人曾试着离开。"
+ },
+ {
+  "en": "A small yellow flower. Nothing suspicious about this at all.",
+  "zh": "一朵小黄花。这一点都不可疑。"
+ },
+ {
+  "en": "A small, smooth stone.",
+  "zh": "一块光滑的小石头。"
+ },
+ {
+  "en": "A small, well-worn purse used by expert thieves.",
+  "zh": "一个小而破旧的钱包，专供老练的盗贼使用。"
+ },
+ {
+  "en": "A specialized grenade that compresses explosive force into a smaller package. Deals 10b damage. The compression make it safe enough for anyone to use.",
+  "zh": "一枚特制手雷，把爆炸威力压缩进更小的体积。造成 10b 伤害。这种压缩让它安全到任何人都能使用。"
+ },
+ {
+  "en": "A stabilized lattice of impossible density, suitable for structures that must not fail.",
+  "zh": "由不可能的密度稳定成的晶格，适合用于绝不能失效的结构。"
+ },
+ {
+  "en": "A stick on tattoo, this one is a jagged scar. Doubles STR and prevents status effects.  Also applies Rage for 1 hour.",
+  "zh": "一张贴纸纹身，图案是一道锯齿状伤疤。使 STR 翻倍并防止状态效果。还会施加持续 1 小时的狂怒。"
+ },
+ {
+  "en": "A stick on tattoo, this one is a small catastrophe design. Berserkers can slap it on to vigintuple their strength for an hour. These stack multiplicatively with other tattoos.  Wear a full sleeve!",
+  "zh": "一张贴纸纹身，图案是一场小型灾变。狂战士贴上它，可在一小时内将力量提升二十倍。这些纹身与其他纹身以乘法叠加。贴满整条花臂吧！"
+ },
+ {
+  "en": "A stick on tattoo, this one is a small fang. Berserkers can slap it on to quadruple their strength for an hour. These stack multiplicatively with other tattoos.  Wear a full sleeve!",
+  "zh": "一张贴纸纹身，图案是一颗小尖牙。狂战士贴上它，可在一小时内将力量提升四倍。这些纹身与其他纹身以乘法叠加。贴满整条花臂吧！"
+ },
+ {
+  "en": "A stick on tattoo, this one is a small skull. Berserkers can slap it on to double their strength for an hour.  These stack multiplicatively with other tattoos.  Wear a full sleeve!",
+  "zh": "一张贴纸纹身，图案是一个小骷髅头。狂战士贴上它，可在一小时内将力量翻倍。这些纹身与其他纹身以乘法叠加。贴满整条花臂吧！"
+ },
+ {
+  "en": "A stick on tattoo, this one is a small tribal design. Berserkers can slap it on to decuple their strength for an hour. These stack multiplicatively with other tattoos.  Wear a full sleeve!",
+  "zh": "一张贴纸纹身，图案是一个小型部落纹样。狂战士贴上它，可在一小时内将力量提升十倍。这些纹身与其他纹身以乘法叠加。贴满整条花臂吧！"
+ },
+ {
+  "en": "A stout stone fort to fortify this area. Increases your DEF and MDEF by 25% and slows enemies by 10% in all adjacent tiles. Cannot be removed once built, but can coexist with other types of fortifications.",
+  "zh": "一座坚固的石堡，用于加固这片区域。使你的 DEF 与 MDEF 提高 25%，并使所有相邻格内的敌人减速 10%。建成后无法拆除，但可与其他类型的防御工事共存。"
+ },
+ {
+  "en": "A strange bundle touched by warmth and old fear. Something in it was meant to help small things survive. [Loot Possible: Thousand-Enemy Ears, Thousand-Enemy Legs, Thousand-Enemy Tail]",
+  "zh": "一个奇怪的包裹，被温暖与古老的恐惧触碰过。里面的某样东西本是为了帮助弱小之物存活下来。[可能战利品：千敌之耳、千敌之腿、千敌之尾]"
+ },
+ {
+  "en": "A strong, durable building material.",
+  "zh": "一种坚固耐用的建筑材料。"
+ },
+ {
+  "en": "A stubborn refusal to stop. Someone who builds incessantly might accept it as tribute.",
+  "zh": "一种顽固的不肯停下。不断建造的人或许会把它当作贡品收下。"
+ },
+ {
+  "en": "A sturdy axe for chopping wood. +10 Woodcutting Bonus.",
+  "zh": "一把结实的伐木斧。+10 伐木加成。"
+ },
+ {
+  "en": "A sturdy mortar, you could use it to hit things.",
+  "zh": "一只结实的研钵，你可以拿它砸东西。"
+ },
+ {
+  "en": "A sturdy oak log.",
+  "zh": "一段结实的橡木原木。"
+ },
+ {
+  "en": "A sturdy pair of goggles that protect your eyes from dust and debris.",
+  "zh": "一副结实的护目镜，保护你的眼睛免受尘土与碎屑侵扰。"
+ },
+ {
+  "en": "A sturdy pestle, you could use it to hit things.",
+  "zh": "一根结实的研杵，你可以拿它砸东西。"
+ },
+ {
+  "en": "A sturdy pickaxe for mining. +10 Mining Bonus.",
+  "zh": "一把结实的挖矿镐。+10 采矿加成。"
+ },
+ {
+  "en": "A sturdy stand with shelves for storing Combat Scrolls (and more).",
+  "zh": "一个结实的架子，带层板，用来存放战斗卷轴（以及其他东西）。"
+ },
+ {
+  "en": "A suit of plate polished to a mirror sheen.",
+  "zh": "一套被打磨得如镜面般光亮的板甲。"
+ },
+ {
+  "en": "A sweating stick of certainty. Deals 1,000 damage, ignoring defense. 30% chance to kill you outright. Chemists only.",
+  "zh": "一根渗着汗水的确定性之棒。造成 1,000 点伤害，无视防御。30% 几率直接杀死你。仅限化学家。"
+ },
+ {
+  "en": "A sweet and decadent dessert made with honey.",
+  "zh": "一道用蜂蜜制成的甜美奢华的甜点。"
+ },
+ {
+  "en": "A sweet cake made with honey and love. Restores 300 HP and applies a strong “fullness” buff.",
+  "zh": "一块用蜂蜜与爱做成的甜蛋糕。恢复 300 HP，并施加一个强力的“饱腹”增益。"
+ },
+ {
+  "en": "A sword imbued with the cowardice of knights.",
+  "zh": "一把灌注了骑士之怯懦的剑。"
+ },
+ {
+  "en": "A symbiotic fungus lives within your wounds. You hemorrhage constantly, but your attacks seed enemies with flesh-eating rot.",
+  "zh": "一种共生真菌生活在你的伤口里。你会不断失血，但你的攻击会让敌人种下食肉腐菌。"
+ },
+ {
+  "en": "A tainted glove that inflicts poison.",
+  "zh": "一只会施加中毒的污损手套。"
+ },
+ {
+  "en": "A tall, severe hat that blocks the sun and most reasonable opinions.",
+  "zh": "一顶高大而严峻的帽子，能挡住阳光和大部分合理的意见。"
+ },
+ {
+  "en": "A taste of something undeniably real. Gain 25 Reality per second.",
+  "zh": "尝到一点无可否认的真实。每秒获得 25 点现实。"
+ },
+ {
+  "en": "A tasty potato that restores HP.",
+  "zh": "一颗美味的土豆，可恢复 HP。"
+ },
+ {
+  "en": "A tasty trout dish that restores HP.",
+  "zh": "一道美味的鳟鱼料理，可恢复 HP。"
+ },
+ {
+  "en": "A tear shed by the Pontifical Martyr. Might be useful later.",
+  "zh": "教宗殉道者流下的一滴泪。以后或许有用。"
+ },
+ {
+  "en": "A thin container that feels bigger on the inside. It rattles like distance. [Loot Possible: Length [10-30], or Long Road gear pieces (Odds 1/25,000 each)]",
+  "zh": "一个薄薄的容器，内部感觉比外面更大。它发出像距离一样的晃荡声。[可能战利品：长度 [10-30]，或长路装备部件（每件概率 1/25,000）]"
+ },
+ {
+  "en": "A tiny box of dust.",
+  "zh": "一小盒灰尘。"
+ },
+ {
+  "en": "A token given to those who can slip past any lock, seen or unseen. Can be exchanged at the Prize Counter.",
+  "zh": "一枚授予那些能溜过任何锁——无论看得见还是看不见——之人的凭证。可在奖品柜台兑换。"
+ },
+ {
+  "en": "A token given to those who have bent raw arcane forces to their will. Can be exchanged at the Prize Counter.",
+  "zh": "一枚授予那些已将原始奥术之力折服于其意志之人的凭证。可在奖品柜台兑换。"
+ },
+ {
+  "en": "A token given to those who have journeyed far and wide. Can be exchanged at the Prize Counter.",
+  "zh": "一枚授予那些远行四方之人的凭证。可在奖品柜台兑换。"
+ },
+ {
+  "en": "A token given to those who have mastered the art of chemical warfare. Can be exchanged at the Prize Counter.",
+  "zh": "一枚授予那些精通化学战之术的人的凭证。可在奖品柜台兑换。"
+ },
+ {
+  "en": "A token given to those who root out forbidden magic wherever it hides. Can be exchanged at the Prize Counter.",
+  "zh": "一枚授予那些无论禁术藏身何处都能将其根除之人的凭证。可在奖品柜台兑换。"
+ },
+ {
+  "en": "A token given to those who strike from the shadows without leaving a trace. Can be exchanged at the Prize Counter.",
+  "zh": "一枚授予那些从阴影中出手且不留痕迹之人的凭证。可在奖品柜台兑换。"
+ },
+ {
+  "en": "A token given to those who surrender completely to battle rage. Can be exchanged at the Prize Counter.",
+  "zh": "一枚授予那些完全投身于战斗狂怒之人的凭证。可在奖品柜台兑换。"
+ },
+ {
+  "en": "A token given to those who temper body and spirit into a single weapon. Can be exchanged at the Prize Counter.",
+  "zh": "一枚授予那些将肉体与精神锻造成一件武器之人的凭证。可在奖品柜台兑换。"
+ },
+ {
+  "en": "A token given to those who uphold their oaths in the face of impossible odds. Or at least pay some lip service to the idea. Can be exchanged at the Prize Counter.",
+  "zh": "一枚授予那些在绝境之中仍恪守誓言之人的凭证。或者至少嘴上表示一下同意。可在奖品柜台兑换。"
+ },
+ {
+  "en": "A token given to those who... you know, paladin stuff. Self-righteousness, smiting evil, that sort of thing. Can be exchanged at the Prize Counter.",
+  "zh": "一枚授予那些……你懂的，圣武士那一套。自命正义、惩击邪恶之类的凭证。可在奖品柜台兑换。"
+ },
+ {
+  "en": "A torch to light your way to the cruelest places.",
+  "zh": "一支火把，照亮你通往最残酷之处的路。"
+ },
+ {
+  "en": "A total loss of signal strips your entire status stack.",
+  "zh": "信号完全丢失，剥离你整个状态堆叠。"
+ },
+ {
+  "en": "A towering wall of maple logs. It makes you feel very, very safe.  (+10k DEF)",
+  "zh": "一道高耸的枫木原木墙。它让你感到非常、非常安全。（+10k DEF）"
+ },
+ {
+  "en": "A toxic nebula burns 25% of maximum HP per second.",
+  "zh": "一片剧毒星云，每秒烧掉 25% 最大 HP。"
+ },
+ {
+  "en": "A translucent dagger that passes through armor and logic.",
+  "zh": "一把半透明的匕首，能穿透护甲与逻辑。"
+ },
+ {
+  "en": "A type of fungus that grows in the soil.",
+  "zh": "一种生长在土壤中的真菌。"
+ },
+ {
+  "en": "A vacuum strips away every existing status effect immediately.",
+  "zh": "一次真空抽离，立即剥离所有现存状态效果。"
+ },
+ {
+  "en": "A very large, light and delicate feather. Might be useful later.",
+  "zh": "一根非常大、轻盈而精致的羽毛。以后或许有用。"
+ },
+ {
+  "en": "A very small box. Some might say the smallest box possible. [Loot Possible: Real Stone, Wood, or Fish [1-100], Length [40-400] (odds 20/10000), Planck Egg (odds 1/10000), Planck Gear Piece (odds 2/10000 each)]",
+  "zh": "一个非常小的盒子。有人会说这是可能存在的最小盒子。[可能战利品：真实石块、木材或鱼 [1-100]、长度 [40-400]（概率 20/10000）、普朗克蛋（概率 1/10000）、普朗克装备部件（每件概率 2/10000）]"
+ },
+ {
+  "en": "A vest stitched from the rib bones of a Real Wolf. Wearing it makes you feel terrifyingly alive.",
+  "zh": "一件用真实之狼的肋骨缝成的背心。穿上它让你感到一种令人恐惧的鲜活。"
+ },
+ {
+  "en": "A vial of bitter ichor, but you know, spiders have to eat too.  It’s not like you’re going to drink it or anything. Reduces Plague Spider cooldown by 30 minutes.",
+  "zh": "一小瓶苦涩的灵液，但你也知道，蜘蛛总得吃东西。反正你也不会去喝它。使瘟疫蜘蛛的冷却时间缩短 30 分钟。"
+ },
+ {
+  "en": "A warm thermos filled with rich, expensive cocoa. It has a small compartment for marshmallows.",
+  "zh": "一个温暖的保温瓶，装满了浓郁昂贵的可可。里面有一个装棉花糖的小隔间。"
+ },
+ {
+  "en": "A warm, impossible brew. Once swallowed, you feel a little more alive.",
+  "zh": "一种温暖而不可能的酿液。一饮而下，你觉得自己多了一点生气。"
+ },
+ {
+  "en": "A waterlogged crate that feels heavier than it should, packed with salvaged stone, ore, coal, and the occasional impossible industrial relic. [Possible loot: Stone, Ore, Coal, Iron Ingot • Rare: Steel Plate, Reinforced Concrete • Ultra Rare: Coolant Cell • Legendary: Mattock]",
+  "zh": "一只浸水的板条箱，摸起来比应有的更沉，里面塞满了回收来的石料、矿石、煤炭，偶尔还有不可能的工业遗物。[可能战利品：石头、矿石、煤炭、铁锭 • 稀有：钢板、钢筋混凝土 • 极稀有：冷却剂电池 • 传说：鹤嘴锄]"
+ },
+ {
+  "en": "A weather-beaten hat that has seen more sunsets than most people.",
+  "zh": "一顶饱经风霜的帽子，看过的日落比大多数人都多。"
+ },
+ {
+  "en": "A weighted cord used to find true vertical. As long as it hangs, you remain standing. Your STA contributes far more to your maximum HP.",
+  "zh": "一根用于寻找真正垂直方向的铅垂线。只要它还悬着，你就依然站立。你的 STA 对最大 HP 的贡献要大得多。"
+ },
+ {
+  "en": "A well-lit writing desk that speeds up scribing by consuming power.",
+  "zh": "一张照明良好的写字台，通过消耗电力来加快抄写速度。"
+ },
+ {
+  "en": "A wet slurry of fibers.",
+  "zh": "一坨湿漉漉的纤维浆。"
+ },
+ {
+  "en": "A wooden sphere that wards off evil spirits. Allows you to damage intangible enemies.",
+  "zh": "一个能驱避恶灵的木质圆球。使你能伤害无形体的敌人。"
+ },
+ {
+  "en": "Adding a decimal place is one use for it.",
+  "zh": "加一位小数是它的用途之一。"
+ },
+ {
+  "en": "Air-dry sheets into usable paper.",
+  "zh": "把纸浆风干成可用的纸。"
+ },
+ {
+  "en": "All active statuses are immediately removed. This cannot be denied.",
+  "zh": "所有生效中的状态立即被移除。这一点无可否认。"
+ },
+ {
+  "en": "All effects have been removed. Not so great when the cleansing is on the other side, huh?",
+  "zh": "所有效果都已被移除。当净化发生在对面那一边时，可就不太妙了，对吧？"
+ },
+ {
+  "en": "All effects have been removed. You are ready for examination.",
+  "zh": "所有效果都已被移除。你已准备好接受检查。"
+ },
+ {
+  "en": "All healing you receive is inverted into damage.",
+  "zh": "你受到的所有治疗都会被反转成伤害。"
+ },
+ {
+  "en": "All motion ceases. Each second, the cold claims 15% of your maximum and current HP, and you cannot act.",
+  "zh": "一切动作都停止。每秒钟，寒冷都会夺走你最大与当前 HP 的 15%，并且你无法行动。"
+ },
+ {
+  "en": "All the other kids with the pumped up kicks, you better run, better run...",
+  "zh": "所有那些穿着气垫鞋的孩子们，你最好快跑，最好快跑……"
+ },
+ {
+  "en": "Allows active combat to be saved and continued during FULLY offline catch-up. This changes the traditional refresh behavior: reloading or exiting to the title screen during combat will no longer return you to before the fight. This feature is experimental and may have edge cases with automated combat.",
+  "zh": "允许主动战斗在完全离线的追赶结算期间被保存并继续。这会改变传统的刷新行为：在战斗中重新加载或退出到标题画面，将不再把你带回战斗之前。此功能为实验性，在自动战斗时可能存在边缘情况。"
+ },
+ {
+  "en": "Allows basic cooking.",
+  "zh": "允许进行基础烹饪。"
+ },
+ {
+  "en": "Allows the Fleshsmith to drain their vital juices ten times faster. Greatly increases power consumption.",
+  "zh": "使血肉塑师以十倍速度抽干其生命汁液。大幅提高电力消耗。"
+ },
+ {
+  "en": "An Application for Form {code}.",
+  "zh": "{code} 号的申请书。"
+ },
+ {
+  "en": "An amulet pulsing with residual energy from the Hemorrhage Horse. Wearing it causes a constant hemorrhage, but your attacks spread a parasitic fungus that weakens foes over time.",
+  "zh": "一枚护符，脉动着出血之马的残余能量。佩戴它会持续出血，但你的攻击会播撒一种寄生真菌，随时间削弱敌人。"
+ },
+ {
+  "en": "An ancient charm from the lakebed. Grants: Defensive Meal. Usable by any job. +6 Stamina, Defensive Meal",
+  "zh": "一件来自湖底的古老护符。赋予：防御餐。任何职业均可使用。+6 耐力、防御餐"
+ },
+ {
+  "en": "An aura of agility.  Stolen or farmed, it doesn't matter.  It just makes you more agile.",
+  "zh": "一道敏捷光环。偷来的还是养出来的，都无所谓。它只是让你更敏捷。"
+ },
+ {
+  "en": "An aura of defense.  Stolen or farmed, it doesn't matter.  It just makes you more resistant to physical attacks.",
+  "zh": "一道防御光环。偷来的还是养出来的，都无所谓。它只是让你更抗物理攻击。"
+ },
+ {
+  "en": "An aura of evasion.  Stolen or farmed, it doesn't matter.  It just makes you more evasive.",
+  "zh": "一道闪避光环。偷来的还是养出来的，都无所谓。它只是让你更善于闪避。"
+ },
+ {
+  "en": "An aura of magic defense.  Stolen or farmed, it doesn't matter.  It just makes you more resistant to magic.",
+  "zh": "一道魔法防御光环。偷来的还是养出来的，都无所谓。它只是让你更抗魔法。"
+ },
+ {
+  "en": "An aura of magic evasion.  Stolen or farmed, it doesn't matter.  It just makes you more evasive against magic attacks.",
+  "zh": "一道魔法闪避光环。偷来的还是养出来的，都无所谓。它只是让你更能闪避魔法攻击。"
+ },
+ {
+  "en": "An aura of magic.  Stolen or farmed, it doesn't matter.  It just makes you more magical.",
+  "zh": "一道魔力光环。偷来的还是养出来的，都无所谓。它只是让你更有魔力。"
+ },
+ {
+  "en": "An aura of stamina.  Stolen or farmed, it doesn't matter.  It just makes you more resilient.",
+  "zh": "一道耐力光环。偷来的还是养出来的，都无所谓。它只是让你更有韧性。"
+ },
+ {
+  "en": "An aura of strength.  Stolen or farmed, it doesn't matter.  It just makes you stronger.",
+  "zh": "一道力量光环。偷来的还是养出来的，都无所谓。它只是让你更强壮。"
+ },
+ {
+  "en": "An exquisite maple log.",
+  "zh": "一段精美的枫木原木。"
+ },
+ {
+  "en": "An impossible flare grants 1,000,000 of each combat stat, but burns 8% of current and maximum HP each second.",
+  "zh": "一枚不可能的闪光弹，赋予每项战斗属性各 1,000,000 点，但每秒烧掉当前与最大 HP 的 8%。"
+ },
+ {
+  "en": "An industrial mixer that produces Reinforced Concrete. Requires a steady power supply to operate.",
+  "zh": "一台工业搅拌机，可生产钢筋混凝土。运行需要稳定的电力供应。"
+ },
+ {
+  "en": "An intangible quality representing awareness of distance, context, and scale.  You should give it to someone who has been around the block a few times.",
+  "zh": "一种无形品质，代表对距离、情境与尺度的觉察。你应当把它交给见过世面的人。"
+ },
+ {
+  "en": "An intangible quality representing calmness and self-control in difficult situations. Someone in sales might find this useful.",
+  "zh": "一种无形品质，代表在困境中的冷静与自控。做销售的人或许会觉得它有用。"
+ },
+ {
+  "en": "An intangible quality representing compassion and forgiveness.",
+  "zh": "一种无形品质，代表慈悲与宽恕。"
+ },
+ {
+  "en": "An intangible quality representing conflict, chaos, and disruption.  You should give it to someone who stirs the pot and keeps things interesting.",
+  "zh": "一种无形品质，代表冲突、混沌与破坏。你应当把它交给爱搅浑水、让事情保持有趣的人。"
+ },
+ {
+  "en": "An intangible quality representing courage and bravery, earned from a life of toil.  You should probably talk to someone rich about it.",
+  "zh": "一种无形品质，代表勇气与胆识，源自辛劳的一生。你大概该找某个有钱人谈谈它。"
+ },
+ {
+  "en": "An intangible quality representing harshness and severity.",
+  "zh": "一种无形品质，代表严酷与苛厉。"
+ },
+ {
+  "en": "An intangible quality representing peace, balance, and unity. You should give it to someone who has given up on the this world.",
+  "zh": "一种无形品质，代表和平、平衡与统一。你应当把它交给已经放弃这个世界的人。"
+ },
+ {
+  "en": "An intangible quality representing resistance and determination.  Someone who studies Real things might want this.",
+  "zh": "一种无形品质，代表抗性与决心。研究真实之物的人或许会想要它。"
+ },
+ {
+  "en": "An intangible quality representing restraint and calm endurance.  Someone who hunts might want this.",
+  "zh": "一种无形品质，代表克制与平静的忍耐。从事狩猎的人或许会想要它。"
+ },
+ {
+  "en": "An intangible quality representing steadfastness in the face of adversity. There might be someone who values this.",
+  "zh": "一种无形品质，代表逆境中的坚定不移。或许有人看重它。"
+ },
+ {
+  "en": "An intangible quality representing suffering and hardship.  Someone might want this.",
+  "zh": "一种无形品质，代表苦难与艰辛。或许有人会想要它。"
+ },
+ {
+  "en": "An intangible quality representing the Divine Right to Rule. You should speak to someone Rich about this.",
+  "zh": "一种无形品质，代表统治的神圣权利。你应当找某位富人谈谈这件事。"
+ },
+ {
+  "en": "An intangible quality representing uncertainty and instability. There might be someone who might not want this but you should give it to them.",
+  "zh": "一种无形品质，代表不确定与不稳定。或许有人并不想要它，但你还是该把它给他们。"
+ },
+ {
+  "en": "An old work apron, stiff with sap. The pockets still smell like resin and rot. +30 Woodcutting Bonus.",
+  "zh": "一件老旧的工作围裙，被树汁浸得发硬。口袋里仍透着树脂和腐烂的气味。+30 伐木加成。"
+ },
+ {
+  "en": "An old-school portable stereo system. It plays loud music that nobody asked for.",
+  "zh": "一套老派便携音响。它播放没人要求的吵闹音乐。"
+ },
+ {
+  "en": "And I'll hear you scream again.",
+  "zh": "而我还会再次听见你的尖叫。"
+ },
+ {
+  "en": "And they rose again.  Retain all status effects after death.",
+  "zh": "而他们再度起身。死亡后保留所有状态效果。"
+ },
+ {
+  "en": "And unto their deaths we die together.",
+  "zh": "而在他们的死亡中，我们一起死去。"
+ },
+ {
+  "en": "And you're wearing a pumpkin on your head?",
+  "zh": "而你头上还顶着个南瓜？"
+ },
+ {
+  "en": "Applies to: {abilities}",
+  "zh": "适用于：{abilities}"
+ },
+ {
+  "en": "Apply or save favorite gear sets for the current job.",
+  "zh": "为当前职业套用或保存喜爱的装备方案。"
+ },
+ {
+  "en": "Approved for use in laboratories and workshops alike.",
+  "zh": "实验室与工坊皆获准使用。"
+ },
+ {
+  "en": "Armor for those who expect the road to bow before them.",
+  "zh": "为那些期待道路向其俯首的人准备的护甲。"
+ },
+ {
+  "en": "As long as you're not wearing socks with these, you're doing great.",
+  "zh": "只要你不配着袜子穿它，你就做得很好。"
+ }
+]

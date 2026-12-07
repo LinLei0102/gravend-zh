@@ -1,0 +1,9 @@
+id: ambassadorOff
+name: 关闭
+description: “开启”的反面。瞬间杀死任何东西。可能有少数例外，但不会很多。
+category: consumable
+basePrice: 0
+use:
+- action: instantKillEnemy
+  message: 你把 {enemyName} 关掉了。
+  blockedMessage: That would hardly be an Authentic way to kill.

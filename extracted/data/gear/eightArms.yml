@@ -1,0 +1,16 @@
+id: eightArms
+name: Eight Arms
+heartWeight: 10
+slot: accessory
+description: A grisly trophy of river limbs, woven into a charm of dreadful power.
+statBonus:
+  str: 80
+  agi: 80
+  sta: 80
+  mag: 80
+  def: 80
+  eva: 80
+  mdef: 80
+  meva: 80
+cosmicEffects:
+  - vaultStats

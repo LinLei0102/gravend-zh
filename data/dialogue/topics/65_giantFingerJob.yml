@@ -1,0 +1,47 @@
+topics:
+  - id: questOffer:giantFingerJob
+    label: "Ask what he wants now"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: isRealMode
+          - name: questCompleted
+            args: { id: lowPriestKillStranger, type: side }
+          - name: questNotActive
+            args: { id: giantFingerJob, type: side }
+          - name: questNotCompleted
+            args: { id: giantFingerJob, type: side }
+
+  - id: quest:giantFingerJob
+    label: "About the fingers"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: giantFingerJob, type: side }
+          - name: questNotCompleted
+            args: { id: giantFingerJob, type: side }
+
+  - id: questTurnIn:giantFingerJob
+    label: "Give him the fingers"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: giantFingerJob, type: side }
+          - name: inventoryAtLeast
+            args: { item: giantFinger, count: 10 }
+          - name: questStageNotComplete
+            args: { id: giantFingerJob, stageId: returnToStranger }

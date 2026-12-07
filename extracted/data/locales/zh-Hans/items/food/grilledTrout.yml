@@ -1,0 +1,6 @@
+id: grilledTrout
+name: 烤鳟鱼
+description: 美味的鱼。恢复 50 点生命值，并施加轻微的“饱足”增益。
+use:
+- null
+- message: 你吃了鳟鱼，感到略有饱意！

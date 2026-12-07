@@ -1,0 +1,1209 @@
+[
+{
+"id": "fungalHearts",
+"title": "Fungal Hearts",
+"type": "side",
+"desc": "",
+"rewards": "20 Iron Ingots",
+"labels": [
+"Hear Amber's request",
+"Defeat the Cordyceps Possum",
+"Return to Amber"
+],
+"hints": [
+"Speak with Amber Morel in Spore.",
+"Find and kill the Cordyceps Possum.",
+"Tell Amber Morel what happened."
+]
+},
+{
+"id": "fungalSanctum",
+"title": "Purify the Fungal Sanctum",
+"type": "main",
+"desc": "",
+"rewards": "Spore Pendant + 25 Ability Points",
+"labels": [
+"Listen to Amber Morel",
+"Find the Fungal Sanctum",
+"Cleanse the corrupted altar",
+"Return to Amber Morel"
+],
+"hints": [
+"Speak with Amber Morel in Spore settlement.",
+"Head to the bog at coords (-3,-3).",
+"Use your purifying magic on the mycelium altar.",
+"Tell Amber Morel what you found."
+]
+},
+{
+"id": "collectiveBargaining",
+"title": "Collective Bargaining",
+"type": "side",
+"desc": "Baby Girl and Blue Boy think the Prize Counter is undervaluing your Job Tokens. They want 100 of every kind to negotiate a better rate.",
+"rewards": "Collective Bargaining perk",
+"labels": [
+"Gather 100 of every Job Token",
+"Return to Baby Girl"
+],
+"hints": [
+"You need 100 tokens from each of the ten jobs.",
+"Bring all ten stacks of Job Tokens back to Baby Girl."
+]
+},
+{
+"id": "doItUpBig",
+"title": "Do It Up Big",
+"type": "side",
+"desc": "Blue Boy, and allegedly Baby Girl, have another scheme. Apparently this one has something to do with Commanding.",
+"rewards": "Do It Up Big perk",
+"labels": [
+"Gather 1,000 Steel Plates",
+"Return to Blue Boy",
+"Gather 1000 Big Feathers.  For some reason"
+],
+"hints": [
+"Steel Plates come from a Rolling Mill. Steel itself only exists after the Steel Works.",
+"Bring the Steel Plates back to Blue Boy in the Den of Leaves.",
+"Trash Gulls drop them, maybe check around trash?"
+]
+},
+{
+"id": "featherBed",
+"title": "Feather Bed",
+"type": "side",
+"desc": "Baby Girl said she needs feathers to make a more comfortable bed for the Stranger",
+"rewards": "Quill Pants",
+"labels": [
+"Gather 1000 Big Feathers.  For some reason",
+"Return to Baby Girl",
+"Kill the Traitors"
+],
+"hints": [
+"Trash Gulls drop them, maybe check around trash?",
+"Bring the feathers back to Baby Girl"
+]
+},
+{
+"id": "heldSpace",
+"title": "Held Space",
+"type": "side",
+"desc": "",
+"rewards": "Fused Feathers perk",
+"labels": [
+"Kill the Traitors",
+"Report back to the Stranger",
+"Hear Them Out",
+"Consult the Professor"
+],
+"hints": [
+"The Stranger didn't say where they went.",
+"Tell the Stranger it's done."
+]
+},
+{
+"id": "plainSecondHeart",
+"title": "A Heart That Holds",
+"type": "side",
+"desc": "",
+"rewards": "Perk: Second Heart (Amie or Arnie)",
+"labels": [
+"Hear Them Out",
+"Consult the Professor",
+"Acquire a Neutron Lattice",
+"Return with the Lattice"
+],
+"hints": []
+},
+{
+"id": "powerPlantBlueprint",
+"title": "Power for the Town",
+"type": "side",
+"desc": "",
+"rewards": "Blueprint: Nuclear Power Plant",
+"labels": [
+"Gather Materials",
+"Deliver Materials"
+],
+"hints": [
+"Return to Amie in Kem once you have everything."
+]
+},
+{
+"id": "powerPlantCapacitor",
+"title": "A Capacitor, Properly",
+"type": "side",
+"desc": "",
+"rewards": "Choose: Stasis Field (Amie) or Fusion Cannon (Arnie)",
+"labels": [
+"Get the Capacitor",
+"Charge the Capacitor",
+"Deliver the Capacitor"
+],
+"hints": [
+"Talk to Arnie in Kern. He said he has a single capacitor.",
+"Use the Uncharged Capacitor from your inventory to feed it Power.",
+"Bring the charged capacitor to Amie in Kem, or back to Arnie in Kern."
+]
+},
+{
+"id": "powerPlantFuelRods",
+"title": "Fuel Rods and Feelings",
+"type": "side",
+"desc": "",
+"rewards": "Unlock: Fuel Rod Refinement",
+"labels": [
+"Get the Letter Written",
+"Deliver the Letter",
+"Return to Arnie"
+],
+"hints": [
+"Bring Arnie’s letter to Amie in Kem.",
+"Bring Amie’s reply back to Arnie in Kern."
+]
+},
+{
+"id": "steelWorks",
+"title": "The Steel Works",
+"type": "side",
+"desc": "",
+"rewards": "Steelmaking unlocked.",
+"labels": [
+"Find the River Queen",
+"Pay the River Queen",
+"Return to Kem or Kern"
+],
+"hints": []
+},
+{
+"id": "denWizardLaser",
+"title": "Organized Light",
+"type": "side",
+"desc": "The old Carpenter has moved on from computers. Now he wants to build something with a ruby.  It seems unlikely that he'll get back to work on the Compute problem, but hey man life is a circle, right?",
+"rewards": "Organized Light perk",
+"labels": [
+"Show the Carpenter a ruby",
+"Find someone at the University to cut the ruby",
+"Bring the Professor 10 rubies",
+"Bring the Ruby Cylinder to the Carpenter"
+],
+"hints": [
+"Rubies turn up in the mines, Seams like It, if you can dig it.",
+"The Carpenter suggested someone at a University. The Professor might know who.",
+"Most of them will crack. Ten should leave one good cylinder.",
+"The Carpenter is waiting in the Den of Leaves."
+]
+},
+{
+"id": "denWizardMachine",
+"title": "Democratizing Thinking",
+"type": "side",
+"desc": "The old Carpenter in the Den wants some CPUs.  He said it would help a lot of people.  Technology always does, right?",
+"rewards": "Zero-Day perk",
+"labels": [
+"Scrounge 10 CPUs from the Mountain of Trash",
+"Bring 50,000 Clean Water to the Carpenter"
+],
+"hints": [
+"You might be able to scrounge some up in the Mountain of Trash.",
+"Boiling Dirty Water should make it clean enough."
+]
+},
+{
+"id": "destroyingAngelDreamHill",
+"title": "A Pure Kind of Death",
+"type": "side",
+"desc": "",
+"rewards": "",
+"labels": [
+"Scour Dream Hill",
+"Return to the Destroying Angel",
+"Go to the Silver City"
+],
+"hints": [
+"Survive 100 clears of Dream Hill.",
+"Return to the Destroying Angel after surviving 100 clears of Dream Hill."
+]
+},
+{
+"id": "aDeeperDeath",
+"title": "A Deeper Death",
+"type": "main",
+"desc": "",
+"rewards": "",
+"labels": [
+"Go to the Silver City",
+"Find the Hermit"
+],
+"hints": []
+},
+{
+"id": "cleanseTemple",
+"title": "Cleanse the Temple",
+"type": "main",
+"desc": "",
+"rewards": "50 Ability Points",
+"labels": [
+"Ask about the priest",
+"Find the temple",
+"Defeat the corrupted priest",
+"Return to the quest giver"
+],
+"hints": [
+"Someone in the town may know what happened.",
+"Explore east of the Nevergrave.",
+"Something's wrong at the temple...",
+"Let the town know what happened."
+]
+},
+{
+"id": "mountainBreach",
+"title": "Breach the Mountain",
+"type": "main",
+"desc": "",
+"rewards": "",
+"labels": [
+"Prepare a strike team",
+"Prepare a strike team"
+],
+"hints": []
+},
+{
+"id": "swampBreach",
+"title": "Breach the Swamp",
+"type": "main",
+"desc": "",
+"rewards": "",
+"labels": [
+"Prepare a strike team"
+],
+"hints": []
+},
+{
+"id": "prophetsLastCall",
+"title": "The Prophet's Last Call",
+"type": "side",
+"desc": "",
+"rewards": "",
+"labels": [
+"Bring the Prophet Ethanol",
+"Bring More Ethanol"
+],
+"hints": [
+"Bring 1 Ethanol to the Gutter Prophet at home.",
+"Bring another Ethanol to the Gutter Prophet at home."
+]
+},
+{
+"id": "theQuorum",
+"title": "The Quorum",
+"type": "main",
+"desc": "",
+"rewards": "Harpoon",
+"labels": [
+"Speak to the Night Owl",
+"Defeat the Bigger Fungal Fish",
+"Return to the Hunter"
+],
+"hints": [
+"Everyone is waiting in Collapsed Dreams.",
+"Find and kill the Bigger Fungal Fish in the fungal lake. The Hunter suggests using Angler.",
+"Return to the Hunter."
+]
+},
+{
+"id": "biggerFungalFishHunt",
+"title": "Bigger Fungal Fish",
+"type": "side",
+"desc": "The Hunter wants you to defeat a Phantom lurking near Threshold and return to him.",
+"rewards": "Harpoon",
+"labels": [
+"Defeat the Bigger Fungal Fish",
+"Return to the Hunter",
+"Defeat the Phantom",
+"Return to the Old Hunter"
+],
+"hints": [
+"Find and kill the Bigger Fungal Fish in the fungal lake. The Hunter suggests using Angler.",
+"Return to the Hunter.",
+"Find and defeat the Phantom. The Hunter mentioned you might want to be a Chef or a Thief when you do it.",
+"Return and report what happened."
+]
+},
+{
+"id": "coldCompany",
+"title": "Cold Company",
+"type": "side",
+"desc": "The Hunter wants you to defeat a Phantom lurking near Threshold and return to him.",
+"rewards": "Mess Hall Blueprint",
+"labels": [
+"Defeat the Phantom",
+"Return to the Old Hunter",
+"Find and Defeat the Walking Roots",
+"Return to the Old Hunter"
+],
+"hints": [
+"Find and defeat the Phantom. The Hunter mentioned you might want to be a Chef or a Thief when you do it.",
+"Return and report what happened.",
+"If you kill all the slimes, you might be able to find the Walking Roots."
+]
+},
+{
+"id": "crawlingRoots",
+"title": "Defeat the Walking Roots",
+"type": "side",
+"desc": "The Old Hunter says there's a nasty tree that needs pruning in the Nevergrave.",
+"rewards": "Wooden Sword",
+"labels": [
+"Find and Defeat the Walking Roots",
+"Return to the Old Hunter",
+"Collect 10 slime balls",
+"Return to the Old Hunter"
+],
+"hints": [
+"If you kill all the slimes, you might be able to find the Walking Roots.",
+"Return and report what happened.",
+"Slimes drop them.",
+"He should be in the town."
+]
+},
+{
+"id": "slimeBallHunt",
+"title": "The Old Hunter",
+"type": "side",
+"desc": "",
+"rewards": "Wraith Ward (Accessory)",
+"labels": [
+"Collect 10 slime balls",
+"Return to the Old Hunter",
+"Collect 8 Tentacles",
+"Return to the Hunter"
+],
+"hints": [
+"Slimes drop them.",
+"He should be in the town.",
+"Tentacle enemies drop them.",
+"Find him in town."
+]
+},
+{
+"id": "tentacleHunt",
+"title": "Eight Arms",
+"type": "side",
+"desc": "Joel said that he needs Rail Horns.  To brew Coffee.  He said he needs... Rail Horns.  To brew coffee.",
+"rewards": "Eight Arms (Accessory)",
+"labels": [
+"Collect 8 Tentacles",
+"Return to the Hunter",
+"Gather 100 Rail Horns",
+"Bring the Rail Horns to Joel"
+],
+"hints": [
+"Tentacle enemies drop them.",
+"Find him in town."
+]
+},
+{
+"id": "dirtyCoffee",
+"title": "Dirty Coffee",
+"type": "side",
+"desc": "Joel said that he needs Rail Horns.  To brew Coffee.  He said he needs... Rail Horns.  To brew coffee.",
+"rewards": "Conductor's Cup",
+"labels": [
+"Gather 100 Rail Horns",
+"Bring the Rail Horns to Joel",
+"Fish the three lakes"
+],
+"hints": [
+"Joel said you worry too much and that you should drink from the cup and relax."
+]
+},
+{
+"id": "joelCoffeeLakeQuest",
+"title": "Idea of Relaxation",
+"type": "side",
+"desc": "Joel said you should relax, drink coffee, and fish or something.",
+"rewards": "Hypothetical Coffee",
+"labels": [
+"Fish the three lakes",
+"Return to Joel",
+"Hear Monica’s tale",
+"Enter the Desert Sanctum"
+],
+"hints": [
+"Joel said you worry too much and that you should drink from the cup and relax.",
+"Return to Joel in Mirage after finding all three lake items.",
+"Talk to Monica in Mirage.",
+"Find the shattered temple South East of Mirage."
+]
+},
+{
+"id": "desertSanctum",
+"title": "Winter Wonder Why",
+"type": "main",
+"desc": "Find out what's going on with Mirage.",
+"rewards": "10000 Gold",
+"labels": [
+"Hear Monica’s tale",
+"Enter the Desert Sanctum",
+"Defeat the Deserted Priest",
+"Return to Monica"
+],
+"hints": [
+"Talk to Monica in Mirage.",
+"Find the shattered temple South East of Mirage.",
+"Confront the corrupted guardian.",
+"Tell Monica what you discovered."
+]
+},
+{
+"id": "valorSecrets",
+"title": "Stolen Valor",
+"type": "side",
+"desc": "The 0 went to live with the Professor.  Who is studying whom is a question you don't know the answer to, but they both seemed happy.",
+"rewards": "Regal Scepter (Weapon)",
+"labels": [
+"Bring 250 Valor",
+"Return to Monica",
+"Choose the Professor's gift"
+],
+"hints": [
+"Find Monica in Mirage once you have enough Valor.",
+"Talk to the Professor again and choose one: Zero, Off or Null."
+]
+},
+{
+"id": "ambassadorZero",
+"title": "Zero Sum Game",
+"type": "side",
+"desc": "The 0 went to live with the Professor.  Who is studying whom is a question you don't know the answer to, but they both seemed happy.",
+"rewards": "Your choice of Zero, Off or Null",
+"labels": [
+"Choose the Professor's gift",
+"Assemble 10,000 Diplomat Golems"
+],
+"hints": [
+"Talk to the Professor again and choose one: Zero, Off or Null."
+]
+},
+{
+"id": "professorFractureDiplomacy",
+"title": "Ambassadors to the Fracture",
+"type": "side",
+"desc": "Real animals have crossed the fracture. The Professor suspects Real sentient beings beyond it, but sending people to make contact would be suicidal. Imprint Diplomat Golems as disposable ambassadors instead.",
+"rewards": "Diplomatic contact and access to unusual Real gifts",
+"labels": [
+"Assemble 10,000 Diplomat Golems"
+],
+"hints": [
+"Imprint at least 10,000 Diplomats and keep that many alive when you report to the Professor. They begin bringing back gifts and dying immediately."
+]
+},
+{
+"id": "hollowThread",
+"title": "What Hollow Knew",
+"type": "side",
+"desc": "",
+"rewards": "Hollow’s Journal",
+"labels": [
+"Ask the Professor about Hollow",
+"Ask Amie what Hollow found in Kem",
+"Ask Amber Morel what Hollow learned in Spore"
+],
+"hints": [
+"Show the Shady Note to the Professor in the University Quarter.",
+"The Professor said Hollow’s work took him west to Kem. Speak with Amie.",
+"Amie said Hollow followed the deeper source of Kem’s power into Spore. Speak with Amber Morel."
+]
+},
+{
+"id": "ontologistProof",
+"title": "The Ontologist",
+"type": "side",
+"desc": "",
+"rewards": "Job: Ontologist • Refund: 400 Length",
+"labels": [
+"Gather the Proof",
+"Present the Proof"
+],
+"hints": [
+"Return to the professor once you have gathered everything."
+]
+},
+{
+"id": "professorRealElephant",
+"title": "Field Study: Real Elephant",
+"type": "side",
+"desc": "The Professor wants field observations of the Real Elephant.",
+"rewards": "Paladin Ideal pattern",
+"labels": [
+"Defeat the Real Elephant",
+"Return to the Professor",
+"Defeat the Real Great Owl"
+],
+"hints": [
+"Find and defeat the Real Elephant. The Professor suspects a Paladin may get something extra out of the encounter, but any job can complete the study.",
+"Return to the University Quarter and report what you learned.",
+"Find and defeat the Real Great Owl. The Professor suspects a Wizard may get something extra out of the encounter, but any job can complete the study."
+]
+},
+{
+"id": "professorRealGreatOwl",
+"title": "Field Study: Real Great Owl",
+"type": "side",
+"desc": "The Professor wants field observations of the Real Great Owl.",
+"rewards": "Wizard Ideal pattern",
+"labels": [
+"Defeat the Real Great Owl",
+"Return to the Professor",
+"Defeat the Real Grizzly"
+],
+"hints": [
+"Find and defeat the Real Great Owl. The Professor suspects a Wizard may get something extra out of the encounter, but any job can complete the study.",
+"Return to the University Quarter and report what you learned.",
+"Find and defeat the Real Grizzly. The Professor suspects a Monk may get something extra out of the encounter, but any job can complete the study."
+]
+},
+{
+"id": "professorRealGrizzly",
+"title": "Field Study: Real Grizzly",
+"type": "side",
+"desc": "The Professor wants field observations of the Real Grizzly.",
+"rewards": "Monk Ideal pattern",
+"labels": [
+"Defeat the Real Grizzly",
+"Return to the Professor",
+"Defeat the Real Honey Badger"
+],
+"hints": [
+"Find and defeat the Real Grizzly. The Professor suspects a Monk may get something extra out of the encounter, but any job can complete the study.",
+"Return to the University Quarter and report what you learned.",
+"Find and defeat the Real Honey Badger. The Professor suspects a Berserker may get something extra out of the encounter, but any job can complete the study."
+]
+},
+{
+"id": "professorRealHoneyBadger",
+"title": "Field Study: Real Honey Badger",
+"type": "side",
+"desc": "The Professor wants field observations of the Real Honey Badger.",
+"rewards": "Berserker Ideal pattern",
+"labels": [
+"Defeat the Real Honey Badger",
+"Return to the Professor",
+"Defeat the Real Horse"
+],
+"hints": [
+"Find and defeat the Real Honey Badger. The Professor suspects a Berserker may get something extra out of the encounter, but any job can complete the study.",
+"Return to the University Quarter and report what you learned.",
+"Find and defeat the Real Horse. The Professor suspects a Knight may get something extra out of the encounter, but any job can complete the study."
+]
+},
+{
+"id": "professorRealHorse",
+"title": "Field Study: Real Horse",
+"type": "side",
+"desc": "The Professor wants field observations of the Real Horse.",
+"rewards": "Knight Ideal pattern",
+"labels": [
+"Defeat the Real Horse",
+"Return to the Professor",
+"Defeat the Real Hound"
+],
+"hints": [
+"Find and defeat the Real Horse. The Professor suspects a Knight may get something extra out of the encounter, but any job can complete the study.",
+"Return to the University Quarter and report what you learned.",
+"Find and defeat the Real Hound. The Professor suspects a Thief may get something extra out of the encounter, but any job can complete the study."
+]
+},
+{
+"id": "professorRealHound",
+"title": "Field Study: Real Hound",
+"type": "side",
+"desc": "The Professor wants field observations of the Real Hound.",
+"rewards": "Thief Ideal pattern",
+"labels": [
+"Defeat the Real Hound",
+"Return to the Professor",
+"Defeat the Real Raven"
+],
+"hints": [
+"Find and defeat the Real Hound. The Professor suspects a Thief may get something extra out of the encounter, but any job can complete the study.",
+"Return to the University Quarter and report what you learned.",
+"Find and defeat the Real Raven. The Professor suspects a Witch Hunter may get something extra out of the encounter, but any job can complete the study."
+]
+},
+{
+"id": "professorRealRaven",
+"title": "Field Study: Real Raven",
+"type": "side",
+"desc": "The Professor wants field observations of the Real Raven.",
+"rewards": "Witch Hunter Ideal pattern",
+"labels": [
+"Defeat the Real Raven",
+"Return to the Professor",
+"Defeat the Real Spider"
+],
+"hints": [
+"Find and defeat the Real Raven. The Professor suspects a Witch Hunter may get something extra out of the encounter, but any job can complete the study.",
+"Return to the University Quarter and report what you learned.",
+"Find and defeat the Real Spider. The Professor suspects a Assassin may get something extra out of the encounter, but any job can complete the study."
+]
+},
+{
+"id": "professorRealSpider",
+"title": "Field Study: Real Spider",
+"type": "side",
+"desc": "The Professor wants field observations of the Real Spider.",
+"rewards": "Assassin Ideal pattern",
+"labels": [
+"Defeat the Real Spider",
+"Return to the Professor",
+"Defeat the Real Viper"
+],
+"hints": [
+"Find and defeat the Real Spider. The Professor suspects a Assassin may get something extra out of the encounter, but any job can complete the study.",
+"Return to the University Quarter and report what you learned.",
+"Find and defeat the Real Viper. The Professor suspects a Chemist may get something extra out of the encounter, but any job can complete the study."
+]
+},
+{
+"id": "professorRealViper",
+"title": "Field Study: Real Viper",
+"type": "side",
+"desc": "The Professor wants field observations of the Real Viper.",
+"rewards": "Chemist Ideal pattern",
+"labels": [
+"Defeat the Real Viper",
+"Return to the Professor",
+"Defeat the Real Wolf"
+],
+"hints": [
+"Find and defeat the Real Viper. The Professor suspects a Chemist may get something extra out of the encounter, but any job can complete the study.",
+"Return to the University Quarter and report what you learned.",
+"Find and defeat the Real Wolf. The Professor suspects a Wanderer may get something extra out of the encounter, but any job can complete the study."
+]
+},
+{
+"id": "professorRealWolf",
+"title": "Field Study: Real Wolf",
+"type": "side",
+"desc": "The Professor wants field observations of the Real Wolf.",
+"rewards": "Ontological Press Blueprint; Wanderer Ideal pattern",
+"labels": [
+"Defeat the Real Wolf",
+"Return to the Professor",
+"Question Joel Again"
+],
+"hints": [
+"Find and defeat the Real Wolf. The Professor suspects a Wanderer may get something extra out of the encounter, but any job can complete the study.",
+"Return to the University Quarter and report what you learned.",
+"Return to Joel in Mirage. Rynn believes he knows more than he admitted."
+]
+},
+{
+"id": "healerNomadWisdom",
+"title": "Questions of Dust",
+"type": "side",
+"desc": "Joel knows more than he's letting on.  Or Rynn seems to think so.",
+"rewards": "A Shield of Dust",
+"labels": [
+"Question Joel Again",
+"Speak with Mother",
+"Return to Joel",
+"Return to Rynn"
+],
+"hints": [
+"Return to Joel in Mirage. Rynn believes he knows more than he admitted.",
+"Find the Nomads' wise woman. Joel suggested approaching her as a Wanderer.",
+"Return to Joel and tell him how the conversation with Mother went.",
+"Return to Rynn at the Home Site and tell her what Joel said."
+]
+},
+{
+"id": "healerTour",
+"title": "Questions of Life",
+"type": "side",
+"desc": "Acolyte Rynn has requested you speak with the other healers to find out what's going wrong with their magic.",
+"rewards": "Two Forbidden Manuals, and information",
+"labels": [
+"Healing Magic?",
+"Ask the Red-Capped about the Web",
+"Return to Rynn"
+],
+"hints": [
+"Speak to the resident healer in Mirage.",
+"Speak with the Red-Capped Mushroom in Spore about Rynn's failing magic.",
+"Return to Rynn and tell her what the other healers said."
+]
+},
+{
+"id": "paladinDevotionVow",
+"title": "A Paladin's Vow",
+"type": "side",
+"desc": "",
+"rewards": "",
+"labels": [
+"Hear Rynn's Vow",
+"Consider the Cost",
+"Make Your Choice",
+"Swear the Vow"
+],
+"hints": [
+"Listen to what Rynn is truly asking of you.",
+"Let her explain what it means to surrender your gold.",
+"Either swear the vow or turn away.",
+"You have bound yourself to Rynn's path."
+]
+},
+{
+"id": "restoreMemories",
+"title": "Restoring What Was Lost",
+"type": "side",
+"desc": "",
+"rewards": "15 Ability Points",
+"labels": [
+"Collect 10 Memory Fragments",
+"Return to Rynn"
+],
+"hints": [
+"They drop from certain foes and sometimes turn up in caches.",
+"She waits at the shrine in Threshold."
+]
+},
+{
+"id": "rynnSisterPursuit",
+"title": "Follow the Song",
+"type": "side",
+"desc": "",
+"rewards": "",
+"labels": [
+"Seek the Prophet",
+"Questions at the Docks",
+"Merchants of What?",
+"Tell Rynn what the city says"
+],
+"hints": [
+"Find the Prophet in the Silver City. He claims to hear what others forget.",
+"Questions and whispers at the docks might reveal more.",
+"Hidden truths and bad deals."
+]
+},
+{
+"id": "rynnTempleLedger",
+"title": "The Temple Ledger",
+"type": "side",
+"desc": "",
+"rewards": "",
+"labels": [
+"Speak to the Low Priest",
+"Bring Cruelty",
+"Return to Rynn"
+],
+"hints": []
+},
+{
+"id": "slimeEssenceRetrieval",
+"title": "Slime Essence Retrieval",
+"type": "side",
+"desc": "",
+"rewards": "",
+"labels": [
+"Collect Slime Essence",
+"Return to Rynn"
+],
+"hints": [
+"Hunt the Wraith Slimes and refine their remains into Slime Essence.",
+"Bring the ten vials of Slime Essence back to the shrine."
+]
+},
+{
+"id": "tearsInHeaven",
+"title": "Tears in Heaven",
+"type": "side",
+"desc": "",
+"rewards": "",
+"labels": [
+"Hear Rynn Out",
+"Collect 10 Martyr's Tears",
+"Return to Rynn",
+"Bring Rynn's Offering to the Gutter Prophet"
+],
+"hints": [
+"Speak to Rynn while you are Real.",
+"Steal the Martyr's Tears from the Pontifical Martyr.",
+"Bring the tears back to Rynn at your home.",
+"Take what Rynn prepared to the Gutter Prophet."
+]
+},
+{
+"id": "whereItHurts",
+"title": "Where it Hurts",
+"type": "side",
+"desc": "",
+"rewards": "Diplomacy (via Diplomat job) explained",
+"labels": [
+"Give Rynn Your Word",
+"Speak with the Elder",
+"Find the Atrophic Sanctum",
+"Report back"
+],
+"hints": [
+"Speak with Rynn at home."
+]
+},
+{
+"id": "atrophicDiplomacyIntro",
+"title": "Terms of Survival",
+"type": "main",
+"desc": "",
+"rewards": "Diplomacy (via Diplomat job) explained",
+"labels": [
+"Speak with the Elder",
+"Find the Atrophic Sanctum",
+"Report back"
+],
+"hints": []
+},
+{
+"id": "drownedSanctumIntro",
+"title": "Across the River",
+"type": "main",
+"desc": "",
+"rewards": "3 Forbidden Manuals",
+"labels": [
+"Defeat the Drowned Priest",
+"Report back",
+"Find the Empty Sanctum"
+],
+"hints": []
+},
+{
+"id": "emptyEngineeringIntro",
+"title": "Measure Twice",
+"type": "main",
+"desc": "",
+"rewards": "Construction Apron (Body, Doubles Build Speed)",
+"labels": [
+"Find the Empty Sanctum",
+"Report back",
+"Hear him out",
+"Collect from Monica"
+],
+"hints": []
+},
+{
+"id": "previousTenantDebt",
+"title": "Collections",
+"type": "main",
+"desc": "",
+"rewards": "",
+"labels": [
+"Hear him out",
+"Collect from Monica",
+"Return to the Scarecrow"
+],
+"hints": []
+},
+{
+"id": "previousTenantMaple",
+"title": "One Maple Log",
+"type": "main",
+"desc": "",
+"rewards": "Forbidden Manual (10,000 AP consumable)",
+"labels": [
+"Talk to the Scarecrow",
+"Acquire a Maple Log",
+"Install the Post",
+"Done"
+],
+"hints": [
+"Return to the scarecrow and see what it wants next.",
+"Bring the Maple Log back and help the scarecrow install it.",
+"Talk to the scarecrow once the post is installed."
+]
+},
+{
+"id": "previousTenantTutorial",
+"title": "The Previous Tenant",
+"type": "main",
+"desc": "",
+"rewards": "",
+"labels": [
+"Meet the previous tenant",
+"Return to the Temple",
+"Return to the scarecrow",
+"Test yourself in the Arena"
+],
+"hints": []
+},
+{
+"id": "scarecrowArmyIntro",
+"title": "One Last Lesson",
+"type": "main",
+"desc": "",
+"rewards": "Supply Lines Perk (Your Accountants increase resources gained from Command Tower missions.)",
+"labels": [
+"Speak with the Night Owl",
+"Speak with Monica",
+"Return to the Scarecrow"
+],
+"hints": []
+},
+{
+"id": "scarecrowBuzzing",
+"title": "What's That Buzzing?",
+"type": "main",
+"desc": "",
+"rewards": "Maple Apron (Body, +30 Woodcutting Bonus)",
+"labels": [
+"Hear the Scarecrow out",
+"Silence the buzzing",
+"Report back"
+],
+"hints": [
+"Talk to the Scarecrow on your land.",
+"Go north to the West Corpse Field and destroy what's nesting there.",
+"Return to the Scarecrow and tell it what you found."
+]
+},
+{
+"id": "scarecrowFavors",
+"title": "Favor for a Friend",
+"type": "main",
+"desc": "",
+"rewards": "Wanderer Token",
+"labels": [
+"Hear the Scarecrow out",
+"Travel to Mirage",
+"Speak with Monica",
+"Silence the Oasis"
+],
+"hints": [
+"Talk to the Scarecrow on your land.",
+"Head east to the Ski Town in the Desert.",
+"Find Monica in Mirage.",
+"Investigate the Eastern Oasis and deal with whatever is disturbing it."
+]
+},
+{
+"id": "scarecrowKnife",
+"title": "A Knife in a Dream",
+"type": "main",
+"desc": "",
+"rewards": "A very scary knife, and a Forbidden Manual",
+"labels": [
+"Find Mist",
+"Find the Troll Hole"
+],
+"hints": []
+},
+{
+"id": "scarecrowLonelyWorkers",
+"title": "A Little Company",
+"type": "side",
+"desc": "",
+"rewards": "Tutorial quest / teaches the Accountant production loop",
+"labels": [
+"Create the workforce",
+"Return to the Scarecrow"
+],
+"hints": []
+},
+{
+"id": "shadyNoteIntro",
+"title": "A Shady Note",
+"type": "main",
+"desc": "",
+"rewards": "Officer job unlocked!",
+"labels": [
+"Speak to the Scarecrow",
+"Speak to Maeve",
+"Follow the riddle"
+],
+"hints": []
+},
+{
+"id": "firstGolemWar",
+"title": "A New Pattern",
+"type": "main",
+"desc": "",
+"rewards": "Officer job unlocked!",
+"labels": [
+"Follow the riddle",
+"Shouldn't be too far"
+],
+"hints": []
+},
+{
+"id": "aNewLook",
+"title": "A New Look",
+"type": "side",
+"desc": "",
+"rewards": "",
+"labels": [
+"Consult the Gutters",
+"You Ripped it...",
+"You need an Alias while we're at it.",
+"Report Back"
+],
+"hints": [
+"The Stranger suggests starting with the Gutters.",
+"Maybe you can find some spare parts at the docks.",
+"Vell deals in identities. Maybe she can help.",
+"Tell the Stranger what you found."
+]
+},
+{
+"id": "cruelArtillery",
+"title": "No New Ideas",
+"type": "side",
+"desc": "",
+"rewards": "",
+"labels": [
+"Learn the Cruel Doctrine",
+"Return to the Stranger"
+],
+"hints": []
+},
+{
+"id": "firstAssassination",
+"title": "A Quiet Job",
+"type": "side",
+"desc": "",
+"rewards": "",
+"labels": [
+"Kill Acolyte Rynn",
+"Report to The Stranger"
+],
+"hints": [
+"She scorned the wrong man. The Stranger wants her gone.",
+"Return to the Stranger with news of your deed."
+]
+},
+{
+"id": "giantFingerJob",
+"title": "Finger Job",
+"type": "side",
+"desc": "",
+"rewards": "",
+"labels": [
+"Steal 10 Giant Fingers",
+"Return to the Stranger"
+],
+"hints": [
+"The Stranger wants ten fingers stolen from a Pontifical Giant at Third Pass.",
+"Bring the Giant Fingers back to the Stranger."
+]
+},
+{
+"id": "labGiantJob",
+"title": "A Controlled Demolition",
+"type": "side",
+"desc": "",
+"rewards": "",
+"labels": [
+"Wreck the Ecclesial Lab",
+"Return to the Stranger",
+"Kill the Stranger"
+],
+"hints": [
+"Enter the Ecclesial Lab and survive 50 clears.",
+"Report back to the Stranger after causing enough damage in the Ecclesial Lab."
+]
+},
+{
+"id": "lowPriestKillStranger",
+"title": "A Loud Request",
+"type": "side",
+"desc": "",
+"rewards": "",
+"labels": [
+"Kill the Stranger",
+"Kill the Low Priest",
+"Report back to the Stranger",
+"Kill the Barista in Mirage"
+],
+"hints": [
+"The Low Priest swears it’s possible.  You know where he is.",
+"Turns out the Stranger finds betrayal… amusing.  You might want to kill the Low Priest instead.",
+"At least you killed SOMEONE.  Go tell the Stranger.",
+"He serves scalding coffee and kinder words. End him."
+]
+},
+{
+"id": "secondAssassination",
+"title": "A Quieter Job",
+"type": "side",
+"desc": "",
+"rewards": "",
+"labels": [
+"Kill the Barista in Mirage",
+"Report to The Stranger"
+],
+"hints": [
+"He serves scalding coffee and kinder words. End him.",
+"Return to the Stranger with news of your deed."
+]
+},
+{
+"id": "strangerMallFallout",
+"title": "What Happened to the Mall?",
+"type": "side",
+"desc": "",
+"rewards": "",
+"labels": [
+"Hear the Offer",
+"Decide the Mall's Fate",
+"Erase the Mall"
+],
+"hints": [
+"Listen to what the Stranger wants you to do to the Mall.",
+"Either use the strange receipt at the Mall, or tell the Stranger you won't.",
+"Take the strange receipt to the Mall at (-1,3) and use it at its heart."
+]
+},
+{
+"id": "thirdAssassination",
+"title": "The Quiet Rot",
+"type": "side",
+"desc": "",
+"rewards": "",
+"labels": [
+"Kill the Red-Capped Mushroom in Spore",
+"Report to The Stranger",
+"Choose a job"
+],
+"hints": [
+"The Spore Mender keeps to the west, among the red caps. End it.",
+"Return to the Stranger with news of your deed.",
+"Pick your class to begin the journey."
+]
+},
+{
+"id": "findRealEstateAgent",
+"title": "Find a Real Estate Agent",
+"type": "side",
+"desc": "",
+"rewards": "20 块铁锭",
+"labels": [
+"Go to Bohemia",
+"Speak with Karen Smith",
+"听取琥珀的请求",
+"击败虫草负鼠"
+],
+"hints": [
+"The sign says inquiries go through Bohemia.",
+"Find Karen Smith in Bohemia.",
+"前往孢子镇与琥珀·莫雷尔交谈。",
+"找到并杀死虫草负鼠。"
+]
+},
+{
+"id": "",
+"title": "",
+"type": "side",
+"desc": "",
+"rewards": "",
+"labels": [],
+"hints": []
+}
+]

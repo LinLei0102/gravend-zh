@@ -1,0 +1,84 @@
+id: mist
+name: Mist
+description: |
+  The town of the River Dwarves, who toil at their blood anvils, making metals real.
+npcs:
+  - id: dwarfHealer
+    name: The Body Smith
+    dialogueStarter: healing
+    condition:
+      type: questNotComplete
+      params:
+        questId: firstGolemWar
+        stage: breakThePattern
+
+  - id: bountyDwarf
+    name: Carcass Stacker
+    dialogueStarter: background
+    presentInEmptyWorld: true
+
+  - id: dwarfForeman
+    name: The Foreman
+    dialogueStarter: dwarfQueen:greeting
+    condition:
+      type: isQuestStageComplete
+      params:
+        questId: firstGolemWar
+        stage: breakThePattern
+
+exits:
+  - direction: West
+    unlockedLabel: To Stones of the Mind
+    destinationCoord: "-1,-3"
+  - direction: East
+    unlockedLabel: To the River
+    destinationCoord: "1,-3"
+  - direction: North
+    unlockedLabel: To the Dungeon
+    destinationCoord: "0,-2"
+  - direction: South
+    unlockedLabel: To the Outer Barrier
+    destinationCoord: "0,-4"
+shops:
+  - id: mist-infuser
+    name: The Thought Stream
+    type: infusion
+  - id: mining-shop
+    name: Company Store
+    type: gear
+    inventory:
+      - pickAxe
+    prices:
+      pickAxe: 1000000
+  - id: mist-consumables
+    name: River Supplies
+    type: item
+    inventory:
+      - healingPotion
+      - thoughtMist
+      - dynamite
+
+  - id: unionStore
+    name: Union Store
+    type: exchange
+    offers:
+      - id: riverCache
+        name: River Cache
+        description: "The company only accepts River Scrip, which is only available to union members, you'd have to pay a high tribute to be considered for membership."
+        costs:
+          - item: riverScrip
+            qty: 10
+        rewards:
+          - item: riverCache
+            qty: 1
+        okMsg: "You wonder about your life choices."
+        failMsg: "You need 10 River Scrip."
+
+propertiesForSale:
+  - id: unionHall
+    name: Union Hall
+    description: "A communal space for the River Dwarves to gather and share ideas.  And pay dues"
+    cost: 1500000000
+    currency: gold
+    dividendPerTick: 200000
+    maxOwned: 10

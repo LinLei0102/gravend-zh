@@ -1,0 +1,12 @@
+id: waitingRoomSlippers
+name: Waiting Room Slippers
+heartWeight: 24
+slot: accessory
+description: >-
+  Hospital slippers, grippy socks if we're honest, that soak up stray magic. MDEF increases by 0.5% per Waiting Room clear.
+statBonus:
+  mdef: 2000
+grantsStatuses:
+  - waitingRoomComfort
+cosmicEffects:
+  - vaultStats

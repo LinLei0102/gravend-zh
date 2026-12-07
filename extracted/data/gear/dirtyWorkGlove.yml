@@ -1,0 +1,13 @@
+id: dirtyWorkGlove
+name: Dirty Work Glove
+heartWeight: 4
+slot: accessory
+description: A glove crusted with rot and blood.
+allowedJobs:
+  - Chemist
+statBonus:
+  mag: 2
+grantsStatuses:
+  - toxicBladeStatus
+cosmicEffects:
+  - vaultStats

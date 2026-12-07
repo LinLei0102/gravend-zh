@@ -1,0 +1,8 @@
+id: monkGolemMorale
+label: Monk Morale
+description: Monk golems provide twice their normal stat bonuses.
+duration: 600
+isPositive: true
+icon: ":sated1:"
+tags:
+  - boostMonkGolemBonus

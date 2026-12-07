@@ -1,0 +1,6 @@
+id: jobChangerAccountant
+name: 账本记忆
+description: 一段让你回忆起数字永远会说真话的记忆——属于你的真话。它似乎能帮助你成为会计师，无论你是否已解锁该职业。
+use:
+- message: 你成为了会计师。
+  lockedMessage: 你还无法理解那道符印的含义。

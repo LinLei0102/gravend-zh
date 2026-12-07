@@ -1,0 +1,14 @@
+id: berserkerBadgerAxe
+name: Badger Axe
+heartWeight: 18
+slot: weapon
+description: >-
+  So, the Honey Badger, is still alive?  And you strapped it to a stick to make... what you're calling an axe?
+allowedJobs:
+  - Berserker
+statBonus:
+  str: 1000
+grantsAbilities:
+  - dontCare
+cosmicEffects:
+  - vaultStats

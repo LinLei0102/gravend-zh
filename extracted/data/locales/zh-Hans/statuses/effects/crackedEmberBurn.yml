@@ -1,0 +1,10 @@
+id: crackedEmberBurn
+label: 圣油
+description: 圣油以力量涂抹你的身体。每项战斗属性 +100,000，但每秒失去当前生命的 8%。
+onApply:
+- null
+- text: ':burn: 裂痕神殿以圣油涂抹你。力量涌过你被涂抹过的身体！'
+onExpire:
+- text: ':burn: 圣油干涸，连同借来的力量一同离去。'
+onTick:
+- null

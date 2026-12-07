@@ -1,0 +1,19 @@
+title: "奖励与掉落"
+
+rewards:
+  gold: "金币"
+  silver: "银币"
+  xp: "经验值"
+  ap: "技能点"
+  reality: "现实"
+
+messages:
+  westRewardsWithheld: "西部奖励要求你处于真实状态，否则不会发放奖励。"
+
+drops:
+  heading: "掉落"
+  none: "无"
+  owned: "持有"
+  steal: "窃取"
+  dropChance: "掉落概率"
+  quantity: "数量"

@@ -1,0 +1,4 @@
+topics:
+  - id: friendlySparring
+    label: "Friendly Sparring"
+    unlockedByDefault: true

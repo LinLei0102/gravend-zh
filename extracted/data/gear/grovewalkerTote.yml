@@ -1,0 +1,11 @@
+id: grovewalkerTote
+name: Droopy Backpack
+heartWeight: 4
+slot: shield
+description: |
+  The straps don't stay up, so you have to hold it with your hands. +20 Tree Hugger Bonus.
+allowedJobs:
+  - Forester
+treeHuggerBonus: 20
+cosmicEffects:
+  - vaultBonuses

@@ -1,0 +1,7 @@
+id: ghillieSuit
+name: Ghillie Suit
+heartWeight: 64
+slot: body
+description: A dense camouflage wrap that blends perfectly into the surroundings. You always dodge physical attacks while wearing this, unless the attacker is accurate.
+grants:
+  - alwaysDodgePhysical

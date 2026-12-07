@@ -1,0 +1,17 @@
+{
+ "There is no current tile.": "当前没有地块。",
+ "Unreachable code": "不可达代码",
+ "Indisposed could not complete its respawn.": "「不适者」未能完成重生。",
+ "Indisposed could not credit all tile kills.": "「不适者」未能结算全部地块击杀。",
+ "Missing Depth room was regenerated from the saved run seed.": "缺失的深度房间已按存档种子重新生成。",
+ "Depth room recipe could not be repaired safely.": "深度房间配方无法安全修复。",
+ "Signature Location must appear exactly once in the NPC deck": "「招牌地点」在 NPC 牌库中必须恰好出现一次",
+ "A Location deck requires exactly nine Resonances": "一个地点牌库需要恰好九个共鸣体",
+ "A guaranteed opening Location requires an opponent Location": "「保底开局地点」需要一个对手地点",
+ "Intersection results could not be merged": "交集结果无法合并",
+ "Number must be finite": "数值必须是有限数",
+ "Validation failed but no issues detected.": "校验失败，但未检测到具体问题。",
+ "Removed invalid abilities after gear/job change.": "因装备或职业变更，已移除无效能力。",
+ "The supplied Container must be a child of the caller": "提供的容器必须是调用方的子节点",
+ "Failed to get canvas 2D context": "获取画布 2D 上下文失败"
+}

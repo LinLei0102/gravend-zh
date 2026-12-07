@@ -1,0 +1,9 @@
+id: blindness
+description: 你的敏捷降低 80%。
+onExpire:
+- null
+- text: 你的速度恢复了。
+label: 致盲
+onApply:
+- null
+- text: ':blind: 你什么也看不见。你的敏捷大幅降低。'

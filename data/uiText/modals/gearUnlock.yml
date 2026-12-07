@@ -1,0 +1,19 @@
+header:
+  acquired: "Acquired"
+  unknownGearId: "(Unknown gear id: {gearId})"
+  slotOnly: "[{slot}]"
+  slotAndJobs: "[{slot} | {jobs}]"
+
+labels:
+  setFallback: "Set"
+
+restrictions:
+  cannotEquipAs: "Can’t equip as {job}."
+  cannotEquipAsRequires: "Can’t equip as {job} · requires: {allowedJobs}"
+  diamondOverride: "💎 Diamond overrides job restrictions."
+
+actions:
+  equipNow: "Equip now"
+  equipped: "Equipped"
+  wrongJob: "Wrong job"
+  close: "Close"

@@ -1,0 +1,14 @@
+id: kevlarVest
+name: Kevlar Vest
+heartWeight: 24
+slot: body
+description: >-
+  A sturdy vest made from layers of kevlar fiber. It offers solid protection against ballistic attacks.
+allowedJobs:
+  - Officer
+grantsImmunities:
+  - underFire
+setId: riotGearSet
+cosmicEffects:
+  - vaultImmunities
+  - vaultSetPieces

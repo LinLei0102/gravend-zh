@@ -1,0 +1,14 @@
+id: riverScrip
+name: River Scrip
+description: >
+  Ninety percent of the profit from your effort.  That's better than most. Can be consumed for 9K silver. (The Queen takes a 10% cut.)
+category: consumable
+basePrice: 0
+tags:
+  - silver
+  - scrip
+  - minted
+use:
+  - action: gainSilver
+    amount: 9000
+    message: "You cash in River Scrip. (+9K Silver)"

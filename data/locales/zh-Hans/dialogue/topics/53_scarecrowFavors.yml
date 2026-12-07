@@ -1,0 +1,7 @@
+topics:
+  - id: "questOffer:scarecrowFavors"
+    label: "帮朋友一个忙"
+  - id: "quest:scarecrowFavors"
+    label: "帮朋友一个忙"
+  - id: "questTurnIn:scarecrowFavors"
+    label: "回来报告"

@@ -1,0 +1,10 @@
+id: beingRobbed
+label: Being Robbed
+description: "Someone’s picking your pockets! (Losing 50 gold each second)"
+duration: 5
+isPositive: false
+icon: ":beingRobbed:"
+
+onTick:
+  - action: stealGold
+    amount: 50

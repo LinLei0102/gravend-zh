@@ -1,0 +1,13 @@
+id: slimeCoreToxic
+label: Corrosive Slime
+description: "Corrosive slime eats away at the body dealing 50% of CURRENT HP each second."
+duration: 2
+isPositive: false
+icon: ":slimeCoreToxic:"
+
+onTick:
+  - action: percentHpDamage
+    percent: 50
+    target: enemy
+  - action: log
+    text: "The corrosive slime burns violently!"

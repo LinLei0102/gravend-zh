@@ -1,0 +1,5 @@
+id: emptyTrapHoarfrost
+label: 星际寒意
+description: 一片封冻的广袤每秒消耗 5% 当前生命。
+onTick:
+- null

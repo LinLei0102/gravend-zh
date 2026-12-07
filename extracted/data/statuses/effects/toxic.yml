@@ -1,0 +1,10 @@
+id: toxic
+label: Toxic
+description: "Takes 15% of max HP each second. Far deadlier than ordinary poison."
+duration: 5
+isPositive: false
+icon: ":toxic:"
+
+onTick:
+  - action: percentHpDamage
+    percent: 15

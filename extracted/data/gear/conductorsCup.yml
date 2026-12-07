@@ -1,0 +1,9 @@
+id: conductorsCup
+name: Conductor's Cup
+slot: accessory
+heartWeight: 1
+description: >
+  Joel insists the cup is full of coffee. It seems empty. It seems very empty. There is a little bit of dust at the bottom. It is not coffee. It is dust.
+
+statBonus:
+  agi: 100

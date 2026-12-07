@@ -1,0 +1,7 @@
+id: helloMyNameIs
+name: 我叫
+heartWeight: 99
+slot: weapon
+description: 一张名字留空的姓名牌。无论你是谁，你总可以成为别人。
+grantsAbilities:
+- fillInTheBlank

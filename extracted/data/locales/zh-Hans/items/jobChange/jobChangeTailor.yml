@@ -1,0 +1,6 @@
+id: jobChangerTailor
+name: 线缝记忆
+description: 一段关于精准裁剪的记忆。它似乎能帮助你成为裁缝，无论你是否已解锁该职业。
+use:
+- message: 你成为了裁缝。
+  lockedMessage: 你还无法理解那道符印的含义。

@@ -1,0 +1,57 @@
+id: riverCache
+name: 河藏
+description: 一只被水泡涨的箱子，却比应有的重量更沉，里面塞着回收的石头、矿石、煤，偶尔还有不可思议的工业遗物。[可能掉落：石头、矿石、煤、铁锭 • 稀有：钢板、钢筋混凝土 • 极稀有：冷却单元 • 传说：鹤嘴锄]
+category: loot
+basePrice: 0
+use:
+- action: rollLoot
+  rolls: 1
+  dryProtection: false
+  maxRerollsPerPick: 20
+  banner: ':sparkles: Something heavy shifts beneath the silt.'
+  table:
+  - kind: item
+    id: stone
+    weight: 300000
+    qty:
+      min: 1000
+      max: 1000
+  - kind: item
+    id: ore
+    weight: 300000
+    qty:
+      min: 1000
+      max: 1000
+  - kind: item
+    id: coal
+    weight: 300000
+    qty:
+      min: 1000
+      max: 1000
+  - kind: item
+    id: ironIngot
+    weight: 80000
+    qty:
+      min: 250
+      max: 250
+  - kind: item
+    id: steelPlate
+    weight: 500
+    qty:
+      min: 500
+      max: 1000
+  - kind: item
+    id: reinforcedConcrete
+    weight: 500
+    qty:
+      min: 500
+      max: 1000
+  - kind: item
+    id: coolantCell
+    weight: 10
+    qty:
+      min: 500
+      max: 1000
+  - kind: gear
+    id: mattock
+    weight: 1

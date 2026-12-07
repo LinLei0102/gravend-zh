@@ -1,0 +1,12 @@
+id: deathCurse
+label: Death Curse
+description: "You will die when the curse expires.  The curse was made in such a way to bypass protection, for it pretends to be a blessing."
+duration: 25
+isPositive: true
+icon: "💀"
+
+onExpire:
+  - action: log
+    text: "💀 The death curse expires..."
+  - action: killPlayer
+    immediateRespawn: false

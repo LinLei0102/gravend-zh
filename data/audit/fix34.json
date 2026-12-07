@@ -1,0 +1,9 @@
+{
+ "前往 {a}UNOWNED": "前往 {a} · 未占领",
+ "前往 {a}OWNED": "前往 {a} · 已占领",
+ "Go to {a}UNOWNED": "前往 {a} · 未占领",
+ "Go to {a}OWNED": "前往 {a} · 已占领",
+ "Go to the {a}UNOWNED": "前往 {a} · 未占领",
+ "Go to {a}": "前往 {a}",
+ "Go to the {a}": "前往 {a}"
+}

@@ -1,0 +1,9 @@
+id: tatteredShirt
+name: Tattered Shirt
+heartWeight: 2
+slot: body
+description: Worn but functional.
+statBonus:
+  sta: 10
+cosmicEffects:
+  - vaultStats

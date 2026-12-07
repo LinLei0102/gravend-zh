@@ -1,0 +1,11 @@
+id: waitingRoomMagazine
+name: Waiting Room Magazine
+heartWeight: 24
+slot: shield
+description: Outdated issues full of arcane trivia. MAG increases by 0.5% per Waiting Room clear.
+statBonus:
+  mag: 2000
+grantsStatuses:
+  - waitingRoomFocus
+cosmicEffects:
+  - vaultStats

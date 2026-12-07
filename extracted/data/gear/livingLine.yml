@@ -1,0 +1,11 @@
+id: livingLine
+name: Living Line
+heartWeight: 24
+slot: accessory
+description: This is a length of fishing line that seems to pulse with a life of its own.
+statBonus:
+  mdef: 10000
+grantsStatuses:
+  - livingLineward
+cosmicEffects:
+  - vaultStats

@@ -1,0 +1,13 @@
+id: liminalLostWages
+label: Lost Wages
+description: "Your name isn't on the ledger here. None of your multipliers count."
+duration: 9999
+isPositive: true
+icon: "¿"
+
+tags:
+  - suppressDamageMultipliers
+
+onApply:
+  - action: log
+    text: "The ledger has no record of your bonuses."

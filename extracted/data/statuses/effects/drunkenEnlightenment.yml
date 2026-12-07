@@ -1,0 +1,28 @@
+id: drunkenEnlightenment
+label: Drunken Enlightenment
+description: "For a breath, your body forgets fear and remembers violence. STR and AGI are increased 30X."
+duration: 5
+isPositive: true
+icon: ":drunkenEnlightenment:"
+
+onApply:
+  - action: scaleStats
+    stat: str
+    factor: 30
+  - action: scaleStats
+    stat: agi
+    factor: 30
+  - action: log
+    text: "Your vision narrows. Your hands become the only truth."
+
+onExpire:
+  - action: restoreStats
+    stat: str
+  - action: restoreStats
+    stat: agi
+  - action: restoreStats
+    stat: def
+  - action: restoreStats
+    stat: mdef
+  - action: log
+    text: "Clarity returns, along with the bruise of being mortal."

@@ -1,0 +1,32 @@
+topics:
+  - id: powerPlant:cruelSecondHeart_arnie
+    label: "Watch Arnie Work"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: 5 }
+          - name: flagTrue
+            args: { id: powerPlantFuelRods.replyStyle.mall }
+          - name: flagTrue
+            args: { id: powerPlantCapacitor.outcome.arnie }
+          - name: flagFalse
+            args: { id: perk.secondHeart.claimed }
+
+  - id: powerPlant:cruelSecondHeart_amie
+    label: "Observe Amie Carefully"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: -5 }
+          - name: flagTrue
+            args: { id: powerPlantFuelRods.replyStyle.mall }
+          - name: flagTrue
+            args: { id: powerPlantCapacitor.outcome.amie }
+          - name: flagFalse
+            args: { id: perk.secondHeart.claimed }

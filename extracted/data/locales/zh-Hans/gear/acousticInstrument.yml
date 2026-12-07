@@ -1,0 +1,6 @@
+id: acousticInstrument
+name: 木吉他
+description: 有些大学生觉得用这东西就能改变世界。它发出的噪音简直可怕。
+combatMods:
+  extraAttacks:
+    label: 扫弦律动

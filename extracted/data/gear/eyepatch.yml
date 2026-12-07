@@ -1,0 +1,28 @@
+id: eyepatch
+name: Eyepatch
+heartWeight: 32
+slot: head
+description: >-
+  You're used to turning a blind eye to things. This eyepatch helps you focus your vision and sharpen your reflexes.
+allowedJobs:
+  - Officer
+  - Assassin
+
+grantsStatuses:
+  - deadeye
+
+critChance: 0.2
+critMultBonus: 20
+
+combatMods:
+  procs:
+    - trigger: onCrit
+      chance: 0.1
+      label: "Eyepatch Reflex"
+      effect:
+        kind: dealScaledDamage
+        stat: agi
+        mult: 5
+        flat: 0
+        min: 1
+        label: "Reflex Strike"

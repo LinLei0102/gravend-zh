@@ -1,0 +1,6 @@
+id: assassinRegaliaSpiderMainGauche
+name: 蛛毒左手刃
+description: 这把匕首淬有毒素，但其效果却是——你饮取对手的生命。
+combatMods:
+  extraAttacks:
+    label: 副手打击

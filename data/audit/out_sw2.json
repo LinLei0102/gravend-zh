@@ -1,0 +1,310 @@
+[
+  {
+    "en": "Farming Knowledge?",
+    "zh": "农耕知识？"
+  },
+  {
+    "en": "A Test of Devotion",
+    "zh": "虔诚的试炼"
+  },
+  {
+    "en": "The Cost of a Vow",
+    "zh": "誓言的代价"
+  },
+  {
+    "en": "Swear the Vow",
+    "zh": "立下誓言"
+  },
+  {
+    "en": "A New Kind of Work",
+    "zh": "一种新的活计"
+  },
+  {
+    "en": "What Happened to the Mall?",
+    "zh": "商场出了什么事？"
+  },
+  {
+    "en": "Do you know a Professor named Hollow?",
+    "zh": "你认识一位叫霍洛的教授吗？"
+  },
+  {
+    "en": "Ask about Hollow",
+    "zh": "询问霍洛的事"
+  },
+  {
+    "en": "Ask Amber about Hollow",
+    "zh": "向安珀询问霍洛的事"
+  },
+  {
+    "en": "Ask what she is murmuring about",
+    "zh": "问她念叨些什么"
+  },
+  {
+    "en": "About the Tears",
+    "zh": "关于泪滴"
+  },
+  {
+    "en": "Give Rynn the Tears",
+    "zh": "把泪滴交给琳恩"
+  },
+  {
+    "en": "I brought you something",
+    "zh": "我给你带了点东西"
+  },
+  {
+    "en": "Can you help Rynn?",
+    "zh": "你能帮帮琳恩吗？"
+  },
+  {
+    "en": "About the next offering",
+    "zh": "关于下一次献祭"
+  },
+  {
+    "en": "I have what you asked for",
+    "zh": "你要的东西我带来了"
+  },
+  {
+    "en": "Ask what he wants now",
+    "zh": "问他现在想要什么"
+  },
+  {
+    "en": "About the fingers",
+    "zh": "关于那些手指"
+  },
+  {
+    "en": "Give him the fingers",
+    "zh": "把手指交给他"
+  },
+  {
+    "en": "I'm still going to kill you.",
+    "zh": "我还是会杀了你的。"
+  },
+  {
+    "en": "About the lab",
+    "zh": "关于实验室"
+  },
+  {
+    "en": "Report on the lab",
+    "zh": "汇报实验室的情况"
+  },
+  {
+    "en": "Watch Arnie Work",
+    "zh": "看阿尼干活"
+  },
+  {
+    "en": "Observe Amie Carefully",
+    "zh": "仔细观察艾米"
+  },
+  {
+    "en": "Ask what she's building",
+    "zh": "问她正在建造什么"
+  },
+  {
+    "en": "Ask about impossible materials",
+    "zh": "询问不可能存在的材料"
+  },
+  {
+    "en": "Bring her the impossible metal",
+    "zh": "把不可能存在的金属带给她"
+  },
+  {
+    "en": "Ask what he's making",
+    "zh": "问他正在做什么"
+  },
+  {
+    "en": "ALL passive abilities, including sanctified passives, are disabled in Atrophic.",
+    "zh": "「萎缩」状态下，所有被动能力（包括圣化被动）都会失效。"
+  },
+  {
+    "en": "AP:",
+    "zh": "行动点："
+  },
+  {
+    "en": "Abandon",
+    "zh": "放弃"
+  },
+  {
+    "en": "Abilities:",
+    "zh": "能力："
+  },
+  {
+    "en": "Ability",
+    "zh": "能力"
+  },
+  {
+    "en": "Ability data not found.",
+    "zh": "未找到能力数据。"
+  },
+  {
+    "en": "Abort",
+    "zh": "中止"
+  },
+  {
+    "en": "Abort Run",
+    "zh": "中止本轮"
+  },
+  {
+    "en": "Abstract Storage",
+    "zh": "抽象存储"
+  },
+  {
+    "en": "Accountant",
+    "zh": "会计"
+  },
+  {
+    "en": "Accountant AP",
+    "zh": "会计行动点"
+  },
+  {
+    "en": "Accountants",
+    "zh": "会计"
+  },
+  {
+    "en": "Accuracy (Levenshtein)",
+    "zh": "准确率（Levenshtein）"
+  },
+  {
+    "en": "Acquire a Maple Log",
+    "zh": "获取一根枫木原木"
+  },
+  {
+    "en": "Acquire a Neutron Lattice",
+    "zh": "获取一个中子晶格"
+  },
+  {
+    "en": "Acquired",
+    "zh": "已获取"
+  },
+  {
+    "en": "Action",
+    "zh": "行动"
+  },
+  {
+    "en": "Actions",
+    "zh": "行动"
+  },
+  {
+    "en": "Active Abilities",
+    "zh": "主动能力"
+  },
+  {
+    "en": "Active from the Vault",
+    "zh": "由宝库激活"
+  },
+  {
+    "en": "Active rituals and remaining time.",
+    "zh": "进行中的仪式与剩余时间。"
+  },
+  {
+    "en": "Activity:",
+    "zh": "活动："
+  },
+  {
+    "en": "Actual purchases may be lower if you do not have enough gold.",
+    "zh": "若金币不足，实际购买数量可能更少。"
+  },
+  {
+    "en": "Add",
+    "zh": "添加"
+  },
+  {
+    "en": "Add 1000000000000x",
+    "zh": "添加 1000000000000x"
+  },
+  {
+    "en": "Add 1x Every Item",
+    "zh": "每种物品各添加 1x"
+  },
+  {
+    "en": "Add Gear",
+    "zh": "添加装备"
+  },
+  {
+    "en": "Add Item",
+    "zh": "添加物品"
+  },
+  {
+    "en": "Add carry gear",
+    "zh": "添加携带装备"
+  },
+  {
+    "en": "Add pin",
+    "zh": "添加标记"
+  },
+  {
+    "en": "Add to Queue",
+    "zh": "加入队列"
+  },
+  {
+    "en": "Add to Rations",
+    "zh": "加入口粮"
+  },
+  {
+    "en": "Add:",
+    "zh": "添加："
+  },
+  {
+    "en": "Adjust workforce",
+    "zh": "调整劳动力"
+  },
+  {
+    "en": "Advancement",
+    "zh": "进阶"
+  },
+  {
+    "en": "After changes",
+    "zh": "变更后"
+  },
+  {
+    "en": "After each victory, repeat the enemy started from this panel.",
+    "zh": "每次胜利后，重复从此面板开始的那名敌人。"
+  },
+  {
+    "en": "Agriculture",
+    "zh": "农业"
+  },
+  {
+    "en": "All Categories",
+    "zh": "所有类别"
+  },
+  {
+    "en": "All Gathering",
+    "zh": "所有采集"
+  },
+  {
+    "en": "All Jobs",
+    "zh": "所有工作"
+  },
+  {
+    "en": "All cards",
+    "zh": "所有卡牌"
+  },
+  {
+    "en": "All categories",
+    "zh": "所有类别"
+  },
+  {
+    "en": "All chosen",
+    "zh": "已全部选定"
+  },
+  {
+    "en": "All dungeons",
+    "zh": "所有地下城"
+  },
+  {
+    "en": "All families",
+    "zh": "所有家族"
+  },
+  {
+    "en": "All jobs",
+    "zh": "所有工作"
+  },
+  {
+    "en": "All jobs lifetime",
+    "zh": "所有工作（累计）"
+  },
+  {
+    "en": "All jobs unspent",
+    "zh": "所有工作（未花费）"
+  }
+]

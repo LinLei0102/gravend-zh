@@ -1,0 +1,12 @@
+id: vellCape
+name: Vell's Cape
+heartWeight: 38
+slot: accessory
+description: A cape you bought with your own silence.
+statBonus:
+  sta: 5000
+  def: 1000000
+setId: vellRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

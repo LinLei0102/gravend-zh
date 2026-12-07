@@ -1,0 +1,8 @@
+id: fishTreat
+name: 鱼口粮
+description: '一种富含孢子的发光颗粒。
+
+  减少共生真菌鱼的冷却时间 30 分钟。'
+use:
+- message: 微光绽放。水温变暖了。
+  failMessage: 它们已经准备好了。

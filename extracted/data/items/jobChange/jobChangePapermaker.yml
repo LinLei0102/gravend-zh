@@ -1,0 +1,11 @@
+id: jobChangerPapermaker
+name: Memory of Pulp
+description: A memory that reminds you of the arduous process of transforming raw fibers into paper. It feels like it could help you become a Papermaker, regardless of whether you've unlocked the job or not.
+category: consumable
+basePrice: 0
+use:
+  - action: switchJob
+    job: Papermaker
+    requireUnlocked: false
+    message: "You become a Papermaker."
+    lockedMessage: "You don't yet understand the sigil's meaning."

@@ -1,0 +1,13 @@
+id: defineOutGroup
+label: Define the Out Group
+description: "You have defined the Out Group.  As expected you wound up in the Out Group. You take 5% of your MAX HP as damage per second, enemies take 5% of their CURRENT HP as damage per second."
+duration: 5
+isPositive: true
+icon: ":burn:"
+onTick:
+  - action: percentHpDamage
+    target: player
+    percent: 5
+  - action: percentHpDamage
+    target: enemy
+    percent: 5

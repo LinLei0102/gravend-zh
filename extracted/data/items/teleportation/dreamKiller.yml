@@ -1,0 +1,13 @@
+id: dreamKiller
+name: "Dream Killer"
+description: "Teleports you to the Death of Dreams. Does not work in Dungeons."
+category: consumable
+basePrice: 1200000
+tags:
+  - teleport
+use:
+  - action: escapeEncounter
+  - action: teleportTo
+    coord: "1,-6"
+    bypassQuestGateIds:
+      - cruelArtillery

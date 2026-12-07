@@ -1,0 +1,11 @@
+id: thousandEnemyEars
+name: Thousand-Enemy Ears
+heartWeight: 8
+slot: head
+description: Whenever they catch you, they will kill you. But first, they must catch you.
+statBonus:
+  agi: 100
+setId: thousandEnemySet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

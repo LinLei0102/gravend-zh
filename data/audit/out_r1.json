@@ -1,0 +1,490 @@
+[
+ {
+  "en": "Alias ending in : is ambiguous",
+  "zh": ""
+ },
+ {
+  "en": "Block collection cannot start on same line with directives-end marker",
+  "zh": ""
+ },
+ {
+  "en": "Missing directives-end/doc-start indicator line",
+  "zh": ""
+ },
+ {
+  "en": "Missing directives-end indicator line",
+  "zh": ""
+ },
+ {
+  "en": "The barrier rejects large armies. Bring no more than 1000 combat golems.",
+  "zh": "屏障拒绝庞大的军队。携带的战斗魔像不得超过 1000 个。"
+ },
+ {
+  "en": "Liminal Priest",
+  "zh": "阈限祭司"
+ },
+ {
+  "en": "Immutable Priest",
+  "zh": "不变祭司"
+ },
+ {
+  "en": "What do you mean 'you people'?",
+  "zh": "你说「你们这种人」是什么意思？"
+ },
+ {
+  "en": "An explosion of force rips through you as entering the dungeon.  Your shield arm joins your legs.  You didn't need them anyway.  Your MDEF is reduced to 1.",
+  "zh": "踏入地牢的瞬间，一股蛮力撕开了你。你的持盾臂随双腿一同离你而去。反正你也用不着。你的 MDEF 降至 1。"
+ },
+ {
+  "en": "Something clamps down and tears, you look down and see that your legs have been torn off.  You didn't need them anyway. Your EVA is reduced to 1.",
+  "zh": "有什么东西钳住你，猛地一撕。你低头看去，双腿已被扯下。反正你也用不着。你的 EVA 降至 1。"
+ },
+ {
+  "en": "Dockward's guards eye you up. No papers? No entry...unless...",
+  "zh": "码头区的守卫打量着你。没有证件？不许进……除非……"
+ },
+ {
+  "en": "A Martyr Memory breaks open inside Rynn.",
+  "zh": "一段殉道者的记忆在琳恩体内裂开。"
+ },
+ {
+  "en": "Too fast. You attack every {current}; only hits {seconds} or slower count.",
+  "zh": "太快了。你每 {current} 攻击一次；只有达到 {seconds} 或更慢的攻击才算数。"
+ },
+ {
+  "en": "Too dressed for the photo. Take off all your gear ({count} still on).",
+  "zh": "拍照不能穿这么多。把装备全脱掉（还剩 {count} 件未脱）。"
+ },
+ {
+  "en": "The Undeniable declares your equipment inadmissible.",
+  "zh": "「无可辩驳者」宣布你的装备不予受理。"
+ },
+ {
+  "en": "The Antiphonal Priest",
+  "zh": "应答圣咏祭司"
+ },
+ {
+  "en": "The Authentic Priest",
+  "zh": "正统祭司"
+ },
+ {
+  "en": "The Coal Toll Troll",
+  "zh": "煤炭过路费巨魔"
+ },
+ {
+  "en": "The Cosmic Postmaster",
+  "zh": "宇宙邮务长"
+ },
+ {
+  "en": "The Nurse gives you a thorough sponge bath.",
+  "zh": "护士给你仔仔细细擦了个身。"
+ },
+ {
+  "en": "The Iron Toll Troll",
+  "zh": "钢铁过路费巨魔"
+ },
+ {
+  "en": "The Middle Manager",
+  "zh": "中层管理者"
+ },
+ {
+  "en": "The Mother Troll",
+  "zh": "母巨魔"
+ },
+ {
+  "en": "The Nuclear Troll",
+  "zh": "核能巨魔"
+ },
+ {
+  "en": "The Surgeon readies you for surgery.",
+  "zh": "外科医生为你做好手术准备。"
+ },
+ {
+  "en": "The Pontifical Dragon",
+  "zh": "主教巨龙"
+ },
+ {
+  "en": "The Pontifical Giant",
+  "zh": "主教巨人"
+ },
+ {
+  "en": "The Pontifical Practitioner",
+  "zh": "主教执业者"
+ },
+ {
+  "en": "Applies {confusion} for 5 seconds",
+  "zh": "施加 {confusion}，持续 5 秒"
+ },
+ {
+  "en": "Applies {reeling} for 10 seconds",
+  "zh": "施加 {reeling}，持续 10 秒"
+ },
+ {
+  "en": "The Steel Troll",
+  "zh": "精钢巨魔"
+ },
+ {
+  "en": "The Stone Colossus",
+  "zh": "石之巨像"
+ },
+ {
+  "en": "The Stone Guardian",
+  "zh": "石之守卫"
+ },
+ {
+  "en": "The Stone Statue",
+  "zh": "石像"
+ },
+ {
+  "en": "Applies {slow} for 5 seconds",
+  "zh": "施加 {slow}，持续 5 秒"
+ },
+ {
+  "en": "The Immutable High Priest",
+  "zh": "不变大祭司"
+ },
+ {
+  "en": "Causes {sterilize} for 15 seconds",
+  "zh": "造成 {sterilize}，持续 15 秒"
+ },
+ {
+  "en": "Applies {deathCurse} for 5 seconds.",
+  "zh": "施加 {deathCurse}，持续 5 秒。"
+ },
+ {
+  "en": "The Liminal High Priest",
+  "zh": "阈限大祭司"
+ },
+ {
+  "en": "Applies {bleed} for 60 seconds",
+  "zh": "施加 {bleed}，持续 60 秒"
+ },
+ {
+  "en": "The Mountain Troll",
+  "zh": "山岳巨魔"
+ },
+ {
+  "en": "Causes {devoured} for 5 seconds",
+  "zh": "造成 {devoured}，持续 5 秒"
+ },
+ {
+  "en": "Applies {corpsed} for 5 seconds",
+  "zh": "施加 {corpsed}，持续 5 秒"
+ },
+ {
+  "en": "Applies {bleed} for 8 seconds",
+  "zh": "施加 {bleed}，持续 8 秒"
+ },
+ {
+  "en": "In a flurry of hay, the mimic devours all of your equipped gear!",
+  "zh": "稻草翻飞间，拟形怪吞掉了你身上所有装备！"
+ },
+ {
+  "en": "Applies {bleed} for 6 seconds",
+  "zh": "施加 {bleed}，持续 6 秒"
+ },
+ {
+  "en": "Applies {toxic} for 3 seconds",
+  "zh": "施加 {toxic}，持续 3 秒"
+ },
+ {
+  "en": "Applies {bleed} for 45 seconds",
+  "zh": "施加 {bleed}，持续 45 秒"
+ },
+ {
+  "en": "Applies {blindness} for 10 seconds",
+  "zh": "施加 {blindness}，持续 10 秒"
+ },
+ {
+  "en": "The Rail Rhino",
+  "zh": "轨道犀牛"
+ },
+ {
+  "en": "Applies {memoryRobbed} for 1 second",
+  "zh": "施加 {memoryRobbed}，持续 1 秒"
+ },
+ {
+  "en": "The paths around you blur; it's harder to land a blow.",
+  "zh": "周遭的路径糊成一片；想打中一刀更难了。"
+ },
+ {
+  "en": "Applies {blindness} for 6s.",
+  "zh": "施加 {blindness}，持续 6 秒。"
+ },
+ {
+  "en": "The Real Barn Owl",
+  "zh": "真正的仓鸮"
+ },
+ {
+  "en": "Applies {toxic} for 50 seconds",
+  "zh": "施加 {toxic}，持续 50 秒"
+ },
+ {
+  "en": "The Real Great Owl",
+  "zh": "真正的雕鸮"
+ },
+ {
+  "en": "The Real Honey Badger",
+  "zh": "真正的蜜獾"
+ },
+ {
+  "en": "The Real Horse",
+  "zh": "真正的马"
+ },
+ {
+  "en": "Applies {venom} for 50 seconds",
+  "zh": "施加 {venom}，持续 50 秒"
+ },
+ {
+  "en": "Causes {confusion} for 30 seconds",
+  "zh": "造成 {confusion}，持续 30 秒"
+ },
+ {
+  "en": "Causes {corpsed} for 5 seconds",
+  "zh": "造成 {corpsed}，持续 5 秒"
+ },
+ {
+  "en": "Causes {hemorrhage} for 50 seconds",
+  "zh": "造成 {hemorrhage}，持续 50 秒"
+ },
+ {
+  "en": "Causes {memoryRobbed} for 5 seconds",
+  "zh": "造成 {memoryRobbed}，持续 5 秒"
+ },
+ {
+  "en": "Causes {perdition} for 25 seconds",
+  "zh": "造成 {perdition}，持续 25 秒"
+ },
+ {
+  "en": "Causes {poison} for 50 seconds",
+  "zh": "造成 {poison}，持续 50 秒"
+ },
+ {
+  "en": "Causes {rabies} for 80 seconds",
+  "zh": "造成 {rabies}，持续 80 秒"
+ },
+ {
+  "en": "Causes {sterilize}",
+  "zh": "造成 {sterilize}"
+ },
+ {
+  "en": "He inks a dead sigil onto your shadow. Your pulse forgets the rhythm...",
+  "zh": "他把一枚死去的符印刺进你的影子。你的脉搏忘了节拍……"
+ },
+ {
+  "en": "Applies {deathCurse} for 4 seconds.",
+  "zh": "施加 {deathCurse}，持续 4 秒。"
+ },
+ {
+  "en": "They circle you with clean hands and cleaner intent. You are marked for sterilization.",
+  "zh": "它们用干净的双手围住你，意图更为干净。你已被列入灭菌名单。"
+ },
+ {
+  "en": "Applies {sterilize} for 25 seconds",
+  "zh": "施加 {sterilize}，持续 25 秒"
+ },
+ {
+  "en": "And from your lips she drew the Hallelujah",
+  "zh": "她从你唇间引出了那声哈利路亚。"
+ },
+ {
+  "en": "A dead drop token clicks onto your collar. Your golems lose the signal.",
+  "zh": "一枚死信箱令牌咔哒扣上你的衣领。你的魔像失去了信号。"
+ },
+ {
+  "en": "He snaps a stamped writ onto your chest! Your golems go silent.",
+  "zh": "他把一纸盖印的令状拍在你胸口！你的魔像陷入沉默。"
+ },
+ {
+  "en": "The Living Weeds",
+  "zh": "活体杂草"
+ },
+ {
+  "en": "The Buttercup Briar",
+  "zh": "毛茛之棘"
+ },
+ {
+  "en": "The Magnolia Briar",
+  "zh": "玉兰之棘"
+ },
+ {
+  "en": "The Nightshade Briar",
+  "zh": "颠茄之棘"
+ },
+ {
+  "en": "The Poppy Briar",
+  "zh": "罂粟之棘"
+ },
+ {
+  "en": "Applies {rabies} for 8 seconds",
+  "zh": "施加 {rabies}，持续 8 秒"
+ },
+ {
+  "en": "Applies {devoured} for 15 seconds",
+  "zh": "施加 {devoured}，持续 15 秒"
+ },
+ {
+  "en": "The Acting General",
+  "zh": "代理将军"
+ },
+ {
+  "en": "The AntiAnt",
+  "zh": "反蚁"
+ },
+ {
+  "en": "The Bad Dream",
+  "zh": "恶梦"
+ },
+ {
+  "en": "The Nightmare",
+  "zh": "梦魇"
+ },
+ {
+  "en": "Applies {dazed} for 8 seconds.",
+  "zh": "施加 {dazed}，持续 8 秒。"
+ },
+ {
+  "en": "Applies {blindness} for 8 seconds.",
+  "zh": "施加 {blindness}，持续 8 秒。"
+ },
+ {
+  "en": "The Null Shadow",
+  "zh": "空值之影"
+ },
+ {
+  "en": "The Shadow Nothingness",
+  "zh": "影之虚无"
+ },
+ {
+  "en": "Applies {poison} for 60 seconds",
+  "zh": "施加 {poison}，持续 60 秒"
+ },
+ {
+  "en": "Applies {memoryRobbed} for 6 seconds",
+  "zh": "施加 {memoryRobbed}，持续 6 秒"
+ },
+ {
+  "en": "Applies {sterilize}",
+  "zh": "施加 {sterilize}"
+ },
+ {
+  "en": "Applies {poison} for 70 seconds",
+  "zh": "施加 {poison}，持续 70 秒"
+ },
+ {
+  "en": "Applies {memoryRobbed} for 8 seconds",
+  "zh": "施加 {memoryRobbed}，持续 8 秒"
+ },
+ {
+  "en": "The Fruiting Body",
+  "zh": "子实体"
+ },
+ {
+  "en": "The Twisted Wraith",
+  "zh": "扭曲怨灵"
+ },
+ {
+  "en": "The Twisted Phantom",
+  "zh": "扭曲幽影"
+ },
+ {
+  "en": "The UnWolf",
+  "zh": "非狼"
+ },
+ {
+  "en": "The UnWolf Pack Leader",
+  "zh": "非狼群首领"
+ },
+ {
+  "en": "Usable anytime.",
+  "zh": "随时可用。"
+ },
+ {
+  "en": "Unreachable code",
+  "zh": ""
+ },
+ {
+  "en": "There is no current tile.",
+  "zh": ""
+ },
+ {
+  "en": "Indisposed could not complete its respawn.",
+  "zh": ""
+ },
+ {
+  "en": "Indisposed could not credit all tile kills.",
+  "zh": ""
+ },
+ {
+  "en": "Missing items:",
+  "zh": "缺少物品："
+ },
+ {
+  "en": "Only usable in dungeons.",
+  "zh": "仅可在地牢中使用。"
+ },
+ {
+  "en": "Cannot use this during combat.",
+  "zh": "战斗中不可使用。"
+ },
+ {
+  "en": "You need 10 Noncombat Scrolls.",
+  "zh": "你需要 10 张非战斗卷轴。"
+ },
+ {
+  "en": "You need 10K Noncombat Scrolls.",
+  "zh": "你需要 10K 张非战斗卷轴。"
+ },
+ {
+  "en": "Only a Berserker can smile at the edge of death.",
+  "zh": "只有狂战士能在死亡的边缘微笑。"
+ },
+ {
+  "en": "Only a Blacksmith can cast Forge Spell.",
+  "zh": "只有铁匠能施放锻造法术。"
+ },
+ {
+  "en": "You need 2 Noncombat Scrolls.",
+  "zh": "你需要 2 张非战斗卷轴。"
+ },
+ {
+  "en": "Only a Blacksmith can cast Industrial Forge.",
+  "zh": "只有铁匠能施放工业锻造。"
+ },
+ {
+  "en": "You need 2K Noncombat Scrolls.",
+  "zh": "你需要 2K 张非战斗卷轴。"
+ },
+ {
+  "en": "You need 10k Noncombat Scrolls, 100M Real Wood, 100M Oak Logs, and 100M Maple Logs.",
+  "zh": "你需要 10k 张非战斗卷轴、100M 实木、100M 橡木原木和 100M 枫木原木。"
+ },
+ {
+  "en": "Only a Determinist can unmake traps.",
+  "zh": "只有决定论者能拆解陷阱。"
+ },
+ {
+  "en": "Only a Diplomat can promise that the checks are in the mail.",
+  "zh": "只有外交官能承诺支票已在寄送途中。"
+ },
+ {
+  "en": "You need 1 Diamond.",
+  "zh": "你需要 1 颗钻石。"
+ },
+ {
+  "en": "Only an Engineer can cast Overclock.",
+  "zh": "只有工程师能施放超频。"
+ },
+ {
+  "en": "Only an Engineer can cast Industrial Revolution.",
+  "zh": "只有工程师能施放工业革命。"
+ },
+ {
+  "en": "You need 1 Noncombat Scroll.",
+  "zh": "你需要 1 张非战斗卷轴。"
+ },
+ {
+  "en": "You need 100k Noncombat Scrolls and 27k Immutable Slabs.",
+  "zh": "你需要 100k 张非战斗卷轴和 27k 块不变石板。"
+ }
+]

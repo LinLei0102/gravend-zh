@@ -1,0 +1,7 @@
+id: feelTheBeat
+label: Feel The Beat
+description: "Physical attacks are based on MAG instead of STR, does nothing for Witch Hunters, because they hate fun."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: "🥁"

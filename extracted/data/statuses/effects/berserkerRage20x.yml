@@ -1,0 +1,22 @@
+id: berserkerRage20x
+label: Berserker’s Strength (20×)
+description: "STR is multiplied twentyfold."
+duration: 3600
+isPositive: true
+icon: ":berserker_rage20:"
+
+allowedJobs:
+  - Berserker
+
+onApply:
+  - action: scaleStats
+    stat: str
+    factor: 20
+  - action: log
+    text: "You lick the tattoo, and stick it on. STR x20."
+
+onExpire:
+  - action: restoreStats
+    stat: str
+  - action: log
+    text: "The world snaps back into focus as the impossible strength leaves you."

@@ -1,0 +1,15 @@
+id: dirtyWater
+name: Dirty Water
+description: Needs boiling. Can also cool burns but may poison you.
+category: consumable
+basePrice: 2
+
+use:
+  - action: removeStatus
+    statusId: burn
+    message: "The dirty water cools your burns. Probably not worth it."
+  - action: addStatus
+    statusId: poison
+    message: "You drink the dirty water. You're poisoned!"
+  - action: log
+    message: "You drink the dirty water. You're already poisoned."

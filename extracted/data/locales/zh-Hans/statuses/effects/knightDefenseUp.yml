@@ -1,0 +1,9 @@
+id: knightDefenseUp
+onExpire:
+- null
+- text: 你恢复了正常。
+onApply:
+- null
+- text: 你感到怯懦。
+description: 防御提升二十倍。你在危险面前退缩。
+label: 骑士之怯

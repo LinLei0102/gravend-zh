@@ -1,0 +1,194 @@
+npcId: karen
+entries:
+  - topicId: background
+    text: |
+      "Hi! Karen Smith. Licensed, bonded, and aggressively available."
+
+      She offers a handshake like it’s already notarized.
+
+      "If you're looking for property, you found the right person.
+      If you're looking for miracles, I can refer you to someone else."
+
+  - topicId: quest:findRealEstateAgent
+    text: |
+      "Oh, you’re here about the land? Perfect. Love that for you."
+
+      Karen produces a clipboard the way a magician produces a dove.
+
+      "Yes, it’s stable. Yes, there’s water. Yes, it’s viable."
+
+      She flips a page.
+
+      "Now, before you get excited: you can’t build *anything* until the area around it is… how do I put this politely…"
+      "Not infested."
+
+      She smiles like she’s being kind.
+
+      "The locals seems to think they own the land, and they get… protective."
+
+      "But if you just murd..."
+
+      She clears her throat.
+
+      "I mean *help relocate them* to a more… out-of-your-way state of being…"
+
+      She taps the bottom line with her pen.
+
+      "Anyway, the price is dirt cheap! One trillion GOLD, if you can believe it, you should sign here!"
+    acceptButtonText: "Buy the land (1,000,000,000,000 gold)"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: findRealEstateAgent, type: side }
+          - name: questStageNotComplete
+            args: { id: findRealEstateAgent, stageId: talkToKaren }
+          - name: goldAtLeast
+            args: { amount: 1000000000000 }
+    effect:
+      - name: spendGold
+        args:
+          amount: 1000000000000
+          failMsg: "Karen checks your purse and makes a sympathetic noise."
+      - name: completeQuestStage
+        args: { id: findRealEstateAgent, stageId: talkToKaren }
+      - name: completeQuest
+        args: { id: findRealEstateAgent }
+      - name: addStepLog
+        args:
+          msg: "You bought the Viable Land for 1,000,000,000,000 gold. Karen reminds you: cleanse the surrounding plots before you build."
+      - name: closeDialogue
+
+  - topicId: quest:findRealEstateAgent
+    text: |
+      Karen looks at you, then at your purse, then back at you.
+
+      "Okay. So. Good news: the land exists."
+
+      She flips to the pricing page and winces like she’s sharing a tragedy.
+
+      "Bad news: it’s one trillion gold."
+
+      "Also: even if you *did* buy it, you still can’t build until the three surrounding plots are dealt with."
+
+      She leans in a fraction.
+
+      "Come back when you’re… louder."
+    acceptButtonText: "I’ll… be back."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: findRealEstateAgent, type: side }
+          - name: questStageNotComplete
+            args: { id: findRealEstateAgent, stageId: talkToKaren }
+          - name: goldLessThan
+            args: { amount: 1000000000000 }
+    effect:
+      - name: addStepLog
+        args:
+          msg: "Karen quoted the price: 1,000,000,000,000 gold. You also can’t build until the surrounding plots are cleansed."
+      - name: closeDialogue
+
+  - topicId: quest:findRealEstateAgent
+    text: |
+      "Bohemia! Yes! You're in the right place."
+
+      She taps her clipboard.
+
+      "If you’re here about the Viable Land, we should probably make it official first."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: findRealEstateAgent, type: side }
+          - name: questStageNotComplete
+            args: { id: findRealEstateAgent, stageId: goToBohemia }
+
+  - topicId: quest:findRealEstateAgent
+    text: |
+      "Congratulations again."
+
+      Karen smiles like she personally invented ownership.
+
+      "Now go cleanse the surrounding plots before you try to build anything.
+      I would prefer you remain alive. Paperwork is so annoying when clients die."
+    condition:
+      name: questCompleted
+      args: { id: findRealEstateAgent, type: side }
+
+  - topicId: composureRewards
+    text: |
+      Karen straightens a stack of papers that were already straight.
+
+      "Composure. Love it."
+
+      She taps her clipboard twice.
+
+      "Sign here, here and here."
+
+      She sighs.
+
+      "This almost counts as a sale."
+
+      She points at three random looking items on her desk.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 5, y: 5 }
+          - name: inventoryAtLeast
+            args: { item: composure, count: 1 }
+          - name: flagFalse
+            args: { id: karen.composureRewards.rewardClaimed }
+    choices:
+      - label: "Take the Bookmark"
+        effect:
+          - name: removeItem
+            args: { item: composure, count: 1 }
+          - name: giveGear
+            args: { gearId: bookmark }
+          - name: setFlag
+            args: { id: karen.composureRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You gave Composure to Karen and received a Bookmark." }
+          - name: closeDialogue
+
+      - label: "Take the Newspaper"
+        effect:
+          - name: removeItem
+            args: { item: composure, count: 1 }
+          - name: giveGear
+            args: { gearId: newspaper }
+          - name: setFlag
+            args: { id: karen.composureRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You gave Composure to Karen and received a Newspaper." }
+          - name: closeDialogue
+
+      - label: "Take the Reading Glasses"
+        effect:
+          - name: removeItem
+            args: { item: composure, count: 1 }
+          - name: giveGear
+            args: { gearId: readingGlasses }
+          - name: setFlag
+            args: { id: karen.composureRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You gave Composure to Karen and received Reading Glasses." }
+          - name: closeDialogue
+
+  - topicId: composureRewards
+    text: |
+      "We've already done this."
+
+      Karen flips to a page labeled CLIENT OUTCOMES and checks a box.
+
+      "Try not to die. It makes everything take longer."
+    condition:
+      name: flagTrue
+      args: { id: karen.composureRewards.rewardClaimed }

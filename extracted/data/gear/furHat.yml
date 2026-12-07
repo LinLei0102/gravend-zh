@@ -1,0 +1,12 @@
+id: furHat
+name: Fur Hat
+heartWeight: 4
+slot: head
+description: |
+  There is a logo you don't recognize on the outside. It looks like a bear.
+statBonus:
+  def: 20
+setId: mirageWinter
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

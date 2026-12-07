@@ -1,0 +1,21 @@
+key: "Farmer"
+name: "Farmer"
+type: "construction"
+description: |
+  Prepares fields and sows crops once soil is ready.
+abilities:
+  - id: "doubleYield"
+    type: "Passive"
+    cost: 20
+  - id: "lucidity"
+    type: "Passive"
+    cost: 100
+statGrowth:
+  str: 0
+  mag: 0
+  sta: 0
+  agi: 0
+  def: 0
+  mdef: 0
+  eva: 0
+  meva: 0

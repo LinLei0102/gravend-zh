@@ -1,0 +1,14 @@
+{
+"currentHP": "HP is your current health. Max HP = STA × 20.",
+"currentMP": "MP is used for special abilities. Max MP = MAG × 4.",
+"def": "Each 10 DEF reduces incoming physical damage by 1.",
+"sta": "Stamina increases your max HP.",
+"mag": "Magic affects your MP and magical effectiveness.",
+"str": "Strength increases physical attack damage.",
+"agi": "Agility determines attack speed, accuracy, and thieving chances.",
+"mdef": "Magic defense reduces magical damage.",
+"className": "space-y-2 text-sm text-ink-silver",
+"children": "Abilities:",
+"eva": "Evasion gives a chance to dodge physical enemy attacks. Higher EVA, slower enemy attacks, and weaker (low-tier) foes make dodging more likely. Stronger (high-tier) enemies are much harder to dodge, and dodge chance is always between 5% and 95%.  **Note:** Some attacks are Accurate and cannot be dodged. In Hoard encounters, EVA is far less effective, so expect to be hit more often.",
+"meva": "Magic evasion gives a chance to avoid spells and other magical attacks. It follows the same rules as regular evasion: higher MEVA helps more against slower, weaker enemies, and less against fast, high-tier foes. Dodge chance is always between 5% and 95%.  **Note:** Some spells are effectively unavoidable. In Hoard encounters, MEVA is far less effective, so magical attacks will land more often."
+}

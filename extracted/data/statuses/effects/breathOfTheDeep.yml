@@ -1,0 +1,18 @@
+id: breathOfTheDeep
+label: Breath of the Deep
+description: "The Deep fills your lungs and holds you perfectly still. Each second, it claims 15% of your maximum and current HP, and you cannot act."
+duration: 5
+isPositive: true
+icon: ":drowning:"
+
+onTick:
+  - action: percentHpDamage
+    percent: 15
+    icon: ":drowning:"
+  - action: percentCurrentHpDamage
+    percent: 15
+    icon: ":drowning:"
+
+onBeforeAction:
+  - action: cancelAction
+    log: ":fear: The Breath of the Deep takes hold! You freeze in place!"

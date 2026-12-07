@@ -1,0 +1,9 @@
+id: dwarfGreaves
+name: Monster Greaves
+heartWeight: 52
+slot: legs
+description: This should help stack carcasses higher when you're trying to make a pile.
+statBonus:
+  def: 400000000
+cosmicEffects:
+  - vaultStats

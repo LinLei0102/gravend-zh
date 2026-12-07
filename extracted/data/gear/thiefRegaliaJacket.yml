@@ -1,0 +1,13 @@
+id: thiefRegaliaJacket
+name: Thief Regalia Jacket
+heartWeight: 18
+slot: body
+description: Perfect for shoplifting.
+allowedJobs:
+  - Thief
+statBonus:
+  def: 2000
+setId: thiefRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

@@ -1,0 +1,11 @@
+id: thermosOfCocoa
+name: Thermos of Cocoa
+heartWeight: 4
+slot: shield
+description: A warm thermos filled with rich, expensive cocoa. It has a small compartment for marshmallows.
+statBonus:
+  def: 10
+setId: mirageWinter
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

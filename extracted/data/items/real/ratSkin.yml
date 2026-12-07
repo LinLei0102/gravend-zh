@@ -1,0 +1,12 @@
+id: ratSkin
+name: Rat Skin
+description: Soft fur from a real rat.  A REAL rat.  You feel weaker just holding it, somehow.
+category: consumable
+basePrice: 10000
+tags:
+  - real
+  - skin
+use:
+  - action: gainReality
+    amount: 1
+    message: "Reality seeps into you. (+1 Reality)"

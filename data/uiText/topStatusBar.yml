@@ -1,0 +1,172 @@
+shared:
+  labelSeparator: ":"
+
+elapsed:
+  secondsTemplate: "{seconds}s"
+  minutesTemplate: "{minutes}m"
+  minutesSecondsTemplate: "{minutes}m {seconds}s"
+  hoursTemplate: "{hours}h"
+  hoursMinutesTemplate: "{hours}h {minutes}m"
+
+controls:
+  dragPill: "Drag pill"
+  hidePill: "Hide pill"
+  edit: "Edit"
+  done: "Done"
+  showAll: "Show all"
+  dropNewRow: "Drop here to create a new row"
+  resetLayout: "Reset pill layout"
+
+pills:
+  anchor:
+    label: "Anchor"
+    armedLabel: "Anchor (click again)"
+    setAtTemplate: "Your Spore Anchor is set at {location}."
+    clickTwiceToDisperse: "Click this pill twice to disperse the anchor."
+    travelToDisperse: "Travel to the anchored tile to disperse."
+
+  ap:
+    label: "AP"
+    abilityPoints: "Ability Points"
+    tooltip: "Ability Points (AP) belong to your current job. Earn them through combat and other activities, then spend them on abilities. Click to open Abilities."
+
+  autosave:
+    label: "Save"
+    unavailableInMode: "Saving is unavailable in this mode."
+    unavailableWhileLoading: "Saving is unavailable while loading."
+    pausedDuringCatchUp: "Saving is paused during catch-up."
+    noSaveSlotSelected: "No save slot is selected."
+    disabledInDungeons: "Saving is disabled while in dungeons."
+    disabledDuringCombat: "Manual saving is disabled during combat."
+    normalTooltip: "Autosave is running normally."
+    neverSaved: "Never saved"
+    savedAgoTemplate: "{time} ago"
+    lastSaveLabel: "Last save:"
+    clickToSaveNow: "Click to save now."
+
+  backup:
+    label: "Backup"
+    unavailableInMode: "Backups are unavailable in this mode."
+    unavailableWhileLoading: "Backups are unavailable while loading."
+    pausedDuringCatchUp: "Backups are paused during catch-up."
+    noSaveSlotSelected: "No save slot is selected."
+    disabledInDungeons: "Backups are disabled while in dungeons."
+    disabledDuringCombat: "Backups are disabled during combat."
+    normalTooltip: "Export a backup of your current save slot."
+    noSlot: "No slot"
+    slotTemplate: "Slot {slotNumber}"
+    currentSaveLabel: "Current save:"
+    clickToExportBackup: "Click to export a backup."
+
+  blessings:
+    label: "Blessings"
+    activeTooltip: "Active temple blessings are running. Click to view timers and cooldowns."
+
+  corruption:
+    label: "Corruption"
+    pressureDescription: "Carryover corruption pressure (⌊total / 1000⌋)."
+    tailoredAdvantage: "You have Tailored Corruption to your advantage."
+    huntWarning: "Until overcome, the sins of your past consume your XP."
+
+  currency:
+    gold: "Gold"
+    silver: "Silver"
+    goldTooltip: "Gold is money.  At least in some parts of the world.  Money can be exchanged for goods and services. Click to open Inventory."
+    silverTooltip: "Silver is a separate currency used primarily Outside the Barrier. Click to open Inventory."
+
+  heart:
+    label: "Heart"
+    weightDescription: "Weight of your Heart."
+    carryBonusLabel: "Carry bonus:"
+    carryBonusInlineTemplate: "(+{carryBonus} carry)"
+
+  job:
+    label: "Job"
+    tooltip: "Your active Job determines base Stat Growth.  You can change your Job at a Temple. Click to open Character."
+
+  legitimacy:
+    label: "Legitimacy"
+    tooltip: "A resource used by certain territory systems. The number shows how much you can spend."
+
+  level:
+    label: "Lv"
+    tooltip: "Current character level / current level cap. You start with a cap of 3; defeating Lurkers increases it. Resonances can also increase it."
+
+  medals:
+    label: "Medals"
+    noneSocketed: "None socketed."
+    slotTemplate: "Slot {slotNumber}:"
+    empty: "Empty"
+    lockedDuringMission: "Medal sockets cannot be changed while in an Officer mission."
+    socketMedals: "Socket Officer medals."
+    equippedLabel: "Equipped"
+    open: "Open"
+
+  memory:
+    label: "Memory"
+    armedLabel: "Memory (click again)"
+    autoStepTemplate: "After you respawn, your body will automatically step {direction}."
+    remainingUsesTemplate: "Remaining uses: {count}"
+    forgetPathHint: "Click this pill twice to forget the memorized path."
+
+  plancks:
+    label: "Plancks"
+    tooltip: "Plancks are Determinist currency. Click to spend them."
+
+  properties:
+    label: "Properties"
+    tooltip: "View your owned properties and their passive income breakdown."
+
+  realMode:
+    label: "Real"
+    heading: "You are real."
+    display: "¿ YOU ARE REAL ¿"
+    lines:
+      - "Well got to run to the rock"
+      - "All on that day"
+      - "I run to the Rock, please hide me"
+      - "Don't you see I need you, rock?"
+      - "It was bleedin', I run to the sea"
+      - "So I run to the river"
+      - "What's the matter with you rock?"
+      - "Don't you see I need you, rock?"
+      - "He was waitin', I ran to the Devil"
+      - "Go to the Devil"
+      - "Don't you see me prayin'?"
+  reality:
+    label: "Reality"
+    tooltip: "Your current Reality / maximum Reality. Reality is a resource consumed by some advanced actions. Click to open the Reality Ledger."
+
+  spells:
+    label: "Spells"
+    off: "Off"
+    on: "On"
+    toggleAutoCast: "Click to toggle auto-cast."
+    cycleAutoCast: "Click to cycle spells (Off → …)."
+    autoCastingOff: "Auto-casting is off."
+    autoCastingSpellTemplate: "Auto-casting {spellName}."
+    unavailableSpell: "(unavailable spell)"
+    unavailableSpellMessage: "That spell isn’t available for this job. Clicking will select the first available spell."
+    availableLabel: "Available:"
+    previewLabel: "Preview"
+
+  timeStop:
+    label: "Time Stop:"
+    tooltip: "Time is stopped. Cooldowns and world ticks are frozen."
+    secondsTemplate: "{seconds}s"
+
+  ward:
+    label: "Ward"
+    ready: "Ready"
+    tooltip: "Golem Ward can prevent a death by spending 10,000 Combat Golems, restoring HP and MP. Ready means it can trigger again; otherwise this shows its cooldown."
+
+  xp:
+    label: "XP"
+    progressTooltip: "Experience Points (XP): current XP / XP required for the next level. Gain XP to level up (up to your current level cap)."
+    gainPausedTooltip: "XP gain is paused. You will not gain experience while it is off."
+    toggleGainTooltip: "Click this pill to turn XP gain on or off."
+    exactLabel: "Exact:"
+    displayResolutionLabel: "Display resolution:"
+    smallGainWarning: "Gains smaller than this may not visibly change your total at this scale."
+    currentXp: "Current XP"
+    xpToNextLevel: "XP to next level"

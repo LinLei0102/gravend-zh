@@ -1,0 +1,14 @@
+id: cutpursePurseThief
+name: Cutpurse's Purse
+heartWeight: 6
+slot: shield
+description: A small, well-worn purse used by expert thieves.
+allowedJobs:
+  - Thief
+  - Assassin
+statBonus:
+  meva: 50
+setId: shadySet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

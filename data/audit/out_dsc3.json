@@ -1,0 +1,478 @@
+[
+  {
+    "en": "Assassin golems provide twice their normal stat bonuses.",
+    "zh": "刺客魔像提供的属性加成是正常值的两倍。"
+  },
+  {
+    "en": "At least it's not the foot.",
+    "zh": "至少不是脚。"
+  },
+  {
+    "en": "Automatically enter normal dungeons without showing the entry prompt.",
+    "zh": "进入普通副本时不显示进入提示，直接自动进入。"
+  },
+  {
+    "en": "Bard golems provide twice their normal stat bonuses.",
+    "zh": "吟游诗人魔像提供的属性加成是正常值的两倍。"
+  },
+  {
+    "en": "Barely better than nothing.",
+    "zh": "聊胜于无。"
+  },
+  {
+    "en": "Be unapologetically yourself, no matter who that might happen to be.  Your Job cannot change.",
+    "zh": "毫无保留地做你自己，不管那到底是谁。你的职业无法改变。"
+  },
+  {
+    "en": "Because safe fun, is the most fun fun.",
+    "zh": "因为安全的乐趣，才是最有趣的乐趣。"
+  },
+  {
+    "en": "Because you can't stab people with a shield.",
+    "zh": "因为你没法用盾牌捅人。"
+  },
+  {
+    "en": "Berserker golems provide twice their normal stat bonuses.",
+    "zh": "狂战士魔像提供的属性加成是正常值的两倍。"
+  },
+  {
+    "en": "Bits of this are crawling and thrashing about in the bowl.",
+    "zh": "这玩意儿的部分碎片正在碗里爬动翻腾。"
+  },
+  {
+    "en": "Block out the endless announcements. STR increases by 0.5% per Waiting Room clear.",
+    "zh": "屏蔽无休止的公告。每通关一次等待室，STR 提升 0.5%。"
+  },
+  {
+    "en": "Bohemia, Bohemia's a fallacy in your head.",
+    "zh": "波希米亚，波希米亚只是你脑中的谬想。"
+  },
+  {
+    "en": "Boots that never quite seem to wear out, no matter how far you go.",
+    "zh": "一双似乎永远不会磨损的靴子，无论你走多远。"
+  },
+  {
+    "en": "Bottom, be strength and warning and speed forever and save the life of your master.",
+    "zh": "底座啊，愿你永远是力量、警示与速度，并救下你主人的性命。"
+  },
+  {
+    "en": "Builds structures and shelters from raw stone.",
+    "zh": "用原石建造结构与庇护所。"
+  },
+  {
+    "en": "Builds structures and shelters from raw wood.",
+    "zh": "用原木建造结构与庇护所。"
+  },
+  {
+    "en": "Bullseye?  Someone's eye anyway.",
+    "zh": "正中靶心？反正是谁的眼睛。"
+  },
+  {
+    "en": "Burns Coal to produce Power for your home. Can draw fuel from your golem stash automatically.",
+    "zh": "燃烧煤炭为你的家园产能。可自动从魔像仓库中抽取燃料。"
+  },
+  {
+    "en": "Burns Ethanol to produce Power for your home. Can draw fuel from your golem stash automatically.",
+    "zh": "燃烧乙醇为你的家园产能。可自动从魔像仓库中抽取燃料。"
+  },
+  {
+    "en": "Burns Firewood to produce Power for your home. Can draw fuel from your golem stash automatically.",
+    "zh": "燃烧木柴为你的家园产能。可自动从魔像仓库中抽取燃料。"
+  },
+  {
+    "en": "Burns well. Required for cooking recipes.",
+    "zh": "燃烧效果良好。烹饪配方所需。"
+  },
+  {
+    "en": "CYA.  Your Accountant Golems know they need to cover their tracks.  100x AP added to the Accounting pool.",
+    "zh": "撇清关系。你的会计师魔像清楚自己需要抹掉痕迹。向会计池增加 100 倍 AP。"
+  },
+  {
+    "en": "Carrying around a blank notebook isn't weird at all.",
+    "zh": "随身带着一本空白笔记本，一点也不奇怪。"
+  },
+  {
+    "en": "Catches fish at lakes. Gains AP from fishing, not battle.",
+    "zh": "在湖边捕鱼。通过钓鱼获得 AP，而非战斗。"
+  },
+  {
+    "en": "Centuples your DEF.",
+    "zh": "使你的 DEF 提升至百倍。"
+  },
+  {
+    "en": "Centuples your magic defense.",
+    "zh": "使你的魔法防御提升至百倍。"
+  },
+  {
+    "en": "Charcoal from the Burnt Forest, could be used for writing.",
+    "zh": "来自焚毁森林的木炭，可用于书写。"
+  },
+  {
+    "en": "Chemist golems provide twice their normal stat bonuses.",
+    "zh": "化学家魔像提供的属性加成是正常值的两倍。"
+  },
+  {
+    "en": "Choose how often Gravend automatically saves. Lower values are safer, but may be heavier on slower devices.",
+    "zh": "选择 Gravend 自动存档的频率。数值越小越安全，但在较慢的设备上可能负担更重。"
+  },
+  {
+    "en": "Choose which messages are recorded in the step log.",
+    "zh": "选择哪些消息会记录到步骤日志中。"
+  },
+  {
+    "en": "Clear notifications and toggle interface panels.",
+    "zh": "清除通知并切换界面面板。"
+  },
+  {
+    "en": "Come writers and critics who prophesize with your pen.",
+    "zh": "来吧，用笔预言的作家与批评家们。"
+  },
+  {
+    "en": "Commands troops and enforces discipline.",
+    "zh": "指挥部队并维持纪律。"
+  },
+  {
+    "en": "Compresses steel into a sealed memory, crack it open to spill more steel than you deserve.",
+    "zh": "把钢铁压缩成一段封存的记忆，敲开它便会涌出超出你应得的钢铁。"
+  },
+  {
+    "en": "Condemnation to eternal punishment.  You should speak to a Killer about this.",
+    "zh": "永罚的定罪。关于此事你该去找杀手谈谈。"
+  },
+  {
+    "en": "Control job/gear behavior and some combat gain preferences.",
+    "zh": "控制职业/装备的行为，以及部分战斗收益偏好。"
+  },
+  {
+    "en": "Control when Gravend shows informational popups/logs.",
+    "zh": "控制 Gravend 何时显示信息弹窗/日志。"
+  },
+  {
+    "en": "Converts one’s own flesh into obedient homunculi.  That which does not kill me, multiplies me.",
+    "zh": "将自身的血肉转化为顺从的人造人。杀不死我的，会让我增殖。"
+  },
+  {
+    "en": "Converts unlocked item-crafting active abilities into direct batch recipes at home.",
+    "zh": "将已解锁的物品制作主动技能转化为家中可直接使用的批量配方。"
+  },
+  {
+    "en": "Cook a spicy fish that will knock your socks off. Literally.",
+    "zh": "烹一条辣到让你震掉袜子的鱼。字面意义上。"
+  },
+  {
+    "en": "Cooks meals from ingredients. Gains AP from cooking, not battle.",
+    "zh": "用食材烹饪餐食。通过烹饪获得 AP，而非战斗。"
+  },
+  {
+    "en": "Copies one save's Display, Interface, Notifications, Controls and System settings. Every save on this device uses them from then on. The save itself isn't changed.",
+    "zh": "复制某个存档的显示、界面、通知、控制和系统设置。此后本设备上的每个存档都会使用这些设置。该存档本身不会被改动。"
+  },
+  {
+    "en": "Copies the Display, Interface, Notifications, Controls and System settings this save had when you loaded it. Every save on this device uses them from then on.",
+    "zh": "复制本存档在你载入时所具有的显示、界面、通知、控制和系统设置。此后本设备上的每个存档都会使用这些设置。"
+  },
+  {
+    "en": "Corrosive slime eats away at the body dealing 50% of CURRENT HP each second.",
+    "zh": "腐蚀黏液侵蚀身体，每秒造成当前 HP 50% 的伤害。"
+  },
+  {
+    "en": "Cosmic dust consumes 5% maximum HP every second.",
+    "zh": "宇宙尘每秒钟消耗 5% 最大 HP。"
+  },
+  {
+    "en": "Crafted from the remains of a predator.",
+    "zh": "由捕食者的残骸制成。"
+  },
+  {
+    "en": "Creates potions and uses them automatically. Stays alive through clever mixtures and careful timing.",
+    "zh": "制作药水并自动使用。靠巧妙的配方与精准的时机活下来。"
+  },
+  {
+    "en": "Crumbling lecture halls and overcrowded dorms. Knowledge is power, but rent is due.",
+    "zh": "崩塌的讲堂与拥挤不堪的宿舍。知识就是力量，但房租到期了。"
+  },
+  {
+    "en": "Crunchy greens and sweet roots, for a very lucky Rabbit.  Reduces Lucky Rabbit cooldown by 10 minutes.",
+    "zh": "酥脆的绿叶与甘甜的根茎，给一只非常幸运的兔子。使幸运兔冷却时间缩短 10 分钟。"
+  },
+  {
+    "en": "Cures poison.",
+    "zh": "治愈中毒。"
+  },
+  {
+    "en": "Cut Dry Paper into Blank Scrolls.",
+    "zh": "将干纸裁切成空白卷轴。"
+  },
+  {
+    "en": "DEF increases by 10 for every 10% HP missing.",
+    "zh": "每损失 10% HP，DEF 提升 10。"
+  },
+  {
+    "en": "DEF increases by 10% for every 1,000 deaths (max +50%).",
+    "zh": "每死亡 1,000 次，DEF 提升 10%（最多 +50%）。"
+  },
+  {
+    "en": "DEF is multiplied tenfold, purchased with your own silence.",
+    "zh": "DEF 提升至十倍，以你自己的沉默作为代价。"
+  },
+  {
+    "en": "Damp rot creeps under your clothes. Your magic defense is nearly gone.",
+    "zh": "潮湿的腐朽之物在衣物下爬行。你的魔法防御几乎消失殆尽。"
+  },
+  {
+    "en": "Delicious Fish. Restores 50 HP and applies a light “fullness” buff.",
+    "zh": "美味的鱼。恢复 50 HP，并施加轻微的“饱腹”增益。"
+  },
+  {
+    "en": "Delicious Fish. Restores 5000 HP and applies a hefty “fullness” buff.",
+    "zh": "美味的鱼。恢复 5000 HP，并施加强效的“饱腹”增益。"
+  },
+  {
+    "en": "Dense forest. Thick enough to swallow light.",
+    "zh": "茂密的森林。浓密得足以吞没光线。"
+  },
+  {
+    "en": "Did you cut the hood off of a hoody?  That's weird.  I like it, but it's weird.",
+    "zh": "你把连帽衫的帽子剪下来了？真奇怪。我喜欢，但确实奇怪。"
+  },
+  {
+    "en": "Did you really snatch this purse?",
+    "zh": "你真的抢了这个手袋？"
+  },
+  {
+    "en": "Differential gravity tears at you. Each second takes 28% Max HP and 35% Current HP; you cannot act.",
+    "zh": "差异重力撕扯着你。每秒扣除 28% 最大 HP 与 35% 当前 HP；你无法行动。"
+  },
+  {
+    "en": "Digs for precious ores and gems deep within the earth.",
+    "zh": "在地底深处挖掘珍贵矿石与宝石。"
+  },
+  {
+    "en": "Directs your golem legion, allowing them to clear scouted Death Quest Dungeons for you.",
+    "zh": "指挥你的魔像军团，让它们替你清理已侦察的死亡任务副本。"
+  },
+  {
+    "en": "Disable this if another game is also receiving controller input.",
+    "zh": "如果有其他游戏也在接收手柄输入，请禁用此项。"
+  },
+  {
+    "en": "Divine magma anoints your body with power. Gain 1,000,000,000 to every combat stat, but lose 48% of your current and maximum HP each second.",
+    "zh": "神圣岩浆以力量膏抹你的身体。每项战斗属性提升 1,000,000,000，但每秒损失 48% 的当前 HP 与最大 HP。"
+  },
+  {
+    "en": "Do foxes wear gloves? Surely they'd be called shoes.  In any case, this is a beautiful flower though quite toxic.",
+    "zh": "狐狸会戴手套吗？那肯定该叫鞋才对。总之，这是一朵美丽却相当有毒的花。"
+  },
+  {
+    "en": "Do you know why they call it a woodwind.  Because it's wooden and it makes wind.",
+    "zh": "你知道为什么叫木管乐器吗。因为它是木头做的，而且会吹出风。"
+  },
+  {
+    "en": "Does umami go with fish? Apparently so.",
+    "zh": "鲜味和鱼搭吗？看来是搭的。"
+  },
+  {
+    "en": "Don't worry about your hounds getting fat, they run a lot.  These high protein treats help them recover faster between hunts.  The pack is always eager for more.  Reduces Wolf Pack cooldown by 1 hour.",
+    "zh": "别担心你的猎犬会变胖，它们跑得很多。这些高蛋白零食能帮它们在狩猎之间更快恢复。狼群总是渴望更多。使狼群冷却时间缩短 1 小时。"
+  },
+  {
+    "en": "Double DEF while wearing the full Paladin Regalia.",
+    "zh": "穿戴完整圣骑士礼装时，DEF 翻倍。"
+  },
+  {
+    "en": "Double MDEF from unshakable conviction.",
+    "zh": "源于不可动摇的信念，MDEF 翻倍。"
+  },
+  {
+    "en": "Double MEVA.  You're a bit of a scoundrel.",
+    "zh": "MEVA 翻倍。你这人有点无赖。"
+  },
+  {
+    "en": "Double Strength and Stamina while wearing the full Wanderer Regalia.",
+    "zh": "穿戴完整流浪者礼装时，力量与耐力翻倍。"
+  },
+  {
+    "en": "Doubles your strength.",
+    "zh": "使你的力量翻倍。"
+  },
+  {
+    "en": "Draws continuous power to change your Miner golems’ finds.",
+    "zh": "持续消耗电力以改变你的矿工魔像的产出。"
+  },
+  {
+    "en": "Draws continuous power to change your Papermaker golems’ finds.",
+    "zh": "持续消耗电力以改变你的造纸匠魔像的产出。"
+  },
+  {
+    "en": "Draws continuous power to change your Scrounger golems’ finds.",
+    "zh": "持续消耗电力以改变你的拾荒者魔像的产出。"
+  },
+  {
+    "en": "Draws continuous power to craft Reinforced Concrete.",
+    "zh": "持续消耗电力以制作钢筋混凝土。"
+  },
+  {
+    "en": "Draws continuous power to craft iron and coal into steel.",
+    "zh": "持续消耗电力以将铁与煤制成钢。"
+  },
+  {
+    "en": "Draws continuous power to craft steel ingots into steel plates.",
+    "zh": "持续消耗电力以将钢锭制成钢板。"
+  },
+  {
+    "en": "Draws continuous power to improve your Miner golems’ finds.",
+    "zh": "持续消耗电力以提升你的矿工魔像的产出。"
+  },
+  {
+    "en": "Draws continuous power to improve your Scrounger golems’ finds.",
+    "zh": "持续消耗电力以提升你的拾荒者魔像的产出。"
+  },
+  {
+    "en": "Draws continuous power to increase Fleshsmith Blank production tenfold.",
+    "zh": "持续消耗电力以使血肉匠空白体的产量提升十倍。"
+  },
+  {
+    "en": "Draws continuous power to increase PERSONAL Accountant AP gain tenfold.",
+    "zh": "持续消耗电力以使个人会计师的 AP 收益提升十倍。"
+  },
+  {
+    "en": "Draws continuous power to produce Ethanol from Corn Cobs.",
+    "zh": "持续消耗电力以用玉米芯生产乙醇。"
+  },
+  {
+    "en": "Draws continuous power to speed up manual scribing.",
+    "zh": "持续消耗电力以加快手动抄写。"
+  },
+  {
+    "en": "Draws continuous power to speed up scribing Noncombat Scrolls.",
+    "zh": "持续消耗电力以加快非战斗卷轴的抄写。"
+  },
+  {
+    "en": "Draws continuous power to superheat your kitchen, greatly speeding up cooking.",
+    "zh": "持续消耗电力以过热你的厨房，大幅加快烹饪速度。"
+  },
+  {
+    "en": "Durable and warm, perfect for high altitudes.",
+    "zh": "耐用又保暖，非常适合高海拔。"
+  },
+  {
+    "en": "Dynamite bundled with oversized feathers that catch every violent current. Deals 1,000 base damage. Each 20 AGI adds 1,000 damage. Max damage 1B under normal circumstances. Ignores defense. Chemists only.",
+    "zh": "捆着超大羽毛的炸药，能捕捉每一道狂暴气流。造成 1,000 基础伤害。每 20 AGI 增加 1,000 伤害。正常情况下最大伤害 1B。无视防御。仅限化学家。"
+  },
+  {
+    "en": "Dynamite packed with an exquisite maple log. Deals 1,000 damage, ignoring defense. Grants 1,000 AP to your current job. Chemists only.",
+    "zh": "填入精致枫木原木的炸药。造成 1,000 伤害，无视防御。为你当前的职业提供 1,000 AP。仅限化学家。"
+  },
+  {
+    "en": "Dynamite packed with fungal fish paste. Deals no direct damage, but inflicts Burning, Toxic, and Poisoned for 3 seconds. Chemists only.",
+    "zh": "填入真菌鱼酱的炸药。不造成直接伤害，但施加 3 秒的燃烧、剧毒与中毒。仅限化学家。"
+  },
+  {
+    "en": "Dynamite packed with unlucky rabbit feet. Grants Rage for 4 seconds. Rage negates direct enemy attacks, prevents spellcasting, and kills you when it ends. Chemists only.",
+    "zh": "填入不幸兔脚的炸药。获得 4 秒狂怒。狂怒可抵消敌人的直接攻击、阻止施法，并在结束时杀死你。仅限化学家。"
+  },
+  {
+    "en": "Dynamite wrapped in jagged iron shrapnel. Deals 1,000 base damage. Each 20 EVA adds 1,000 damage. Max damage 1B under normal circumstances. Ignores defense. Chemists only.",
+    "zh": "裹着锯齿铁片的炸药。造成 1,000 基础伤害。每 20 EVA 增加 1,000 伤害。正常情况下最大伤害 1B。无视防御。仅限化学家。"
+  },
+  {
+    "en": "Each second strips another 500,000 points from every combat stat, progressively accumulating; all reductions are restored on expiration. Sometimes we must sit with what we learn.",
+    "zh": "每秒从每项战斗属性上再剥夺 500,000 点，并逐步累积；效果结束时所有削减都会恢复。有时我们必须与所学到的东西共处。"
+  },
+  {
+    "en": "Each second takes 25% Max HP, then 25% Current HP.",
+    "zh": "每秒扣除 25% 最大 HP，然后扣除 25% 当前 HP。"
+  },
+  {
+    "en": "Each second, incontrovertible evidence costs you 5% of current and maximum HP. But there is no escaping what you know to be true.",
+    "zh": "每秒钟，无可辩驳的证据会让你失去 5% 的当前 HP 与最大 HP。但你无法逃避你所确知的事实。"
+  },
+  {
+    "en": "Echoes captured from defeated enemies.",
+    "zh": "从被击败的敌人身上捕获的回响。"
+  },
+  {
+    "en": "Edging towards a fish singularity.  I guess you had to test that thing on something.",
+    "zh": "正一步步逼近鱼类奇点。我猜你总得拿那玩意儿在什么东西上试试。"
+  },
+  {
+    "en": "Encounters are rolled when you enter. This dungeon does not have a fixed enemy list.",
+    "zh": "遭遇在进入时随机生成。此副本没有固定的敌人列表。"
+  },
+  {
+    "en": "Engineers are skilled in building and maintaining infrastructure, enabling efficient travel and robust structures.",
+    "zh": "工程师擅长建造与维护基础设施，从而实现高效的通行与坚固的结构。"
+  },
+  {
+    "en": "Every fiber of your being surges with lupine power. All stats are multiplied twentyfold.",
+    "zh": "你体内的每一丝纤维都涌动着狼之力。所有属性提升至二十倍。"
+  },
+  {
+    "en": "Every fiber of your being surges with rage. All stats are multiplied twofold.",
+    "zh": "你体内的每一丝纤维都涌动着狂怒。所有属性提升至两倍。"
+  },
+  {
+    "en": "Everything you carry is catalogued and kept. You'll get it back in time.",
+    "zh": "你携带的一切都会被登记并保管。到时候你会拿回来的。"
+  },
+  {
+    "en": "Excludes stats contributed by vaulted gear",
+    "zh": "不包含封存装备提供的属性"
+  },
+  {
+    "en": "Exposure consumes 5% maximum and 5% current HP every second.",
+    "zh": "暴露每秒消耗 5% 最大 HP 与 5% 当前 HP。"
+  },
+  {
+    "en": "Extreme gravity reduces Evasion by 95% and consumes 6% current HP every second.",
+    "zh": "极端重力使闪避降低 95%，并每秒消耗 6% 当前 HP。"
+  },
+  {
+    "en": "Feather from a real owl.  A REAL owl.  You feel less wise and more alone just holding it, somehow.",
+    "zh": "一根来自真正猫头鹰的羽毛。真正的猫头鹰。不知为何，光是拿着它就让你觉得自己更不明智、也更孤单。"
+  },
+  {
+    "en": "Feeds steel through impossible rollers until it becomes Length.",
+    "zh": "将钢铁送入不可能存在的轧辊，直到它变成“长度”。"
+  },
+  {
+    "en": "Fine dust made of pure silver.  Wasn't the River Queen interested in this?",
+    "zh": "由纯银制成的细粉。河后不是对这感兴趣吗？"
+  },
+  {
+    "en": "Fingerless. Of course. It's the law.",
+    "zh": "无指。当然。这是规矩。"
+  },
+  {
+    "en": "Fish and Chips, wrapped in the weather section of the newspaper.  Reduces Storm Gull Gryphon cooldown by 15 minutes.",
+    "zh": "炸鱼薯条，用报纸的天气版面裹着。使暴风海鸥狮鹫冷却时间缩短 15 分钟。"
+  },
+  {
+    "en": "Flames from the Cracked Flask spill forth. Deals 1% CURRENT HP to enemies per second.",
+    "zh": "裂纹烧瓶中的火焰涌出。每秒对敌人造成当前 HP 1% 的伤害。"
+  },
+  {
+    "en": "Flames from the Cracked Inferno follow you. Deals 35% CURRENT HP to enemies per second.",
+    "zh": "裂纹炼狱的火焰紧随你。每秒对敌人造成当前 HP 35% 的伤害。"
+  },
+  {
+    "en": "Flames of Hypocrisy surround you. Deals 40% CURRENT HP to enemies per second and allows you to cast spells through Rage.",
+    "zh": "虚伪之焰环绕着你。每秒对敌人造成当前 HP 40% 的伤害，并允许你在狂怒状态下施法。"
+  },
+  {
+    "en": "Flames scorch the enemy, dealing 10% of its CURRENT HP per second.",
+    "zh": "火焰灼烧敌人，每秒造成其当前 HP 10% 的伤害。"
+  },
+  {
+    "en": "Fold objects into smaller statements about themselves.",
+    "zh": "将物体折叠为关于其自身的更小陈述。"
+  },
+  {
+    "en": "For a breath, your body forgets fear and remembers violence. STR and AGI are increased 30X.",
+    "zh": "一息之间，你的身体忘记了恐惧，记起了暴力。STR 与 AGI 提升 30 倍。"
+  },
+  {
+    "en": "For a time, you refuse all affliction. You just don’t care.",
+    "zh": "有一段时间，你排斥一切苦痛。你就是不在乎。"
+  }
+]

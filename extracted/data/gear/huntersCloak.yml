@@ -1,0 +1,10 @@
+id: huntersCloak
+name: Hunter's Cloak
+heartWeight: 32
+slot: accessory
+description: |
+  A heavy cloak you can wear over your other gear to prevent it from being lost in combat.
+grantsImmunities:
+  - devoured
+cosmicEffects:
+  - vaultImmunities

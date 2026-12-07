@@ -1,0 +1,21 @@
+id: stoneWrapsMonk
+name: Stone Wraps
+heartWeight: 32
+slot: weapon
+description: Stone hand wraps.  You heard me.
+allowedJobs:
+  - Monk
+statBonus:
+  str: 410
+  agi: 160
+grantsAbilities:
+  - stoneWrapsDrumming
+combatMods:
+  extraAttacks:
+    count: 1
+    damageMult: 0.75
+    label: Left Jab
+setId: monkRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

@@ -1,0 +1,14 @@
+id: berserkerTotem4x
+name: Temporary Fang Tattoo
+description: "A stick on tattoo, this one is a small fang. Berserkers can slap it on to quadruple their strength for an hour. These stack multiplicatively with other tattoos.  Wear a full sleeve!"
+category: consumable
+basePrice: 0
+tags:
+  - tattoo
+allowedJobs:
+  - Berserker
+
+use:
+  - action: addStatus
+    statusId: berserkerRage4x
+    duration: 3600

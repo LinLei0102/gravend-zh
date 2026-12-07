@@ -1,0 +1,22 @@
+id: bitingInsects
+label: Biting Insects
+description: "Gnats and mosquitoes find every gap. Your defense is nearly gone."
+duration: 0
+isPositive: false
+isPersistent: true
+icon: ":bitingInsects:"
+
+onApply:
+  - action: scaleStats
+    statusId: bitingInsects
+    stat: def
+    factor: 0.05
+  - action: log
+    text: ":bitingInsects: The swarm descends. You can't guard properly."
+
+onExpire:
+  - action: restoreStats
+    statusId: bitingInsects
+    stat: def
+  - action: log
+    text: "The buzzing fades."

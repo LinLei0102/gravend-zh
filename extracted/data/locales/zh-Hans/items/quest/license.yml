@@ -1,0 +1,7 @@
+id: license
+name: 执照
+description: 一份用于铭记的执照。使用时，可选择一项永久化的特长。
+category: consumable
+basePrice: 0
+use:
+- action: openLicenseModal

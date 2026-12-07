@@ -1,0 +1,15 @@
+id: lifeRootsDefense
+label: Life Roots Defense
+description: "DEF increases by 10% for every 1,000 deaths (max +50%)."
+icon: "🌿"
+duration: 0
+isPositive: true
+isPersistent: true
+
+onTick:
+  - action: scaleStatByCounterRate
+    counter: deathsThisRun
+    stat: def
+    deathsPerStep: 1000
+    percentPerStep: 10
+    capPercent: 50

@@ -1,0 +1,130 @@
+[
+  {
+    "en": "Build Gate",
+    "zh": "建造大门"
+  },
+  {
+    "en": "Build Structure",
+    "zh": "建造建筑"
+  },
+  {
+    "en": "Build a Temple to unlock Changing Jobs.",
+    "zh": "建造一座神殿以解锁转职。"
+  },
+  {
+    "en": "Build a Temple to unlock Teleports.",
+    "zh": "建造一座神殿以解锁传送。"
+  },
+  {
+    "en": "Build export string",
+    "zh": "生成导出字符串"
+  },
+  {
+    "en": "Build import code",
+    "zh": "生成导入代码"
+  },
+  {
+    "en": "Building…",
+    "zh": "建造中…"
+  },
+  {
+    "en": "Built fortifications on this tile:",
+    "zh": "在此地块上建造的防御工事："
+  },
+  {
+    "en": "Built things aren’t smaller. They’re less present.",
+    "zh": "造出来的东西并不更小，只是存在感更淡。"
+  },
+  {
+    "en": "Burglary",
+    "zh": "入室盗窃"
+  },
+  {
+    "en": "Burning Trap",
+    "zh": "燃烧陷阱"
+  },
+  {
+    "en": "But you surrendered gold. This particular patch of earth is bought with gold.",
+    "zh": "可你已献上金币。这一小块土地，本就是金币买下的。"
+  },
+  {
+    "en": "Buttercup",
+    "zh": "毛茛"
+  },
+  {
+    "en": "Buy",
+    "zh": "购买"
+  },
+  {
+    "en": "Buy 1",
+    "zh": "购买 1"
+  },
+  {
+    "en": "Buy Deed",
+    "zh": "购买地契"
+  },
+  {
+    "en": "Buy all visible gear",
+    "zh": "购买所有可见装备"
+  },
+  {
+    "en": "Buyable",
+    "zh": "可购买"
+  },
+  {
+    "en": "CAUGHT: a guard heard you running.",
+    "zh": "被发现：守卫听见了你的奔跑声。"
+  },
+  {
+    "en": "CAUGHT: you crossed a guard's vision.",
+    "zh": "被发现：你闯进了守卫的视野。"
+  },
+  {
+    "en": "COST",
+    "zh": "花费"
+  },
+  {
+    "en": "CURRENT",
+    "zh": "当前"
+  },
+  {
+    "en": "CURRENT MULTIPLIERS",
+    "zh": "当前倍率"
+  },
+  {
+    "en": "CURRENT REALITY",
+    "zh": "当前现实"
+  },
+  {
+    "en": "Calf's Seal (DEF Clamp)",
+    "zh": "牛犊之印（防御上限）"
+  },
+  {
+    "en": "Calf's Seal (STR Clamp)",
+    "zh": "牛犊之印（力量上限）"
+  },
+  {
+    "en": "Can be auto-consumed for Reality, if you have the Metaphysical Hunger passive.",
+    "zh": "若你拥有「形而上的饥饿」被动，可自动消耗以换取现实。"
+  },
+  {
+    "en": "Can't sell",
+    "zh": "无法出售"
+  },
+  {
+    "en": "Cancel Strike",
+    "zh": "取消打击"
+  },
+  {
+    "en": "Can’t afford 1 right now",
+    "zh": "现在还买不起 1 个"
+  },
+  {
+    "en": "Cap Breakdown",
+    "zh": "上限明细"
+  },
+  {
+    "en": "Capacity",
+    "zh": "容量"
+  }
+]

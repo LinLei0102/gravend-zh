@@ -1,0 +1,58 @@
+id: paperTiger
+label: Paper Tiger
+description: "You are a Paper Tiger, your stats are deflated. Enemies take 15% of their CURRENT HP as damage per second from your reputation."
+duration: 1800
+isPositive: true
+icon: "📄"
+onTick:
+  - action: percentHpDamage
+    target: enemy
+    percent: 15
+
+onApply:
+  - action: scaleStats
+    stat: str
+    factor: 1e-7
+  - action: scaleStats
+    stat: mag
+    factor: 1e-7
+  - action: scaleStats
+    stat: sta
+    factor: 1e-7
+  - action: scaleStats
+    stat: agi
+    factor: 1e-7
+  - action: scaleStats
+    stat: def
+    factor: 1e-7
+  - action: scaleStats
+    stat: mdef
+    factor: 1e-7
+  - action: scaleStats
+    stat: eva
+    factor: 1e-7
+  - action: scaleStats
+    stat: meva
+    factor: 1e-7
+  - action: log
+    text: "You become a Paper Tiger, your stats are deflated but your reputation strikes fear into your enemies."
+
+onExpire:
+  - action: restoreStats
+    stat: str
+  - action: restoreStats
+    stat: mag
+  - action: restoreStats
+    stat: sta
+  - action: restoreStats
+    stat: agi
+  - action: restoreStats
+    stat: def
+  - action: restoreStats
+    stat: mdef
+  - action: restoreStats
+    stat: eva
+  - action: restoreStats
+    stat: meva
+  - action: log
+    text: "The Paper Tiger effect wears off. Your stats return to normal."

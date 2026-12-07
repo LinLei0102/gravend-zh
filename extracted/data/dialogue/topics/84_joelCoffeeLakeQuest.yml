@@ -1,0 +1,101 @@
+topics:
+  - id: questOffer:joelCoffeeLakeQuest
+    label: What use is an empty cup?
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 4
+              y: 1
+          - name: questNotActive
+            args:
+              id: joelCoffeeLakeQuest
+              type: side
+          - name: questNotCompleted
+            args:
+              id: joelCoffeeLakeQuest
+              type: side
+          - name: gearEquipped
+            args:
+              slot: accessory
+              gearId: conductorsCup
+              match: baseId
+
+  - id: quest:joelCoffeeLakeQuest
+    label: What use is an empty cup?
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 4
+              y: 1
+          - name: questActive
+            args:
+              id: joelCoffeeLakeQuest
+              type: side
+          - name: or
+            args:
+              conditions:
+                - name: inventoryLessThan
+                  args:
+                    item: joelFungalLakeKeepsake
+                    count: 1
+                - name: inventoryLessThan
+                  args:
+                    item: joelSouthernLakeKeepsake
+                    count: 1
+                - name: inventoryLessThan
+                  args:
+                    item: joelEasternOasisKeepsake
+                    count: 1
+
+  - id: questTurnIn:joelCoffeeLakeQuest
+    label: Returning the empty cup
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 4
+              y: 1
+          - name: questActive
+            args:
+              id: joelCoffeeLakeQuest
+              type: side
+          - name: questNotCompleted
+            args:
+              id: joelCoffeeLakeQuest
+              type: side
+          - name: inventoryAllAtLeast
+            args:
+              items:
+                - item: joelFungalLakeKeepsake
+                  count: 1
+                - item: joelSouthernLakeKeepsake
+                  count: 1
+                - item: joelEasternOasisKeepsake
+                  count: 1
+
+  - id: questComplete:joelCoffeeLakeQuest
+    label: The idea of Coffee
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 4
+              y: 1
+          - name: questCompleted
+            args:
+              id: joelCoffeeLakeQuest
+              type: side

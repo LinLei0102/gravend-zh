@@ -1,0 +1,11 @@
+id: jobChangerDeterminist
+name: Memory of Causes
+description: A memory of choices already made before they were chosen. It feels like it could help you become a Determinist, regardless of whether you've unlocked the job or not.
+category: consumable
+basePrice: 0
+use:
+  - action: switchJob
+    job: Determinist
+    requireUnlocked: false
+    message: "You become a Determinist."
+    lockedMessage: "You don't yet understand the sigil's meaning."

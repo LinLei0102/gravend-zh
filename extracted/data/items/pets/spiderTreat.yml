@@ -1,0 +1,15 @@
+id: spiderTreat
+name: Spider Treat
+tags:
+  - petTreat
+description: >
+  A vial of bitter ichor, but you know, spiders have to eat too.  It’s not like you’re going to drink it or anything. Reduces Plague Spider cooldown by 30 minutes.
+category: consumable
+basePrice: 0
+use:
+  - action: petCooldown
+    petId: spider
+    mode: reduce
+    reduceByTicks: 18000
+    message: "Threads tighten. The spider’s patience frays."
+    failMessage: "They’re already ready."

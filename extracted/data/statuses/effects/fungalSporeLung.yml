@@ -1,0 +1,10 @@
+id: fungalSporeLung
+label: Spore Lung
+description: "Your lungs are full of living spores. You lose 5% of maximum HP each second."
+duration: 5
+isPositive: false
+icon: ":mushroom:"
+
+onTick:
+  - action: percentHpDamage
+    percent: 5

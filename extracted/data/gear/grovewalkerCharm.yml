@@ -1,0 +1,11 @@
+id: grovewalkerCharm
+name: Puka Shell Necklace
+heartWeight: 4
+slot: accessory
+description: >
+  The attendant told you that these mollusks were endangered, but only hit the list after the necklace was made. +20 Tree Hugger Bonus.
+allowedJobs:
+  - Forester
+treeHuggerBonus: 20
+cosmicEffects:
+  - vaultBonuses

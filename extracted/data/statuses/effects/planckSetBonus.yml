@@ -1,0 +1,7 @@
+id: planckSetBonus
+label: Planck Lengthened Existence
+description: "You are now one with the very fabric of the universe.  Non-Magic Attacks do not cost your manashield MP"
+duration: 0
+isPositive: true
+isPersistent: true
+icon: "🔬"

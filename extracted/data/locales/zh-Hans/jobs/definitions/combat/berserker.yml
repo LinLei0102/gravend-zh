@@ -1,0 +1,6 @@
+key: Berserker
+name: 狂战士
+description: 一位狂暴的战士，将愤怒转化为毁灭性的攻击，以防御换取纯粹的力量。
+upgrades:
+- label: 萨满
+- label: 归野者

@@ -1,0 +1,16 @@
+{
+ "Make passives always active. Costs are paid from {x}.": "让被动技能始终生效。花费从{x}中扣除。",
+ "Make passives always active.": "让被动技能始终生效。",
+ "Click an entry to sanctify it. If you can't afford it, it will be disabled.": "点击条目即可将其圣化。若点数不足，该条目将不可用。",
+ "Showing {n}": "显示 {n}",
+ "Name, job or description…": "名称、职业或描述……",
+ "Name, job or description...": "名称、职业或描述……",
+ "Sanctify passives": "圣化被动技能",
+ "Sanctified passives": "已圣化的被动",
+ "Sanctify": "圣化",
+ "Always active.": "始终生效。",
+ "Cost": "花费",
+ "Insufficient": "不足",
+ "Already sanctified": "已圣化",
+ "You have not sanctified any passives yet.": "你还没有圣化任何被动技能。"
+}

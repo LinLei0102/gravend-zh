@@ -1,0 +1,19 @@
+key: FleshMerchant
+name: "Flesh Merchant"
+type: administration
+description: |
+  Handles the kind of procurement you never ask too many questions about.
+  Converts obscene amounts of gold into fresh Blank Golems.
+abilities:
+  - id: "acquireFlesh"
+    type: "Active"
+    cost: 1
+statGrowth:
+  str: 0
+  mag: 0
+  sta: 0
+  agi: 0
+  def: 0
+  mdef: 0
+  eva: 0
+  meva: 0

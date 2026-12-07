@@ -1,0 +1,9 @@
+id: waitingRoomComfort
+description: 每次通关等候室，魔法防御提升 0.5%。
+onExpire:
+- null
+- text: 你脱下袜子，再次感到暴露。
+label: 等候室之护
+onApply:
+- null
+- text: 那双熟悉的袜子不知何故让你感到更安全。

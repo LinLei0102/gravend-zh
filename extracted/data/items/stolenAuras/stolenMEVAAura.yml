@@ -1,0 +1,8 @@
+id: stolenMEVAAura
+name: Aura of Magic Evasion
+description: An aura of magic evasion.  Stolen or farmed, it doesn't matter.  It just makes you more evasive against magic attacks.
+category: aura
+basePrice: 2
+
+ownedStatBonus:
+  meva: 1000000

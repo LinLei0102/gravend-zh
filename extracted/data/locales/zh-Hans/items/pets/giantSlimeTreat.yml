@@ -1,0 +1,8 @@
+id: giantSlimeTreat
+name: 史莱姆口粮
+description: '你可能真的不想知道这是什么。别担心，把它喂给史莱姆就行了。
+
+  可减少巨型史莱姆 30 分钟的冷却时间。'
+use:
+- message: 史莱姆逐渐进入了一种更稳定的节奏。
+  failMessage: 它们已经准备好了。

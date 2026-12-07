@@ -1,0 +1,7 @@
+id: hayShirt
+name: Hay Shirt
+heartWeight: 12
+slot: body
+description: >-
+  A shirt woven from hay. This shirt feels awful on your skin.  Just horrible. But it provides excellent camouflage, strangely enough.
+critMultBonus: 5

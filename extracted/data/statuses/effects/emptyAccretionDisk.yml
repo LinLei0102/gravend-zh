@@ -1,0 +1,26 @@
+id: emptyAccretionDisk
+label: Accretion Disk
+description: "A billion points of every combat stat, bought at a price of 60% maximum and current HP every second."
+duration: 8
+isPositive: true
+icon: ":milky_way:"
+onApply:
+  - action: modifyStats
+    deltas:
+      str: 1000000000
+      mag: 1000000000
+      sta: 1000000000
+      agi: 1000000000
+      def: 1000000000
+      mdef: 1000000000
+      eva: 1000000000
+      meva: 1000000000
+  - action: log
+    text: ":milky_way: The accretion disk grants power as it begins to consume you."
+onTick:
+  - action: percentCurrentHpDamage
+    percent: 60
+    icon: ":milky_way:"
+  - action: percentHpDamage
+    percent: 60
+    icon: ":milky_way:"

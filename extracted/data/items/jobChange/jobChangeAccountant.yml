@@ -1,0 +1,11 @@
+id: jobChangerAccountant
+name: Memory of Ledgers
+description: A memory that reminds you numbers always tell the truth.  Your truth. It feels like it could help you become an Accountant, regardless of whether you've unlocked the job or not.
+category: consumable
+basePrice: 0
+use:
+  - action: switchJob
+    job: Accountant
+    requireUnlocked: false
+    message: "You become an Accountant."
+    lockedMessage: "You don't yet understand the sigil's meaning."

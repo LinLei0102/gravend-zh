@@ -1,0 +1,15 @@
+id: fieldWardCloak
+name: Field Ward Cloak
+heartWeight: 4
+slot: body
+description: A cloak woven from cursed burlap and corn husk.
+allowedJobs:
+  - Monk
+  - Wanderer
+statBonus:
+  def: 120
+  sta: 20
+grantsImmunities:
+  - fear
+cosmicEffects:
+  - vaultStats

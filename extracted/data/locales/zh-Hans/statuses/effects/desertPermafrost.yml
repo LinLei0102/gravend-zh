@@ -1,0 +1,6 @@
+id: desertPermafrost
+label: 永冻
+description: 寒冷渗得比血肉更深。每一秒，它索取你最大与当前生命的 5%。
+onTick:
+- null
+- null

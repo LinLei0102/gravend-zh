@@ -1,0 +1,20 @@
+id: ironGuard
+label: Iron Guard
+description: "Your stance hardens, increasing DEF by 100."
+duration: 17
+isPositive: true
+icon: ":ironGuard:"
+
+onApply:
+  - action: modifyStats
+    deltas:
+      def: 100
+  - action: log
+    text: ":ironGuard: You brace yourself behind an iron stance."
+
+onExpire:
+  - action: modifyStats
+    deltas:
+      def: -100
+  - action: log
+    text: ":ironGuard: You relax your guard."

@@ -1,0 +1,23 @@
+id: confiscationWarrant
+name: Confiscation Warrant
+heartWeight: 32
+slot: accessory
+description: >-
+  A legal document that authorizes you to seize items from your foes. With this warrant, you can claim a portion of your enemy's belongings upon landing a critical hit, providing you deal at least 5% of their max HP in damage.
+
+allowedJobs:
+  - Thief
+  - Knight
+
+combatMods:
+  procs:
+    - trigger: onCrit
+      chance: 1.0
+      label: "Confiscation"
+      effect:
+        kind: stealDrop
+        qty: 10
+        pick: weighted
+        respectDropRateMult: true
+        allowIfNoDropTable: true
+        requireDamageFracOfEnemyMaxHP: 0.05

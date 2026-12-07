@@ -1,0 +1,7 @@
+id: stolenCurriculum
+name: 偷来的教程
+description: '一本脏兮兮的实用技法小册子。勉强算得上教育。
+
+  阅读后为当前职业提供 100 点技能点。'
+use:
+- message: 你浏览了几页偷来的内容，学到了一点东西。

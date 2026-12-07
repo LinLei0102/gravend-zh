@@ -1,0 +1,57 @@
+topics:
+  - id: questOffer:scarecrowLonelyWorkers
+    label: "You seem lonely"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: jobUnlocked
+            args: { job: Accountant }
+          - name: questNotActive
+            args: { id: scarecrowLonelyWorkers, type: side }
+          - name: questNotCompleted
+            args: { id: scarecrowLonelyWorkers, type: side }
+
+  - id: quest:scarecrowLonelyWorkers
+    label: "About those extra hands..."
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: scarecrowLonelyWorkers, type: side }
+          - name: questStageNotComplete
+            args: { id: scarecrowLonelyWorkers, stageId: buildTheCrowd }
+
+  - id: questTurnIn:scarecrowLonelyWorkers
+    label: "I made you some company"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: scarecrowLonelyWorkers, type: side }
+          - name: allGolemSpecsAtLeast
+            args:
+              amount: 30
+              specs:
+                - Angler
+                - Forester
+                - Farmer
+                - Mycologist
+                - Papermaker
+                - Scribe
+                - Scrounger
+                - Chef
+                - Miner
+                - Blacksmith
+                - Accountant

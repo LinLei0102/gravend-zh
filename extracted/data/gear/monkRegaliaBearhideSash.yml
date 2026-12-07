@@ -1,0 +1,18 @@
+id: monkRegaliaBearhideSash
+name: Monk Regalia Bearhide Sash
+heartWeight: 32
+slot: accessory
+description: >-
+  A heavy sash made from the Real Grizzly's hide.  It does not make you any wiser, but it does make you a lot harder to knock down.  Increases the Monk multiplier cap to 1000.
+allowedJobs:
+  - Monk
+statBonus:
+  sta: 1500
+  def: 4000
+setId: monkRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces
+  - vaultSpecial
+grants:
+  - raiseMonkMultiplierCap

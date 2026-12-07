@@ -1,0 +1,15 @@
+id: assassinRegaliaTrousers
+name: Assassin Regalia Trousers
+heartWeight: 18
+slot: legs
+description: There are no pockets to interfere with your seams.
+allowedJobs:
+  - Assassin
+statBonus:
+  def: 2000
+setId: assassinRegalia
+critChance: 0.01
+critMultBonus: 20
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

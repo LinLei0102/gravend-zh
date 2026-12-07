@@ -1,0 +1,10 @@
+id: ghostlyStew
+name: Ghostly Stew
+description: A luminous, unsettling dish that grants invisibility.
+category: consumable
+basePrice: 80
+
+use:
+  - action: addStatus
+    statusId: invisibility
+    message: "You fade from view after consuming the eerie stew."

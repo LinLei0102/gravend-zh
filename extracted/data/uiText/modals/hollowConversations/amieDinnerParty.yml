@@ -1,0 +1,451 @@
+title: "A Conversation Still Happening"
+eyebrow: "The Second Page"
+
+speakers:
+  mom: "Mom"
+  dad: "Dad"
+
+actions:
+  previous: "Previous fragment"
+  next: "Listen"
+  skipToEnd: "Skip to end"
+  replay: "Listen again"
+  close: "Close"
+
+progress:
+  fragment: "Fragment {current} of {total}"
+
+scene:
+  id: "hollow-amie-dinner-party"
+
+  completion:
+    flag: "perk.impossibleLogistics"
+
+    effects:
+
+      - name: triggerScreenShatter
+        args:
+          variant: "explosive"
+          intensity: 3
+          durationMs: 1300
+
+      - name: addStepLog
+        args:
+          msg: "Perk unlocked: Impossible Logistics. Home power storage increased 1,000x."
+      - name: grantPerk
+        args: { id: impossibleLogistics }
+
+  beats:
+    - id: "mom-would-you-stop"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        Would you stop?
+
+    - id: "dad-washing-dishes"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        I'm washing dishes.
+
+    - id: "mom-breaking-them"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        You're trying to break them quietly.
+
+    - id: "dad-our-dishes"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        They're our dishes.
+
+    - id: "mom-not-an-answer"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        That isn't an answer.
+
+    - id: "dad-neither-was-hollow"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        Neither was anything he said tonight.
+
+    - id: "mom-question-god"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        By the Questioned God, Neil!
+
+    - id: "dad-there-that"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        There. That.
+
+    - id: "mom-what"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        What?
+
+    - id: "dad-defending-him"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        You've been defending him all night.
+
+    - id: "mom-not-defending"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        I'm not defending him.
+
+    - id: "dad-nothing-bad"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        You haven't said one bad thing about him.
+
+    - id: "mom-interesting"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        I thought he was interesting.
+
+    - id: "dad-i-know"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        I know.
+
+    - id: "mom-crime"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        Apparently that's a crime now.
+
+    - id: "dad-didnt-say"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        I didn't say that.
+
+    - id: "mom-not-say-much"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        You haven't had to say much of anything tonight.
+
+    - id: "dad-twelve-people"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        There were twelve people in my house, and one of them never stopped talking.
+
+    - id: "mom-our-house"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        Our house.
+
+    - id: "dad-tired"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        I'm just tired. I worked all day.
+
+    - id: "mom-worked-all-day"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        I worked all day.
+
+    - id: "dad-office"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        You work in an office.
+
+    - id: "mom-education"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        My work is somehow less valid because I actually use my education?
+
+    - id: "mom-just-dinner"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        And it was just dinner. People talk at dinner.
+
+    - id: "dad-not-like-that"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        Not like that.
+
+    - id: "mom-like-what"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        Like what?
+
+    - id: "dad-waiting"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        Like everybody's waiting to find out what he thinks.
+
+    - id: "mom-asked-questions"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        They asked him questions.
+
+    - id: "dad-you-asked"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        You asked him questions.
+
+    - id: "mom-yes-one"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        Yes.
+
+    - id: "dad-lot"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        A lot of them.
+
+    - id: "mom-yes-two"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        Yes.
+
+    - id: "dad-dont-talk"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        You don't talk to me like that.
+
+    - id: "mom-like-what-two"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        Like what?
+
+    - id: "dad-you-know"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        You know what I mean.
+
+    - id: "mom-really-dont"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        No. I really don't.
+
+    - id: "dad-interested"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        Like you're interested in what I have to say.
+
+    - id: "mom-used-to-be"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        I used to be when you were interested in anything.
+
+    - id: "dad-interesting"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        Interesting.
+
+    - id: "mom-silence-one"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        ...
+
+    - id: "dad-forget-it"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        Forget it.
+
+    - id: "mom-no"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        No.
+
+    - id: "dad-nell"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        Nell.
+
+    - id: "mom-say-it"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        Say it.
+
+    - id: "dad-happier"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        You looked happier talking to that bastard for an hour than you've looked talking to me in months.
+
+    - id: "mom-thats-what"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        That's what this is about?
+
+    - id: "dad-forget-it-two"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        I said forget it.
+
+    - id: "mom-you-want-him"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        You think I what? You think I want him? He's an old biped.
+
+    - id: "dad-didnt-say-two"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        I didn't say that.
+
+    - id: "mom-sleep-with-hollow"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        You think I want to sleep with Professor Hollow.
+
+    - id: "dad-drunk"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        Would you keep your voice down? You're drunk.
+
+    - id: "mom-amie-asleep"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        Amie's asleep.
+
+    - id: "dad-keep-it-that-way"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        I'd like to keep it that way.
+
+    - id: "mom-twice-age"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        He's twice my age.
+
+    - id: "dad-noticed-age"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        I noticed.
+
+    - id: "mom-not-even"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        He's not even...
+
+    - id: "dad-noticed-species"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        I noticed that too.
+
+    - id: "mom-accusing"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        Then what exactly are you accusing me of?
+
+    - id: "dad-projecting"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        You're projecting.
+
+    - id: "mom-know-about-that"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        You'd know all about that.
+
+    - id: "dad-what"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        What?
+
+    - id: "mom-degree"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        Just because you're not applying your degree doesn't mean you get to belittle those who are.
+
+    - id: "dad-pompous"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        He's a pompous ass. It has nothing to do with education.
+
+    - id: "mom-dreams"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        I didn't ask you to give up your dreams.
+
+    - id: "dad-reason"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        You gave me a pretty good reason.
+
+    - id: "mom-daughter"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        So our daughter is a good reason now?
+
+    - id: "dad-silence"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        ...
+
+    - id: "mom-going-to-bed"
+      speaker: "mom"
+      ink: "silver"
+      text: |
+        I'm going to bed.
+
+    - id: "dad-cleaning"
+      speaker: "dad"
+      ink: "rust"
+      text: |
+        Yeah, I'll finish cleaning up.

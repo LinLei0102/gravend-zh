@@ -1,0 +1,12 @@
+topics:
+  - id: hollowPage3:professor
+    label: "The Third Page"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 7, y: 7 }
+          - name: inventoryAtLeast
+            args: { item: hollowPage3, count: 1 }

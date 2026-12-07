@@ -1,0 +1,242 @@
+npcId: crookedMerchant
+entries:
+  - topicId: background
+    text: |
+      "Name's Vell. I deal in rare and... unusual information and products."
+
+      She spits on the ground.
+
+      "You know, saying unusual to one of your kind is like calling water wet."
+
+      She eyes you up and down.
+
+      "Still, if you want something off the beaten path, I'm your gal."
+
+  - topicId: quest:rynnSisterPursuit
+    text: |
+      "Rynn?"
+
+      Vell's expression goes flat.
+
+      "Bad luck girl."
+
+      She forces a smile.
+
+      "Tommy sent you, didn't he?"
+
+      "Of course he did."
+
+      "Man hears the word 'deal' and suddenly I'm the public library."
+
+      She studies you for a moment.
+
+      "Rynn made a deal."
+
+      "Not with me."
+
+      "I'd remember. I keep receipts."
+
+      She taps one on the counter.
+
+      "But I remember the rumors."
+
+      "Girl was looking for something she couldn't afford."
+
+      "Found somebody willing to take something other than Silver."
+
+      Vell glares at the door behind you.
+
+      "What's the one currency everyone has?"
+
+      "What I know for free is this: after that deal, Rynn was dead."
+
+      "'Dead.'"
+
+      She makes quotation marks with her fingers.
+
+      "You know, what they call the ones they ship off in boxes."
+
+      She shrugs.
+
+      "Both could be right."
+
+      "Silver's flexible like that."
+
+      "Go ask your Rynn what she remembers buying."
+    acceptButtonText: "I'll ask Rynn"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args: { id: rynnSisterPursuit, type: side }
+          - name: questStageComplete
+            args: { id: rynnSisterPursuit, stageId: talkToDockBoss }
+          - name: questStageNotComplete
+            args: { id: rynnSisterPursuit, stageId: talkToVell }
+    effect:
+      - name: completeQuestStage
+        args: { id: rynnSisterPursuit, stageId: talkToVell }
+      - name: revealQuestStage
+        args: { id: rynnSisterPursuit, stageId: returnToRynn }
+      - name: addStepLog
+        args:
+          msg: "Vell remembers rumors that Rynn made a deal for something she couldn't afford. Whatever the price was, Rynn was considered dead afterward."
+
+  - topicId: quest:rynnSisterPursuit
+    text: |
+      "Rynn?"
+
+      Vell's expression goes flat.
+
+      "'Dead'. Years."
+
+      She sighs deeply.
+
+      "You know dead is what they call the ones they ship off in boxes, right?"
+
+      She looks you in the eye.
+
+      "Some people just don't matter."
+    acceptButtonText: "So nobody remembers her sister?"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: rynnSisterPursuit, type: side }
+          - name: questStageComplete
+            args: { id: rynnSisterPursuit, stageId: talkToDockBoss }
+          - name: questStageNotComplete
+            args: { id: rynnSisterPursuit, stageId: talkToVell }
+    effect:
+      - name: completeQuestStage
+        args: { id: rynnSisterPursuit, stageId: talkToVell }
+      - name: revealQuestStage
+        args: { id: rynnSisterPursuit, stageId: returnToRynn }
+      - name: addStepLog
+        args:
+          msg: "Vell confirms it: the Silver City considers Rynn long dead.  Nobody acknowledges a sister. Time to tell Rynn."
+
+  - topicId: quest:rynnSisterPursuit
+    text: |
+      "Still here?"
+
+      Vell sighs.
+
+      "Look, whatever Rynn bought, I didn't sell it."
+
+      "That's important."
+
+      She points at you.
+
+      "Very important."
+
+      "You look like the sort who hears a sad story and starts deciding who deserves to keep breathing."
+
+      "Feel like you mumble 'I can fix her' to yourself."
+
+      "So let's save us both some time."
+
+      "I don't know who made the deal."
+
+      "I don't know what they took."
+
+      "And if your Rynn remembers either one, you did not hear my name anywhere near it."
+
+      She pauses.
+
+      "Unless she wants to buy something."
+
+      "Then you've absolutely heard my name."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args: { id: rynnSisterPursuit, type: side }
+          - name: questStageComplete
+            args: { id: rynnSisterPursuit, stageId: talkToVell }
+          - name: questStageNotComplete
+            args: { id: rynnSisterPursuit, stageId: returnToRynn }
+
+  - topicId: quest:rynnSisterPursuit
+    text: |
+      "Never was a 'sister', at least not anything you'd consider a person."
+
+      "What happened doesn't matter, and neither does she."
+
+      She shrugs, and spits again.
+
+      "You look like the dangerous sort to try and enact some kind of justice, but I can make it worth your while if you just drop it."
+
+      She eyes you carefully.
+
+      "You're obviously not going to drop it, so let me rephrase, make it worth your while to let me live.  Just me, personally."
+
+      She leans in close.
+
+      "That's what I thought, come back when you're done talking to ghosts, I may have some things for you then."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: rynnSisterPursuit, type: side }
+          - name: questStageComplete
+            args: { id: rynnSisterPursuit, stageId: talkToVell }
+          - name: questStageNotComplete
+            args: { id: rynnSisterPursuit, stageId: returnToRynn }
+
+  - topicId: quest:aNewLook
+    text: |
+      "A new name?"
+
+      Vell smiles like she just found a loose tooth to pull.
+
+      "Sure. I can sell you something tasteful. Something forgettable."
+      "Something that passes inspection because nobody wants to admit they inspected it."
+
+      She taps her ledger.
+
+      "Of course, names cost. Faces cost extra. Souls are negotiable."
+    acceptButtonText: "..."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: aNewLook, type: side }
+          - name: questStageComplete
+            args: { id: aNewLook, stageId: talkToDockBoss }
+          - name: questStageNotComplete
+            args: { id: aNewLook, stageId: talkToVell }
+    choices:
+      - label: "Walk away"
+        effect:
+          - name: closeDialogue
+
+      - label: "Ask the price"
+        effect:
+          - name: addStepLog
+            args:
+              msg: "Vell quoted you a price for a name that made your skin crawl. You considered paying it. Briefly."
+          - name: closeDialogue
+
+      - label: "Kill Vell and take a name for free"
+        effect:
+          - name: completeQuestStage
+            args: { id: aNewLook, stageId: talkToVell }
+
+          - name: revealQuestStage
+            args: { id: aNewLook, stageId: returnToStranger }
+
+          - name: addStepLog
+            args:
+              msg: "Vell is dead. You took her ledger, and with it a handful of names that never belonged to anyone. Time to report back to the Stranger."
+
+          - name: closeDialogue

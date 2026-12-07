@@ -1,0 +1,66 @@
+topics:
+  - id: questOffer:fungalHearts
+    label: "Fungal Hearts"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -3, y: -2 }
+          - name: questCompleted
+            args: { id: fungalSanctum, type: main }
+          - name: questNotActive
+            args: { id: fungalHearts, type: side }
+          - name: questNotCompleted
+            args: { id: fungalHearts, type: side }
+
+  - id: quest:fungalHearts
+    label: "Fungal Hearts"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -3, y: -2 }
+          - name: questCompleted
+            args: { id: fungalSanctum, type: main }
+          - name: questActive
+            args: { id: fungalHearts, type: side }
+          - name: lurkerNotDefeated
+            args: { id: cordycepsPossum }
+
+  - id: questTurnIn:fungalHearts
+    label: "Report Back"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -3, y: -2 }
+          - name: questCompleted
+            args: { id: fungalSanctum, type: main }
+          - name: questActive
+            args: { id: fungalHearts, type: side }
+          - name: or
+            args:
+              conditions:
+                - name: questStageComplete
+                  args: { id: fungalHearts, stageId: defeatCordycepsPossum }
+                - name: lurkerDefeated
+                  args: { id: cordycepsPossum }
+  - id: questComplete:fungalHearts
+    label: "Fungal Hearts"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -3, y: -2 }
+          - name: questCompleted
+            args: { id: fungalSanctum, type: main }
+          - name: questCompleted
+            args: { id: fungalHearts, type: side }

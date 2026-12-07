@@ -1,0 +1,48 @@
+widgets:
+  activeQuest: "Active Quest"
+  equippedGear: "Equipped Gear"
+  lastCombatLog: "Last Combat Log"
+  quickSlots: "Quick Slots"
+  recentActivity: "Recent Activity"
+  statusEffects: "Status Effects"
+  structuresAndRoads: "Structures & Roads"
+
+search:
+  inventory: "Search inventory..."
+  gear: "Search gear..."
+
+actions:
+  addToQueue: "Add to Queue"
+  replaceRoad: "Replace Road"
+  dragPill: "Drag pill"
+  dragWidget: "Drag widget"
+  expandStatusBar: "Expand status bar"
+  collapseStatusBar: "Collapse status bar"
+  returnToCityDistricts: "Return to city districts"
+
+states:
+  notEnoughAp: "Not enough AP"
+  unavailableInBattle: "Unavailable in battle"
+  alreadyFighting: "Already Fighting"
+  noUpgrade: "No upgrade"
+  noSavedWidgetLayoutFound: "No saved widget layout found."
+  allSlotsFullUnequipSomethingFirst: "All slots full, unequip something first"
+
+inventory:
+  favoriteItem: "Favorite item"
+  unfavoriteItem: "Unfavorite item"
+
+map:
+  cycleMinimapOverlays: "Cycle minimap overlays"
+  overlayOff: "Overlay: Off"
+  overlayTier: "Overlay: Tier"
+  overlayCleared: "Overlay: Cleared"
+  showArtOnMinimap: "Show art on minimap"
+
+labels:
+  allJobs: "All jobs"
+  allCategories: "All categories"
+  questSteps: "Quest Steps"
+  defeatedLurkers: "Defeated Lurkers"
+  completedStructures: "Completed Structures"
+  underConstruction: "Under Construction"

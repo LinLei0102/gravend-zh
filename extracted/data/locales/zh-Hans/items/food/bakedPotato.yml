@@ -1,0 +1,6 @@
+id: bakedPotato
+name: 烤土豆
+description: 一个美味的烤土豆。恢复 10,000 点生命值，并施加厚重的“饱足”增益。
+use:
+- null
+- message: 吃了烤土豆后，你感到非常饱足。美味地饱足……

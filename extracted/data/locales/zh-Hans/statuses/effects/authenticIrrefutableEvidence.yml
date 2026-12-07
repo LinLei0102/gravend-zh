@@ -1,0 +1,5 @@
+id: authenticIrrefutableEvidence
+label: 不可辩驳的证据
+description: 所有主动状态立即被移除。这一点无法被否认。
+onApply:
+- text: 证据不可否认。所有状态已被移除。

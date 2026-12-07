@@ -1,0 +1,13 @@
+id: xpBook
+name: XP Manual
+description: |
+  A dense Officer-commissioned manual containing crystallized experience.
+  Reading it restores 200,000 XP to your character.
+
+category: consumable
+basePrice: 0
+
+use:
+  - action: gainXP
+    amount: 200000
+    message: You study the manual and feel old breakthroughs returning to you.

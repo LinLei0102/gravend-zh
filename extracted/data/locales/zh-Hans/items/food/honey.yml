@@ -1,0 +1,6 @@
+id: honey
+name: 蜂蜜
+description: 由蜜蜂生产的甜而粘稠的液体。恢复 20 点生命值，并施加轻微的“饱足”增益。
+use:
+- null
+- message: 你吃了蜂蜜，感到略有饱意！

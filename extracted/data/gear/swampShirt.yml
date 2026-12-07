@@ -1,0 +1,9 @@
+id: swampShirt
+name: Swamp Shirt
+heartWeight: 12
+slot: body
+description: Waxed and layered to keep damp rot away from the skin.
+grantsImmunities:
+  - swampRot
+cosmicEffects:
+  - vaultImmunities

@@ -1,0 +1,7 @@
+id: poisonBladeStatus
+onCombatTurn:
+- then:
+  - null
+  - text: 由于你的毒性手套，敌人中毒了！
+label: 毒性手套
+description: 攻击时有 15% 概率使敌人中毒。你必须穿透敌人防御。

@@ -1,0 +1,444 @@
+title: 仍在继续的对话
+eyebrow: The Second Page
+speakers:
+  mom: Mom
+  dad: Dad
+actions:
+  previous: Previous fragment
+  next: Listen
+  skipToEnd: Skip to end
+  replay: Listen again
+  close: Close
+progress:
+  fragment: Fragment {current} of {total}
+scene:
+  id: hollow-amie-dinner-party
+  completion:
+    flag: perk.impossibleLogistics
+    effects:
+    - name: triggerScreenShatter
+      args:
+        variant: explosive
+        intensity: 3
+        durationMs: 1300
+    - name: addStepLog
+      args:
+        msg: 特长已解锁：不可能的物流。居所电力储存量提升 1,000 倍。
+    - name: grantPerk
+      args:
+        id: impossibleLogistics
+  beats:
+  - id: mom-would-you-stop
+    speaker: mom
+    ink: silver
+    text: '你能不能停一下？
+
+      '
+  - id: dad-washing-dishes
+    speaker: dad
+    ink: rust
+    text: '我在洗碗。
+
+      '
+  - id: mom-breaking-them
+    speaker: mom
+    ink: silver
+    text: '你是想悄没声地摔坏它们。
+
+      '
+  - id: dad-our-dishes
+    speaker: dad
+    ink: rust
+    text: '「我们」的碗。
+
+      '
+  - id: mom-not-an-answer
+    speaker: mom
+    ink: silver
+    text: '这不算回答。
+
+      '
+  - id: dad-neither-was-hollow
+    speaker: dad
+    ink: rust
+    text: '他今晚说的话也不算。
+
+      '
+  - id: mom-question-god
+    speaker: mom
+    ink: silver
+    text: '看在受诘之神份上，尼尔！
+
+      '
+  - id: dad-there-that
+    speaker: dad
+    ink: rust
+    text: '就那儿。就这个。
+
+      '
+  - id: mom-what
+    speaker: mom
+    ink: silver
+    text: '什么？
+
+      '
+  - id: dad-defending-him
+    speaker: dad
+    ink: rust
+    text: '你整晚都在替他说话。
+
+      '
+  - id: mom-not-defending
+    speaker: mom
+    ink: silver
+    text: '我没替他说话。
+
+      '
+  - id: dad-nothing-bad
+    speaker: dad
+    ink: rust
+    text: '你一句他的坏话都没说。
+
+      '
+  - id: mom-interesting
+    speaker: mom
+    ink: silver
+    text: '我觉得他挺有意思。
+
+      '
+  - id: dad-i-know
+    speaker: dad
+    ink: rust
+    text: '我知道。
+
+      '
+  - id: mom-crime
+    speaker: mom
+    ink: silver
+    text: '看来这如今也算罪过。
+
+      '
+  - id: dad-didnt-say
+    speaker: dad
+    ink: rust
+    text: '我没那么说。
+
+      '
+  - id: mom-not-say-much
+    speaker: mom
+    ink: silver
+    text: '你今晚压根不必多说什么。
+
+      '
+  - id: dad-twelve-people
+    speaker: dad
+    ink: rust
+    text: '我家里有十二个人，其中一个的嘴就没停过。
+
+      '
+  - id: mom-our-house
+    speaker: mom
+    ink: silver
+    text: '是「我们」的家。
+
+      '
+  - id: dad-tired
+    speaker: dad
+    ink: rust
+    text: '我只是累了。我干了一整天。
+
+      '
+  - id: mom-worked-all-day
+    speaker: mom
+    ink: silver
+    text: '我也干了一整天。
+
+      '
+  - id: dad-office
+    speaker: dad
+    ink: rust
+    text: '你在办公室上班。
+
+      '
+  - id: mom-education
+    speaker: mom
+    ink: silver
+    text: '因为我真用上了我学的东西，我的工作就低一等？
+
+      '
+  - id: mom-just-dinner
+    speaker: mom
+    ink: silver
+    text: '而且那只是顿晚饭。晚饭上人们总要说话。
+
+      '
+  - id: dad-not-like-that
+    speaker: dad
+    ink: rust
+    text: '不是那种说法。
+
+      '
+  - id: mom-like-what
+    speaker: mom
+    ink: silver
+    text: '哪样？
+
+      '
+  - id: dad-waiting
+    speaker: dad
+    ink: rust
+    text: '像所有人都在等着听他怎么看。
+
+      '
+  - id: mom-asked-questions
+    speaker: mom
+    ink: silver
+    text: '他们问了他问题。
+
+      '
+  - id: dad-you-asked
+    speaker: dad
+    ink: rust
+    text: '你也问了他问题。
+
+      '
+  - id: mom-yes-one
+    speaker: mom
+    ink: silver
+    text: '是。
+
+      '
+  - id: dad-lot
+    speaker: dad
+    ink: rust
+    text: '问了不少。
+
+      '
+  - id: mom-yes-two
+    speaker: mom
+    ink: silver
+    text: '是。
+
+      '
+  - id: dad-dont-talk
+    speaker: dad
+    ink: rust
+    text: '你跟我说话不是那个样子。
+
+      '
+  - id: mom-like-what-two
+    speaker: mom
+    ink: silver
+    text: '哪样？
+
+      '
+  - id: dad-you-know
+    speaker: dad
+    ink: rust
+    text: '你知道我什么意思。
+
+      '
+  - id: mom-really-dont
+    speaker: mom
+    ink: silver
+    text: '不。我真不知道。
+
+      '
+  - id: dad-interested
+    speaker: dad
+    ink: rust
+    text: '像是你真想听我说点什么。
+
+      '
+  - id: mom-used-to-be
+    speaker: mom
+    ink: silver
+    text: '以前你对什么都还有兴趣的时候，我是的。
+
+      '
+  - id: dad-interesting
+    speaker: dad
+    ink: rust
+    text: '有意思。
+
+      '
+  - id: mom-silence-one
+    speaker: mom
+    ink: silver
+    text: '……
+
+      '
+  - id: dad-forget-it
+    speaker: dad
+    ink: rust
+    text: '算了。
+
+      '
+  - id: mom-no
+    speaker: mom
+    ink: silver
+    text: '不。
+
+      '
+  - id: dad-nell
+    speaker: dad
+    ink: rust
+    text: '奈尔。
+
+      '
+  - id: mom-say-it
+    speaker: mom
+    ink: silver
+    text: '说出来。
+
+      '
+  - id: dad-happier
+    speaker: dad
+    ink: rust
+    text: '你跟那混蛋聊了一个钟头，脸上的神情比这几个月里跟我说话时都高兴。
+
+      '
+  - id: mom-thats-what
+    speaker: mom
+    ink: silver
+    text: '你就是为了这个？
+
+      '
+  - id: dad-forget-it-two
+    speaker: dad
+    ink: rust
+    text: '我说了算了。
+
+      '
+  - id: mom-you-want-him
+    speaker: mom
+    ink: silver
+    text: '你以为我什么？你以为我想要他？他是个老双足兽。
+
+      '
+  - id: dad-didnt-say-two
+    speaker: dad
+    ink: rust
+    text: '我没那么说。
+
+      '
+  - id: mom-sleep-with-hollow
+    speaker: mom
+    ink: silver
+    text: '你以为我想跟霍洛教授上床。
+
+      '
+  - id: dad-drunk
+    speaker: dad
+    ink: rust
+    text: '你能不能小点声？你喝醉了。
+
+      '
+  - id: mom-amie-asleep
+    speaker: mom
+    ink: silver
+    text: '艾米睡着了。
+
+      '
+  - id: dad-keep-it-that-way
+    speaker: dad
+    ink: rust
+    text: '我希望她一直睡着。
+
+      '
+  - id: mom-twice-age
+    speaker: mom
+    ink: silver
+    text: '他年纪是我的两倍。
+
+      '
+  - id: dad-noticed-age
+    speaker: dad
+    ink: rust
+    text: '我注意到了。
+
+      '
+  - id: mom-not-even
+    speaker: mom
+    ink: silver
+    text: '他甚至不是……
+
+      '
+  - id: dad-noticed-species
+    speaker: dad
+    ink: rust
+    text: '那个我也注意到了。
+
+      '
+  - id: mom-accusing
+    speaker: mom
+    ink: silver
+    text: '那你到底在指责我什么？
+
+      '
+  - id: dad-projecting
+    speaker: dad
+    ink: rust
+    text: '你在投射。
+
+      '
+  - id: mom-know-about-that
+    speaker: mom
+    ink: silver
+    text: '这方面你最有体会。
+
+      '
+  - id: dad-what
+    speaker: dad
+    ink: rust
+    text: '什么？
+
+      '
+  - id: mom-degree
+    speaker: mom
+    ink: silver
+    text: '你没用上自己的学位，不代表你就有权贬低用上的人。
+
+      '
+  - id: dad-pompous
+    speaker: dad
+    ink: rust
+    text: '他是个自大的蠢货。跟学历没半点关系。
+
+      '
+  - id: mom-dreams
+    speaker: mom
+    ink: silver
+    text: '我没要求你放弃梦想。
+
+      '
+  - id: dad-reason
+    speaker: dad
+    ink: rust
+    text: '你给了我一个相当充分的理由。
+
+      '
+  - id: mom-daughter
+    speaker: mom
+    ink: silver
+    text: '所以我们现在女儿成了个好理由？
+
+      '
+  - id: dad-silence
+    speaker: dad
+    ink: rust
+    text: '……
+
+      '
+  - id: mom-going-to-bed
+    speaker: mom
+    ink: silver
+    text: '我去睡了。
+
+      '
+  - id: dad-cleaning
+    speaker: dad
+    ink: rust
+    text: '嗯，我把剩下的收拾完。
+
+      '

@@ -1,0 +1,9 @@
+id: altitudeSickness
+onExpire:
+- null
+- text: 空气变得厚重，你呼吸顺畅了些。
+description: 稀薄的空气让你头晕目眩。你的魔法闪避几乎完全归零。
+label: 高原反应
+onApply:
+- null
+- text: ⛰️ 稀薄的空气让你头晕目眩。

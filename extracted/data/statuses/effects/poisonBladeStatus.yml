@@ -1,0 +1,16 @@
+id: poisonBladeStatus
+label: Poison Glove
+description: "15% chance to poison enemies on attack. You must penetrate enemy defense."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: ":poisonBladeStatus:"
+
+onCombatTurn:
+  - action: chance
+    percent: 15
+    then:
+      - action: addEnemyStatus
+        statusId: poisonEnemy
+      - action: log
+        text: "The Enemy is poisoned by your glove!"

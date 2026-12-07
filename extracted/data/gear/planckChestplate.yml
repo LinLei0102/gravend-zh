@@ -1,0 +1,8 @@
+id: planckChestplate
+name: Planck Chestplate
+heartWeight: 8
+slot: body
+description: You really have to squeeze into this chestplate.
+setId: planckRegalia
+cosmicEffects:
+  - vaultSetPieces

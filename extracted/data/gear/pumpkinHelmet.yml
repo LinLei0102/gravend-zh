@@ -1,0 +1,10 @@
+id: pumpkinHelmet
+name: Pumpkin Helmet
+heartWeight: 6
+slot: head
+description: And you're wearing a pumpkin on your head?
+statBonus:
+  sta: 10
+  def: 250
+cosmicEffects:
+  - vaultStats

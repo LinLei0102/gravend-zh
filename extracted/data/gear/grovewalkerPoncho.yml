@@ -1,0 +1,11 @@
+id: grovewalkerPoncho
+name: Hemp Hoodie
+heartWeight: 4
+slot: body
+description: >
+  There are loud bands of orange, green and black, the colors clash, and it reeeks of sandalwood. +20 Tree Hugger Bonus.
+allowedJobs:
+  - Forester
+treeHuggerBonus: 20
+cosmicEffects:
+  - vaultBonuses

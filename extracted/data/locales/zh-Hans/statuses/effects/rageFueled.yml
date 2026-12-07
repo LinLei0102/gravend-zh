@@ -1,0 +1,23 @@
+id: rageFueled
+onApply:
+- null
+- null
+- null
+- null
+- null
+- null
+- null
+- null
+- text: 你怒不可遏，全属性 ×2！
+onExpire:
+- null
+- null
+- null
+- null
+- null
+- null
+- null
+- null
+- text: 狂怒逐渐消退。你的身体跌回凡俗的极限。
+label: 狂怒驱动
+description: 你全身的每一根纤毛都在狂怒中涌动。所有属性提升两倍。

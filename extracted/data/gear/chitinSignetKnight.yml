@@ -1,0 +1,13 @@
+id: chitinSignetKnight
+name: Chitin Signet
+heartWeight: 8
+slot: accessory
+description: The artist named it a “noble’s indulgence” right before tripling the asking price.
+allowedJobs:
+  - Knight
+statBonus:
+  def: 1000
+setId: mycelialSeizureSet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

@@ -1,0 +1,15 @@
+id: poisonGlove
+name: Poison Glove
+heartWeight: 2
+slot: accessory
+description: A tainted glove that inflicts poison.
+allowedJobs:
+  - Chemist
+statBonus:
+  mag: 2
+grantsAbilities:
+  - poisonBladeGear
+grantsStatuses:
+  - poisonBladeStatus
+cosmicEffects:
+  - vaultStats

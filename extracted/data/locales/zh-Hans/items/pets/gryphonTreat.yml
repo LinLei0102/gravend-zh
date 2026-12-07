@@ -1,0 +1,8 @@
+id: gryphonTreat
+name: 狮鹫口粮
+description: '炸鱼薯条，用报纸的天气版包着。
+
+  可使风暴鸥狮鹫的冷却时间减少 15 分钟。'
+use:
+- message: 风开始搅动。狮鹫不耐烦地盘旋着。
+  failMessage: 它们已经准备好了。

@@ -1,0 +1,17 @@
+id: metaphysicalTome
+name: Metaphysics of Materialism
+description: >
+  Reading a book you wrote on yourself, of yourself, and about yourself is a navel-gazing exercise of the highest order.   You're really starting to feel like a Philosopher now. Increases your Reality Cap by 2500 for a short time. Using additional books extends the duration.
+category: consumable
+basePrice: 0
+tags:
+  - knowledge
+  - reality
+
+use:
+  - action: addRealityCapBoost
+    boostId: metaphysicalTome
+    label: "Metaphysical Insight"
+    amount: 2500
+    durationTicks: 2500
+    message: "📖 Your mind expands beyond its limits."

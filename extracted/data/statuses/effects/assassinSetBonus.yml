@@ -1,0 +1,20 @@
+id: assassinSetBonus
+label: Silent Overkill
+description: "Triple Evasion while wearing the full Assassin Regalia."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: "🗡️"
+
+onApply:
+  - action: scaleStats
+    stat: eva
+    factor: 3.0
+  - action: log
+    text: "You slip into the spaces between moments."
+
+onExpire:
+  - action: restoreStats
+    stat: eva
+  - action: log
+    text: "The world remembers where you are."

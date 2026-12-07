@@ -1,0 +1,21 @@
+id: anointedFlesh
+label: Anointed Flesh
+description: "Paladin Only: Changing jobs will remove.  Heal 5% of your max HP every second. Bet you feel pretty smug, but it sort of seems like a substance abuse problem, doesn't it?"
+duration: 600
+isPositive: true
+icon: "⚜️"
+
+allowedJobs:
+  - Paladin
+
+onApply:
+  - action: log
+    text: "Holy order settles into your flesh. Every wound remembers how to close."
+
+onTick:
+  - action: healPercent
+    percent: 5
+
+onExpire:
+  - action: log
+    text: "The anointing fades. Your body is your own again."

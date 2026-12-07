@@ -1,0 +1,29 @@
+id: ascendantNullBlessing
+onApply:
+- null
+- null
+- null
+- null
+- null
+- null
+- null
+- null
+- text: 🜁 你受到了无与伦比的祝福。但你发现很难使用你的主动技能。
+onExpire:
+- null
+- null
+- null
+- null
+- null
+- null
+- null
+- null
+- text: 空无祝福破碎了。你的身体记起了它的极限。
+description: '力量涌满了你的全身。
+
+  但你的双手却忘记了如何运作。
+
+  所有属性提升二十倍，但你的主动技能被压制。
+
+  '
+label: 至高空无祝福

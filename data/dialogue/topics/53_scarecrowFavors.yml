@@ -1,0 +1,49 @@
+topics:
+  - id: questOffer:scarecrowFavors
+    label: "Favor for a Friend"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questCompleted
+            args: { id: scarecrowBuzzing, type: main }
+          - name: questNotActive
+            args: { id: scarecrowFavors, type: main }
+          - name: questNotCompleted
+            args: { id: scarecrowFavors, type: main }
+
+  - id: quest:scarecrowFavors
+    label: "Favor for a Friend"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 4, y: 1 }
+          - name: questActive
+            args: { id: scarecrowFavors, type: main }
+          - name: lurkerNotDefeated
+            args: { id: sandworm }
+
+  - id: questTurnIn:scarecrowFavors
+    label: "Report Back"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 4, y: 1 }
+          - name: questActive
+            args: { id: scarecrowFavors, type: main }
+          - name: or
+            args:
+              conditions:
+                - name: questStageComplete
+                  args: { id: scarecrowFavors, stageId: defeatSandworm }
+                - name: lurkerDefeated
+                  args: { id: sandworm }

@@ -1,0 +1,8 @@
+id: wandererGolemMorale
+label: Wanderer Morale
+description: Wanderer golems provide twice their normal stat bonuses.
+duration: 600
+isPositive: true
+icon: ":sated1:"
+tags:
+  - boostWandererGolemBonus

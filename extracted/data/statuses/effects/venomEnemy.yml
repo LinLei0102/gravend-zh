@@ -1,0 +1,10 @@
+id: venomEnemy
+label: Venom
+description: "Venom weakens the enemy, dealing 25% of its CURRENT HP per second."
+duration: 5
+isPositive: false
+icon: ":venom:"
+onTick:
+  - action: percentHpDamage
+    target: enemy
+    percent: 25

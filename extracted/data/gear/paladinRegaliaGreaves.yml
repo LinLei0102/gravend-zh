@@ -1,0 +1,14 @@
+id: paladinRegaliaGreaves
+name: Paladin Regalia Greaves
+heartWeight: 18
+slot: legs
+description: These greaves aren't very flexible.  Neither is the kind of person who would wear them.
+allowedJobs:
+  - Paladin
+statBonus:
+  str: 50
+  def: 2000
+setId: paladinRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

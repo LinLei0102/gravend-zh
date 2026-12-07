@@ -1,0 +1,11 @@
+id: livingWedge
+name: Living Wedge
+heartWeight: 24
+slot: accessory
+description: This is a wedge of heartwood that seems to pulse with a life of its own.
+statBonus:
+  meva: 10000
+grantsStatuses:
+  - livingGrainstep
+cosmicEffects:
+  - vaultStats

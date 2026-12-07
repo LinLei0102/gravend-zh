@@ -1,0 +1,7 @@
+fallbacks:
+  noteTitle: 便笺
+header:
+  eyebrow: 物品便笺
+actions:
+  close: 关闭
+  foldAway: 折好收起

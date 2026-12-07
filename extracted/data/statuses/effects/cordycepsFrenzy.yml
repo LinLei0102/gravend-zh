@@ -1,0 +1,15 @@
+id: cordycepsFrenzy
+label: Cordyceps Frenzy
+description: "Something else is tugging at your muscles. You sometimes lash out at yourself and slowly lose HP."
+duration: 8
+isPositive: false
+isPersistent: false
+icon: ":mushroom:"
+
+onBeforeAction:
+  - action: confusionAction
+    percent: 35
+
+onTick:
+  - action: percentHpDamage
+    percent: 2

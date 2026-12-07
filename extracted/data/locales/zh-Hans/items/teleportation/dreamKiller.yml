@@ -1,0 +1,13 @@
+id: dreamKiller
+name: 弑梦者
+description: 将你传送至梦之死地。地牢中无效。
+category: consumable
+basePrice: 1200000
+tags:
+- teleport
+use:
+- action: escapeEncounter
+- action: teleportTo
+  coord: 1,-6
+  bypassQuestGateIds:
+  - cruelArtillery

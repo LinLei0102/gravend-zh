@@ -1,0 +1,10 @@
+id: underFire
+onApply:
+- text: 你听到子弹的呼啸声——它们是从哪儿射来的？
+description: 你正被隐蔽的狙击手射击。每秒受到  20M 点伤害。
+label: 枪林弹雨
+onExpire:
+- text: 枪声停了。
+onTick:
+- null
+- text: 子弹穿透了你。-20M 生命值

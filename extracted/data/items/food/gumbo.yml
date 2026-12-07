@@ -1,0 +1,14 @@
+id: suspiciousGumbo
+name: Suspicious Gumbo
+description: Delicious Fish. Restores 5000 HP and applies a hefty “fullness” buff.
+category: food
+basePrice: 6000
+healAmount: 5000
+nutritionValue: 50000
+use:
+  - action: heal
+    amount: 5000
+
+  - action: addStatus
+    statusId: sated4
+    message: "You feel very full after eating the gumbo.  Suspiciously full..."

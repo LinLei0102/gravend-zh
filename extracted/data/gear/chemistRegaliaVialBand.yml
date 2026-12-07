@@ -1,0 +1,14 @@
+id: chemistRegaliaVialBand
+name: Chemist Regalia Vial-Band
+heartWeight: 18
+slot: accessory
+description: A belt lined with tiny vials that clink ominously with each step.
+allowedJobs:
+  - Chemist
+statBonus:
+  mag: 10
+  def: 2000
+setId: chemistRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

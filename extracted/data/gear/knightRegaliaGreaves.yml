@@ -1,0 +1,13 @@
+id: knightRegaliaGreaves
+name: Knight Regalia Greaves
+heartWeight: 18
+slot: legs
+description: Armor for those who expect the road to bow before them.
+allowedJobs:
+  - Knight
+statBonus:
+  def: 4000
+setId: knightRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

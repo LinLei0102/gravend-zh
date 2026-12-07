@@ -1,0 +1,8 @@
+id: planckStud
+name: Planck Stud
+heartWeight: 8
+slot: accessory
+description: No one is even gonna notice you’re wearing this tiny earring.
+setId: planckRegalia
+cosmicEffects:
+  - vaultSetPieces

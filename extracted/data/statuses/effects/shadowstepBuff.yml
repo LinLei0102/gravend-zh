@@ -1,0 +1,23 @@
+id: shadowstepBuff
+label: Shadowstep
+description: "You blur into motion, gaining +300 evasion. Prevents random encounters while moving."
+duration: 15
+isPositive: true
+icon: ":shadowstepBuff:"
+
+tags:
+  - suppressMovementEncounters
+
+onApply:
+  - action: modifyStats
+    deltas:
+      eva: 300
+  - action: log
+    text: ":shadowstepBuff: You dart through the shadows!"
+
+onExpire:
+  - action: modifyStats
+    deltas:
+      eva: -300
+  - action: log
+    text: "You return to visibility."

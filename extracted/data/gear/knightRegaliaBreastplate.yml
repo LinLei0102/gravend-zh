@@ -1,0 +1,13 @@
+id: knightRegaliaBreastplate
+name: Knight Regalia Breastplate
+heartWeight: 18
+slot: body
+description: A suit of plate polished to a mirror sheen.
+allowedJobs:
+  - Knight
+statBonus:
+  def: 4000
+setId: knightRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

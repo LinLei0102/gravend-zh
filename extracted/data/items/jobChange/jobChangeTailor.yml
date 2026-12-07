@@ -1,0 +1,11 @@
+id: jobChangerTailor
+name: Memory of Seams
+description: A memory of measured cuts. It feels like it could help you become a Tailor, regardless of whether you've unlocked the job or not.
+category: consumable
+basePrice: 0
+use:
+  - action: switchJob
+    job: Tailor
+    requireUnlocked: false
+    message: "You become a Tailor."
+    lockedMessage: "You don't yet understand the sigil's meaning."

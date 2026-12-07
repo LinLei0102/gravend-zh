@@ -1,0 +1,60 @@
+topics:
+  - id: questOffer:atrophicDiplomacyIntro
+    label: "Terms of Survival"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questCompleted
+            args: { id: scarecrowKnife, type: main }
+          - name: questNotActive
+            args: { id: atrophicDiplomacyIntro, type: main }
+          - name: questNotCompleted
+            args: { id: atrophicDiplomacyIntro, type: main }
+
+  - id: quest:atrophicDiplomacyIntro_elder
+    label: "Burden of Importance"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: questActive
+            args: { id: atrophicDiplomacyIntro, type: main }
+          - name: questStageNotComplete
+            args: { id: atrophicDiplomacyIntro, stageId: talkToElder }
+
+  - id: quest:atrophicDiplomacyIntro_reminder
+    label: "Where was it again?"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: questActive
+            args: { id: atrophicDiplomacyIntro, type: main }
+          - name: questStageComplete
+            args: { id: atrophicDiplomacyIntro, stageId: talkToElder }
+          - name: lurkerNotDefeated
+            args: { id: atrophicPriest }
+
+  - id: questTurnIn:atrophicDiplomacyIntro
+    label: "Report Back"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: questActive
+            args: { id: atrophicDiplomacyIntro, type: main }
+          - name: questStageComplete
+            args: { id: atrophicDiplomacyIntro, stageId: recoverDiplomacy }

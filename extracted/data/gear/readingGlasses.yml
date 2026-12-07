@@ -1,0 +1,8 @@
+id: readingGlasses
+name: "Reading Glasses"
+heartWeight: 90
+slot: head
+description: >
+  You take your time and read the fine print. Avoids Corruption from using Plancks as long as you use only 1k at a time.
+grants:
+  - noCorruptionFromLongPlanckSkips

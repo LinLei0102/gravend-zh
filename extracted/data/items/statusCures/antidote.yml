@@ -1,0 +1,12 @@
+id: antidote
+name: Antidote
+description: Cures poison.
+category: consumable
+basePrice: 75
+
+use:
+  - action: removeStatus
+    statusId: poison
+    message: "You feel the toxins fade away."
+  - action: log
+    message: "You're not poisoned."

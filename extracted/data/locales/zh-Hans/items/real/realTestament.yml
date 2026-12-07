@@ -1,0 +1,11 @@
+id: realTestament
+name: 真·证言
+description: 一份真实的证词碎片，由某人某处交给你，作为某种证明。
+category: consumable
+basePrice: 0
+tags:
+- real
+use:
+- action: gainReality
+  amount: 10000000
+  message: 这份礼物不可思议的意义化为了现实。（+10,000,000 现实）

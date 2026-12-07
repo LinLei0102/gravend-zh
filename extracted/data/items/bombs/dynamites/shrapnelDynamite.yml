@@ -1,0 +1,24 @@
+id: shrapnelDynamite
+name: Shrapnel Dynamite
+description: >
+  Dynamite wrapped in jagged iron shrapnel. Deals 1,000 base damage. Each 20 EVA adds 1,000 damage. Max damage 1B under normal circumstances. Ignores defense. Chemists only.
+category: consumable
+basePrice: 100000
+
+allowedJobs:
+  - Chemist
+
+tags:
+  - bomb
+
+use:
+  - action: damageEnemy
+    amount: 1000
+    ignoreDef: true
+    statScaling:
+      stat: eva
+      scalingPerStat: 0.05
+      onlyJobs:
+        - Chemist
+    message: "🧨💥 You hurl shrapnel dynamite! Iron fragments tear through the enemy for {damageCompact} damage."
+    killMessage: "🧨💥 The shrapnel dynamite turns the {enemyName} into scattered evidence. ({damageCompact} damage)"

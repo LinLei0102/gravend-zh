@@ -1,0 +1,11 @@
+id: thousandEnemyTail
+name: Thousand-Enemy Tail
+heartWeight: 5
+slot: accessory
+description: Shining white and flashing like a star.
+statBonus:
+  agi: 100
+setId: thousandEnemySet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

@@ -1,0 +1,14 @@
+import { createRequire } from "node:module";
+const require = createRequire("file:///C:/Users/Administrator/AppData/Local/npm-cache/_npx/e41f203b7505f1fb/node_modules/");
+const { chromium } = require("playwright");
+const browser = await chromium.launch();
+const ctx = await browser.newContext({ viewport: { width: 900, height: 600 } });
+const page = await ctx.newPage();
+const errs = [], reqs = [];
+page.on("pageerror", e => errs.push(String(e.message).slice(0, 120)));
+page.on("response", r => { if (r.url().includes("zh-")) reqs.push(r.status() + " " + r.url().split("/").pop()); });
+await page.goto("http://127.0.0.1:8901/", { waitUntil: "load" });
+await page.waitForTimeout(3500);
+const res = await page.evaluate(() => ({ ver: window.__zhPatchVersion || null, why: typeof window.__zhWhy, loc: localStorage.getItem("gravend.locale") }));
+console.log(JSON.stringify({ res, reqs, errs }).slice(0, 800));
+await browser.close();

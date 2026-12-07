@@ -1,0 +1,15 @@
+id: assassinRegaliaRing
+name: Assassin Regalia Ring
+heartWeight: 18
+slot: accessory
+description: A simple band that always feels a size too tight, like a guilty conscience.
+allowedJobs:
+  - Assassin
+statBonus:
+  def: 2000
+setId: assassinRegalia
+critChance: 0.01
+critMultBonus: 20
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

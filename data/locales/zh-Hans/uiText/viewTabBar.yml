@@ -1,0 +1,33 @@
+activeReturnToWorld: ↩︎ 再次点击以返回世界
+tabs:
+  character:
+    label: 角色
+  inventory:
+    label: 物品
+  unlockAbilities:
+    label: 技能
+    tooltip: 管理技能
+  gear:
+    label: 装备
+  quest:
+    label: 任务
+  golems:
+    label: 魔像
+    tooltip: 魔像加成
+  widgets:
+    label: HUD
+    tooltip: HUD 组件控制
+  map:
+    label: 地图
+    tooltip: 打开地图
+  magic:
+    label: 魔法
+  settings:
+    label: 设置
+  indexes:
+    label: 索引
+dock:
+  toBottomTitle: 停靠到底部
+  toTopTitle: 停靠到顶部
+  toBottomLabel: ⇩ 停靠
+  toTopLabel: ⇧ 停靠

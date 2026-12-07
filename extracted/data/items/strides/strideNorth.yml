@@ -1,0 +1,14 @@
+id: strideNorth
+name: North
+description: |
+  A rehearsed motion. When you return from death, your body tries to take it.  You will automatically move North upon respawning.  Works 100 times. Can be stacked up to 10k.  Is not refunded if diasbled after using.
+category: consumable
+tags:
+  - stride
+basePrice: 0
+use:
+  - action: setRespawnAutoStep
+    dir: North
+    respawns: 100
+    message: "You memorize: North."
+    failMessage: "You can’t memorize any more of that motion."

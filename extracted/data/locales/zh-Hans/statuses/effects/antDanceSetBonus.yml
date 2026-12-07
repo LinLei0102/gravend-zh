@@ -1,0 +1,9 @@
+id: antDanceSetBonus
+onExpire:
+- null
+- text: 你的舞蹈结束了，你的防御力恢复正常。
+onApply:
+- null
+- text: 你跳了一小段舞，你的防御力也随之硬化。
+label: 蚁群舞步套装加成
+description: 来自坚固甲壳护甲的防御力提升 25%。

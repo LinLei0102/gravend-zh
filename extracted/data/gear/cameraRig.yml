@@ -1,0 +1,15 @@
+id: cameraRig
+name: Camera Rig
+heartWeight: 40
+slot: weapon
+description: >
+  A professional camera rig used by the Bayou Reality Crew.
+
+grantsStatuses:
+  - realityShow
+
+allowedJobs:
+  - Philosopher
+
+grantsAbilities:
+  - realityShowTime

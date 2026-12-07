@@ -1,0 +1,12 @@
+id: contractTier4
+name: "Contract, Tier 4"
+description: >
+  Seals a contract with a random Tier 4 foe. While the contract is active, you deal 10× damage to that target. You will receive a reward of 160 Assassin Tokens upon completion. You cannot accept another contract until this one is fulfilled.
+category: consumable
+tags:
+  - contract
+basePrice: 20000
+use:
+  - action: startContract
+    tier: 4
+    message: "You sign a Tier 4 contract. The ink crawls toward a distant name..."

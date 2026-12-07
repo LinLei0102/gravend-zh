@@ -1,0 +1,12 @@
+id: high_density_grenade
+name: High-Density Grenade
+description: >
+  A specialized grenade that compresses explosive force into a smaller package. Deals 10b damage. The compression make it safe enough for anyone to use.
+category: consumable
+basePrice: 0
+use:
+  - action: damageEnemy
+    amount: 10000000000
+    ignoreDef: true
+    message: "🧨 You deploy a High-Density Grenade! Stored explosive force is released at once."
+    killMessage: "🧨 The target cannot withstand the compressed detonation."

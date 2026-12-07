@@ -1,0 +1,15 @@
+id: pinchedPantsThief
+name: Pinched Pants
+heartWeight: 6
+slot: legs
+description: >-
+  A pair of pants with deep pockets, perfect for hiding stolen goods, believe it or not, these were pickpocketed.   While the mark was wearing them.
+allowedJobs:
+  - Thief
+  - Assassin
+statBonus:
+  meva: 50
+setId: shadySet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

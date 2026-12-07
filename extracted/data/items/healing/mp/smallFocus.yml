@@ -1,0 +1,12 @@
+id: smallFocus
+name: Morsel of Something
+description: "Restores 6% MP. Only usable by Wizards.  This is a piece of something, that looks like something a Wizard would eat.  Don't think about it, at least it was refrigerated."
+category: consumable
+basePrice: 500000
+
+allowedJobs:
+  - Wizard
+
+use:
+  - action: restoreMPPercent
+    percent: 6

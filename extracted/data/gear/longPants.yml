@@ -1,0 +1,8 @@
+id: longPants
+name: Long Pants
+heartWeight: 29
+slot: legs
+description: These are pants, they have a long, piebald side.
+setId: longRoadSet
+cosmicEffects:
+  - vaultSetPieces

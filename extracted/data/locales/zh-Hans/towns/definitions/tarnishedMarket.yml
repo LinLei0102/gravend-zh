@@ -1,0 +1,17 @@
+name: 褪色之城，旧市场
+description: 破旧的遮阳篷和嘈杂的低语。如果它有价格的话，那它肯定有一个故事——但通常是虚假的。
+exits:
+  West:
+    unlockedLabel: 前往贫民窟
+  North:
+    unlockedLabel: 前往码头区
+  East:
+    unlockedLabel: 返回街道
+propertiesForSale:
+- name: 伪钞压印机
+  description: 油墨、印版，以及一份默契。守卫拿一份，剩下的归你。
+npcs:
+- name: 维尔
+shops:
+- name: 正经补给
+- name: 维尔的后屋

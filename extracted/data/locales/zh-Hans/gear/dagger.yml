@@ -1,0 +1,8 @@
+id: dagger
+name: 匕首
+description: 一把轻巧的刃。
+combatMods:
+  procs:
+  - label: 匕首的
+    effect:
+      label: 额外刺击

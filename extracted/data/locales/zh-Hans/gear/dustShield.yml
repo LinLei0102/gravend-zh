@@ -1,0 +1,12 @@
+id: dustShield
+name: 尘盾
+slot: shield
+description: 一面由尘埃制成的盾。
+heartWeight: 10
+statBonus:
+  mag: 500
+  def: 500
+allowedJobs:
+- Paladin
+cosmicEffects:
+- vaultStats

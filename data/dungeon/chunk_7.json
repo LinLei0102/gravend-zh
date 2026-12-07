@@ -1,0 +1,454 @@
+[
+{
+"i": 984,
+"en": "No damage on failure."
+},
+{
+"i": 985,
+"en": "No direct damage."
+},
+{
+"i": 986,
+"en": "The forest is ready for harvesting."
+},
+{
+"i": 987,
+"en": "The grove is depleted."
+},
+{
+"i": 988,
+"en": "You hit a toxic spore patch! Attempt failed."
+},
+{
+"i": 989,
+"en": "You did manage to salvage 1 Mycelium."
+},
+{
+"i": 990,
+"en": "You hit a toxic spore patch! Salvaged 1 Mycelium."
+},
+{
+"i": 991,
+"en": "You gain 1 AP for your efforts."
+},
+{
+"i": 992,
+"en": "You cleared all safe tiles!"
+},
+{
+"i": 993,
+"en": "The spore dispersed beyond the chamber."
+},
+{
+"i": 994,
+"en": "You cracked the vein cleanly."
+},
+{
+"i": 995,
+"en": "You loosened some rock, but not enough."
+},
+{
+"i": 996,
+"en": "The vein collapsed before you finished."
+},
+{
+"i": 997,
+"en": "The lab apparatus buckles under its own geometry."
+},
+{
+"i": 998,
+"en": "The artillery cools. The signal remains."
+},
+{
+"i": 999,
+"en": "The artillery falls silent."
+},
+{
+"i": 1000,
+"en": "The Fracture takes the rest of you."
+},
+{
+"i": 1001,
+"en": "You are faster."
+},
+{
+"i": 1002,
+"en": "You can’t afford any right now"
+},
+{
+"i": 1003,
+"en": "No entourage. No “friends.” Just you and whatever crawls out of the dark."
+},
+{
+"i": 1004,
+"en": "You can only place Odds after a Point is set."
+},
+{
+"i": 1005,
+"en": "No roll yet"
+},
+{
+"i": 1006,
+"en": "No spin yet"
+},
+{
+"i": 1007,
+"en": "You need to complete 'Find a Real Estate Agent' before founding a village here."
+},
+{
+"i": 1008,
+"en": "You still can't build here. Cleanse the surrounding area first."
+},
+{
+"i": 1009,
+"en": "The Measure: align the cursor with the gate."
+},
+{
+"i": 1010,
+"en": "You shut the ledger and let the ink settle."
+},
+{
+"i": 1011,
+"en": "The Bishop left this for you."
+},
+{
+"i": 1012,
+"en": "You do not have any tokens to redeem."
+},
+{
+"i": 1013,
+"en": "You do not have enough tokens anymore."
+},
+{
+"i": 1014,
+"en": "No recent combat log"
+},
+{
+"i": 1015,
+"en": "The compressor sputters. Charges refunded."
+},
+{
+"i": 1016,
+"en": "No worker drops configured yet."
+},
+{
+"i": 1017,
+"en": "No preview available"
+},
+{
+"i": 1018,
+"en": "You only have enough golems for about"
+},
+{
+"i": 1019,
+"en": "No crafting recipes match the current filters or visibility settings."
+},
+{
+"i": 1020,
+"en": "No weapons can currently be infused."
+},
+{
+"i": 1021,
+"en": "No weapons are currently sealed in the Cosmic Vault."
+},
+{
+"i": 1022,
+"en": "You don’t own any weapons yet."
+},
+{
+"i": 1023,
+"en": "No side quests."
+},
+{
+"i": 1024,
+"en": "No cleansing quests."
+},
+{
+"i": 1025,
+"en": "No tutorial quests."
+},
+{
+"i": 1026,
+"en": "No completed quests."
+},
+{
+"i": 1027,
+"en": "The paper stays blank. Maybe this only works where the Mall is strongest.\\\\n"
+},
+{
+"i": 1028,
+"en": "You can feel it now: the world has rules besides hunger.\\\\nNot kinder rules.\\\\nJust quieter ones."
+},
+{
+"i": 1029,
+"en": "The next part of getting my knife back from the Night Owl should be easy.\\\\"
+},
+{
+"i": 1030,
+"en": "You're not exactly sure what you're carrying around now, but it seems sharp.\\\\nThe Scarecrow was weird about it, but he's weird about everything."
+},
+{
+"i": 1031,
+"en": "The professor examines your offerings without blinking.\\\\n\\\\"
+},
+{
+"i": 1032,
+"en": "You delivered 100,000 gold to the Scarecrow. You received: 10 Oak Logs, that doesn't seem perfectly fair."
+},
+{
+"i": 1033,
+"en": "The Scarecrow counts the money with a speed that feels unfair for someone made of straw.\\\\n\\\\"
+},
+{
+"i": 1034,
+"en": "You are here."
+},
+{
+"i": 1035,
+"en": "No active job"
+},
+{
+"i": 1036,
+"en": "Your current job is not upgraded, so it will not provide an Ultimate to lock."
+},
+{
+"i": 1037,
+"en": "No additional effect."
+},
+{
+"i": 1038,
+"en": "You have no Resonance on the field to Sacrifice."
+},
+{
+"i": 1039,
+"en": "Your field Resonance"
+},
+{
+"i": 1040,
+"en": "You cannot skip time while time is stopped."
+},
+{
+"i": 1041,
+"en": "You withstand the will behind the act."
+},
+{
+"i": 1042,
+"en": "The airboat driver wasn't alone. A camera operator wades behind him. A producer whispers \\\\"
+},
+{
+"i": 1043,
+"en": "You hold steady against the contradiction."
+},
+{
+"i": 1044,
+"en": "You never find his mouth. The chamber sings for him, and the chamber answers him. Each phrase returns louder, as if the room is rehearsing you into submission.\\\\n"
+},
+{
+"i": 1045,
+"en": "The Atrophic Priest is a withered figure in tattered robes. Her hands shake with exhaustion as she shuffles toward you, ledger clutched tight. She seems desperate to help you, to ease your passage.\\\\n"
+},
+{
+"i": 1046,
+"en": "The Priest stated that you do not exist.  Perhaps you don't. He radiates an aura of absolute certainty.\\\\n"
+},
+{
+"i": 1047,
+"en": "You cannot deny what stands before you. Certainty has become irrefutable.\\\\n"
+},
+{
+"i": 1048,
+"en": "The owl's feathers have all fallen out, leaving it shivering in the cold night air, it's taken to wearing pants to keep warm.\\\\n"
+},
+{
+"i": 1049,
+"en": "You are judged from death, to death, to death.  None of your lives are found to be acceptable.\\\\n"
+},
+{
+"i": 1050,
+"en": "You outlast the process."
+},
+{
+"i": 1051,
+"en": "The route ends here.\\\\n"
+},
+{
+"i": 1052,
+"en": "The hunger of the flames does not ask the fuel's consent.\\\\n"
+},
+{
+"i": 1053,
+"en": "There is no depth to his madness...\\\\n"
+},
+{
+"i": 1054,
+"en": "The priest seems to have been abandoned by his god, his flesh bubbling with plague. His prayers curdle the air.\\\\n"
+},
+{
+"i": 1055,
+"en": "The layers of ice shrug off any damage, you'll need to break through them all before you can reach the core.\\\\n"
+},
+{
+"i": 1056,
+"en": "The Empty Priest stares into the void where his face should be.  He seems to be searching for something... or perhaps someone.\\\\n"
+},
+{
+"i": 1057,
+"en": "You stared long enough into the void. It has begun staring back.\\\\n"
+},
+{
+"i": 1058,
+"en": "The way it is.\\\\n"
+},
+{
+"i": 1059,
+"en": "The shadow of a monk who never spoke again. Each step it takes seems to press the world flatter.\\\\n"
+},
+{
+"i": 1060,
+"en": "The Doctor will be late today, but she's here to make sure you get taken care of. Don't worry, she just wants to help you feel better.\\\\n"
+},
+{
+"i": 1061,
+"en": "You recognize her.\\\\nThe same face.\\\\nThe same posture.\\\\nThe same stillness.\\\\nAnd the same wrongness.\\\\n"
+},
+{
+"i": 1062,
+"en": "You’ve never felt gravity like this.   Standing before it feels like standing before judgment. Ancient, patient, and absolute.\\\\n"
+},
+{
+"i": 1063,
+"en": "The air tightens. Your footsteps sound like confessions. It does not hunt you. It remembers you.\\\\n"
+},
+{
+"i": 1064,
+"en": "You have defeated the Real Great Owl. You do not feel victorious. You feel witnessed.\\\\n"
+},
+{
+"i": 1065,
+"en": "You have defeated the Real Honey Badger. Nothing about this victory feels clean.\\\\n"
+},
+{
+"i": 1066,
+"en": "You have defeated the Real Horse. The earth feels quieter, but only barely.\\\\n"
+},
+{
+"i": 1067,
+"en": "You don't remember magnolias having thorns, but you do recall something about steel ones?\\\\n"
+},
+{
+"i": 1068,
+"en": "The rot learns to bloom.\\\\n"
+},
+{
+"i": 1069,
+"en": "The Beating Heart of the Shadows.\\\\n"
+},
+{
+"i": 1070,
+"en": "The spell breaks.\\\\n"
+},
+{
+"i": 1071,
+"en": "There is a certain honesty in a knife's edge.\\\\n"
+},
+{
+"i": 1072,
+"en": "The Found vanishes into the void, leaving behind a simple walking stick.\\\\n"
+},
+{
+"i": 1073,
+"en": "The moment you think you’ve understood it, it becomes you.\\\\n"
+},
+{
+"i": 1074,
+"en": "The Catalyst fractures into a thousand quiet glass notes. A pestle remains.\\\\n"
+},
+{
+"i": 1075,
+"en": "The hand moves. The mind does not.\\\\n"
+},
+{
+"i": 1076,
+"en": "The reflection goes still. The lie stops moving.\\\\n"
+},
+{
+"i": 1077,
+"en": "The heat fades. The provocation has nothing left to cling to.\\\\n"
+},
+{
+"i": 1078,
+"en": "The force of evidence.\\\\n"
+},
+{
+"i": 1079,
+"en": "The event did not go well. But he kept going. He still refused to give. There is no place for you here. You shouldn’t be here.\\\\n"
+},
+{
+"i": 1080,
+"en": "You have the strange feeling that you already killed this soldier.  Oh well.\\\\n"
+},
+{
+"i": 1081,
+"en": "You have the strange feeling that you already defeated this wizard.  Oh well.\\\\n"
+},
+{
+"i": 1082,
+"en": "The chosen perk carries into every later life. This uses the License."
+},
+{
+"i": 1083,
+"en": "You have no perks a License can make permanent."
+},
+{
+"i": 1084,
+"en": "Your Heart is light, but ours is heavy with gratitude"
+},
+{
+"i": 1085,
+"en": "No backup confirmed; will require one more click to proceed"
+},
+{
+"i": 1086,
+"en": "You should make a backup"
+},
+{
+"i": 1087,
+"en": "You ARE making a backup"
+},
+{
+"i": 1088,
+"en": "There are no valid Officer mission targets right now."
+},
+{
+"i": 1089,
+"en": "Your non-Echo Bulwarks enter play Guarding (without Guard's Shield bonus)."
+},
+{
+"i": 1090,
+"en": "Your Guarding non-Echo Bulwarks may block any number of Strikes."
+},
+{
+"i": 1091,
+"en": "Your active Location"
+},
+{
+"i": 1092,
+"en": "Your Trap triggered"
+},
+{
+"i": 1093,
+"en": "No special effect"
+},
+{
+"i": 1094,
+"en": "Your Trauma collection"
+},
+{
+"i": 1095,
+"en": "You can keep only one Trap armed. Setting another discards the old one. The opponent can see that a Trap is armed, but not its trigger or power. A Trap is discarded after it triggers."
+},
+{
+"i": 1096,
+"en": "No trained rank yet"
+}
+]

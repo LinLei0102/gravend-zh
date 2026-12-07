@@ -1,0 +1,17 @@
+id: hemorrhage
+label: Hemorrhage
+description: >
+  Your body is hemorrhaging. Each second strips more of your strength.
+duration: 5
+isPositive: false
+icon: ":hemorrhage:"
+
+onTick:
+  - action: bleedTick
+    statusId: hemorrhage
+    args:
+      power: 50000
+
+onExpire:
+  - action: restoreBleedStats
+    statusId: hemorrhage

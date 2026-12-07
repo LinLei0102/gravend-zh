@@ -1,0 +1,11 @@
+id: desertHoarfrost
+label: Hoarfrost
+description: "Impossible frost creeps across your body. Each second, it claims 5% of your current HP."
+duration: 5
+isPositive: true
+icon: ":blizzard:"
+
+onTick:
+  - action: percentCurrentHpDamage
+    percent: 5
+    icon: ":blizzard:"

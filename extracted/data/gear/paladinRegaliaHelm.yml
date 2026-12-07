@@ -1,0 +1,14 @@
+id: paladinRegaliaHelm
+name: Paladin Regalia Helm
+heartWeight: 18
+slot: head
+description: Surprised your head can fit in this helmet.
+allowedJobs:
+  - Paladin
+statBonus:
+  str: 50
+  def: 2000
+setId: paladinRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

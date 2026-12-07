@@ -1,0 +1,29 @@
+npcId: familiarFigure
+entries:
+  - topicId: background
+    text: |
+      The figure is sitting on a rock, staring out at the horizon.
+
+      "Who do Gods pray to?" they ask you.
+
+      They don't wait for an answer.
+
+      "Who do devils bargain with? Who do the dead call out to?"
+
+  - topicId: lastStop
+    text: |
+      "Who I am doesn't matter."
+
+      "What matters is that this is the last stop. The end of the line."
+
+      "This is where I stopped, and this is where you keep going."
+
+      "If you pursue this path, this quest for vengeance, they will take every part of you."
+
+      "Your body, your mind, your soul. They will take it all, and they will leave you with nothing."
+
+      "If you can kill them with nothing left, then maybe you can win. But if you have anything left, they will take it from you."
+
+      "The Bishop is to the South of here."
+
+      "I'd say Godspeed but that'd be rather ironic, wouldn't it?"

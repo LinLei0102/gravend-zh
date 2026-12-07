@@ -1,0 +1,11 @@
+topics:
+- id: questOffer:lowPriestKillStranger
+  label: 一份奇怪的契约
+- id: questAction:lowPriestKillStranger_attempt
+  label: 试着杀了他
+- id: questAction:lowPriestKillStranger_seventh
+  label: 再试一次
+- id: questAction:killLowPriest
+  label: 杀死低阶祭司
+- id: questTurnIn:lowPriestKillStranger
+  label: 回来报告

@@ -1,0 +1,10 @@
+id: dmvApplication
+paperworkTemplate: application
+name: "Application for Form {code}"
+description: "An Application for Form {code}."
+category: paperwork
+basePrice: 0
+use:
+  - action: openPaperworkNote
+    title: "This is an Application for a Form"
+    note: "{enemy}"

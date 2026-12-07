@@ -1,0 +1,108 @@
+id: strangerHideout
+name: The Den of Leaves
+description: The forest is dense, and the path you’re on leads to darkness.
+npcs:
+  - id: stranger
+    name: The Stranger
+    dialogueStarter: strangerReveal
+    condition:
+      type: and
+      params:
+        conditions:
+          - type: flagFalse
+            params: { id: elder.crackdownAssassinations }
+
+          - type: questNotOutcome
+            params:
+              questId: firstAssassination
+              outcome: warnedRynn
+
+  - id: blueBoy
+    name: Blue Boy
+    dialogueStarter: background
+    condition:
+      type: and
+      params:
+        conditions:
+          - type: questOutcome
+            params:
+              questId: firstAssassination
+              outcome: killedRynn
+          - type: flagFalse
+            params: { id: heldSpace.left }
+
+  - id: babyGirl
+    name: Baby Girl
+    dialogueStarter: background
+    condition:
+      type: and
+      params:
+        conditions:
+          - type: questOutcome
+            params:
+              questId: firstAssassination
+              outcome: killedRynn
+          - type: flagFalse
+            params: { id: heldSpace.left }
+
+  - id: popper
+    name: Popper
+    dialogueStarter: background
+    condition:
+      type: questOutcome
+      params:
+        questId: firstAssassination
+        outcome: killedRynn
+
+  - id: denWizard
+    name: The Carpenter
+    dialogueStarter: background
+    condition:
+      type: questOutcome
+      params:
+        questId: firstAssassination
+        outcome: killedRynn
+
+shops:
+  - id: survivalist
+    name: The Survivalist
+    type: item
+    inventory:
+      - bandage
+      - megaPotion
+      - contractTier1
+      - contractTier2
+      - contractTier3
+      - contractTier4
+      - contractTier5
+      - contractTier6
+      - contractTier7
+    condition:
+      type: questOutcome
+      params:
+        questId: firstAssassination
+        outcome: killedRynn
+  - id: loudRequestVendor
+    name: Uncomfortable Merchant
+    type: item
+    inventory:
+      - contractTier8
+      - contractTier9
+    condition:
+      type: questCompleted
+      params:
+        questId: lowPriestKillStranger
+
+exits:
+  - direction: South
+    unlockedLabel: Back to Threshold
+    destinationCoord: "0,1"
+  - direction: North
+    unlockedLabel: North Corpse Field
+    destinationCoord: "0,3"
+  - direction: West
+    unlockedLabel: West Corpse Field
+    destinationCoord: "-1,2"
+  - direction: East
+    unlockedLabel: East Corpse Field
+    destinationCoord: "1,2"

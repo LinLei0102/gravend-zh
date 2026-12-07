@@ -1,0 +1,26 @@
+id: slimecracker
+name: Slimecracker
+description: >
+  A bundle of firecrackers packed into a wad of toxic slime. Deals 25 base damage. Each MAG adds 50 damage. Poisons the enemy for 5 seconds. Max damage 25M under normal circumstances. Chemists only.
+category: consumable
+basePrice: 50
+allowedJobs:
+  - Chemist
+tags:
+  - bomb
+use:
+  - action: damageEnemy
+    amount: 25
+    ignoreDef: true
+    statScaling:
+      stat: mag
+      scalingPerStat: 2
+      onlyJobs:
+        - Chemist
+    message: "🧪🧨 The slimecracker bursts for {damageCompact} damage."
+    killMessage: "🧪🧨 The slimecracker bursts. The enemy dissolves before it can regret anything. ({damageCompact} damage)"
+
+  - action: addEnemyStatus
+    statusId: poisonEnemy
+    duration: 5
+    message: "☠️ Toxic slime clings to the enemy."

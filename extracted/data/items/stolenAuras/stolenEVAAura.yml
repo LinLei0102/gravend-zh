@@ -1,0 +1,8 @@
+id: stolenEVAAura
+name: Aura of Evasion
+description: An aura of evasion.  Stolen or farmed, it doesn't matter.  It just makes you more evasive.
+category: aura
+basePrice: 2
+
+ownedStatBonus:
+  eva: 1000000

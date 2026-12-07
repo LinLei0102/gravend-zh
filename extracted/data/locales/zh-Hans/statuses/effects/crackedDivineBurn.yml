@@ -1,0 +1,11 @@
+id: crackedDivineBurn
+label: 神圣岩浆
+description: 神圣岩浆以力量涂抹你的身体。每项战斗属性 +1,000,000,000，但每秒失去当前与最大生命的 48%。
+onApply:
+- null
+- text: ':burn: 裂痕神殿以神圣岩浆涂抹你。力量涌过你被涂抹过的身体！'
+onExpire:
+- text: ':burn: 神圣岩浆干涸，连同借来的力量一同离去。'
+onTick:
+- null
+- null

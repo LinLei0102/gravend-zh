@@ -1,0 +1,10 @@
+id: realEnCroute
+name: Real en Croûte
+description: A cornmeal-crusted fish glazed with honey. It tastes remarkably Real.
+category: consumable
+basePrice: 0
+
+use:
+  - action: addStatus
+    statusId: realEnCroute
+    message: "Reality feels a little richer after eating the Real en Croûte."

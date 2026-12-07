@@ -1,0 +1,7 @@
+id: carapaceCache
+name: 甲壳宝箱
+description: '一个密封的盒子，散发着淡淡的树脂和蜂蜜的气味。
+
+  [可能掉落：铁锭、蜂蜜、超级药水、骆驼包、护目镜、蚁兵长裤]'
+use:
+- banner: ':sparkles: 宝藏倾泻而出！'

@@ -1,0 +1,7 @@
+id: thiefGoldBonus
+onExpire:
+- text: 你不再将战斗能力与银行存款挂钩。
+onApply:
+- text: 钱袋沉甸甸时，你战斗起来也更得心应手。
+label: 钱袋之重
+description: 根据你囤积的金币数量，全属性最高提升 35%。

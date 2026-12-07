@@ -1,0 +1,8 @@
+id: stolenMAGAura
+name: Aura of Magic
+description: An aura of magic.  Stolen or farmed, it doesn't matter.  It just makes you more magical.
+category: aura
+basePrice: 2
+
+ownedStatBonus:
+  mag: 1000000

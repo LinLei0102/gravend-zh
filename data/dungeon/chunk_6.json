@@ -1,0 +1,470 @@
+[
+{
+"i": 867,
+"en": "The buzzing north of your land has gone quiet."
+},
+{
+"i": 868,
+"en": "You can turn that thing in at the Prize Counter if you want, it's next to the Mall."
+},
+{
+"i": 869,
+"en": "The First Pattern has been broken."
+},
+{
+"i": 870,
+"en": "You did what was asked. The Stranger nods without expression."
+},
+{
+"i": 871,
+"en": "You didn't kill the Stranger, but you might at some point.  On the plus side, you killed a priest, so that's something."
+},
+{
+"i": 872,
+"en": "The Stranger nods once. The work suits you."
+},
+{
+"i": 873,
+"en": "The Stranger smiles thinly. Silence follows your path."
+},
+{
+"i": 874,
+"en": "You have sworn Rynn's repaired vow. The gold is gone, but your hand remains open."
+},
+{
+"i": 875,
+"en": "You have sworn Rynn's vow. Gold will never again be your true strength."
+},
+{
+"i": 876,
+"en": "You are not Real. Real rewards are withheld."
+},
+{
+"i": 877,
+"en": "You can't donate during combat/dungeons."
+},
+{
+"i": 878,
+"en": "You've already used a License this run."
+},
+{
+"i": 879,
+"en": "You can only bulk-use items outside of combat."
+},
+{
+"i": 880,
+"en": "You can only convert items outside of combat."
+},
+{
+"i": 881,
+"en": "You're out of charges for that item in this Death Quest."
+},
+{
+"i": 882,
+"en": "You can't carry any more silver."
+},
+{
+"i": 883,
+"en": "You can only open all cache items outside of combat."
+},
+{
+"i": 884,
+"en": "You can only open all cache items outside of dungeons."
+},
+{
+"i": 885,
+"en": "You have no cache items to open."
+},
+{
+"i": 886,
+"en": "Your job is carved into your very soul. You cannot change jobs."
+},
+{
+"i": 887,
+"en": "You don't own this gear."
+},
+{
+"i": 888,
+"en": "The Thought Stream does not remember how to do that."
+},
+{
+"i": 889,
+"en": "No favorite outfit saved for this job."
+},
+{
+"i": 890,
+"en": "No secondary favorite outfit saved for this job."
+},
+{
+"i": 891,
+"en": "You can't equip gear in here."
+},
+{
+"i": 892,
+"en": "You pick the lock expertly."
+},
+{
+"i": 893,
+"en": "You have nowhere to back away to."
+},
+{
+"i": 894,
+"en": "You cannot back away because you are already at your previous position."
+},
+{
+"i": 895,
+"en": "You cannot back away from here."
+},
+{
+"i": 896,
+"en": "The Power of the Church prevents you from teleporting there."
+},
+{
+"i": 897,
+"en": "The arena's machinery powers down. You don't have enough Power to continue fighting."
+},
+{
+"i": 898,
+"en": "The bookie folds your ticket. You don't have enough Silver to continue fighting."
+},
+{
+"i": 899,
+"en": "The Twisted Arena falls silent as your corruption fades."
+},
+{
+"i": 900,
+"en": "The Twisted Arena refuses to open without active corruption."
+},
+{
+"i": 901,
+"en": "The broker shrugs. You can't cover the gauntlet fee."
+},
+{
+"i": 902,
+"en": "The broker shakes his head. Your kills don't add up."
+},
+{
+"i": 903,
+"en": "The Underpit strips away excess vitality."
+},
+{
+"i": 904,
+"en": "The broker shrugs. You can't cover the entry fee."
+},
+{
+"i": 905,
+"en": "Your spore anchor crumbles, you lack enough Mycelium to regrow."
+},
+{
+"i": 906,
+"en": "You don't have enough silver to bribe the guards."
+},
+{
+"i": 907,
+"en": "You are already in an encounter."
+},
+{
+"i": 908,
+"en": "You cannot hunt here."
+},
+{
+"i": 909,
+"en": "There are no enemies to hunt here."
+},
+{
+"i": 910,
+"en": "You burned the meal! Nothing was produced."
+},
+{
+"i": 911,
+"en": "You completed the recipe... but nothing happened."
+},
+{
+"i": 912,
+"en": "There’s already a project queued on this tile."
+},
+{
+"i": 913,
+"en": "You can’t build the dam segment here right now."
+},
+{
+"i": 914,
+"en": "You can’t build here right now."
+},
+{
+"i": 915,
+"en": "You do not have enough legitimacy to hire this crew."
+},
+{
+"i": 916,
+"en": "The village recognizes your claim (+99 silver/min)."
+},
+{
+"i": 917,
+"en": "The world recognizes your Divine Right to Rule.  Gained Providence."
+},
+{
+"i": 918,
+"en": "The village is already growing."
+},
+{
+"i": 919,
+"en": "You don't have a village yet."
+},
+{
+"i": 920,
+"en": "No further upgrades available (yet)."
+},
+{
+"i": 921,
+"en": "You don't have the required Real items."
+},
+{
+"i": 922,
+"en": "You don't have the required golems."
+},
+{
+"i": 923,
+"en": "You don't have enough Legitimacy."
+},
+{
+"i": 924,
+"en": "Your Accountant Golems have no AP saved up yet."
+},
+{
+"i": 925,
+"en": "You are not in a valid job to receive AP."
+},
+{
+"i": 926,
+"en": "Your Accountant Golems have no AP saved up yet, or the requested amount was too small."
+},
+{
+"i": 927,
+"en": "The requested withdrawal is not valid."
+},
+{
+"i": 928,
+"en": "The Professor must authorize Diplomat Golem imprinting first."
+},
+{
+"i": 929,
+"en": "You must be in a job to imprint a golem."
+},
+{
+"i": 930,
+"en": "No Command Tower built."
+},
+{
+"i": 931,
+"en": "You don’t have enough items to tame this pet."
+},
+{
+"i": 932,
+"en": "You haven’t tamed that pet yet."
+},
+{
+"i": 933,
+"en": "There is nothing to catch here."
+},
+{
+"i": 934,
+"en": "The fish got away..."
+},
+{
+"i": 935,
+"en": "Your line tugs, but nothing comes up."
+},
+{
+"i": 936,
+"en": "You cannot fish while in combat."
+},
+{
+"i": 937,
+"en": "There is nothing to fish here."
+},
+{
+"i": 938,
+"en": "You already have an active contract."
+},
+{
+"i": 939,
+"en": "You tear up the contract. The ink evaporates into dust."
+},
+{
+"i": 940,
+"en": "Your grasp on Reality is full."
+},
+{
+"i": 941,
+"en": "You can’t perform that ritual right now."
+},
+{
+"i": 942,
+"en": "You cannot mine while in combat."
+},
+{
+"i": 943,
+"en": "There is nothing to mine here."
+},
+{
+"i": 944,
+"en": "You scrounged but found nothing."
+},
+{
+"i": 945,
+"en": "You cannot scrounge while in combat."
+},
+{
+"i": 946,
+"en": "There is nothing to scrounge here."
+},
+{
+"i": 947,
+"en": "You lack the authority to measure here."
+},
+{
+"i": 948,
+"en": "No path that way."
+},
+{
+"i": 949,
+"en": "No gate this way."
+},
+{
+"i": 950,
+"en": "No descent is active."
+},
+{
+"i": 951,
+"en": "You cannot move right now."
+},
+{
+"i": 952,
+"en": "The way forward is blocked."
+},
+{
+"i": 953,
+"en": "You have no donated memories to corrupt."
+},
+{
+"i": 954,
+"en": "You corrupted your donated memories."
+},
+{
+"i": 955,
+"en": "You erased your donated memories, but gained no corruption."
+},
+{
+"i": 956,
+"en": "You file the cleaned ledger. There is nothing in it for you."
+},
+{
+"i": 957,
+"en": "Your Cosmic inheritance is Promised under Rynn’s Vow for this life."
+},
+{
+"i": 958,
+"en": "You have no Cosmic Mail claims remaining."
+},
+{
+"i": 959,
+"en": "You cannot use the Cosmic Postbox during combat."
+},
+{
+"i": 960,
+"en": "You cannot use the Temple Armory during combat."
+},
+{
+"i": 961,
+"en": "You need a Weapon Rack to install one here."
+},
+{
+"i": 962,
+"en": "You have already bought a tile deed this run."
+},
+{
+"i": 963,
+"en": "You already own this tile."
+},
+{
+"i": 964,
+"en": "You must buy 0,0 before buying any other tile."
+},
+{
+"i": 965,
+"en": "You can only buy tiles orthogonally adjacent to a tile you already own."
+},
+{
+"i": 966,
+"en": "You do not have enough legitimacy."
+},
+{
+"i": 967,
+"en": "You must be standing at the casino."
+},
+{
+"i": 968,
+"en": "You do not own this casino."
+},
+{
+"i": 969,
+"en": "Your stance falters."
+},
+{
+"i": 970,
+"en": "No save yet"
+},
+{
+"i": 971,
+"en": "No active Vanity run can be deleted from this modal"
+},
+{
+"i": 972,
+"en": "The supplied Container must be a child of the caller"
+},
+{
+"i": 973,
+"en": "No cinematic thumbnails found. Run thumbnail.ps1 and commit src/assets/cinematics/map-tiles/*.webp."
+},
+{
+"i": 974,
+"en": "You can only start Hunting on normal world tiles that still have enemies."
+},
+{
+"i": 975,
+"en": "You are Isolated (golem bonuses suppressed)."
+},
+{
+"i": 976,
+"en": "Your golems are cheering for you from the sidelines (bonuses suppressed in the Underpit)."
+},
+{
+"i": 977,
+"en": "Your chosen spell isn’t available for this job."
+},
+{
+"i": 978,
+"en": "You would move even faster if you built roads here with a Construction Job."
+},
+{
+"i": 979,
+"en": "You can only build on normal world tiles."
+},
+{
+"i": 980,
+"en": "You must be a Farmer to plant crops."
+},
+{
+"i": 981,
+"en": "The tile is cleansed, but the soil is dead. Restore it with"
+},
+{
+"i": 982,
+"en": "You'll want about"
+},
+{
+"i": 983,
+"en": "You have not visited this shop yet"
+}
+]

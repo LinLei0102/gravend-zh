@@ -1,0 +1,14 @@
+id: stolenCurriculum
+name: Stolen Curriculum
+description: |
+  A grimy pamphlet of practical technique. It barely counts as education.
+  Reading it grants 100 AP to your current job.
+
+category: consumable
+basePrice: 0
+
+use:
+  - action: gainAP
+    amount: 100
+    mode: any
+    message: You skim a few stolen pages and learn something small.

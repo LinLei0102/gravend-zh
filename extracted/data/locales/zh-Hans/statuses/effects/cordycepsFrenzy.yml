@@ -1,0 +1,7 @@
+id: cordycepsFrenzy
+label: 虫草狂乱
+description: 有别的东西在扯动你的肌肉。你有时会攻击自己，并缓慢失去生命。
+onTick:
+- null
+onBeforeAction:
+- null

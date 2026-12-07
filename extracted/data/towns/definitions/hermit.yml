@@ -1,0 +1,59 @@
+id: hermit
+name: Hermit's Hut
+description: |
+  A small hut in the woods, inhabited by a reclusive hermit.
+
+shops:
+  - id: seedShop
+    name: Hermit's Seed Shop
+    type: item
+    inventory:
+      - foxgloveSeed
+
+  - id: hermitBrew
+    name: Hermit's Kettle
+    type: exchange
+    condition: "flagTrue:id=aDeeperDeath.hermitTeaUnlocked"
+    offers:
+      - id: deathTea
+        name: Brew Death Tea
+        description: "100 of each dying flower → 10 Death Tea"
+        costs:
+          - { item: buttercupFlower, qty: 100 }
+          - { item: magnoliaFlower, qty: 100 }
+          - { item: nightshadeFlower, qty: 100 }
+          - { item: poppyFlower, qty: 100 }
+          - { item: foxgloveFlower, qty: 100 }
+        rewards:
+          - { item: deathTea, qty: 10 }
+        okMsg: "The hermit distills the five kinds of dying flowers into Death Tea."
+        failMsg: "You need 100 of each dying flower."
+
+      - id: lifeTea
+        name: Brew Life Tea
+        description: "4 rare offerings → 1 Life Tea"
+        costs:
+          - { item: dragonScale, qty: 1 }
+          - { item: giantFinger, qty: 1 }
+          - { item: martyrTear, qty: 1 }
+          - { item: seraphFeather, qty: 1 }
+        rewards:
+          - { item: lifeTea, qty: 1 }
+        okMsg: "The hermit brews Life Tea."
+        failMsg: "You need a Dragon Scale, a Giant Finger, a Martyr Tear, and a Seraph Feather."
+
+npcs:
+  - id: hermit
+    name: Hermit
+    dialogueStarter: background
+
+exits:
+  - direction: East
+    unlockedLabel: To Canyon Bottom
+    destinationCoord: "3,7"
+  - direction: West
+    unlockedLabel: To Mountain Pass
+    destinationCoord: "1,7"
+  - direction: South
+    unlockedLabel: To Fertile Valley Shelf
+    destinationCoord: "2,6"

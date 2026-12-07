@@ -1,0 +1,6 @@
+id: stunnedEnemy
+label: Stunned
+description: The enemy loses its next action.
+duration: 2
+isPositive: false
+icon: "🌀"

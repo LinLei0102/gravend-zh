@@ -1,0 +1,8 @@
+id: ambassadorNull
+name: "Null"
+description: "Null out the kill goal for an area."
+category: consumable
+basePrice: 0
+use:
+  - action: cleanseCurrentTile
+    message: "The population has been Nulled."

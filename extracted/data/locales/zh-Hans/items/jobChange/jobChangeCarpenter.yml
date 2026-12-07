@@ -1,0 +1,6 @@
+id: jobChangerCarpenter
+name: 木之记忆
+description: 一段让你回忆起结构由原木建成的记忆。它似乎能帮助你成为木匠，无论你是否已解锁该职业。
+use:
+- message: 你成为了木匠。
+  lockedMessage: 你还无法理解那道符印的含义。

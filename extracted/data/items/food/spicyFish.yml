@@ -1,0 +1,10 @@
+id: spicyFish
+name: Spicy Fish
+description: >
+  This fish is too spicy.  Eating it will knock your socks off.  Literally.  Your gear being devoured is probably a bad thing, right?
+category: consumable
+basePrice: 2000
+use:
+  - action: addStatus
+    statusId: devoured
+    message: "The spicy fish devours your gear as you eat it!"

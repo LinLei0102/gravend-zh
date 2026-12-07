@@ -1,0 +1,16 @@
+id: constructionApron
+name: Construction Apron
+heartWeight: 9
+slot: body
+description: >-
+  A small, well-worn apron used by expert builders.  Doubles build speed when worn.
+allowedJobs:
+  - Carpenter
+  - Farmer
+  - Engineer
+  - Mason
+  - Ontologist
+cosmicEffects:
+  - vaultSpecial
+grants:
+  - fasterConstruction

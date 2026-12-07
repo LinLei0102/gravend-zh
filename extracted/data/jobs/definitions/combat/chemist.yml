@@ -1,0 +1,115 @@
+key: "Chemist"
+name: "Chemist"
+type: "combat"
+description: |
+  Creates potions and uses them automatically. Stays alive through clever mixtures and careful timing.
+abilities:
+  - id: "thickConstitution"
+    type: "Passive"
+    cost: 1
+  - id: "autoHeal"
+    type: "Passive"
+    cost: 5
+  - id: "megaAutoHeal"
+    type: "Passive"
+    cost: 500
+  - id: "slimeDistill"
+    type: "Active"
+    cost: 20
+  - id: "purgeSolution"
+    type: "Active"
+    cost: 50
+  - id: "chemicalMind"
+    type: "Passive"
+    cost: 100
+  - id: "mixSlimecracker"
+    type: "Active"
+    cost: 30
+  - id: "mixMemoryCracker"
+    type: "Active"
+    cost: 180
+  - id: "mixFishcracker"
+    type: "Active"
+    cost: 1800
+  - id: "mixBloodCracker"
+    type: "Active"
+    cost: 3000
+  - id: "mixSteamcracker"
+    type: "Active"
+    cost: 5000
+  - id: "mixSporeDynamite"
+    type: "Active"
+    cost: 10000
+  - id: "mixRageDynamite"
+    type: "Active"
+    cost: 50000
+  - id: "mixMapleDynamite"
+    type: "Active"
+    cost: 5000
+  - id: "mixShrapnelDynamite"
+    type: "Active"
+    cost: 1000000
+  - id: "mixGaleDynamite"
+    type: "Active"
+    cost: 1000000
+  - id: "mixApathyGrenade"
+    type: "Active"
+    cost: 500000000
+  - id: "mixBunkerBuster"
+    type: "Active"
+    cost: 10000000000
+  - id: "mixBomblette"
+    type: "Active"
+    cost: 10000000000
+  - id: "mixSteelcoreGrenade"
+    type: "Active"
+    cost: 10000000000
+  - id: "wraithDistill"
+    type: "Active"
+    cost: 50
+statGrowth:
+  str: 1
+  mag: 2
+  sta: 2
+  agi: 1
+  def: 1
+  mdef: 1
+  eva: 1
+  meva: 1
+
+upgrades:
+  - to: Doctor
+    label: Doctor
+    statGrowthDelta:
+      str: 999
+      mag: 1998
+      sta: 1998
+      agi: 999
+      def: 999
+      mdef: 999
+      eva: 999
+      meva: 999
+    grantsAbility: "doctorUltimate"
+    realityGateOverride:
+      mode: "consume"
+      blocksXP: true
+      blocksCombatAP: false
+      blocksNoncombatAP: false
+      spendPerXP: 1
+      maxSpendPerAward: 2000
+      logKey: "chemistDoctorGate"
+
+  - to: Saboteur
+    label: Saboteur
+    statGrowthDelta:
+      mag: 7998
+      sta: 3998
+    grantsAbility: "saboteurUltimate"
+    realityGateOverride:
+      mode: "consume"
+      blocksXP: true
+      blocksCombatAP: false
+      blocksNoncombatAP: false
+      spendPerXP: 1
+      maxSpendPerAward: 2000
+      logKey: "chemistSaboteurGate"

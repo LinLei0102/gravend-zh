@@ -1,0 +1,10 @@
+id: emptyTrapSunkenBaptism
+label: Gravitational Baptism
+description: A distant tidal force claims 5% of current HP each second.
+duration: 5
+isPositive: true
+icon: ':milky_way:'
+onTick:
+  - action: percentCurrentHpDamage
+    percent: 5
+    icon: ':milky_way:'

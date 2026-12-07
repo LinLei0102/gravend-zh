@@ -1,0 +1,522 @@
+[
+{
+"i": 0,
+"en": "A translucent mass ripples beneath the frost ahead."
+},
+{
+"i": 1,
+"en": "Heavy footfalls somehow skid rather than stomp through the passage."
+},
+{
+"i": 2,
+"en": "Hooves clatter across the ice with terrifying speed."
+},
+{
+"i": 3,
+"en": "Something is moving across the ice much faster than it should."
+},
+{
+"i": 4,
+"en": "A dusting of beautiful white frost coats the route ahead."
+},
+{
+"i": 5,
+"en": "Only one frozen presence waits beyond the passage."
+},
+{
+"i": 6,
+"en": "Two shapes move beneath the ice ahead."
+},
+{
+"i": 7,
+"en": "Several frozen shapes are already beginning to crack free."
+},
+{
+"i": 8,
+"en": "A whiteout of frozen bodies waits ahead. There are far too many to count."
+},
+{
+"i": 9,
+"en": "Only one shape waits ahead. The pristine ice around it feels deliberate."
+},
+{
+"i": 10,
+"en": "A lurker circles the frozen stairwell below. Whatever it is, it is not the Bank."
+},
+{
+"i": 11,
+"en": "Impossible frost creeps across your body and steals warmth with every second."
+},
+{
+"i": 12,
+"en": "Motion itself seems to stop as the oldest cold beneath the desert closes around you."
+},
+{
+"i": 13,
+"en": "A many-armed relic waits in the box, earned by reaching Depth -33."
+},
+{
+"i": 14,
+"en": "Distant bells continue to ring behind the walls."
+},
+{
+"i": 15,
+"en": "A cold current circles you without any visible source."
+},
+{
+"i": 16,
+"en": "Whispers travel through the water more clearly than they should."
+},
+{
+"i": 17,
+"en": "One solitary figure waits in a silence that feels carefully arranged."
+},
+{
+"i": 18,
+"en": "For once, the water lies quiet and nothing strains beneath it."
+},
+{
+"i": 19,
+"en": "Sightless statues watch from beneath the surface."
+},
+{
+"i": 20,
+"en": "Slow bubbles escape a crack in the floor."
+},
+{
+"i": 21,
+"en": "A rotted temple rope drifts like riverweed."
+},
+{
+"i": 22,
+"en": "Every doorway is clogged with advancing drowned shapes."
+},
+{
+"i": 23,
+"en": "Unbroken silt covers the stones, untouched by any hidden mechanism."
+},
+{
+"i": 24,
+"en": "Floodwater pours through the passage."
+},
+{
+"i": 25,
+"en": "Broken stone steps descend into the dark."
+},
+{
+"i": 26,
+"en": "A narrow fissure continues beyond the chamber."
+},
+{
+"i": 27,
+"en": "A barnacled archway stands ahead."
+},
+{
+"i": 28,
+"en": "Small waves tap steadily against the walls."
+},
+{
+"i": 29,
+"en": "Something disturbs the current at regular intervals."
+},
+{
+"i": 30,
+"en": "A low chant rolls through the flooded corridor."
+},
+{
+"i": 31,
+"en": "Quick, hungry ripples race across the surface."
+},
+{
+"i": 32,
+"en": "A half-submerged altar blocks part of the passage."
+},
+{
+"i": 33,
+"en": "Warm bubbles rise from somewhere beneath the stone."
+},
+{
+"i": 34,
+"en": "Only one distinct presence answers from the dark."
+},
+{
+"i": 35,
+"en": "Two distinct movements answer from the dark."
+},
+{
+"i": 36,
+"en": "A mass of bodies presses through the water ahead."
+},
+{
+"i": 37,
+"en": "Only one shape waits ahead. The emptiness around it feels deliberate."
+},
+{
+"i": 38,
+"en": "A lurker's presence coils around a stairwell descending farther into the sanctum."
+},
+{
+"i": 39,
+"en": "Water spills from the ruined altar and anoints you with the favor of the Deep."
+},
+{
+"i": 40,
+"en": "Ancient air escapes the flooded stone and settles heavily inside your lungs."
+},
+{
+"i": 41,
+"en": "Something below notices the Mycelium you carry. You will not be able to damage the enemies without it."
+},
+{
+"i": 42,
+"en": "Spores drift through the air in slow luminous sheets."
+},
+{
+"i": 43,
+"en": "Tiny clicks pass through the walls in patterns almost like speech."
+},
+{
+"i": 44,
+"en": "One figure stands perfectly still at the center of a dense fruiting bed."
+},
+{
+"i": 45,
+"en": "Mushroom caps open and close as though tasting the air."
+},
+{
+"i": 46,
+"en": "Hair-thin mycelial threads stitch every loose stone to the next."
+},
+{
+"i": 47,
+"en": "Old bones have been incorporated into the walls without distinction."
+},
+{
+"i": 48,
+"en": "Every clear approach crosses a patch of eager white filaments."
+},
+{
+"i": 49,
+"en": "Dry gray caps crumble underfoot without releasing spores."
+},
+{
+"i": 50,
+"en": "A soft tunnel of black loam slopes farther downward."
+},
+{
+"i": 51,
+"en": "Braided roots form a narrow corridor through the earth."
+},
+{
+"i": 52,
+"en": "Ancient temple stones continue beneath a carpet of pale growth."
+},
+{
+"i": 53,
+"en": "A round passage has been bored through the colony itself."
+},
+{
+"i": 54,
+"en": "Only a few spores move in the air ahead."
+},
+{
+"i": 55,
+"en": "Heavy impacts travel through the mycelium beneath your feet."
+},
+{
+"i": 56,
+"en": "The entire passage flexes around something violently alive."
+},
+{
+"i": 57,
+"en": "Small jointed legs scratch rapidly against the stone ahead."
+},
+{
+"i": 58,
+"en": "Something wet flops in the dark where there should be no water."
+},
+{
+"i": 59,
+"en": "A cloud of fine spores hangs motionless across the route."
+},
+{
+"i": 60,
+"en": "Thick white cords knot together across the floor like waiting fingers."
+},
+{
+"i": 61,
+"en": "Fresh fruiting bodies open as you approach, all at once."
+},
+{
+"i": 62,
+"en": "Only one body disturbs the network ahead."
+},
+{
+"i": 63,
+"en": "Two separate movements tug at the threads ahead."
+},
+{
+"i": 64,
+"en": "Several bodies move through the colony beyond the passage."
+},
+{
+"i": 65,
+"en": "Only one shape waits ahead. The growth around it is much too deliberate."
+},
+{
+"i": 66,
+"en": "A powerful host has rooted itself around the stairwell below."
+},
+{
+"i": 67,
+"en": "A breathing cloud roots itself in your lungs before you can turn away."
+},
+{
+"i": 68,
+"en": "Whatever waits below has never been wrong about anything, including you."
+},
+{
+"i": 69,
+"en": "Canon waits. Below, each floor answers to one job alone, and nothing about you can exceed what it is."
+},
+{
+"i": 70,
+"en": "Every sound you make is written down somewhere."
+},
+{
+"i": 71,
+"en": "It is exactly as cold as it was yesterday, and the day before."
+},
+{
+"i": 72,
+"en": "A ledger on a pedestal is already filled in to the bottom of the page."
+},
+{
+"i": 73,
+"en": "A clock on the wall has no hands, only a stamp reading FINAL."
+},
+{
+"i": 74,
+"en": "A stack of forms sits in triplicate, every copy identical."
+},
+{
+"i": 75,
+"en": "A plaque reads THIS ROOM HAS ALWAYS BEEN HERE."
+},
+{
+"i": 76,
+"en": "A chair is bolted to the floor, facing the door you came through."
+},
+{
+"i": 77,
+"en": "A corridor of numbered flagstones, counting down."
+},
+{
+"i": 78,
+"en": "A staircase whose steps are worn into the exact shape of your feet."
+},
+{
+"i": 79,
+"en": "A narrow aisle between shelves that reach out of sight."
+},
+{
+"i": 80,
+"en": "A hall of statues, all facing the same way."
+},
+{
+"i": 81,
+"en": "Somewhere, a page turns."
+},
+{
+"i": 82,
+"en": "A pen scratches somewhere ahead."
+},
+{
+"i": 83,
+"en": "A bell tolls once, as if a verdict has been read."
+},
+{
+"i": 84,
+"en": "Something ahead has been catalogued by species, and is pacing its exhibit."
+},
+{
+"i": 85,
+"en": "Someone ahead is checking a warrant. Your name is on it."
+},
+{
+"i": 86,
+"en": "Ash from a sentence already carried out drifts through the passage."
+},
+{
+"i": 87,
+"en": "Two voices recite the same passage, word for word, in unison."
+},
+{
+"i": 88,
+"en": "Roots have grown through the flagstones, exactly where the plans said they would."
+},
+{
+"i": 89,
+"en": "Something ahead is standing exactly where it was written that it would stand."
+},
+{
+"i": 90,
+"en": "Something in this passage has been written down ahead of you."
+},
+{
+"i": 91,
+"en": "Every mark on this wall has been scraped back to bare stone."
+},
+{
+"i": 92,
+"en": "An inscription describes exactly what you are doing now."
+},
+{
+"i": 93,
+"en": "A claim ticket lies on the floor, made out in your name."
+},
+{
+"i": 94,
+"en": "Somewhere below, a stairwell is guarded by something that has always been guarding it."
+},
+{
+"i": 95,
+"en": "Two entries must be struck from the record."
+},
+{
+"i": 96,
+"en": "Three entries must be struck from the record."
+},
+{
+"i": 97,
+"en": "A name tag with the name left blank. Fill in the Blank: become a random job, any job at all, on a 1-second cooldown."
+},
+{
+"i": 98,
+"en": "Something on the other side is asleep. You get the distinct feeling it is dreaming about you, and losing interest."
+},
+{
+"i": 99,
+"en": "Hypnagogia waits. Every blow against it costs a Blank Scroll per point of damage. Below, nothing about you stays the same."
+},
+{
+"i": 100,
+"en": "Every sound arrives slightly late."
+},
+{
+"i": 101,
+"en": "It is warm the way a room is warm after everyone has gone."
+},
+{
+"i": 102,
+"en": "A clock ticks, but only when you aren't looking at it."
+},
+{
+"i": 103,
+"en": "A name tag on the floor reads HELLO MY NAME IS, and nothing else."
+},
+{
+"i": 104,
+"en": "A chair is still spinning slowly."
+},
+{
+"i": 105,
+"en": "A coat hangs on a hook. It is your coat."
+},
+{
+"i": 106,
+"en": "Exit signs point in every direction, including down."
+},
+{
+"i": 107,
+"en": "A sign-in sheet lists every visitor but you."
+},
+{
+"i": 108,
+"en": "A hallway that is slightly longer than it looks."
+},
+{
+"i": 109,
+"en": "A doorway with no door, only a draft."
+},
+{
+"i": 110,
+"en": "A service corridor that smells of carpet glue."
+},
+{
+"i": 111,
+"en": "Steps that go up, then down, then nowhere."
+},
+{
+"i": 112,
+"en": "Something hums faintly."
+},
+{
+"i": 113,
+"en": "Doors ahead open and close on their own."
+},
+{
+"i": 114,
+"en": "Something with too many legs for a waiting room is pacing."
+},
+{
+"i": 115,
+"en": "Someone ahead is checking a list. Your name isn't on it yet."
+},
+{
+"i": 116,
+"en": "Pyre smoke drifts through the vents."
+},
+{
+"i": 117,
+"en": "Two voices argue softly about whether you deserve this."
+},
+{
+"i": 118,
+"en": "Roots have broken through the linoleum."
+},
+{
+"i": 119,
+"en": "Someone is waiting on the other side. They have been waiting a long time."
+},
+{
+"i": 120,
+"en": "Beyond the threshold, the floor is only half drawn."
+},
+{
+"i": 121,
+"en": "A DO NOT DISTURB sign hangs from the next door handle."
+},
+{
+"i": 122,
+"en": "A punch clock beside the door stamps a card by itself."
+},
+{
+"i": 123,
+"en": "A filing cabinet spills reassignment forms into the hallway."
+},
+{
+"i": 124,
+"en": "A revolving door turns slowly ahead, though no one is pushing it."
+},
+{
+"i": 125,
+"en": "An empty pay envelope lies just past the threshold."
+},
+{
+"i": 126,
+"en": "This corridor goes on longer than it should. Many occupants wait inside."
+},
+{
+"i": 127,
+"en": "A lone occupant waits behind a very deliberate doorway."
+},
+{
+"i": 128,
+"en": "Somewhere below, a stairwell is waiting for a lurker to finish its shift."
+},
+{
+"i": 129,
+"en": "One occupant must be checked out."
+}
+]

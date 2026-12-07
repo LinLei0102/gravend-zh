@@ -1,0 +1,21 @@
+id: mapleWalls
+label: Maple Walls
+description: "You feel safely tucked behind towering maple palisades. +10,000 DEF."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: ":mapleWalls:"
+
+onApply:
+  - action: modifyStats
+    deltas:
+      def: 10000
+  - action: log
+    text: ":mapleWalls: The maple palisade rises around you, bolstering your defenses."
+
+onExpire:
+  - action: modifyStats
+    deltas:
+      def: -10000
+  - action: log
+    text: "The maple palisade is dismantled, and your defenses return to normal."

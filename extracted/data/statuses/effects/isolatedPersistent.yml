@@ -1,0 +1,7 @@
+id: isolatedPersistent
+label: Isolated (Deep)
+description: "You are cut off from the lattice. Your golems stay shut down."
+duration: 0
+isPositive: false
+isPersistent: true
+icon: "🧍‍♂️"

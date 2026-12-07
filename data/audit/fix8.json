@@ -1,0 +1,10 @@
+{
+ "Donating will set you back to {a} {n} and restore your {b}.": "捐献会让你回到{a} {n}，并恢复你的{b}。",
+ "Donating will set you back to level {n} and restore your base stats.": "捐献会让你回到 {n} 级，并恢复你的基础属性。",
+ "Donating will set you back to Level {n} and restore your base stats.": "捐献会让你回到 {n} 级，并恢复你的基础属性。",
+ "Reset to level {n}?": "重置为 {n} 级？",
+ "Remove status effects": "移除状态效果",
+ "Confirm and exit": "确认退出",
+ "Donate": "捐献",
+ "Donating": "捐献"
+}

@@ -1,0 +1,6 @@
+id: holdout
+name: 暗藏武器
+description: 一把最后关头才用的武器，藏在没人会看的地方。
+combatMods:
+  extraAttacks:
+    label: 暗藏射击

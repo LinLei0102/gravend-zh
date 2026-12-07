@@ -1,0 +1,63 @@
+topics:
+  - id: questOffer:tearsInHeaven
+    label: "Ask what she is murmuring about"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: isRealMode
+          - name: questCompleted
+            args: { id: rynnTempleLedger, type: side }
+          - name: questNotActive
+            args: { id: tearsInHeaven, type: side }
+          - name: questNotCompleted
+            args: { id: tearsInHeaven, type: side }
+
+  - id: quest:tearsInHeaven
+    label: "About the Tears"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: tearsInHeaven, type: side }
+          - name: questNotCompleted
+            args: { id: tearsInHeaven, type: side }
+
+  - id: questTurnIn:tearsInHeaven
+    label: "Give Rynn the Tears"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: tearsInHeaven, type: side }
+          - name: questStageComplete
+            args: { id: tearsInHeaven, stageId: hearRynn }
+          - name: questStageNotComplete
+            args: { id: tearsInHeaven, stageId: returnToRynn }
+          - name: inventoryAtLeast
+            args: { item: martyrTear, count: 10 }
+
+  - id: quest:tearsInHeaven:prophet
+    label: "I brought you something"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: tearsInHeaven, type: side }
+          - name: questStageComplete
+            args: { id: tearsInHeaven, stageId: returnToRynn }
+          - name: questStageNotComplete
+            args: { id: tearsInHeaven, stageId: bringRiteToProphet }

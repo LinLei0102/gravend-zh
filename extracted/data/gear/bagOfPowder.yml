@@ -1,0 +1,16 @@
+id: bagOfPowder
+name: Bag of Mysterious Powder
+heartWeight: 1
+slot: shield
+description: |
+  A bag filled with a fine, shimmering white powder.
+allowedJobs:
+  - Chemist
+statBonus:
+  mag: 2
+  str: 2
+grantsImmunities:
+  - fear
+cosmicEffects:
+  - vaultStats
+  - vaultImmunities

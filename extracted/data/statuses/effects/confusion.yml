@@ -1,0 +1,11 @@
+id: confusion
+label: Confused
+description: "You’re so disoriented each turn there’s a chance you’ll strike yourself!"
+duration: 3
+isPositive: false
+isPersistent: false
+icon: ":confused:"
+
+onBeforeAction:
+  - action: confusionAction
+    percent: 50

@@ -1,0 +1,11 @@
+id: jobChangerForester
+name: Memory of Green Boughs
+description: A memory that reminds you what the trees already know. It feels like it could help you become a Forester, regardless of whether you've unlocked the job or not.
+category: consumable
+basePrice: 0
+use:
+  - action: switchJob
+    job: Forester
+    requireUnlocked: false
+    message: "You become a Forester."
+    lockedMessage: "You don't yet understand the sigil's meaning."

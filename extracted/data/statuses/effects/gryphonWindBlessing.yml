@@ -1,0 +1,19 @@
+id: gryphonWindBlessing
+label: Gryphon Gull's Blessing
+description: "Centuples your DEF."
+duration: 900
+isPositive: true
+icon: ":gryphonWindBlessing:"
+
+onApply:
+  - action: scaleStats
+    stat: def
+    factor: 100
+  - action: log
+    text: "You're flying sort of! You feel protected by the wind."
+
+onExpire:
+  - action: restoreStats
+    stat: def
+  - action: log
+    text: "The wind's protection fades away."

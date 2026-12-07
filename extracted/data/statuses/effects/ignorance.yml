@@ -1,0 +1,19 @@
+id: ignorance
+label: Ignorance
+description: "MAG is reduced by 90%."
+duration: 60
+isPositive: true
+icon: "¿"
+
+onApply:
+  - action: scaleStats
+    stat: mag
+    factor: 0.1
+  - action: log
+    text: "You feign ignorance. MAG is reduced by 90%."
+
+onExpire:
+  - action: restoreStats
+    stat: mag
+  - action: log
+    text: "You snap out of your ignorance, regaining your magical prowess."

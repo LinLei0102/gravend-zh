@@ -1,0 +1,14 @@
+id: blackwaterBenediction
+label: Blackwater Benediction
+description: "The black water blesses both your flesh and the life still clinging to it. Each second, it claims 5% of your maximum and current HP."
+duration: 5
+isPositive: true
+icon: ":drowning:"
+
+onTick:
+  - action: percentHpDamage
+    percent: 5
+    icon: ":drowning:"
+  - action: percentCurrentHpDamage
+    percent: 5
+    icon: ":drowning:"

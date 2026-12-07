@@ -1,0 +1,14 @@
+id: wand
+name: Arch Wand
+heartWeight: 18
+slot: weapon
+description: This wand once belonged to a powerful wizard.  It still does, in a way.
+allowedJobs:
+  - Wizard
+statBonus:
+  mag: 50
+  str: 10
+grantsAbilities:
+  - arcaneReclamation
+cosmicEffects:
+  - vaultStats

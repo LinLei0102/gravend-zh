@@ -1,0 +1,6 @@
+id: freeSpellMp
+label: Spiderweb Walking
+description: "Spells cost no MP."
+duration: 1800
+isPositive: true
+icon: ":freeSpellMp:"

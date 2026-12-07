@@ -1,0 +1,10 @@
+id: poison
+label: Poisoned
+description: "You’re poisoned! Takes 5% of max HP each second."
+duration: 5
+isPositive: false
+icon: ":poison:"
+
+onTick:
+  - action: percentHpDamage
+    percent: 5

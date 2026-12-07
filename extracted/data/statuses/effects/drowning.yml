@@ -1,0 +1,10 @@
+id: drowning
+label: You're Drowning.
+description: "You’re drowning! Takes 5% of max HP each second."
+duration: 5
+isPositive: false
+icon: ":drowning:"
+
+onTick:
+  - action: percentHpDamage
+    percent: 5

@@ -1,0 +1,25 @@
+key: "Miner"
+name: "Miner"
+type: "gathering"
+description: |
+  Digs for precious ores and gems deep within the earth.
+abilities:
+  - id: "minerProdigy"
+    type: "Passive"
+    cost: 5
+  - id: "mineWard"
+    type: "Passive"
+    cost: 100
+
+  - id: "autoMining"
+    type: "Passive"
+    cost: 50
+statGrowth:
+  str: 0
+  mag: 0
+  sta: 0
+  agi: 0
+  def: 0
+  mdef: 0
+  eva: 0
+  meva: 0

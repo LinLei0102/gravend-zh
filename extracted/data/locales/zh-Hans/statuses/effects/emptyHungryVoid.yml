@@ -1,0 +1,10 @@
+id: emptyHungryVoid
+label: 饥饿虚空
+description: 你的魔法防御崩解至 10%，同时每秒失去 8% 最大生命。
+onApply:
+- null
+- text: ':milky_way: 虚空吃掉了你的抗性。'
+onExpire:
+- null
+onTick:
+- null

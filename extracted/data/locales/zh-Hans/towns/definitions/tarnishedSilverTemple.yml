@@ -1,0 +1,10 @@
+name: 褪色之城，白银城圣殿
+description: 我不对劲，就像你说的那样。我不对劲，就像你说的那样。我不对劲，就像你说的那样。我不对劲，就像你说的那样。我不确定我能不能做到。
+exits:
+  South:
+    unlockedLabel: 返回街道
+npcs:
+- name: 低阶牧师
+propertiesForSale:
+- name: 赎罪柜台
+  description: 一处获准的柜台，罪孽在此被“了结”。神殿收它的什一税。剩下的归你。

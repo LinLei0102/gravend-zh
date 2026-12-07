@@ -1,0 +1,6 @@
+id: confiscationWarrant
+name: 没收令
+description: 一份授权你从敌人手中夺取物品的合法文件。持有此令状，在暴击时你可以从敌人的物品中分得一部分——前提是你对该敌人造成了至少其最大生命值 5% 的伤害。
+combatMods:
+  procs:
+  - label: 没收

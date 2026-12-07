@@ -1,0 +1,9 @@
+id: apathyGrenade
+name: 冷漠手雷
+description: '一枚用真黄鼠狼皮包裹的手雷。
+
+  赋予“不在乎”状态，持续 12 秒，使你对负面状态免疫。
+
+  仅限化学家使用。'
+use:
+- message: ':dontCareBuff: 冷漠手雷引爆了。你就是不在乎。'

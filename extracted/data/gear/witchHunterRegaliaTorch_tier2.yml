@@ -1,0 +1,16 @@
+id: witchHunterRegaliaTorch_tier2
+name: Witch Hunter Regalia Torch
+heartWeight: 32
+slot: weapon
+description: A torch to light your way to the cruelest places.
+allowedJobs:
+  - WitchHunter
+statBonus:
+  str: 50
+  mdef: 2000
+setId: witchHunterRegalia
+grantsAbilities:
+  - hypocriteFire
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

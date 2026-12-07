@@ -1,0 +1,8 @@
+id: wraithTreat
+name: 暗影口粮
+description: '一段关于早已被遗忘的餐食的冰冷记忆，包裹在一块破布中。
+
+  使“幽魂之影”的冷却时间减少 30 分钟。'
+use:
+- message: 阴影很快就聚集起来了。
+  failMessage: 它们已经准备好了。

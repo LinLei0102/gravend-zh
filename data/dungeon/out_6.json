@@ -1,0 +1,470 @@
+[
+  {
+    "en": "The buzzing north of your land has gone quiet.",
+    "zh": "你领地北面的嗡鸣声已经平息。"
+  },
+  {
+    "en": "You can turn that thing in at the Prize Counter if you want, it's next to the Mall.",
+    "zh": "若你愿意，可以到兑奖台把那件东西交上去，就在商场旁边。"
+  },
+  {
+    "en": "The First Pattern has been broken.",
+    "zh": "第一重纹样已被打破。"
+  },
+  {
+    "en": "You did what was asked. The Stranger nods without expression.",
+    "zh": "你照办了。陌生人面无表情地点了一下头。"
+  },
+  {
+    "en": "You didn't kill the Stranger, but you might at some point.  On the plus side, you killed a priest, so that's something.",
+    "zh": "你没有杀掉陌生人，不过将来未必不会。往好处想，你杀了一个祭司，也算有所收获。"
+  },
+  {
+    "en": "The Stranger nods once. The work suits you.",
+    "zh": "陌生人点了一次头。这活计适合你。"
+  },
+  {
+    "en": "The Stranger smiles thinly. Silence follows your path.",
+    "zh": "陌生人淡淡一笑。寂静随着你的脚步而来。"
+  },
+  {
+    "en": "You have sworn Rynn's repaired vow. The gold is gone, but your hand remains open.",
+    "zh": "你立下了琳修补过的誓约。黄金已散尽，你的手却仍张着。"
+  },
+  {
+    "en": "You have sworn Rynn's vow. Gold will never again be your true strength.",
+    "zh": "你立下了琳的誓约。黄金再也不会成为你真正的力量。"
+  },
+  {
+    "en": "You are not Real. Real rewards are withheld.",
+    "zh": "你并非真实之身。真实的奖赏不会给予你。"
+  },
+  {
+    "en": "You can't donate during combat/dungeons.",
+    "zh": "战斗中或地牢中无法捐献。"
+  },
+  {
+    "en": "You've already used a License this run.",
+    "zh": "本次征程中你已用掉一张执照。"
+  },
+  {
+    "en": "You can only bulk-use items outside of combat.",
+    "zh": "只能在战斗之外批量使用物品。"
+  },
+  {
+    "en": "You can only convert items outside of combat.",
+    "zh": "只能在战斗之外转换物品。"
+  },
+  {
+    "en": "You're out of charges for that item in this Death Quest.",
+    "zh": "在这场死亡征途中，那件物品的次数已经耗尽。"
+  },
+  {
+    "en": "You can't carry any more silver.",
+    "zh": "你已无法携带更多银币。"
+  },
+  {
+    "en": "You can only open all cache items outside of combat.",
+    "zh": "只能在战斗之外一次性开启所有贮藏物。"
+  },
+  {
+    "en": "You can only open all cache items outside of dungeons.",
+    "zh": "只能在地牢之外一次性开启所有贮藏物。"
+  },
+  {
+    "en": "You have no cache items to open.",
+    "zh": "你没有可开启的贮藏物。"
+  },
+  {
+    "en": "Your job is carved into your very soul. You cannot change jobs.",
+    "zh": "你的职业已刻入灵魂之中。你无法更换职业。"
+  },
+  {
+    "en": "You don't own this gear.",
+    "zh": "你不拥有这件装备。"
+  },
+  {
+    "en": "The Thought Stream does not remember how to do that.",
+    "zh": "思绪之流不记得该怎么做。"
+  },
+  {
+    "en": "No favorite outfit saved for this job.",
+    "zh": "该职业没有保存的常用装束。"
+  },
+  {
+    "en": "No secondary favorite outfit saved for this job.",
+    "zh": "该职业没有保存的第二套常用装束。"
+  },
+  {
+    "en": "You can't equip gear in here.",
+    "zh": "此处无法装备物品。"
+  },
+  {
+    "en": "You pick the lock expertly.",
+    "zh": "你娴熟地撬开了锁。"
+  },
+  {
+    "en": "You have nowhere to back away to.",
+    "zh": "你无处可退。"
+  },
+  {
+    "en": "You cannot back away because you are already at your previous position.",
+    "zh": "你已处在先前的位置上，无从后退。"
+  },
+  {
+    "en": "You cannot back away from here.",
+    "zh": "你无法从这里后退。"
+  },
+  {
+    "en": "The Power of the Church prevents you from teleporting there.",
+    "zh": "教会的力量阻止你传送至那里。"
+  },
+  {
+    "en": "The arena's machinery powers down. You don't have enough Power to continue fighting.",
+    "zh": "竞技场的机械熄了火。你没有足够的力量继续战斗。"
+  },
+  {
+    "en": "The bookie folds your ticket. You don't have enough Silver to continue fighting.",
+    "zh": "赌注商合上了你的票据。你没有足够的银币继续战斗。"
+  },
+  {
+    "en": "The Twisted Arena falls silent as your corruption fades.",
+    "zh": "随着你的腐化消退，扭曲竞技场归于沉寂。"
+  },
+  {
+    "en": "The Twisted Arena refuses to open without active corruption.",
+    "zh": "没有活跃的腐化，扭曲竞技场不会开启。"
+  },
+  {
+    "en": "The broker shrugs. You can't cover the gauntlet fee.",
+    "zh": "掮客耸了耸肩。你付不起试炼通票的费用。"
+  },
+  {
+    "en": "The broker shakes his head. Your kills don't add up.",
+    "zh": "掮客摇了摇头。你的击杀数对不上。"
+  },
+  {
+    "en": "The Underpit strips away excess vitality.",
+    "zh": "深渊坑剥去了多余的生命力。"
+  },
+  {
+    "en": "The broker shrugs. You can't cover the entry fee.",
+    "zh": "掮客耸了耸肩。你付不起入场费。"
+  },
+  {
+    "en": "Your spore anchor crumbles, you lack enough Mycelium to regrow.",
+    "zh": "你的孢子锚崩解了，你没有足够的菌丝重新生长。"
+  },
+  {
+    "en": "You don't have enough silver to bribe the guards.",
+    "zh": "你没有足够的银币贿赂守卫。"
+  },
+  {
+    "en": "You are already in an encounter.",
+    "zh": "你已身处一场遭遇之中。"
+  },
+  {
+    "en": "You cannot hunt here.",
+    "zh": "你无法在此狩猎。"
+  },
+  {
+    "en": "There are no enemies to hunt here.",
+    "zh": "这里没有可供狩猎的敌人。"
+  },
+  {
+    "en": "You burned the meal! Nothing was produced.",
+    "zh": "你把饭菜烧焦了！什么也没做出来。"
+  },
+  {
+    "en": "You completed the recipe... but nothing happened.",
+    "zh": "你完成了配方……却什么也没有发生。"
+  },
+  {
+    "en": "There’s already a project queued on this tile.",
+    "zh": "这块地块上已有一项工程排队。"
+  },
+  {
+    "en": "You can’t build the dam segment here right now.",
+    "zh": "你现在无法在此建造那段堤坝。"
+  },
+  {
+    "en": "You can’t build here right now.",
+    "zh": "你现在无法在此建造。"
+  },
+  {
+    "en": "You do not have enough legitimacy to hire this crew.",
+    "zh": "你没有足够的合法性来雇佣这支队伍。"
+  },
+  {
+    "en": "The village recognizes your claim (+99 silver/min).",
+    "zh": "村庄承认了你的声索（+99 银币/分钟）。"
+  },
+  {
+    "en": "The world recognizes your Divine Right to Rule.  Gained Providence.",
+    "zh": "世界承认了你的神授统治权。获得天命。"
+  },
+  {
+    "en": "The village is already growing.",
+    "zh": "村庄已在成长之中。"
+  },
+  {
+    "en": "You don't have a village yet.",
+    "zh": "你还没有村庄。"
+  },
+  {
+    "en": "No further upgrades available (yet).",
+    "zh": "暂无更多可用的升级。"
+  },
+  {
+    "en": "You don't have the required Real items.",
+    "zh": "你没有所需的真实物品。"
+  },
+  {
+    "en": "You don't have the required golems.",
+    "zh": "你没有所需的魔像。"
+  },
+  {
+    "en": "You don't have enough Legitimacy.",
+    "zh": "你的合法性不足。"
+  },
+  {
+    "en": "Your Accountant Golems have no AP saved up yet.",
+    "zh": "你的会计魔像尚未积存 AP。"
+  },
+  {
+    "en": "You are not in a valid job to receive AP.",
+    "zh": "你当前的职业无法领取 AP。"
+  },
+  {
+    "en": "Your Accountant Golems have no AP saved up yet, or the requested amount was too small.",
+    "zh": "你的会计魔像尚未积存 AP，或申请的数额过小。"
+  },
+  {
+    "en": "The requested withdrawal is not valid.",
+    "zh": "所申请的提取无效。"
+  },
+  {
+    "en": "The Professor must authorize Diplomat Golem imprinting first.",
+    "zh": "须先由教授授权外交魔像的铭印。"
+  },
+  {
+    "en": "You must be in a job to imprint a golem.",
+    "zh": "你必须身处某个职业之中才能铭印魔像。"
+  },
+  {
+    "en": "No Command Tower built.",
+    "zh": "未建造指挥塔。"
+  },
+  {
+    "en": "You don’t have enough items to tame this pet.",
+    "zh": "你没有足够的物品驯服这只宠物。"
+  },
+  {
+    "en": "You haven’t tamed that pet yet.",
+    "zh": "你还没有驯服那只宠物。"
+  },
+  {
+    "en": "There is nothing to catch here.",
+    "zh": "这里没有可捕捉的东西。"
+  },
+  {
+    "en": "The fish got away...",
+    "zh": "鱼跑掉了……"
+  },
+  {
+    "en": "Your line tugs, but nothing comes up.",
+    "zh": "鱼线被扯动，却什么也没有拉上来。"
+  },
+  {
+    "en": "You cannot fish while in combat.",
+    "zh": "战斗中无法垂钓。"
+  },
+  {
+    "en": "There is nothing to fish here.",
+    "zh": "这里没有可垂钓的东西。"
+  },
+  {
+    "en": "You already have an active contract.",
+    "zh": "你已有一份生效中的契约。"
+  },
+  {
+    "en": "You tear up the contract. The ink evaporates into dust.",
+    "zh": "你撕碎了契约。墨迹蒸发成尘。"
+  },
+  {
+    "en": "Your grasp on Reality is full.",
+    "zh": "你对现实的掌握已满。"
+  },
+  {
+    "en": "You can’t perform that ritual right now.",
+    "zh": "你现在无法举行那场仪式。"
+  },
+  {
+    "en": "You cannot mine while in combat.",
+    "zh": "战斗中无法开采。"
+  },
+  {
+    "en": "There is nothing to mine here.",
+    "zh": "这里没有可开采的东西。"
+  },
+  {
+    "en": "You scrounged but found nothing.",
+    "zh": "你翻找了一阵，一无所获。"
+  },
+  {
+    "en": "You cannot scrounge while in combat.",
+    "zh": "战斗中无法翻找。"
+  },
+  {
+    "en": "There is nothing to scrounge here.",
+    "zh": "这里没有可翻找的东西。"
+  },
+  {
+    "en": "You lack the authority to measure here.",
+    "zh": "你无权在此丈量。"
+  },
+  {
+    "en": "No path that way.",
+    "zh": "那边没有路。"
+  },
+  {
+    "en": "No gate this way.",
+    "zh": "这边没有门。"
+  },
+  {
+    "en": "No descent is active.",
+    "zh": "没有正在进行的下潜。"
+  },
+  {
+    "en": "You cannot move right now.",
+    "zh": "你现在无法移动。"
+  },
+  {
+    "en": "The way forward is blocked.",
+    "zh": "前路已被封死。"
+  },
+  {
+    "en": "You have no donated memories to corrupt.",
+    "zh": "你没有可供腐化的捐献记忆。"
+  },
+  {
+    "en": "You corrupted your donated memories.",
+    "zh": "你腐化了捐献而来的记忆。"
+  },
+  {
+    "en": "You erased your donated memories, but gained no corruption.",
+    "zh": "你抹去了捐献而来的记忆，却没有换来任何腐化。"
+  },
+  {
+    "en": "You file the cleaned ledger. There is nothing in it for you.",
+    "zh": "你把清理过的账簿归了档。里面没有属于你的东西。"
+  },
+  {
+    "en": "Your Cosmic inheritance is Promised under Rynn’s Vow for this life.",
+    "zh": "因琳的誓约，你今生的星辰遗产已被允诺。"
+  },
+  {
+    "en": "You have no Cosmic Mail claims remaining.",
+    "zh": "你没有剩余的星邮领取凭证。"
+  },
+  {
+    "en": "You cannot use the Cosmic Postbox during combat.",
+    "zh": "战斗中无法使用星邮信箱。"
+  },
+  {
+    "en": "You cannot use the Temple Armory during combat.",
+    "zh": "战斗中无法使用神殿武库。"
+  },
+  {
+    "en": "You need a Weapon Rack to install one here.",
+    "zh": "你需要一个武器架才能在此安置。"
+  },
+  {
+    "en": "You have already bought a tile deed this run.",
+    "zh": "本次征程中你已买过一张地块契。"
+  },
+  {
+    "en": "You already own this tile.",
+    "zh": "你已拥有这块地块。"
+  },
+  {
+    "en": "You must buy 0,0 before buying any other tile.",
+    "zh": "买下其他任何地块之前，你必须先买下 0,0。"
+  },
+  {
+    "en": "You can only buy tiles orthogonally adjacent to a tile you already own.",
+    "zh": "你只能购买与你已拥有的地块正交相邻的地块。"
+  },
+  {
+    "en": "You do not have enough legitimacy.",
+    "zh": "你的合法性不足。"
+  },
+  {
+    "en": "You must be standing at the casino.",
+    "zh": "你必须站在赌场处。"
+  },
+  {
+    "en": "You do not own this casino.",
+    "zh": "你不拥有这家赌场。"
+  },
+  {
+    "en": "Your stance falters.",
+    "zh": "你的架势散了。"
+  },
+  {
+    "en": "No save yet",
+    "zh": "尚无存档"
+  },
+  {
+    "en": "No active Vanity run can be deleted from this modal",
+    "zh": "此窗口无法删除进行中的虚荣征程"
+  },
+  {
+    "en": "The supplied Container must be a child of the caller",
+    "zh": ""
+  },
+  {
+    "en": "No cinematic thumbnails found. Run thumbnail.ps1 and commit src/assets/cinematics/map-tiles/*.webp.",
+    "zh": ""
+  },
+  {
+    "en": "You can only start Hunting on normal world tiles that still have enemies.",
+    "zh": "你只能在仍有敌人的普通世界地块上开始狩猎。"
+  },
+  {
+    "en": "You are Isolated (golem bonuses suppressed).",
+    "zh": "你处于孤立之中（魔像加成已被压制）。"
+  },
+  {
+    "en": "Your golems are cheering for you from the sidelines (bonuses suppressed in the Underpit).",
+    "zh": "你的魔像在场边为你助威（在深渊坑中加成已被压制）。"
+  },
+  {
+    "en": "Your chosen spell isn’t available for this job.",
+    "zh": "你选定的法术不适用于此职业。"
+  },
+  {
+    "en": "You would move even faster if you built roads here with a Construction Job.",
+    "zh": "若让建筑职业在此修起道路，你会走得更快。"
+  },
+  {
+    "en": "You can only build on normal world tiles.",
+    "zh": "你只能在普通世界地块上建造。"
+  },
+  {
+    "en": "You must be a Farmer to plant crops.",
+    "zh": "你必须身为农夫才能播种。"
+  },
+  {
+    "en": "The tile is cleansed, but the soil is dead. Restore it with",
+    "zh": "地块已净化，但土壤已死。可用以下物品恢复："
+  },
+  {
+    "en": "You'll want about",
+    "zh": "你大约需要"
+  },
+  {
+    "en": "You have not visited this shop yet",
+    "zh": "你尚未造访过此店铺"
+  }
+]

@@ -1,0 +1,14 @@
+id: wandererRegaliaBuckler
+name: Wanderer Regalia Buckler
+heartWeight: 18
+slot: shield
+description: A scarred buckler that turns aside good decisions as well as blows.
+allowedJobs:
+  - Wanderer
+statBonus:
+  str: 100
+  def: 2000
+setId: wandererRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

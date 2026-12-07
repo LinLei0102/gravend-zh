@@ -1,0 +1,24 @@
+id: mapleDynamite
+name: Maple Dynamite
+description: >
+  Dynamite packed with an exquisite maple log. Deals 1,000 damage, ignoring defense. Grants 1,000 AP to your current job. Chemists only.
+category: consumable
+basePrice: 100000
+
+allowedJobs:
+  - Chemist
+
+tags:
+  - bomb
+
+use:
+  - action: damageEnemy
+    amount: 1000
+    ignoreDef: true
+    message: "🧨 The maple dynamite cracks against the {enemyName} for {damageCompact} damage."
+    killMessage: "🧨 The maple dynamite turns the {enemyName} into artisanal splinters. ({damageCompact} damage)"
+
+  - action: gainAP
+    amount: 1000
+    mode: combat
+    message: "🧨 You study the grain of the blast. (+1,000 AP)"

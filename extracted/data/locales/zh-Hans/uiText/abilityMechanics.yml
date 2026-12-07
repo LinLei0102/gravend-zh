@@ -1,0 +1,170 @@
+headings:
+  mechanics: 机制
+  status: 状态
+  createsItem: 制造物品
+targets:
+  self: 自身
+  enemy: 敌人
+  target: 目标
+aria:
+  showStatusDetailsTemplate: 显示 {statusLabel} 状态详情
+resources:
+  reality: 现实
+  plancks: 普朗克
+  power: 能量
+  corruption: 腐化
+  gold: 金币
+  silver: 银币
+  legitimacy: 信誉
+duration:
+  secondTemplate: '{count} 秒'
+  secondsTemplate: '{count} 秒'
+  tickTemplate: '{count} 帧'
+  ticksTemplate: '{count} 帧'
+  minuteTemplate: '{count} 分钟'
+  minutesTemplate: '{count} 分钟'
+  hourTemplate: '{count} 小时'
+  hoursTemplate: '{count} 小时'
+  suffixTemplate: 持续 {duration}
+  compactSecondsSuffixTemplate: 持续 {amount} 秒
+cooldown:
+  lineTemplate: 冷却：{duration}。
+tiles:
+  currentTile: 当前地块
+  randomVisitedTile: 随机已访问地块
+  selectedTile: 选定地块
+nouns:
+  killSingular: 击杀
+  killPlural: 击杀
+  stepSingular: 步
+  stepPlural: 步
+  cycleSingular: 循环
+  cyclePlural: 循环
+  enemyDropSingular: 敌人掉落
+  enemyDropPlural: 敌人掉落
+  tileTreasureSingular: 地块宝藏
+  tileTreasurePlural: 地块宝藏
+  combatGolemSingular: 战斗魔像
+  combatGolemPlural: 战斗魔像
+  blankGolemSingular: 空白魔像
+  blankGolemPlural: 空白魔像
+  randomCombatGolemSingular: 随机战斗魔像
+  randomCombatGolemPlural: 随机战斗魔像
+  fixedCombatGolemTemplate: '{specialization} 魔像'
+  fixedCombatGolemsTemplate: '{specialization} 魔像'
+requirements:
+  specificQuestDecision: 需求：特定任务决策。
+  combat: 需求：战斗中。
+  dungeon: 需求：地牢中。
+  notDungeon: 需求：不在地牢中。
+  enemyNotLurker: 需求：敌人不是潜伏者。
+  outOfCombat: 需求：脱离战斗。
+  hasVisitedTiles: 需求：至少有一个已访问地块。
+  currentTileCleansed: 需求：当前地块已净化。
+  currentTileHasTraps: 需求：当前地块有陷阱。
+  enemyAlive: 需求：有活着的敌人。
+  specialCondition: 需求：特殊条件。
+  custom: 需求：自定义条件。
+  modeTemplate: 需求：模式 {mode}。
+  cannotUseModeTemplate: 不能在模式 {mode} 中使用。
+  itemsTemplate: 需求：物品 {items}。
+  resourcesTemplate: 需求：资源 {resources}。
+  xpTemplate: 需求：{amount} 经验值。
+  currentJobApTemplate: 需求：当前职业 {amount} 技能点。
+  jobTemplate: 需求：职业 {jobId}。
+  capabilityTemplate: 需求：能力 {capabilityId}。
+  mpTemplate: 需求：至少 {amount} 法力值。
+  hpTemplate: 需求：至少 {amount} 生命值。
+  hpMustSurviveTemplate: 需求：生命值大于 {amount}。
+  noCombatGolems: 需求：0 个战斗魔像。
+blocked:
+  prefix: 当前被阻止：
+  lineTemplate: 当前被阻止：{message}
+  cannotUseRightNow: 当前无法使用。
+  outsideTowns: 不能在城镇外使用。
+  duringCombat: 不能在战斗中使用。
+weaponActive:
+  title: 武器已激活
+  emptyLabel: 未激活武器
+formatting:
+  zero: '0'
+  itemQuantityTemplate: '{quantity}× {itemName}'
+  resourceQuantityTemplate: '{quantity} {resourceName}'
+  listSeparator: ，
+  countedNounTemplate: '{quantity} {noun}'
+  statusDurationSeparator: · {duration}
+currency:
+  gold: 金币
+effects:
+  defensePhysical: 物理
+  defenseIgnore: 无视防御
+  damageEnemyTemplate: 效果：造成 {amount} 点 {defense} 伤害。
+  combatStrike: 效果：进行一次战斗打击。
+  multiHitComboTemplate: 效果：{baseHits} 次必中连击；基础伤害 {baseDamage}。{chain}
+  multiHitChainTemplate: 可连击至 {maxHits} 次。
+  instantKillEnemy: 效果：立即击杀当前敌人。
+  addTileKillsTemplate: 效果：向 {tile} 添加 {quantity}。
+  removeTileKillsTemplate: 效果：从 {tile} 移除最多 {quantity}。
+  markCurrentTileConsecrated: 效果：祝圣当前地块。
+  cleanseCurrentBarrierTile: 效果：净化当前屏障地块。
+  cleanseCurrentTempleTile: 效果：净化当前圣殿地块。
+  clearMycoAnchor: 效果：驱散当前孢子锚点。
+  setMycoAnchorToCurrentTile: 效果：将你的孢子锚点绑定到当前地块。
+  advanceStepsNoEncounterTemplate: 效果：前进最多 {quantity} 步而不触发移动遭遇。
+  clearCurrentTileTraps: 效果：清除当前地块的陷阱。
+  completeStationsInstantTemplate: 效果：每个 {stationKind} 工作站最多完成 {quantity} 次。
+  stealEnemyDropTemplate: 效果：窃取 {quantity}。
+  cutPurseTownTheftTemplate: 效果：尝试城镇盗窃。{percent}% 成功率，上限 {capPercent}%。期望收益：{goldRange}。{rareLine}{silverLine}
+  cutPurseGoldRangeTemplate: '{minGold}–{maxGold} {currency}'
+  cutPurseRareOwnedTemplate: 此处稀有装备：{name} 已拥有。
+  cutPurseRareChanceTemplate: '{chancePercent}% 几率获得稀有装备：{name}。'
+  cutPurseBohemiaSilver: 在波西米亚，你可能会获得一枚银币。
+  mugEnemyDrop: 效果：尝试窃取随机敌人掉落。
+  stealCurrentTileTreasureTemplate: 效果：窃取 {quantity}。
+  grantEnemyApReward: 效果：提升击杀敌人技能点奖励。
+  spendMpTemplate: 消耗：{amount} 法力值。
+  spendHpTemplate: 消耗：{amount} 生命值。
+  setPlayerHpTemplate: 效果：将 HP 设为 {amount}。
+  healPlayerTemplate: 效果：最多恢复 {amount} 生命值。
+  restoreMpToFull: 效果：完全恢复法力值。
+  clearLongestRemainingActiveAbilityCooldown: 效果：刷新剩余时间最长的主动技能冷却。
+  addRealityCapBoostTemplate: 效果：增加 {amount} 现实上限，持续 {durationTicks} 帧。
+  respawnOrFailDeathQuest: 效果：重新生成或解决死亡任务失败路径。
+  clearAllStatuses: 效果：清除玩家所有状态。
+  startTimeStop: 效果：暂停时间。
+  clearTimeStop: 效果：恢复时间。
+  openOfficerMissionModal: 效果：打开军官任务面板。
+  openMonkComboModal: 效果：打开武僧连击指令窗口。
+  ifConditionPassesPrefix: 如果条件满足：
+  otherwisePrefix: 否则：
+  chanceTemplate: 几率：{percent}%。
+  onSuccessPrefix: 成功时：
+  onFailurePrefix: 失败时：
+  grantItemsTemplate: 获得：{items}。
+  grantRandomItemFromListTemplate: 获得：从 {possibleCount} 种可能的 {itemWord} 中随机获得 {quantity} 件。
+  itemSingular: 物品
+  itemPlural: 物品
+  martyrisDeathsThisRunTemplate: 本轮死亡次数：{deathsThisRun}。
+  martyrisLifetimeKillsTemplate: 生涯击杀：{totalKills}。
+  martyrisCurrentOmenTemplate: 当前预兆：{outcomeName}。
+  spendItemsTemplate: 消耗：{items}。
+  removeTailorStatsFromOwnedGear: 效果：移除已拥有的定制装备上的裁缝属性加成。
+  spendCombatGolemsTemplate: 消耗：{quantity}。
+  setSomeOfYouMayDieNextCostTemplate: 使用后：下一次“你们中有人会死”消耗变为 {quantity}。
+  grantFixedCombatGolemsTemplate: 获得：{quantity}。
+  grantRandomCombatGolemsTemplate: 获得：{quantity}。
+  grantResourcesTemplate: 获得：{resources}。
+  spendResourcesTemplate: 消耗：{resources}。
+  setEnabledTownInfluenceTemplate: 效果：将启用的城镇影响力设为 {value}。
+  spendCharacterXpTemplate: 消耗：{amount} 经验值。
+  spendCurrentJobApTemplate: 消耗：{amount} 当前职业技能点。
+  purchaseBlankGolemsWithGoldTemplate: 购买：{quantity} 个，每个 {costPerBlank} 金币。
+  endEncounterTemplate: 效果：结束遭遇战（{reason}）。
+  attemptTeleportToTemplate: 效果：尝试传送至 {dest}。
+  applyRandomUnlockedPetStatusTemplate: 效果：施加随机已解锁宠物状态{duration}。
+  applyActivePetStatusTemplate: 效果：施加当前激活的宠物状态{duration}。
+  applyFixedPetStatusTemplate: 效果：施加 {petId} 宠物状态{duration}。
+  applyPetStatusTemplate: 效果：施加宠物状态{duration}。
+  applyPlayerStatusTemplate: 效果：施加 {statusLabel}{duration}。
+  applyEnemyStatusTemplate: 效果：向敌人施加 {statusLabel}{duration}。
+  custom: 效果：自定义能力行为。

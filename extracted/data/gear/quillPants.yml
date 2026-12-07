@@ -1,0 +1,19 @@
+id: quillPants
+name: Quill Pants
+slot: legs
+description: Pants made from the discarded quills of stripped feathers.
+heartWeight: 10
+statBonus:
+  str: 75
+allowedJobs:
+  - Assassin
+  - Thief
+  - Chemist
+  - Wizard
+combatMods:
+  extraAttacks:
+    count: 1
+    damageMult: 0.5
+    label: Uncomfortable Kicking
+cosmicEffects:
+  - vaultStats

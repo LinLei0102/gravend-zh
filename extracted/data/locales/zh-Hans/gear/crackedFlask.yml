@@ -1,0 +1,7 @@
+id: crackedFlask
+name: 裂纹烧瓶
+heartWeight: 99
+slot: shield
+description: 一只装着易挥发魔法液体的烧瓶。倾倒时溢出的火焰会持续灼伤敌人。
+grantsStatuses:
+- crackedFire

@@ -1,0 +1,12 @@
+id: galeDynamite
+name: 烈风炸药
+description: '炸药与巨大羽毛捆绑在一起，能捕捉每一股狂暴气流。
+
+  造成 1000 点基础伤害。每 20 点敏捷额外增加 1000 点伤害。
+
+  正常情况下的最大伤害为 1B。
+
+  无视防御。仅限化学家使用。'
+use:
+- message: 🪶🧨 你掷出烈风炸药！羽状破片乘着爆风，造成 {damageCompact} 点伤害。
+  killMessage: 🪶🧨 烈风炸药将 {enemyName} 送入了令人遗憾的气象之中。（{damageCompact} 伤害）

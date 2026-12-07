@@ -1,0 +1,7 @@
+id: toxicBladeStatus
+label: 剧毒手套
+onCombatTurn:
+- then:
+  - null
+  - text: 敌人的伤口感染了剧毒！
+description: 命中时有 15% 概率施加中毒效果，攻击必须穿透敌人防御。远远比普通毒药致命。

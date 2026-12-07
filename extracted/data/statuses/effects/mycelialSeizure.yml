@@ -1,0 +1,16 @@
+id: mycelialSeizure
+label: Mycelial Seizure
+description: "Your attacks have a 10% chance to stun the enemy with a violent fungal spasm."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: ":mushroom:"
+
+onCombatTurn:
+  - action: chance
+    percent: 10
+    then:
+      - action: addEnemyStatus
+        statusId: stunnedEnemy
+      - action: log
+        text: "The enemy convulses in a mycelial seizure!"

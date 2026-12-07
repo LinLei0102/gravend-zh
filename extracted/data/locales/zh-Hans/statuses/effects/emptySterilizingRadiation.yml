@@ -1,0 +1,5 @@
+id: emptySterilizingRadiation
+label: 灭菌辐射
+description: 辐射抹除你携带的每一个状态。
+onApply:
+- text: ':milky_way: 灭菌辐射抹除了你的所有状态。'

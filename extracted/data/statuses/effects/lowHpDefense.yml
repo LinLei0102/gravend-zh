@@ -1,0 +1,19 @@
+id: lowHpDefense
+label: Desperation Armor
+description: "DEF increases by 10 for every 10% HP missing."
+icon: ":lowHpDefense:"
+duration: 0
+isPositive: true
+isPersistent: true
+
+onApply:
+  - action: log
+    text: "Your armor shifts, growing heavier as you bleed."
+
+onTick:
+  - action: modifyStatsByHpMissing
+
+onExpire:
+  - action: removeStatsByHpMissing
+  - action: log
+    text: "Your armor lightens as your wounds close."

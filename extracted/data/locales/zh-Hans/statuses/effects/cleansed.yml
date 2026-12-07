@@ -1,0 +1,5 @@
+id: cleansed
+onApply:
+- text: 你已被净化。所有效果已被移除。感觉如何？
+label: 已净化
+description: 所有效果已被移除。敌人净化你的时候，就不那么妙了，对吧？

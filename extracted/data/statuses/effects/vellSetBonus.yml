@@ -1,0 +1,20 @@
+id: vellSetBonus
+label: Vell Set Bonus
+description: "DEF is multiplied tenfold, purchased with your own silence."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: "🧥"
+
+onApply:
+  - action: scaleStats
+    stat: def
+    factor: 10
+  - action: log
+    text: "Your defense surges with silent power."
+
+onExpire:
+  - action: restoreStats
+    stat: def
+  - action: log
+    text: "Your defense returns to normal, and your resolve softens."

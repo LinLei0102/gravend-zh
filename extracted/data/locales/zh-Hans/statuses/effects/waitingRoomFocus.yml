@@ -1,0 +1,9 @@
+id: waitingRoomFocus
+description: 每次通关等候室，魔法提升 0.5%。
+onApply:
+- null
+- text: 你开始真正阅读那些小字了。
+onExpire:
+- null
+- text: 你合上杂志，思绪开始飘散。
+label: 等候室之凝

@@ -1,0 +1,9 @@
+id: silverWatch
+name: "Silver Watch"
+heartWeight: 90
+slot: accessory
+description: >
+  A finely crafted silver watch that runs a little faster than normal.  Allows any job to bypass the speed limit.
+ignoreTileAttackIntervalClamp: true
+grants:
+  - fastAttackFloor

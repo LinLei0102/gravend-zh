@@ -1,0 +1,23 @@
+id: firecracker
+name: Firecracker
+description: >
+  A small explosive device that pops loudly when thrown. Deals 10 damage. 90% chance to set yourself on fire. Can only be used by Chemists.
+category: consumable
+basePrice: 25
+allowedJobs:
+  - Chemist
+
+tags:
+  - bomb
+
+use:
+  - action: damageEnemy
+    amount: 10
+    message: "🧨 The firecracker pops! It deals 10 damage."
+
+  - action: chance
+    percent: 90
+    then:
+      - action: addStatus
+        statusId: burn
+        message: "🔥 You misjudge the throw and catch fire!"

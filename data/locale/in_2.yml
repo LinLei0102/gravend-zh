@@ -1,0 +1,361 @@
+title: 一场仍在进行的对话
+eyebrow: The Fourth Page
+speakers:
+  attendant: Attendant
+  hollow: Hollow
+  monica: Monica
+actions:
+  previous: Previous fragment
+  next: Listen
+  skipToEnd: Skip to end
+  replay: Listen again
+  close: Close
+progress:
+  fragment: Fragment {current} of {total}
+scene:
+  id: hollow-monica-ski-lift
+  completion:
+    flag: perk.betweenTheCovers
+    effects:
+    - name: triggerScreenShatter
+      args:
+        variant: explosive
+        intensity: 3
+        durationMs: 1300
+    - name: addStepLog
+      args:
+        msg: 已解锁特长：字里行间。指挥塔的运行上限提升 10,000 倍。
+    - name: grantPerk
+      args:
+        id: betweenTheCovers
+  beats:
+  - id: attendant-two-to-a-chair-please
+    speaker: attendant
+    ink: rust
+    text: '请给我们一把吊椅坐两人。
+
+      '
+  - id: hollow-i-understand-the-lift-has-been-experiencing-d
+    speaker: hollow
+    ink: silver
+    text: '我听说缆车最近出了些状况？
+
+      '
+  - id: monica-the-lift-is-perfectly-functional
+    speaker: monica
+    ink: plain
+    text: '缆车运行完全正常。
+
+      '
+  - id: hollow-then-why-the-delay
+    speaker: hollow
+    ink: silver
+    text: '那为什么延误？
+
+      '
+  - id: monica-they-re-transporting-supplies-uphill-between
+    speaker: monica
+    ink: plain
+    text: '他们在运送乘客的间隙把补给往山上运。
+
+      '
+  - id: hollow-you-seem-remarkably-well-informed
+    speaker: hollow
+    ink: silver
+    text: '你似乎消息相当灵通。
+
+      '
+  - id: monica-you-seem-remarkably-nosy
+    speaker: monica
+    ink: plain
+    text: '你似乎相当爱打听。
+
+      '
+  - id: hollow-i-ve-been-known-to-search-out-a-truffle
+    speaker: hollow
+    ink: silver
+    text: '我向来有找松露的名声。
+
+      '
+  - id: monica-in-the-snow-i-d-have-brought-a-dog
+    speaker: monica
+    ink: plain
+    text: '在雪地里？我会带条狗来。
+
+      '
+  - id: hollow-a-pig-traditionally
+    speaker: hollow
+    ink: silver
+    text: '按传统，该带猪。
+
+      '
+  - id: monica-a-pig-on-a-ski-lift-perhaps-when-the-chair-ar
+    speaker: monica
+    ink: plain
+    text: '带猪上滑雪缆车？也许等吊椅到了再说，看你表现。
+
+      '
+  - id: attendant-colonel-the-kitchen-supplies-have-reached-the
+    speaker: attendant
+    ink: rust
+    text: '上校，厨房的补给已经运到平台。货运员把煤排在了鱼的后面。
+
+      '
+  - id: monica-then-the-freight-clerk-is-an-idiot
+    speaker: monica
+    ink: plain
+    text: '货运员很能干，也同样尽责。
+
+      '
+  - id: monica-send-the-fish-first-the-kitchens-have-coal-en
+    speaker: monica
+    ink: plain
+    text: '先送鱼。厨房的煤够烧到明天。鱼撑不到明天。
+
+      '
+  - id: attendant-yes-colonel
+    speaker: attendant
+    ink: rust
+    text: '是，上校。
+
+      '
+  - id: hollow-colonel
+    speaker: hollow
+    ink: silver
+    text: '上校？
+
+      '
+  - id: monica-yes
+    speaker: monica
+    ink: plain
+    text: '什么事？
+
+      '
+  - id: hollow-i-confess-i-hadn-t-expected-to-encounter-a-mi
+    speaker: hollow
+    ink: silver
+    text: '我承认，我没想到会在雪坡上遇到军官。
+
+      '
+  - id: monica-you-haven-t-encountered-much-of-anything-yet
+    speaker: monica
+    ink: plain
+    text: '你到现在也还没遇上什么。我们的吊椅来了。
+
+      '
+  - id: hollow-i-am-somewhat-out-of-practice
+    speaker: hollow
+    ink: silver
+    text: '我有些生疏了。
+
+      '
+  - id: monica-skiing-or-talking-to-women
+    speaker: monica
+    ink: plain
+    text: '滑雪，还是和女人说话？
+
+      '
+  - id: hollow-perhaps-both
+    speaker: hollow
+    ink: silver
+    text: '也许都生疏。
+
+      '
+  - id: monica-well-at-least-one-of-those-can-be-remedied-be
+    speaker: monica
+    ink: plain
+    text: '那至少其中一项，能在我们到山顶前补上。
+
+      '
+  - id: hollow-i-should-be-delighted-to-discover-which
+    speaker: hollow
+    ink: silver
+    text: '我很乐意知道是哪一项。
+
+      '
+  - id: monica-that-depends-on-your-capacity-to-learn
+    speaker: monica
+    ink: plain
+    text: '那取决于你的学习能力。
+
+      '
+  - id: hollow-i-have-made-it-a-career
+    speaker: hollow
+    ink: silver
+    text: '我以此为业。
+
+      '
+  - id: monica-talking-to-women-or-skiing-you-seem-a-bit-ine
+    speaker: monica
+    ink: plain
+    text: '和女人说话，还是滑雪？前者你似乎有点笨拙。
+
+      '
+  - id: monica-for-the-latter-i-d-start-by-getting-your-skis
+    speaker: monica
+    ink: plain
+    text: '至于后者，我会先把你的滑雪板从我脚下抽出去。
+
+      '
+  - id: hollow-learning
+    speaker: hollow
+    ink: silver
+    text: '学习。
+
+      '
+  - id: monica-every-day
+    speaker: monica
+    ink: plain
+    text: '每天都在学。
+
+      '
+  - id: hollow-i-had-forgotten-how-abruptly-these-contraptio
+    speaker: hollow
+    ink: silver
+    text: '我忘了这些玩意儿开动起来有多突然。
+
+      '
+  - id: monica-conversations-can-be-that-way
+    speaker: monica
+    ink: plain
+    text: '对话也可以如此。
+
+      '
+  - id: monica-better-than-how-abruptly-they-arrive
+    speaker: monica
+    ink: plain
+    text: '总比它们来得突然要好。
+
+      '
+  - id: hollow-a-comforting-observation
+    speaker: hollow
+    ink: silver
+    text: '令人宽慰的见解。
+
+      '
+  - id: monica-don-t-worry-i-haven-t-lost-anyone-this-season
+    speaker: monica
+    ink: plain
+    text: '别担心。这个雪季我还没弄丢过谁。
+
+      '
+  - id: hollow-this-season
+    speaker: hollow
+    ink: silver
+    text: '这个雪季？
+
+      '
+  - id: monica-you-re-awfully-inquisitive
+    speaker: monica
+    ink: plain
+    text: '你真是刨根问底。
+
+      '
+  - id: hollow-an-occupational-hazard
+    speaker: hollow
+    ink: silver
+    text: '职业病。
+
+      '
+  - id: monica-professor
+    speaker: monica
+    ink: plain
+    text: '教授？
+
+      '
+  - id: hollow-i-take-it-you-know-my-work
+    speaker: hollow
+    ink: silver
+    text: '我想你熟悉我的研究。
+
+      '
+  - id: monica-an-easy-guess-you-keep-asking-questions-and-l
+    speaker: monica
+    ink: plain
+    text: '这很好猜：你一直提问，而我回答时你一脸失望。
+
+      '
+  - id: hollow-the-disappointment-lies-in-the-brevity-of-our
+    speaker: hollow
+    ink: silver
+    text: '失望之处在于，我们被挤得这么近的时间实在太短。
+
+      '
+  - id: monica-there-we-re-making-progress-again
+    speaker: monica
+    ink: plain
+    text: '瞧。我们又进展了。
+
+      '
+  - id: hollow-and-what-if-i-might-be-permitted-another-ques
+    speaker: hollow
+    ink: silver
+    text: '那么，如果允许我再问一句，你具体是做哪一行的？
+
+      '
+  - id: monica-making-things-come-and-go-when-they-should
+    speaker: monica
+    ink: plain
+    text: '让该来的来，该走的走。
+
+      '
+  - id: hollow-a-logistician
+    speaker: hollow
+    ink: silver
+    text: '后勤官。
+
+      '
+  - id: monica-oh-that-s-such-an-ugly-word
+    speaker: monica
+    ink: plain
+    text: '哦，这词真难听。
+
+      '
+  - id: hollow-an-indispensable-profession
+    speaker: hollow
+    ink: silver
+    text: '不可或缺的行当。
+
+      '
+  - id: monica-so-is-plumbing-i-don-t-introduce-myself-as-a
+    speaker: monica
+    ink: plain
+    text: '管道维修也是。我可不会自称水管工。
+
+      '
+  - id: hollow-but-you-are-not-a-plumber-you-are-a-colonel-i
+    speaker: hollow
+    ink: silver
+    text: '但你不是水管工；我猜，你是位上校。
+
+      '
+  - id: monica-i-suspect-you-overestimate-the-importance-of
+    speaker: monica
+    ink: plain
+    text: '我怀疑你高估了那个头衔的分量。
+
+      '
+  - id: hollow-in-academia-titles-are-all-we-have
+    speaker: hollow
+    ink: silver
+    text: '在学界，头衔就是我们的一切。
+
+      '
+  - id: monica-there-is-usually-something-between-the-covers
+    speaker: monica
+    ink: plain
+    text: '书页之间，通常总有些东西。
+
+      '
+  - id: hollow-ahem
+    speaker: hollow
+    ink: silver
+    text: '咳。
+
+      '
+  - id: monica-or-there-should-be
+    speaker: monica
+    ink: plain
+    text: '或者说，本该有？
+
+      '

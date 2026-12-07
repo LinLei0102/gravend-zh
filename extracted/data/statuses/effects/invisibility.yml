@@ -1,0 +1,23 @@
+id: invisibility
+label: Invisibility
+description: "You become invisible to enemies. +1500 evasion. Prevents random encounters while moving."
+duration: 60
+isPositive: true
+icon: ":invisibility:"
+
+tags:
+  - suppressMovementEncounters
+
+onApply:
+  - action: modifyStats
+    deltas:
+      eva: 1500
+  - action: log
+    text: ":invisibility: You vanish from sight!"
+
+onExpire:
+  - action: modifyStats
+    deltas:
+      eva: -1500
+  - action: log
+    text: "You reappear, visible once more."

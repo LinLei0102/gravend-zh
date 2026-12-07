@@ -1,0 +1,13 @@
+id: knightRegaliaHelm
+name: Knight Regalia Helm
+heartWeight: 18
+slot: head
+description: A crested helm that announces your status long before you speak.
+allowedJobs:
+  - Knight
+statBonus:
+  def: 4000
+setId: knightRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

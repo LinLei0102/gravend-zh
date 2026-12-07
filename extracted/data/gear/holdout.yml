@@ -1,0 +1,15 @@
+id: holdout
+name: Holdout
+heartWeight: 18
+slot: accessory
+description: A last resort, strapped where nobody looks.
+allowedJobs:
+  - Officer
+combatMods:
+  extraAttacks:
+    count: 1
+    damageMult: 1
+    label: Holdout Shot
+setId: riotGearSet
+cosmicEffects:
+  - vaultSetPieces

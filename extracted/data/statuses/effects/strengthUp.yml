@@ -1,0 +1,20 @@
+id: strengthUp
+label: Strength Up
+description: "Increases your strength by 5."
+duration: 60
+isPositive: true
+icon: ":strengthUp:"
+
+onApply:
+  - action: modifyStats
+    deltas:
+      str: 5
+  - action: log
+    text: ":strengthUp: You feel a surge of strength!"
+
+onExpire:
+  - action: modifyStats
+    deltas:
+      str: -5
+  - action: log
+    text: "The strength boost fades."

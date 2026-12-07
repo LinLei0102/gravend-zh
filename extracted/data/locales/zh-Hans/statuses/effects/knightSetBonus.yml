@@ -1,0 +1,5 @@
+id: knightSetBonus
+description: 你的庄园、租金和回扣产生稳定、不劳而获的收入。每秒获得 100 金币，所有产业收入提升 10 倍。
+onApply:
+- text: 你的金库正因拥有之物的稳定收益而满溢。
+label: 地主阶级

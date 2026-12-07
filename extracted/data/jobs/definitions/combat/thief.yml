@@ -1,0 +1,83 @@
+key: "Thief"
+name: "Thief"
+type: "combat"
+description: |
+  Quick and cunning, can steal from enemies.
+abilities:
+  - id: "timeThief"
+    type: "Passive"
+    cost: 1000000000
+
+  - id: "grandTimeHeist"
+    type: "Passive"
+    cost: 100000000000
+
+  - id: "chronolarceny"
+    type: "Passive"
+    cost: 1000000000000
+  - id: "treasureNose"
+    type: "Passive"
+    cost: 1
+  - id: "wiry"
+    type: "Passive"
+    cost: 30
+  - id: "cutPurse"
+    type: "Active"
+    cost: 50
+  - id: "shakeUp"
+    type: "Passive"
+    cost: 100
+  - id: "shakedown"
+    type: "Passive"
+    cost: 150
+  - id: "mug"
+    type: "Active"
+    cost: 200
+  - id: "poisonBlade"
+    type: "Passive"
+    cost: 100
+  - id: "thiefPilfer"
+    type: "Active"
+    cost: 1500
+  - id: "moonwalk"
+    type: "Active"
+    cost: 5000
+statGrowth:
+  str: 2
+  mag: 1
+  sta: 2
+  agi: 4
+  def: 1
+  mdef: 0
+  eva: 3
+  meva: 0
+canPickLocks: true
+
+upgrades:
+  - to: CatBurglar
+    label: Cat Burglar
+    statGrowthDelta:
+      eva: 9997
+    grantsAbility: "catBurglarUltimate"
+    realityGateOverride:
+      mode: "consume"
+      blocksXP: true
+      blocksCombatAP: false
+      blocksNoncombatAP: false
+      spendPerXP: 1
+      maxSpendPerAward: 2000
+      logKey: "thiefCatBurglarGate"
+
+  - to: Cutpurse
+    label: Cutpurse
+    statGrowthDelta:
+      agi: 29996
+    grantsAbility: "cutpurseUltimate"
+    realityGateOverride:
+      mode: "consume"
+      blocksXP: true
+      blocksCombatAP: false
+      blocksNoncombatAP: false
+      spendPerXP: 1
+      maxSpendPerAward: 2000
+      logKey: "thiefCutpurseGate"

@@ -1,0 +1,11 @@
+id: vampireCloak
+label: Vampire Cloak
+description: "Heal for 10% of the damage you deal with killing blows.  You are walking a fine line, aren't you?"
+duration: 0
+isPositive: true
+isPersistent: true
+icon: "🧛"
+
+onVictory:
+  - action: healFromKillingBlow
+    percent: 10

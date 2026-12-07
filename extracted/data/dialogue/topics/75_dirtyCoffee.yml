@@ -1,0 +1,92 @@
+topics:
+  - id: questOffer:dirtyCoffee
+    label: We need to talk
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 4
+              y: 1
+          - name: questCompleted
+            args:
+              id: healerNomadWisdom
+              type: side
+          - name: questNotActive
+            args:
+              id: dirtyCoffee
+              type: side
+          - name: questNotCompleted
+            args:
+              id: dirtyCoffee
+              type: side
+          - name: gearEquipped
+            args:
+              slot: accessory
+              gearId: dustBox
+              match: baseId
+          - name: gearNotOwned
+            args:
+              slot: accessory
+              gearId: conductorsCup
+              match: baseId
+  - id: quest:dirtyCoffee
+    label: Dirty Coffee
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 4
+              y: 1
+          - name: questActive
+            args:
+              id: dirtyCoffee
+              type: side
+          - name: inventoryLessThan
+            args:
+              item: railHorn
+              count: 100
+  - id: questTurnIn:dirtyCoffee
+    label: Dirty Coffee
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 4
+              y: 1
+          - name: questActive
+            args:
+              id: dirtyCoffee
+              type: side
+          - name: questNotCompleted
+            args:
+              id: dirtyCoffee
+              type: side
+          - name: inventoryAllAtLeast
+            args:
+              items:
+                - item: railHorn
+                  count: 100
+  - id: questComplete:dirtyCoffee
+    label: Dirty Coffee
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 4
+              y: 1
+          - name: questCompleted
+            args:
+              id: dirtyCoffee
+              type: side

@@ -1,0 +1,16 @@
+id: emptyGravityShear
+label: Gravity Shear
+description: "Differential gravity tears at you. Each second takes 28% Max HP and 35% Current HP; you cannot act."
+duration: 5
+isPositive: true
+icon: ":milky_way:"
+onTick:
+  - action: percentHpDamage
+    percent: 28
+    icon: ":milky_way:"
+  - action: percentCurrentHpDamage
+    percent: 35
+    icon: ":milky_way:"
+onBeforeAction:
+  - action: cancelAction
+    log: ":milky_way: Gravity shears your intent out of existence!"

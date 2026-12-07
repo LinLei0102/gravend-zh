@@ -1,0 +1,11 @@
+id: realGreeting
+name: Real Greeting
+description: "A Real message of welcome from someone, somewhere."
+category: consumable
+basePrice: 0
+tags:
+  - real
+use:
+  - action: gainReality
+    amount: 100000
+    message: "The gift's impossible significance becomes Reality. (+100,000 Reality)"

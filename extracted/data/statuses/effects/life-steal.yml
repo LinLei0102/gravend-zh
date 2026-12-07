@@ -1,0 +1,11 @@
+id: lifeSteal
+label: Life Steal
+description: "Recover HP equal to 20% of the damage from your last successful strike."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: ":lifeSteal:"
+
+onCombatTurn:
+  - action: healFromDamage
+    percent: 20

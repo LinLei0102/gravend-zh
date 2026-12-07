@@ -1,0 +1,9 @@
+id: ironGuard
+description: 你的姿态变得坚定，防御提升 100 点。
+label: 铁卫守备
+onExpire:
+- null
+- text: ':ironGuard: 你放松了警戒。'
+onApply:
+- null
+- text: ':ironGuard: 你以钢铁之姿稳住自己。'

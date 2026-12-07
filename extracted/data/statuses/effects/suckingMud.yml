@@ -1,0 +1,22 @@
+id: suckingMud
+label: Sucking Mud
+description: "The bog grips you. Your strength is nearly gone."
+duration: 0
+isPositive: false
+isPersistent: true
+icon: ":suckingMud:"
+
+onApply:
+  - action: scaleStats
+    statusId: suckingMud
+    stat: str
+    factor: 0.05
+  - action: log
+    text: ":suckingMud: The mud drags at you. Every movement is a struggle."
+
+onExpire:
+  - action: restoreStats
+    statusId: suckingMud
+    stat: str
+  - action: log
+    text: "You wrench yourself free."

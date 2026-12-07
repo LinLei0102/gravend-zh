@@ -1,0 +1,19 @@
+labels:
+  str: "STR"
+  mag: "MAG"
+  sta: "STA"
+  agi: "AGI"
+  def: "DEF"
+  mdef: "MDEF"
+  eva: "EVA"
+  meva: "MEVA"
+
+fullNames:
+  str: "Strength"
+  mag: "Magic"
+  sta: "Stamina"
+  agi: "Agility"
+  def: "Defense"
+  mdef: "Magic Defense"
+  eva: "Evasion"
+  meva: "Magic Evasion"

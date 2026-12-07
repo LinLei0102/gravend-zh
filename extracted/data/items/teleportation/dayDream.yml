@@ -1,0 +1,11 @@
+id: dayDream
+name: "Day Dream"
+description: "Teleports you to the town of Dream.  Does not work in Dungeons."
+category: consumable
+basePrice: 1200000
+tags:
+  - teleport
+use:
+  - action: escapeEncounter
+  - action: teleportTo
+    coord: "-3,0"

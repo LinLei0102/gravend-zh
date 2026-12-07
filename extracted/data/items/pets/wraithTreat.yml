@@ -1,0 +1,15 @@
+id: wraithTreat
+name: Shade Treat
+tags:
+  - petTreat
+description: >
+  A cold memory of a long forgotten meal, wrapped in a tattered piece of cloth. Reduces Wraithbound Shade cooldown by 30 minutes.
+category: consumable
+basePrice: 0
+use:
+  - action: petCooldown
+    petId: wraith
+    mode: reduce
+    reduceByTicks: 18000
+    message: "The shade gathers itself sooner."
+    failMessage: "They’re already ready."

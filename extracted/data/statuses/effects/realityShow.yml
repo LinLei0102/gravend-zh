@@ -1,0 +1,12 @@
+id: realityShow
+label: Reality Show
+description: "Who knew turning your life into a reality show could be so rewarding? Gain 10 Reality per second."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: "🎥"
+
+onTick:
+  - action: gainReality
+    amount: 10
+    silent: false

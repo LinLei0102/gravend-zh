@@ -1,0 +1,9 @@
+id: swampHat
+name: Swamp Hat
+heartWeight: 12
+slot: head
+description: Treated fabric and wide brims keep the worst of the swamp at bay.
+grantsImmunities:
+  - bitingInsects
+cosmicEffects:
+  - vaultImmunities

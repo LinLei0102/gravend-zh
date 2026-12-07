@@ -1,0 +1,59 @@
+id: ascendantNullBlessing
+label: Ascendant Null Blessing
+description: >
+  Power floods your body. Your hands, however, forget how to work. All stats are multiplied twentyfold, but your active abilities are suppressed.
+duration: 0
+isPositive: true
+isPersistent: true
+icon: "🜁"
+
+tags:
+  - suppressWeaponActives
+
+onApply:
+  - action: scaleStats
+    stat: str
+    factor: 20
+  - action: scaleStats
+    stat: mag
+    factor: 20
+  - action: scaleStats
+    stat: sta
+    factor: 20
+  - action: scaleStats
+    stat: agi
+    factor: 20
+  - action: scaleStats
+    stat: def
+    factor: 20
+  - action: scaleStats
+    stat: mdef
+    factor: 20
+  - action: scaleStats
+    stat: eva
+    factor: 20
+  - action: scaleStats
+    stat: meva
+    factor: 20
+  - action: log
+    text: "🜁 You are blessed beyond measure. You are finding it hard to use your active abilities."
+
+onExpire:
+  - action: restoreStats
+    stat: str
+  - action: restoreStats
+    stat: mag
+  - action: restoreStats
+    stat: sta
+  - action: restoreStats
+    stat: agi
+  - action: restoreStats
+    stat: def
+  - action: restoreStats
+    stat: mdef
+  - action: restoreStats
+    stat: eva
+  - action: restoreStats
+    stat: meva
+  - action: log
+    text: "The null blessing breaks. Your body remembers its limits."

@@ -1,0 +1,5 @@
+id: crackedInferno
+label: 裂纹炼狱
+description: 裂纹炼狱的火焰追随着你。每秒对敌人造成其当前生命的 35% 伤害。
+onTick:
+- null

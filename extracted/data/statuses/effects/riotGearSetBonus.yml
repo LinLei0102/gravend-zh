@@ -1,0 +1,20 @@
+id: riotGearSetBonus
+label: Riot Gear Set Bonus
+description: "+20% AGI, dirty cops know how to party."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: "🦺"
+
+onApply:
+  - action: scaleStats
+    stat: agi
+    factor: 1.2
+  - action: log
+    text: "You're shady as hell."
+
+onExpire:
+  - action: restoreStats
+    stat: agi
+  - action: log
+    text: "Your agility returns to normal, and so does your conscience."

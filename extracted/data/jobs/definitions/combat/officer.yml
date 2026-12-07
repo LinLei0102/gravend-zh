@@ -1,0 +1,27 @@
+key: "Officer"
+name: "Officer"
+type: "combat"
+description: |
+  Commands troops and enforces discipline.
+abilities:
+  - id: "someOfYouMayDie"
+    type: "Active"
+    cost: 1000
+  - id: "officerCommand"
+    type: "Active"
+    cost: 3000
+  - id: "officerBindXPBook"
+    type: "Active"
+    cost: 2000000
+  - id: "officerBindAPBook"
+    type: "Active"
+    cost: 2500000
+statGrowth:
+  str: 5
+  mag: 5
+  sta: 5
+  agi: 5
+  def: 5
+  mdef: 5
+  eva: 5
+  meva: 5

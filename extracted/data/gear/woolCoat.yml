@@ -1,0 +1,14 @@
+id: woolCoat
+name: Wool Coat
+heartWeight: 4
+slot: body
+description: Thick, scratchy, and lined with down.
+statBonus:
+  def: 15
+setId: mirageWinter
+grantsImmunities:
+  - blizzard
+cosmicEffects:
+  - vaultStats
+  - vaultImmunities
+  - vaultSetPieces

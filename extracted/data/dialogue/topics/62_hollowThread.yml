@@ -1,0 +1,48 @@
+topics:
+  - id: questOffer:hollowThread
+    label: "Do you know a Professor named Hollow?"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 7, y: 7 }
+          - name: inventoryAtLeast
+            args: { item: shadyNote, count: 1 }
+          - name: questNotActive
+            args: { id: hollowThread, type: side }
+          - name: questNotCompleted
+            args: { id: hollowThread, type: side }
+
+  - id: quest:hollowThread_amie
+    label: "Ask about Hollow"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: -5 }
+          - name: questActive
+            args: { id: hollowThread, type: side }
+          - name: questStageComplete
+            args: { id: hollowThread, stageId: talkToProfessor }
+          - name: questStageNotComplete
+            args: { id: hollowThread, stageId: talkToAmie }
+
+  - id: questTurnIn:hollowThread
+    label: "Ask Amber about Hollow"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -3, y: -2 }
+          - name: questActive
+            args: { id: hollowThread, type: side }
+          - name: questStageComplete
+            args: { id: hollowThread, stageId: talkToAmie }
+          - name: questStageNotComplete
+            args: { id: hollowThread, stageId: talkToAmber }

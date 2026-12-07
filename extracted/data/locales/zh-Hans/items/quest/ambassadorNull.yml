@@ -1,0 +1,8 @@
+id: ambassadorNull
+name: 空无
+description: 将某区域的击杀目标清零。
+category: consumable
+basePrice: 0
+use:
+- action: cleanseCurrentTile
+  message: 该种群已被“清零”。

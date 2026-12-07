@@ -1,0 +1,9 @@
+fallbacks:
+  noteTitle: "Note"
+
+header:
+  eyebrow: "Item Note"
+
+actions:
+  close: "Close"
+  foldAway: "Fold it away"

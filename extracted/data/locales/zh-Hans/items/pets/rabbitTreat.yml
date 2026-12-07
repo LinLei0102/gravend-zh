@@ -1,0 +1,8 @@
+id: rabbitTreat
+name: 野兔口粮
+description: '爽脆的蔬菜和甘甜的根茎，献给一只幸运兔。
+
+  使幸运兔的冷却时间减少 10 分钟。'
+use:
+- message: 兔子在啃东西。实在太可爱了，应该被禁止。
+  failMessage: 它们已经准备好了。

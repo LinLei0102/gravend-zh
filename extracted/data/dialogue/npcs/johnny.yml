@@ -1,0 +1,33 @@
+npcId: johnny
+entries:
+  - topicId: background
+    text: |
+      Johnny shuffles his wings nervously as you approach.
+
+      "Charity for a war veteran?" he asks.
+
+      "Well, no, I didn't actually fight in the war. But I lost my job when the factories shut down, and not a lot of opportunities have come my way since then."
+
+  - topicId: rumors
+    text: |
+      "Why do you think I'd know more than you do?"
+
+      "Do you have any idea what it's like?"
+
+      "Can't leave here, there's nowhere to go. Can't find work, can't find food. Just trying to get by."
+
+      "West of here, used to be a land of opportunity."
+
+      "Now it's just UnWolves.  East is nothing, I tried going that way, but I heard gunfire."
+
+      "North?  Nothing but beggars, and you can't beg from beggars.  Those saps are worse off than I am."
+
+  - topicId: healing
+    text: |
+      "The hell you say?"
+
+      "You heal me!  I'm the one who needs help here!  I'm the one who's sick and starving!"
+
+  - topicId: lore:lurkers
+    text: |
+      "Yeah, I guess you could call me a lurker.  I don't have anywhere to go friend, there's no work, no food, no hope."

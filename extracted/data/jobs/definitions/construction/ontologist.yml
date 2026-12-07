@@ -1,0 +1,18 @@
+key: Ontologist
+name: Ontologist
+type: construction
+description: |
+  Ontologists specialize in the study and construction of structures that manipulate the fundamental properties of reality.
+abilities:
+  - id: "immutableBelief"
+    type: "Active"
+    cost: 100
+statGrowth:
+  str: 0
+  mag: 0
+  sta: 0
+  agi: 0
+  def: 0
+  mdef: 0
+  eva: 0
+  meva: 0

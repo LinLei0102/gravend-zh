@@ -1,0 +1,19 @@
+id: harmonica
+name: 口琴
+heartWeight: 16
+slot: weapon
+isInstrument: true
+description: 来吧，作家与批评家，用你们的笔预言吧。
+statBonus:
+  str: 60
+  agi: 60
+  mag: 60
+combatMods:
+  extraAttacks:
+    count: 3
+    damageMult: 0.25
+    label: 吹奏蓝调
+grantsAbilities:
+- timeAreChanging
+cosmicEffects:
+- vaultStats

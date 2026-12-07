@@ -1,0 +1,14 @@
+badges:
+  ultimate: "ULTIMATE"
+
+abilityTypes:
+  active: "Active"
+  passive: "Passive"
+
+actions:
+  cancel: "Cancel"
+
+pathChoice:
+  title: "A path opens…"
+  description: "This choice affects long-term progression."
+  chosenLog: "✨ {baseJob} upgrade chosen: {chosenJob}"

@@ -1,0 +1,8 @@
+id: stolenSTRAura
+name: Aura of Strength
+description: An aura of strength.  Stolen or farmed, it doesn't matter.  It just makes you stronger.
+category: aura
+basePrice: 2
+
+ownedStatBonus:
+  str: 1000000

@@ -1,0 +1,22 @@
+id: straightRazor
+name: Straight Razor
+heartWeight: 64
+slot: weapon
+description: These are my friends, see how they glisten.
+allowedJobs:
+  - Assassin
+setId: assassinRegalia
+statBonus:
+  str: 300
+  agi: 350
+combatMods:
+  extraAttacks:
+    count: 7
+    damageMult: 0.05
+    label: Close Shave
+grantsAbilities:
+  - razorSharp
+critMultBonus: 200
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

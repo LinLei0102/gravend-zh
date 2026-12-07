@@ -1,0 +1,89 @@
+topics:
+  - id: questOffer:featherBed
+    label: Do you need anything else?
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 0
+              y: 2
+          - name: questCompleted
+            args:
+              id: secondAssassination
+              type: side
+          - name: questNotActive
+            args:
+              id: featherBed
+              type: side
+          - name: questNotCompleted
+            args:
+              id: featherBed
+              type: side
+          - name: flagTrue
+            args:
+              id: perk.everyLittleBitHelps
+  - id: quest:featherBed
+    label: Feather Bed
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 0
+              y: 2
+          - name: questActive
+            args:
+              id: featherBed
+              type: side
+          - name: inventoryLessThan
+            args:
+              item: bigFeather
+              count: 1000
+  - id: questTurnIn:featherBed
+    label: Feather Bed
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 0
+              y: 2
+          - name: questActive
+            args:
+              id: featherBed
+              type: side
+          - name: questNotCompleted
+            args:
+              id: featherBed
+              type: side
+          - name: inventoryAllAtLeast
+            args:
+              items:
+                - item: bigFeather
+                  count: 1000
+  - id: questComplete:featherBed
+    label: Feather Bed
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 0
+              y: 2
+          - name: questCompleted
+            args:
+              id: featherBed
+              type: side
+          - name: questNotActive
+            args: { id: doItUpBig, type: side }
+          - name: questNotCompleted
+            args: { id: doItUpBig, type: side }

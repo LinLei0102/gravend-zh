@@ -1,0 +1,18 @@
+id: desertAbsoluteZero
+label: Absolute Zero
+description: "All motion ceases. Each second, the cold claims 15% of your maximum and current HP, and you cannot act."
+duration: 5
+isPositive: true
+icon: ":blizzard:"
+
+onTick:
+  - action: percentHpDamage
+    percent: 15
+    icon: ":blizzard:"
+  - action: percentCurrentHpDamage
+    percent: 15
+    icon: ":blizzard:"
+
+onBeforeAction:
+  - action: cancelAction
+    log: ":blizzard: Absolute Zero holds you perfectly still!"

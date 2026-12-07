@@ -1,0 +1,62 @@
+topics:
+  - id: questOffer:doItUpBig
+    label: Do It Up Big
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questCompleted
+            args: { id: collectiveBargaining, type: side }
+          - name: questNotActive
+            args: { id: doItUpBig, type: side }
+          - name: questNotCompleted
+            args: { id: doItUpBig, type: side }
+          - name: flagFalse
+            args: { id: perk.doItUpBig }
+
+  - id: quest:doItUpBig
+    label: Do It Up Big
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: doItUpBig, type: side }
+          - name: inventoryLessThan
+            args: { item: steelPlate, count: 1000 }
+
+  - id: questTurnIn:doItUpBig
+    label: Do It Up Big
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: doItUpBig, type: side }
+          - name: questNotCompleted
+            args: { id: doItUpBig, type: side }
+          - name: inventoryAtLeast
+            args: { item: steelPlate, count: 1000 }
+
+  - id: questComplete:doItUpBig
+    label: Do It Up Big
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questCompleted
+            args: { id: doItUpBig, type: side }
+          - name: questNotCompleted
+            args: { id: lowPriestKillStranger, type: side }

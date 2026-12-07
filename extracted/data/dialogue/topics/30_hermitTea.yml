@@ -1,0 +1,22 @@
+topics:
+  - id: hermit:deathTea
+    label: "Brew the Death Tea"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 2, y: 7 }
+          - name: flagTrue
+            args: { id: "aDeeperDeath.hermitTeaUnlocked" }
+
+  - id: hermit:lifeTea
+    label: "Brew the Life Tea"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 2, y: 7 }
+          - name: flagTrue
+            args: { id: "aDeeperDeath.hermitTeaUnlocked" }

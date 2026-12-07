@@ -1,0 +1,7 @@
+topics:
+  - id: 'powerPlant:capacitorOffer'
+    label: '暴力之能'
+  - id: 'powerPlant:capacitorTurnIn_amie'
+    label: '交付已充电的电容器'
+  - id: 'powerPlant:capacitorTurnIn_arnie'
+    label: '归还已充电的电容器'

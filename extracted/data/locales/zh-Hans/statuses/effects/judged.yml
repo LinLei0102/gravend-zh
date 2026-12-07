@@ -1,0 +1,8 @@
+id: judged
+description: 承受神威裁决，物理防御降低。（降低 30%）
+label: 承受审判
+onExpire:
+- text: ':judged: 审判的重压解除了。'
+onApply:
+- null
+- text: ':judged: 神圣的审判沉重地压在这敌人身上。'

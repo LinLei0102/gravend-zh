@@ -1,0 +1,14 @@
+id: monkRegaliaSash
+name: Monk Regalia Sash
+heartWeight: 18
+slot: accessory
+description: You can't help but brag about what color your belt is.  It's embarrassing.
+allowedJobs:
+  - Monk
+statBonus:
+  sta: 10
+  def: 2000
+setId: monkRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

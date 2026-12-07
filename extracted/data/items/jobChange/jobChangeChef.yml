@@ -1,0 +1,11 @@
+id: jobChangerChef
+name: Memory of the Hearth
+description: A memory that reminds you of meals that kept the body moving when courage ran thin. It feels like it could help you become a Chef, regardless of whether you've unlocked the job or not.
+category: consumable
+basePrice: 0
+use:
+  - action: switchJob
+    job: Chef
+    requireUnlocked: false
+    message: "You become a Chef."
+    lockedMessage: "You don't yet understand the sigil's meaning."

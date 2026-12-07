@@ -1,0 +1,9 @@
+id: emptySignalObliteration
+label: Signal Obliteration
+description: "A total loss of signal strips your entire status stack."
+duration: 5
+isPositive: true
+icon: ":milky_way:"
+onApply:
+  - action: clearAllStatuses
+    text: ":milky_way: Every status is lost to interstellar interference."

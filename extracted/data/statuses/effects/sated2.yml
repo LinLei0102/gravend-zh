@@ -1,0 +1,18 @@
+id: sated2
+label: Sated
+description: "You feel fairly full. (+270 HP per second.)"
+duration: 30
+isPositive: true
+icon: ":sated2:"
+
+onApply:
+  - action: log
+    text: "Your hunger eases."
+
+onTick:
+  - action: heal
+    amount: 270
+
+onExpire:
+  - action: log
+    text: "Your fullness fades."

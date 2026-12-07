@@ -1,0 +1,34 @@
+id: crackedDivineBurn
+label: Divine Magma
+description: "Divine magma anoints your body with power. Gain 1,000,000,000 to every combat stat, but lose 48% of your current and maximum HP each second."
+duration: 8
+isPositive: true
+icon: ":burn:"
+
+onApply:
+  - action: modifyStats
+    deltas:
+      str: 1000000000
+      mag: 1000000000
+      sta: 1000000000
+      agi: 1000000000
+      def: 1000000000
+      mdef: 1000000000
+      eva: 1000000000
+      meva: 1000000000
+
+  - action: log
+    text: ":burn: The Cracked Temple anoints you with divine magma. Power surges through your anointed body!"
+
+onTick:
+  - action: percentCurrentHpDamage
+    percent: 48
+    icon: ":burn:"
+
+  - action: percentHpDamage
+    percent: 48
+    icon: ":burn:"
+
+onExpire:
+  - action: log
+    text: ":burn: The divine magma dries up, taking its borrowed power with it."

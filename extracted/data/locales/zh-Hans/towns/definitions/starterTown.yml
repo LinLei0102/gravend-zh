@@ -1,0 +1,42 @@
+name: 门扉镇
+description: 一个小镇，镇民的脸庞似曾相识。你好奇自己曾试过离开多少次。
+exits:
+  North:
+    lockedLabel: 通往高地的大门（已锁）
+    unlockedLabel: 通往高地的大门
+  South:
+    unlockedLabel: 前往永寂归所
+  West:
+    lockedLabel: 通往农田的大门（已锁）
+    unlockedLabel: 通往你家园的大门
+  East:
+    lockedLabel: 通往山麓的大门（已锁）
+    unlockedLabel: 通往山麓的大门
+npcs:
+- name: 长老梅芙
+- name: 侍僧琳
+- name: 老猎人
+- name: 陌生人
+shops:
+- name: 珍奇与补给
+- name: 门槛军械库
+- name: 拾荒货品
+- name: 猎人的饲料
+  offers:
+  - name: 兔肉点心
+    description: 25 兔脚 → 1 兔肉点心，使兔子宠物的冷却缩短约 10%。
+  - name: 狮鹫点心
+    description: 50 羽毛 + 50 大羽毛 → 1 狮鹫点心，使狮鹫宠物的冷却缩短约 10%。
+  - name: 鱼肉点心
+    description: 50 菌菇鱼 + 50 菌丝 → 1 鱼肉点心，使鱼类宠物的冷却缩短约 10%。
+  - name: 史莱姆点心
+    description: 50 史莱姆核 → 1 史莱姆点心，使史莱姆宠物的冷却缩短约 10%。
+  - name: 幽魂点心
+    description: 50 幽魂核 → 1 幽魂点心，使幽魂宠物的冷却缩短约 10%。
+  - name: 狼肉点心
+    description: 50 完美毛皮 → 1 狼肉点心，使狼宠物的冷却缩短约 10%。
+  - name: 蜘蛛点心
+    description: 50 蛛网 → 1 蜘蛛点心，使蜘蛛宠物的冷却缩短约 10%。
+propertiesForSale:
+- name: 掘墓服务
+  description: 能干就去干的活儿

@@ -1,0 +1,10 @@
+id: pumpkinVest
+name: Pumpkin Vest
+heartWeight: 6
+slot: body
+description: You just, crawled into a pumpkin, didn't you?
+statBonus:
+  sta: 10
+  def: 250
+cosmicEffects:
+  - vaultStats

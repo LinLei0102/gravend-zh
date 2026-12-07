@@ -1,0 +1,12 @@
+id: cashmereScarf
+name: Cashmere Scarf
+heartWeight: 4
+slot: accessory
+description: Incredibly soft. Painfully expensive.
+statBonus:
+  sta: 5
+  def: 5
+setId: mirageWinter
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

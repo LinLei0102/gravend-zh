@@ -1,0 +1,7 @@
+id: thousandEnemySetBonus
+onApply:
+- text: 你成为了挖掘者、倾听者——那位拥有千敌的王子。
+onExpire:
+- text: 你已不再是那位拥有千敌的王子，但世界依然充满了他们。
+label: 千敌套装
+description: 劫掠的最低成功率为 7%。劫掠与顺手牵羊可获得二十倍战利品。若你狡诈多谋、诡计百出，你的人民便永远不会被毁灭。

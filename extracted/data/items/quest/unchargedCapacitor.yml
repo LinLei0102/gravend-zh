@@ -1,0 +1,9 @@
+id: unchargedCapacitor
+name: Uncharged Capacitor
+description: >-
+  A strange device from Arnie. It wants Power.
+category: quest
+basePrice: 0
+use:
+  - action: openCapacitorModal
+    message: "⚡ You steady the capacitor and feel it pull at your Power..."

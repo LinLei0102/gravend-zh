@@ -1,0 +1,490 @@
+[
+{
+"i": 0,
+"en": "You need 100 Healing Potions, 10 Mega Potions, and 1 Slime Essence."
+},
+{
+"i": 1,
+"en": "You need 1M Blank Scrolls."
+},
+{
+"i": 2,
+"en": "Only a Philosopher can inflict this book upon the world."
+},
+{
+"i": 3,
+"en": "You cannot steal during combat."
+},
+{
+"i": 4,
+"en": "There's no one to steal from here."
+},
+{
+"i": 5,
+"en": "Someone shouts! You've been caught stealing!"
+},
+{
+"i": 6,
+"en": "You steal a forbidden manual and vanish into the crowd."
+},
+{
+"i": 7,
+"en": "You lift a stolen curriculum pamphlet. It's… something."
+},
+{
+"i": 8,
+"en": "You slip a single silver coin free and disappear into the crowd."
+},
+{
+"i": 9,
+"en": "You lift a coin pouch with {gold} gold."
+},
+{
+"i": 10,
+"en": "Only a Wanderer knows how to disappear between the trees."
+},
+{
+"i": 11,
+"en": "Total: {totalDamage}."
+},
+{
+"i": 12,
+"en": "Only a Wanderer can improvise this cleanly."
+},
+{
+"i": 13,
+"en": "Only a Wanderer knows where to look."
+},
+{
+"i": 14,
+"en": "Only a Wanderer knows which rocks are worth arguing with."
+},
+{
+"i": 15,
+"en": "Only a Wanderer knows how to fight with the shoreline."
+},
+{
+"i": 16,
+"en": "You persecute yourself and die."
+},
+{
+"i": 17,
+"en": "You need 1000 Combat Scrolls and 10 Special Leather to scribe a Spellbook."
+},
+{
+"i": 18,
+"en": "A strange force rewrites your path"
+},
+{
+"i": 19,
+"en": "Your Null Mandate negates the spell entirely."
+},
+{
+"i": 20,
+"en": "Missing Depth room was regenerated from the saved run seed."
+},
+{
+"i": 21,
+"en": "Depth room recipe could not be repaired safely."
+},
+{
+"i": 22,
+"en": "The Threshold"
+},
+{
+"i": 23,
+"en": "Signature Location must appear exactly once in the NPC deck"
+},
+{
+"i": 24,
+"en": "A Resonance"
+},
+{
+"i": 25,
+"en": "A Location deck requires exactly nine Resonances"
+},
+{
+"i": 26,
+"en": "A guaranteed opening Location requires an opponent Location"
+},
+{
+"i": 27,
+"en": "It was here,"
+},
+{
+"i": 28,
+"en": "It hardly matters now,"
+},
+{
+"i": 29,
+"en": "What we used to make,"
+},
+{
+"i": 30,
+"en": "Steel is above my pay grade,"
+},
+{
+"i": 31,
+"en": "So here's the plan,"
+},
+{
+"i": 32,
+"en": "Excellent work,"
+},
+{
+"i": 33,
+"en": "He wrote me a letter himself,"
+},
+{
+"i": 34,
+"en": "Of course he did it like this,"
+},
+{
+"i": 35,
+"en": "This is… so cruel,"
+},
+{
+"i": 36,
+"en": "This is… honest,"
+},
+{
+"i": 37,
+"en": "My mother said he was the most brilliant mind of his generation,"
+},
+{
+"i": 38,
+"en": "He couldn't have meant that,"
+},
+{
+"i": 39,
+"en": "And the useful part survived."
+},
+{
+"i": 40,
+"en": "I don't want this thing here, it's a reminder of what is and isn't possible, but I can't throw it away.  Take it. It's yours.  You earned it."
+},
+{
+"i": 41,
+"en": "Eavesdrop through the page"
+},
+{
+"i": 42,
+"en": "Weapons are what we make here in Kern,"
+},
+{
+"i": 43,
+"en": "Fuel rods?"
+},
+{
+"i": 44,
+"en": "I've been working on a letter to Amie in Kem.  I want her to understand why I can't always be... present."
+},
+{
+"i": 45,
+"en": "She still believes in vows,"
+},
+{
+"i": 46,
+"en": "Uranium is heavy,"
+},
+{
+"i": 47,
+"en": "Please, while you are here,"
+},
+{
+"i": 48,
+"en": "This is an uncharged capacitor,"
+},
+{
+"i": 49,
+"en": "If you need to more time to try and get it charged that's fine,"
+},
+{
+"i": 50,
+"en": "She always wanted to protect people,"
+},
+{
+"i": 51,
+"en": "Damn it,"
+},
+{
+"i": 52,
+"en": "Infinite power."
+},
+{
+"i": 53,
+"en": "Well. That answered a few questions."
+},
+{
+"i": 54,
+"en": "Field held longer than it had any right to. Housing didn't crack. Lattice stayed coherent. Pulse didn't blow the chamber apart."
+},
+{
+"i": 55,
+"en": "So I was right about the heart."
+},
+{
+"i": 56,
+"en": "And wrong about the rest."
+},
+{
+"i": 57,
+"en": "Could make the force. Could make the opening. Couldn't make it lead anywhere."
+},
+{
+"i": 58,
+"en": "That's the trouble with miracles. They need aim."
+},
+{
+"i": 59,
+"en": "Couldn't make the impossible behave,"
+},
+{
+"i": 60,
+"en": "No one else in the world could hold this for long without it tearing them apart, but I think you can do it.  I think you and I both know why."
+},
+{
+"i": 61,
+"en": "We're taking some space from each other,"
+},
+{
+"i": 62,
+"en": "And accountability."
+},
+{
+"i": 63,
+"en": "His accountability,"
+},
+{
+"i": 64,
+"en": "We don't like talking about money,"
+},
+{
+"i": 65,
+"en": "Contribute 2,000,000 gold"
+},
+{
+"i": 66,
+"en": "It's not serving us,"
+},
+{
+"i": 67,
+"en": "Alternative living arrangements are oftentimes the best decision for those who find themselves unable to pursue their ambitions at their leisure."
+},
+{
+"i": 68,
+"en": "We're relocating our energy,"
+},
+{
+"i": 69,
+"en": "We're choosing ourselves."
+},
+{
+"i": 70,
+"en": "We're choosing ourselves,"
+},
+{
+"i": 71,
+"en": "Healthy boundaries."
+},
+{
+"i": 72,
+"en": "Closure is something you give yourself. Nobody is owed an explanation."
+},
+{
+"i": 73,
+"en": "Not even him."
+},
+{
+"i": 74,
+"en": "Especially not him,"
+},
+{
+"i": 75,
+"en": "Nothing takes the chill off like a scalding cup of coffee,"
+},
+{
+"i": 76,
+"en": "Another cup?"
+},
+{
+"i": 77,
+"en": "Feel better?"
+},
+{
+"i": 78,
+"en": "We're artists,"
+},
+{
+"i": 79,
+"en": "What! What?"
+},
+{
+"i": 80,
+"en": "Just, surprised?"
+},
+{
+"i": 81,
+"en": "We're so glad you found us,"
+},
+{
+"i": 82,
+"en": "Sometimes surviving looks like running,"
+},
+{
+"i": 83,
+"en": "Sometimes surviving is running,"
+},
+{
+"i": 84,
+"en": "We were told someone here could help us,"
+},
+{
+"i": 85,
+"en": "A healer."
+},
+{
+"i": 86,
+"en": "Somewhere we can heal,"
+},
+{
+"i": 87,
+"en": "We have a lot to offer,"
+},
+{
+"i": 88,
+"en": "Holding space,"
+},
+{
+"i": 89,
+"en": "Not here."
+},
+{
+"i": 90,
+"en": "Please, they said even the Church can't reach inside Spore."
+},
+{
+"i": 91,
+"en": "Claim Slime Egg Helmet"
+},
+{
+"i": 92,
+"en": "Claim Miner's Helmet"
+},
+{
+"i": 93,
+"en": "Claim Waiting Room Robe"
+},
+{
+"i": 94,
+"en": "Claim Waiting Room Sweatpants"
+},
+{
+"i": 95,
+"en": "Claim Waiting Room Magazine"
+},
+{
+"i": 96,
+"en": "Claim Waiting Room Headphones"
+},
+{
+"i": 97,
+"en": "Claim Potato Seed"
+},
+{
+"i": 98,
+"en": "Claim Ant Cap"
+},
+{
+"i": 99,
+"en": "Claim Ant Strap"
+},
+{
+"i": 100,
+"en": "Claim Ant Wrap"
+},
+{
+"i": 101,
+"en": "Claim Stone Beret"
+},
+{
+"i": 102,
+"en": "Claim Stone Leggings"
+},
+{
+"i": 103,
+"en": "Claim Stone Shirt"
+},
+{
+"i": 104,
+"en": "Claim Riot Shield"
+},
+{
+"i": 105,
+"en": "Claim Service Revolver"
+},
+{
+"i": 106,
+"en": "Claim Holdout"
+},
+{
+"i": 107,
+"en": "Claim Vaccinations Perk"
+},
+{
+"i": 108,
+"en": "Claim Cosmic Stamp"
+},
+{
+"i": 109,
+"en": "Claim License"
+},
+{
+"i": 110,
+"en": "Claim Surgical Authorization"
+},
+{
+"i": 111,
+"en": "Claim Master Surgical Authorization"
+},
+{
+"i": 112,
+"en": "Claim Weapon Rack"
+},
+{
+"i": 113,
+"en": "Still here?"
+},
+{
+"i": 114,
+"en": "Look, whatever Rynn bought, I didn't sell it."
+},
+{
+"i": 115,
+"en": "That's important."
+},
+{
+"i": 116,
+"en": "Very important."
+},
+{
+"i": 117,
+"en": "A new name?"
+},
+{
+"i": 118,
+"en": "Compute?  What?"
+},
+{
+"i": 119,
+"en": "Spare parts?"
+},
+{
+"i": 120,
+"en": "That is from outside the Barrier,"
+},
+{
+"i": 121,
+"en": "But of course you have to be willing to spend money to make money. (You will need to invest 30 silver, the currency not Dust, to get started.)"
+}
+]

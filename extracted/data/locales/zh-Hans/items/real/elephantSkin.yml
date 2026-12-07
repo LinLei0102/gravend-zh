@@ -1,0 +1,5 @@
+id: elephantSkin
+name: 象皮
+description: 来自一头真象的灰色皮革。真正的大象。不知为何，仅仅握着它就让你感到虚弱。
+use:
+- message: 现实渗入你体内。（+1 现实）

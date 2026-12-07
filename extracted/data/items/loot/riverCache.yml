@@ -1,0 +1,51 @@
+id: riverCache
+name: River Cache
+description: >
+  A waterlogged crate that feels heavier than it should, packed with salvaged stone, ore, coal, and the occasional impossible industrial relic. [Possible loot: Stone, Ore, Coal, Iron Ingot • Rare: Steel Plate, Reinforced Concrete • Ultra Rare: Coolant Cell • Legendary: Mattock]
+category: loot
+basePrice: 0
+use:
+  - action: rollLoot
+    rolls: 1
+    dryProtection: false
+    maxRerollsPerPick: 20
+    banner: ":sparkles: Something heavy shifts beneath the silt."
+    table:
+      - kind: item
+        id: stone
+        weight: 300000
+        qty: { min: 1000, max: 1000 }
+
+      - kind: item
+        id: ore
+        weight: 300000
+        qty: { min: 1000, max: 1000 }
+
+      - kind: item
+        id: coal
+        weight: 300000
+        qty: { min: 1000, max: 1000 }
+
+      - kind: item
+        id: ironIngot
+        weight: 80000
+        qty: { min: 250, max: 250 }
+
+      - kind: item
+        id: steelPlate
+        weight: 500
+        qty: { min: 500, max: 1000 }
+
+      - kind: item
+        id: reinforcedConcrete
+        weight: 500
+        qty: { min: 500, max: 1000 }
+
+      - kind: item
+        id: coolantCell
+        weight: 10
+        qty: { min: 500, max: 1000 }
+
+      - kind: gear
+        id: mattock
+        weight: 1

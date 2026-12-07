@@ -1,0 +1,22 @@
+id: exposureCold
+label: Cold Exposure
+description: "Your limbs stiffen in the cold. Your evasion is nearly gone."
+duration: 0
+isPositive: false
+isPersistent: true
+icon: ":exposureCold:"
+
+onApply:
+  - action: scaleStats
+    statusId: exposureCold
+    stat: eva
+    factor: 0.05
+  - action: log
+    text: "❄️ The cold bites deep. Your reactions slow."
+
+onExpire:
+  - action: restoreStats
+    statusId: exposureCold
+    stat: eva
+  - action: log
+    text: "Warmth returns to your limbs."

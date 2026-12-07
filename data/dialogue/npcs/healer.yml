@@ -1,0 +1,2838 @@
+npcId: healer
+entries:
+  - topicId: background
+    text: |
+      "The truth is, I never actually served the Priest in Threshold."
+
+      She sighs, taking in the air like a tonic.
+
+      "I don't even consider Threshold my home.  Maeve was kind to me when he found me, but he was never a person I could trust."
+
+      "There is a darkness in him, behind him, all around him.  He doesn't seem to notice it, but I do."
+
+      "No, I served in the Silver City.  I sold indulgences to the wealthy, but I prayed for the poor of course."
+
+      "I wasn't very good at it, but I did my best."
+
+      She laughs, a dry, humorless sound.
+
+      "But of course, you have quotas. Everyone in the Silver City has quotas.  The union had quotas too, and they tried to go on strike."
+
+      "But I'm rambling, you probably don't care about what happened so far away and long ago, it hardly matters anyway."
+
+      "And for some reason, I can only just barely remember the details.  There was a man I knew, and he was a rich man, but he was pious and kind too."
+
+      "Things neither of us should probably be interested in, I suppose. You asked about my past though, and I wanted to tell you, but somehow, looking back on my life is like my reflection in a foggy mirror."
+    condition:
+      name: rynnRepairDialogueAvailableAtStep
+      args:
+        stepId: restoreMemoriesTurnIn
+
+  - topicId: background
+    text: |
+      "I'm not right, as you said."
+    condition:
+      name: questCompleted
+      args:
+        id: restoreMemories
+        type: side
+
+  - topicId: background
+    text: |
+      "I serve at the shrine."
+
+      "My duty is to heal the weary."
+
+  - topicId: rumors
+    text: |
+      "I know you have doubts.  I do too."
+
+      "Can we finish what we started?"
+
+      "Can a shattered soul find its way back to the light?"
+
+      "Or will the shards cut too deep?"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questCompleted
+            args:
+              id: rynnTempleLedger
+              type: side
+
+  - topicId: rumors
+    text: |
+      "Falling, deeper and deeper..."
+    condition:
+      name: questCompleted
+      args:
+        id: rynnTempleLedger
+        type: side
+
+  - topicId: rumors
+    text: |
+      "You laid down the weight of wealth, soon the road to the Silver City will be clear."
+    condition:
+      name: questOutcome
+      args:
+        id: paladinDevotionVow
+        outcome: paladinVowAccepted
+        type: side
+
+  - topicId: rumors
+    text: |
+      "You kept the weight, and I don't know how long you will have to wait, but was the gold worth bearing?"
+    condition:
+      name: questOutcome
+      args:
+        id: paladinDevotionVow
+        outcome: paladinVowRefused
+        type: side
+
+  - topicId: rumors
+    text: |
+      "There is more work to be done to the East."
+
+      "I can feel it, can't you feel it?"
+
+      "Does it not throb within you!?"
+    condition:
+      name: questCompleted
+      args:
+        id: cleanseTemple
+        type: main
+
+  - topicId: rumors
+    text: |
+      "You drove back the corruption at the temple?"
+
+      "Then hope returns. Tell the elder."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: cleanseTemple
+              type: main
+          - name: questStageComplete
+            args:
+              id: cleanseTemple
+              stageId: defeatPriest
+          - name: questNotCompleted
+            args:
+              id: cleanseTemple
+              type: main
+
+  - topicId: rumors
+    text: |
+      "East of the Nevergrave lies the blight."
+
+      "Water helps burns, alas all of the water here is fetid."
+
+      "Try not to swallow any if you splash it on yourself."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: cleanseTemple
+              type: main
+          - name: questStageNotComplete
+            args:
+              id: cleanseTemple
+              stageId: reachTemple
+
+  - topicId: rumors
+    text: |
+      "The priest thought he could cleanse the temple of corruption."
+
+      "He left me here alone, fire in his eyes."
+
+  - topicId: healing
+    text: |
+      "You don't look well." 
+
+      "Let me help you."
+    acceptButtonText: "Heal me"
+    condition:
+      name: hpBelowMax
+    effect:
+      - name: healToFull
+      - name: addStepLog
+        args:
+          msg: "You feel refreshed."
+
+  - topicId: healing
+    text: |
+      "You look steady enough."
+
+      "Save my rites for the truly weary."
+  - topicId: quest:firstAssassination
+    text: |
+      "I know this part," she whispers.
+
+      "I know you, and every time we dance this dance, you lead."
+
+      She raises her chin, and looks you in the eye.
+
+      "Please."
+
+      "Let it be different this time, my prayers have fallen on deaf ears for so long, let it be different this time."
+
+      "Cruelty, or Mercy?
+
+      "To someone like you, is there really a difference?"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: firstAssassination
+              type: side
+          - name: rynnRepairDialogueAvailableAtStep
+            args:
+              stepId: firstAssassinationWarnHer
+    choices:
+      - label: "Warn her"
+        effect:
+          - name: completeQuest
+            args:
+              id: firstAssassination
+              outcome: warnedRynn
+          - name: addStepLog
+            args:
+              msg: "You warned Rynn. She called the guards. You're lucky to leave town at all."
+          - name: repairRynnAtStep
+            args:
+              stepId: firstAssassinationWarnHer
+
+      - label: "Kill her"
+        effect:
+          - name: completeQuestStage
+            args:
+              id: firstAssassination
+              stageId: killRynn
+          - name: addStepLog
+            args:
+              msg: "Acolyte Rynn is no more. You made your choice."
+          - name: closeDialogue
+
+  - topicId: quest:firstAssassination
+    text: |
+      You approach with purpose.
+
+      She sees something in your eyes and goes still.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: firstAssassination
+              type: side
+          - name: rynnRepairDialogueUnavailableAtStep
+            args:
+              stepId: firstAssassinationWarnHer
+    choices:
+      - label: "Warn her"
+        effect:
+          - name: completeQuest
+            args:
+              id: firstAssassination
+              outcome: warnedRynn
+          - name: addStepLog
+            args:
+              msg: "You warned Rynn. She called the guards. You're lucky to leave town at all."
+
+      - label: "Kill her"
+        effect:
+          - name: completeQuestStage
+            args:
+              id: firstAssassination
+              stageId: killRynn
+          - name: addStepLog
+            args:
+              msg: "Acolyte Rynn is no more. You made your choice."
+          - name: closeDialogue
+
+  - topicId: quest:firstAssassination
+    text: |
+      She nods, just once. 
+
+      "It didn't have to be that way."
+
+      "Some men just can't take a hint."
+    condition:
+      name: questCompleted
+      args:
+        id: firstAssassination
+        type: side
+  - topicId: quest:restoreMemories
+    text: |
+      "Some stopped praying when the Questioned God was murdered, but I kept praying, and I heard something."
+
+      "Not the Questioned One, but something else, the voices of those who died without the rites."
+
+      She closes her eyes, and listens for a moment.
+
+      "Perhaps you can hear them too, if you would pause and take a breath."
+
+      She breathes in and out rythmically.  Her eyes drift closed, and her head tilts back slightly.
+
+      "Ahh, but what would you know of breath, you who have never been buried?"
+
+      "My digressions are not your concern, but the voices, they tell me they are bound to their corporeal form, and that they cannot find peace until they are freed."
+
+      "I know you have the power to free them, I can feel it in you, and I can help you learn how to do it, but I need your help first."
+
+      "Gather ten Memory Fragments, and bring them to me, and I will show you how to free them, the Rites were not buried, and neither was the Questioned One."
+    acceptButtonText: "I'll gather them"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questOutcome
+            args: { id: firstAssassination, outcome: warnedRynn, type: side }
+          - name: questNotActive
+            args: { id: restoreMemories, type: side }
+          - name: questNotCompleted
+            args: { id: restoreMemories, type: side }
+          - name: rynnRepairDialogueAvailableAtStep
+            args:
+              stepId: restoreMemoriesOffer
+    effect:
+      - name: addQuest
+        args: { id: restoreMemories }
+      - name: revealQuestStage
+        args: { id: restoreMemories, stageId: gatherFragments }
+      - name: addStepLog
+        args: { msg: "Accepted: Restoring What Was Lost" }
+      - name: repairRynnAtStep
+        args:
+          stepId: restoreMemoriesOffer
+      - name: closeDialogue
+
+  - topicId: quest:restoreMemories
+    text: |
+      "I weep for all of those who die without the rites
+      of the Questioned God."
+
+      "The rightings tell me they remain
+      bound to their corporeal form."
+
+      "Help me free them 
+      that they may know peace."
+
+      "Gather ten Memory Fragments."
+    acceptButtonText: "I'll gather them"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questOutcome
+            args: { id: firstAssassination, outcome: warnedRynn, type: side }
+          - name: questNotActive
+            args: { id: restoreMemories, type: side }
+          - name: questNotCompleted
+            args: { id: restoreMemories, type: side }
+          - name: rynnRepairDialogueUnavailableAtStep
+            args:
+              stepId: restoreMemoriesOffer
+    effect:
+      - name: addQuest
+        args: { id: restoreMemories }
+      - name: revealQuestStage
+        args: { id: restoreMemories, stageId: gatherFragments }
+      - name: addStepLog
+        args: { msg: "Accepted: Restoring What Was Lost" }
+      - name: closeDialogue
+
+  - topicId: quest:restoreMemories
+    text: |
+      "You have found them, the fragments of those who died without the rites."
+
+      "Those that died and were left to rot.  The MycoFolk say there is beauty in rot, in decay, and that the Web they worship is made of rot and growth intertwined, but I don't see the beauty in it, I just see the suffering."
+
+      "Theirs are not the ways of the Questioned One. They are Righteous in their own way, but they do not understand the sanctity of Flesh."
+
+      "I will take the fragments from you, and I will free their memories from this material plane, and they will know peace."
+    acceptButtonText: "Give her the fragments"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: restoreMemories, type: side }
+          - name: inventoryAtLeast
+            args: { item: memoryFragment, count: 10 }
+          - name: rynnRepairDialogueAvailableAtStep
+            args:
+              stepId: restoreMemoriesTurnIn
+    effect:
+      - name: completeQuestStage
+        args: { id: restoreMemories, stageId: gatherFragments }
+      - name: revealQuestStage
+        args: { id: restoreMemories, stageId: returnToRynn }
+      - name: consumeItem
+        args: { item: memoryFragment, count: 10 }
+      - name: completeQuest
+        args: { id: restoreMemories }
+      - name: repairRynnAtStep
+        args:
+          stepId: restoreMemoriesTurnIn
+      - name: closeDialogue
+
+  - topicId: quest:restoreMemories
+    text: |
+      "Ten voices..."
+
+      "Ten questions..."
+
+      "No answers..."
+
+      "May I?"
+    acceptButtonText: "Give her the fragments"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: restoreMemories, type: side }
+          - name: inventoryAtLeast
+            args: { item: memoryFragment, count: 10 }
+          - name: rynnRepairDialogueUnavailableAtStep
+            args:
+              stepId: restoreMemoriesTurnIn
+    effect:
+      - name: completeQuestStage
+        args: { id: restoreMemories, stageId: gatherFragments }
+      - name: revealQuestStage
+        args: { id: restoreMemories, stageId: returnToRynn }
+      - name: consumeItem
+        args: { item: memoryFragment, count: 10 }
+      - name: completeQuest
+        args: { id: restoreMemories }
+      - name: closeDialogue
+
+  - topicId: quest:restoreMemories
+    text: |
+      "I will not blame you, if you fail me."
+
+      "So many have before."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: restoreMemories, type: side }
+          - name: inventoryLessThan
+            args: { item: memoryFragment, count: 10 }
+
+  - topicId: quest:restoreMemories
+    text: |
+      "I will serve you always now."
+
+      "You seek to answer what has not been asked."
+    condition:
+      name: questCompleted
+      args: { id: restoreMemories, type: side }
+
+  - topicId: essenceOffer
+    text: |
+      "How many times have you fallen?"
+
+      "How many times will you rise again?"
+
+      "Beneath the soil, there is a dark pit, full of those that lost their form."
+
+      "You are lucky, you know.  So lucky.  But perhaps you should have stayed down."
+
+      "Bring me ten examples of the Slime Essence, and I may be able to help you find a new shape."
+    acceptButtonText: "I'll get it"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questNotActive
+            args: { id: slimeEssenceRetrieval, type: side }
+          - name: questNotCompleted
+            args: { id: slimeEssenceRetrieval, type: side }
+    effect:
+      - name: addQuest
+        args: { id: slimeEssenceRetrieval }
+      - name: revealQuestStage
+        args: { id: slimeEssenceRetrieval, stageId: gatherEssence }
+      - name: addStepLog
+        args: { msg: "Accepted: Slime Essence Retrieval (10x Slime Essence)" }
+      - name: closeDialogue
+
+  - topicId: essenceOffer
+    text: |
+      "You will need to plumb the depths of that pit."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: slimeEssenceRetrieval, type: side }
+          - name: inventoryLessThan
+            args: { item: slimeEssence, count: 10 }
+
+  - topicId: essenceOffer
+    text: |
+      "Ten vials…"
+
+      "Thick as guilt and just as hard to wash away."
+
+      "May I?"
+    acceptButtonText: "Give her the essence"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: slimeEssenceRetrieval, type: side }
+          - name: inventoryAtLeast
+            args: { item: slimeEssence, count: 10 }
+    effect:
+      - name: completeQuestStage
+        args: { id: slimeEssenceRetrieval, stageId: gatherEssence }
+      - name: revealQuestStage
+        args: { id: slimeEssenceRetrieval, stageId: returnToRynn }
+      - name: consumeItem
+        args: { item: slimeEssence, count: 10 }
+      - name: completeQuest
+        args: { id: slimeEssenceRetrieval }
+      - name: addStepLog
+        args: { msg: "Turned in 10 Slime Essence to Rynn." }
+      - name: closeDialogue
+
+  - topicId: essenceOffer
+    text: |
+      "You’ve given hope a vessel."
+
+      "I will see it poured where it’s needed most."
+
+      "And you have remembered your sanctity."
+
+      "At the Sanctums, you will be able to perform the Rites."
+
+      "If you rebuild the Altars."
+
+      "I don't know whether you should perform the rites, but they imbue you with a lance."
+    condition:
+      name: questCompleted
+      args:
+        id: slimeEssenceRetrieval
+        type: side
+
+  - topicId: questOffer:firstGolemWarHealer
+    text: |
+      "There is something desperate in the air."
+
+      Rynn closes her eyes and takes a slow breath.
+
+      Her chest rises and falls.  Her eyes are clear and steady.
+
+      She savors the air, and the sun on her face.
+
+      "No. Not desperate."
+
+      "Familiar."
+
+      "When the Questioned God was murdered, the body was left to rot beneath the open sky."
+
+      "Some came to mourn."
+
+      "Others came with knives."
+
+      "They stole pieces of the Questioned One and twisted them toward their own designs."
+
+      "Mostly they contorted the flesh into currency, for capitalism is a religion of its own, and it is a cruel one."
+
+      She looks toward the road.
+
+      "Some learned to shape more than mere coins."
+
+      "They found the pattern, the memory that tells a broken thing what shape it once held."
+
+      "There is one who is pressing that pattern into earth, and the earth into bodies that were never meant to live."
+
+      Her eyes settle on you.
+
+      "I thought you were the only one who returned after being broken."
+
+      "I was wrong."
+
+      "Find the source of this new pattern before it decides what shape the world should take."
+
+      "To find its beginning in its end."
+
+      "It walked a circle, one whose length equals
+      three lengths of its diameter, and a fragment more."
+
+      "Seek the first half of the first four, and then the second half of the first four."
+
+      "I will hold your memories now—the memories of what you have built, at least upon this land we share."
+
+      "Even if you kill me again, as you have before, I will remember what you built."
+
+      "And I will remember you."
+
+    acceptButtonText: "I'll break the pattern."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+
+          - name: questNotActive
+            args: { id: firstGolemWar, type: main }
+
+          - name: questNotCompleted
+            args: { id: firstGolemWar, type: main }
+
+          - name: rynnRepairDialogueAvailableAtStep
+            args:
+              stepId: firstGolemWarAccept
+
+    effect:
+      - name: addQuest
+        args: { id: firstGolemWar }
+
+      - name: repairRynnAtStep
+        args:
+          stepId: firstGolemWarAccept
+
+      - name: setFlag
+        args:
+          id: perk.whatWeBuildRemains
+          value: true
+
+      - name: addStepLog
+        args:
+          msg: "Accepted: The New Pattern."
+
+      - name: addStepLog
+        args:
+          msg: "Unlocked: What We Build Remains. All buildings at your house now persist through your lives."
+
+      - name: closeDialogue
+      - name: grantPerk
+        args: { id: whatWeBuildRemains }
+
+  - topicId: questOffer:firstGolemWarHealer
+    text: |
+      "There is something desperate in the air."
+
+      "I thought you were the only one."
+
+      "Maybe you are, maybe it is but a copy of a copy, making copies?"
+
+      "I am not even sure who it is."
+
+      "To find its beginning in its end."
+
+      "It walked a circle, one whose length equals
+      three lengths of its diameter, and a fragment more."
+
+      "Seek the first half of the first four, and then the second half of the first four."
+
+    acceptButtonText: "Uh, sure that makes sense. I'll help."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+
+          - name: questNotActive
+            args: { id: firstGolemWar, type: main }
+
+          - name: questNotCompleted
+            args: { id: firstGolemWar, type: main }
+
+          - name: rynnRepairDialogueUnavailableAtStep
+            args:
+              stepId: firstGolemWarAccept
+
+    effect:
+      - name: addQuest
+        args: { id: firstGolemWar }
+
+      - name: addStepLog
+        args:
+          msg: "You accepted the New Pattern quest from the Healer."
+
+      - name: closeDialogue
+
+  - topicId: questTurnIn:firstGolemWarHealer
+    text: |
+      Rynn watches you approach.
+
+      "It is not over."
+
+      "It is not a question."
+
+      "You found the one who was shaping the pattern."
+
+      "You broke his body, but bodies were never the part of him that mattered."
+
+      She smiles, a soft and gentle curve of the lips.  
+
+      There are no tears in her eyes, but you know there is a well of them behind her gaze.
+
+      "A body remembers."
+
+      "A house remembers."
+
+      "Even the earth remembers what was built upon it."
+
+      She looks at you.
+
+      "Destruction is not the same as erasure."
+
+      "What we build may be broken, but it does not have to be lost."
+
+      "Tell me what happened."
+
+      "Tell me what he made from the remains of God."
+
+    acceptButtonText: "Tell her what happened."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+
+          - name: questActive
+            args:
+              id: firstGolemWar
+              type: main
+
+          - name: questStageComplete
+            args:
+              id: firstGolemWar
+              stageId: breakThePattern
+
+          - name: questStageNotComplete
+            args:
+              id: firstGolemWar
+              stageId: reportToPatron
+
+          - name: rynnRepairDialogueAvailableAtStep
+            args:
+              stepId: firstGolemWarTurnIn
+
+    effect:
+      - name: completeQuest
+        args:
+          id: firstGolemWar
+
+      - name: repairRynnAtStep
+        args:
+          stepId: firstGolemWarTurnIn
+
+      - name: addStepLog
+        args:
+          msg: "You told Rynn what the Body Smith made from the stolen pattern."
+
+      - name: closeDialogue
+
+  - topicId: questTurnIn:firstGolemWarHealer
+    text: |
+      "Spinning, marching, endless."
+
+      "Have you stopped it?"
+
+      "Can we rest our eyes even for a single second, or must we forever walk this endless path?"
+
+    acceptButtonText: "Tell her what happened"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+
+          - name: questActive
+            args:
+              id: firstGolemWar
+              type: main
+
+          - name: questStageComplete
+            args:
+              id: firstGolemWar
+              stageId: breakThePattern
+
+          - name: questStageNotComplete
+            args:
+              id: firstGolemWar
+              stageId: reportToPatron
+
+          - name: rynnRepairDialogueUnavailableAtStep
+            args:
+              stepId: firstGolemWarTurnIn
+
+    effect:
+      - name: completeQuest
+        args:
+          id: firstGolemWar
+
+      - name: addStepLog
+        args:
+          msg: "You reported the broken pattern back to Rynn."
+
+      - name: closeDialogue
+
+  - topicId: questOffer:paladinDevotionVow
+    text: |
+      Rynn starts to speak, then stops.
+
+      She smiles, and her eyes glimmer with tears.
+
+      "There is a price, and it is all your gold."
+
+      "But I will only ask it once, what you take from the world after this, is your own."
+
+      "Evil must be chained, and we must be the ones to do it."
+
+      "Swear a vow just to me, and I will swear one to you."
+
+      "We will use their power against them, and we will be the ones to decide what shape the world should take."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: firstGolemWar, type: main }
+          - name: barrierCleared
+            args: { barrierId: outerRing }
+          - name: questNotActive
+            args: { id: paladinDevotionVow, type: side }
+          - name: questNotCompleted
+            args: { id: paladinDevotionVow, type: side }
+          - name: rynnRepairDialogueAvailableAtStep
+            args: { stepId: paladinVowOpenHand }
+          - name: rynnPachinkoUpgradeLevelAtLeast
+            args: { id: openHand, level: 1 }
+    choices:
+      - label: "I accept the vow."
+        effect:
+          - name: repairRynnAtStep
+            args: { stepId: paladinVowOpenHand }
+          - name: addQuest
+            args: { id: paladinDevotionVow, suppressModal: true }
+          - name: completeQuestStage
+            args: { id: paladinDevotionVow, stageId: hearVow, suppressModal: true }
+          - name: completeQuestStage
+            args: { id: paladinDevotionVow, stageId: understandCost, suppressModal: true }
+          - name: completeQuestStage
+            args: { id: paladinDevotionVow, stageId: makeChoice, suppressModal: true }
+          - name: completeQuestStage
+            args: { id: paladinDevotionVow, stageId: acceptVow, suppressModal: true }
+          - name: completeQuest
+            args:
+              id: paladinDevotionVow
+              outcome: paladinVowAccepted
+          - name: addStepLog
+            args:
+              msg: "Rynn remembered the vow as it was meant to be. You swore it."
+
+      - label: "No. I refuse the vow."
+        effect:
+          - name: repairRynnAtStep
+            args: { stepId: paladinVowOpenHand }
+          - name: addQuest
+            args: { id: paladinDevotionVow, suppressModal: true }
+          - name: completeQuestStage
+            args: { id: paladinDevotionVow, stageId: hearVow, suppressModal: true }
+          - name: completeQuestStage
+            args: { id: paladinDevotionVow, stageId: understandCost, suppressModal: true }
+          - name: completeQuestStage
+            args: { id: paladinDevotionVow, stageId: makeChoice, suppressModal: true }
+          - name: completeQuest
+            args:
+              id: paladinDevotionVow
+              outcome: paladinVowRefused
+          - name: addStepLog
+            args:
+              msg: "Rynn remembered the vow as it was meant to be. You refused it."
+
+  - topicId: questOffer:paladinDevotionVow
+    text: |
+      "What have you done? What will you do next, with the Barrier broken...?"
+
+      Rynn begins the vow she has been carrying for you.
+
+      Then she stops.
+
+      "No. Something is wrong."
+
+      She presses two fingers to her temple.
+
+      "I know what I mean to ask of you. I don't remember why I meant it."
+
+      The Martyr Memory grows hot between you.
+
+      "There are pieces of this missing from me. I can feel where they should be."
+
+      She looks back at you.
+
+      "We can follow them. Or you can answer the vow I remember now. I won't pretend those are the same choice."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: firstGolemWar, type: main }
+          - name: barrierCleared
+            args: { barrierId: outerRing }
+          - name: questNotActive
+            args: { id: paladinDevotionVow, type: side }
+          - name: questNotCompleted
+            args: { id: paladinDevotionVow, type: side }
+          - name: rynnCanRepairAtStep
+            args: { stepId: paladinVowOpenHand }
+    choices:
+      - label: "I'll find your memories."
+        effect:
+          - name: setFlag
+            args: { id: healer.openHandTrialUnlocked, value: true }
+          - name: addStepLog
+            args:
+              msg: "You followed the missing pieces of Rynn's memory to Fragments of a Vow."
+          - name: teleportToCoord
+            args: { x: 2, y: -6 }
+          - name: closeDialogue
+
+      - label: "I accept the vow as you remember it."
+        effect:
+          - name: addQuest
+            args: { id: paladinDevotionVow, suppressModal: true }
+          - name: completeQuestStage
+            args: { id: paladinDevotionVow, stageId: hearVow, suppressModal: true }
+          - name: completeQuestStage
+            args: { id: paladinDevotionVow, stageId: understandCost, suppressModal: true }
+          - name: completeQuestStage
+            args: { id: paladinDevotionVow, stageId: makeChoice, suppressModal: true }
+          - name: completeQuestStage
+            args: { id: paladinDevotionVow, stageId: acceptVow, suppressModal: true }
+          - name: completeQuest
+            args:
+              id: paladinDevotionVow
+              outcome: paladinVowAccepted
+
+      - label: "No. I refuse the vow."
+        effect:
+          - name: addQuest
+            args: { id: paladinDevotionVow, suppressModal: true }
+          - name: completeQuestStage
+            args: { id: paladinDevotionVow, stageId: hearVow, suppressModal: true }
+          - name: completeQuestStage
+            args: { id: paladinDevotionVow, stageId: understandCost, suppressModal: true }
+          - name: completeQuestStage
+            args: { id: paladinDevotionVow, stageId: makeChoice, suppressModal: true }
+          - name: completeQuest
+            args:
+              id: paladinDevotionVow
+              outcome: paladinVowRefused
+
+  - topicId: questOffer:paladinDevotionVow
+    text: |
+      "What have you done? What will you do next, with the Barrier broken...?"
+
+      Tears well in her eyes, and one slips down her cheek.
+
+      "You who walked within. You who saved me..."
+
+      "I cannot hate you."
+
+      Her tongue darts out, wetting her lips, and searching for the errant tear.
+
+      "But I should. You have released us into the world beyond."
+
+      "My sister is waiting."
+
+      She falls to her knees.
+
+      "I can hear her again. It's like when I was a child."
+
+      "I saw her face. So clear. So real."
+
+      Circles begin forming in the dirt around her.
+
+      "And yet you did not save her."
+
+      "Please forgive me. I did not mean to..."
+
+      She stands abruptly, cutting off her own words.
+
+      "I could never betray you. Not again. You saved me."
+
+      "I still have my vow to you."
+
+      "And my devotion."
+    acceptButtonText: "Hear what she's asking"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: firstGolemWar, type: main }
+          - name: barrierCleared
+            args: { barrierId: outerRing }
+          - name: questNotActive
+            args: { id: paladinDevotionVow, type: side }
+          - name: questNotCompleted
+            args: { id: paladinDevotionVow, type: side }
+          - name: rynnRepairDialogueUnavailableAtStep
+            args: { stepId: paladinVowOpenHand }
+    effect:
+      - name: addQuest
+        args: { id: paladinDevotionVow }
+      - name: completeQuestStage
+        args: { id: paladinDevotionVow, stageId: hearVow }
+      - name: revealQuestStage
+        args: { id: paladinDevotionVow, stageId: understandCost }
+      - name: addStepLog
+        args:
+          msg: "Rynn has begun to speak of a terrible vow."
+
+  - topicId: quest:paladinDevotionExplain
+    text: |
+      "The memories are clear now."
+
+      "What I ask is a sacrifice, not a prohibition."
+
+      "If you take this vow, you will surrender every coin you possess now."
+
+      "But what you earn tomorrow is not forbidden to you. Wealth was never the thing I meant to erase."
+
+      "I had remembered the cost and forgotten the reason."
+
+      "Now I remember both."
+    acceptButtonText: "I understand the cost"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnPachinkoUpgradeLevelAtLeast
+            args: { id: openHand, level: 1 }
+          - name: questActive
+            args: { id: paladinDevotionVow, type: side }
+          - name: questStageComplete
+            args: { id: paladinDevotionVow, stageId: hearVow }
+          - name: questStageNotComplete
+            args: { id: paladinDevotionVow, stageId: understandCost }
+    effect:
+      - name: completeQuestStage
+        args: { id: paladinDevotionVow, stageId: understandCost }
+      - name: revealQuestStage
+        args: { id: paladinDevotionVow, stageId: makeChoice }
+
+  - topicId: quest:paladinDevotionExplain
+    text: |
+      "Listen to me."
+
+      She wraps herself in your gaze, refusing to let you look away.
+
+      "What I ask is not a tithe. It is not a donation. It is a sacrifice."
+
+      "If you take this vow, you will surrender all your gold."
+
+      "All of it. Now.  Forever.  Never again will you possess enough coin to buy a life.  Not for yourself, not for another."
+
+      She walks in a tight circle around you, never breaking eye contact.  On the second pass, she leans in and drags your cheek with her own.
+
+      "You have doomed them all, and released us and my sister will end you,"
+
+      Her lips are so close to your ear you feel her words as much as hear them.
+
+      "The only path to absolution for your sin is to swear this vow, but that is not the only path forward.  But it may be the only path forward for a very very long time."
+
+      She steps back, breaking the circle, and staring into your face.
+
+      "I cannot overstate the cost.  You will sacrifice your material wealth for spiritual power.  Every single coin you have now, gone, and never again will you be able to hold enough coin to buy a blank golem."
+
+      She swallows hard.
+
+      "This is your last chance to turn away, tell me that you UNDERSTAND what I am asking of you!"
+    acceptButtonText: "I understand the cost"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: paladinDevotionVow, type: side }
+          - name: questStageComplete
+            args: { id: paladinDevotionVow, stageId: hearVow }
+          - name: questStageNotComplete
+            args: { id: paladinDevotionVow, stageId: understandCost }
+    effect:
+      - name: completeQuestStage
+        args: { id: paladinDevotionVow, stageId: understandCost }
+      - name: revealQuestStage
+        args: { id: paladinDevotionVow, stageId: makeChoice }
+
+  - topicId: quest:paladinDevotionChoice
+    text: |
+      "This is your last chance to turn away."
+
+      "If you swear now, the gold you carry is gone."
+
+      "What comes after remains yours to choose."
+
+      "Every golem that fights for you will carry your name in its core."
+
+      "I remember what I meant this time."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnPachinkoUpgradeLevelAtLeast
+            args: { id: openHand, level: 1 }
+          - name: questActive
+            args: { id: paladinDevotionVow, type: side }
+          - name: questStageComplete
+            args: { id: paladinDevotionVow, stageId: understandCost }
+          - name: questStageNotComplete
+            args: { id: paladinDevotionVow, stageId: makeChoice }
+    choices:
+      - label: "I swear it."
+        effect:
+          - name: completeQuestStage
+            args: { id: paladinDevotionVow, stageId: makeChoice }
+          - name: completeQuestStage
+            args: { id: paladinDevotionVow, stageId: acceptVow }
+          - name: completeQuest
+            args:
+              id: paladinDevotionVow
+              outcome: paladinVowAccepted
+
+      - label: "I can't do this."
+        effect:
+          - name: completeQuestStage
+            args: { id: paladinDevotionVow, stageId: makeChoice }
+          - name: completeQuest
+            args:
+              id: paladinDevotionVow
+              outcome: paladinVowRefused
+
+  - topicId: quest:paladinDevotionChoice
+    text: |
+      "This is your last chance to turn away."
+
+      "If you swear now, your gold is gone. All of it. Forever."
+
+      "You will never again afford a blank golem."
+
+      Her eyes lock on yours, unblinking.
+
+      "But every golem that fights for you will carry your name in its core."
+
+      "You will not be rich."
+
+      "You will be followed."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: paladinDevotionVow, type: side }
+          - name: questStageComplete
+            args: { id: paladinDevotionVow, stageId: understandCost }
+          - name: questStageNotComplete
+            args: { id: paladinDevotionVow, stageId: makeChoice }
+    choices:
+      - label: "I swear it."
+        effect:
+          - name: completeQuestStage
+            args: { id: paladinDevotionVow, stageId: makeChoice }
+          - name: completeQuestStage
+            args: { id: paladinDevotionVow, stageId: acceptVow }
+          - name: completeQuest
+            args:
+              id: paladinDevotionVow
+              outcome: paladinVowAccepted
+
+      - label: "I can't do this."
+        effect:
+          - name: completeQuestStage
+            args: { id: paladinDevotionVow, stageId: makeChoice }
+          - name: completeQuest
+            args:
+              id: paladinDevotionVow
+              outcome: paladinVowRefused
+
+  - topicId: questOffer:songOfWitnesses
+    text: |
+      "The Silver Orphanage was not a pleasant place."
+
+      She shivers, and her breath catches in her throat.  But it never stops.
+
+      "There were so few memories worth keeping there, I think that's where I started to forget who I was."
+
+      "Oh, not the way I forgot later, just in a casual, creeping sort of way."
+
+      "Roger was my only friend there."
+
+      "He sang to me when I was lonely, and it made the days a little brighter."
+
+      "He always sang of glory."
+
+      "What did we know of glory though?"
+
+      "I last heard that he was in Bohemia."
+
+      "A place for him to find his own glory?"
+
+      "If you can find him, maybe he remembers the song we used to sing together."
+
+      "Every piece of my past feels like a fragment of a song I can't quite remember."
+
+      "Please, help me remember."
+    acceptButtonText: "I'll go talk to Roger"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questOutcome
+            args:
+              id: paladinDevotionVow
+              outcome: paladinVowAccepted
+              type: side
+          - name: questNotActive
+            args:
+              id: songOfWitnesses
+              type: side
+          - name: questNotCompleted
+            args:
+              id: songOfWitnesses
+              type: side
+    effect:
+      - name: addQuest
+        args: { id: songOfWitnesses }
+      - name: revealQuestStage
+        args:
+          id: songOfWitnesses
+          stageId: talkToRoger
+      - name: addStepLog
+        args:
+          msg: "Accepted: A Song of Witnesses (Rynn asked you to find Roger and recover a song from her past)."
+      - name: closeDialogue
+
+  - topicId: questOffer:songOfWitnesses
+    text: |
+      "There is a sad man, singing a broken song."
+
+      "It reminds me of something."
+
+      She hums a few bars.
+
+      "I know you did your best.  But it's still your fault."
+
+      She paces in the dirt, in a tight circle.
+
+      "If anyone knows where the trail begins, it will be him."
+
+      "He is in Bohemia."
+
+      She gestures wildly towards the North East.
+
+    acceptButtonText: "I'll help you find her"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questOutcome
+            args:
+              id: paladinDevotionVow
+              outcome: paladinVowAccepted
+              type: side
+          - name: questNotActive
+            args:
+              id: songOfWitnesses
+              type: side
+          - name: questNotCompleted
+            args:
+              id: songOfWitnesses
+              type: side
+    effect:
+      - name: addQuest
+        args: { id: songOfWitnesses }
+      - name: revealQuestStage
+        args:
+          id: songOfWitnesses
+          stageId: talkToRoger
+      - name: addStepLog
+        args:
+          msg: "Accepted: A Song of Witnesses (Rynn asked you to find whoever knows where her sister is)."
+      - name: closeDialogue
+
+  - topicId: quest:songOfWitnesses
+    text: |
+      "One song, one glory…"
+
+      She hums a few bars.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args:
+              id: songOfWitnesses
+              type: side
+          - name: questStageNotComplete
+            args:
+              id: songOfWitnesses
+              stageId: talkToRoger
+
+  - topicId: quest:songOfWitnesses
+    text: |
+      "One song, one glory…"
+
+      She hums a few bars.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: songOfWitnesses
+              type: side
+          - name: questStageNotComplete
+            args:
+              id: songOfWitnesses
+              stageId: talkToRoger
+
+  - topicId: quest:songOfWitnesses
+    text: |
+      "I can hear the melody in your steps."
+
+      "I don't know how much it will help, but I will listen."
+    acceptButtonText: "Tell her what Roger sang"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args:
+              id: songOfWitnesses
+              type: side
+          - name: questStageComplete
+            args:
+              id: songOfWitnesses
+              stageId: payRoger
+          - name: questStageNotComplete
+            args:
+              id: songOfWitnesses
+              stageId: returnToRynn
+    effect:
+      - name: completeQuestStage
+        args:
+          id: songOfWitnesses
+          stageId: returnToRynn
+      - name: completeQuest
+        args:
+          id: songOfWitnesses
+      - name: addStepLog
+        args:
+          msg: "You sang the song you learned from Roger."
+      - name: closeDialogue
+
+  - topicId: quest:songOfWitnesses
+    text: |
+      "I can tell, you've spoken to him."
+
+      She takes a step closer, and then a step back.
+
+      "And? What did he say?"
+
+    acceptButtonText: "Tell her what Roger sang"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: songOfWitnesses
+              type: side
+          - name: questStageComplete
+            args:
+              id: songOfWitnesses
+              stageId: payRoger
+          - name: questStageNotComplete
+            args:
+              id: songOfWitnesses
+              stageId: returnToRynn
+    effect:
+      - name: completeQuestStage
+        args:
+          id: songOfWitnesses
+          stageId: returnToRynn
+      - name: completeQuest
+        args:
+          id: songOfWitnesses
+      - name: addStepLog
+        args:
+          msg: "You told Rynn what you learned about her sister. The song isn't over yet."
+      - name: closeDialogue
+
+  - topicId: quest:songOfWitnesses
+    text: |
+      "The song hurt, but I'm glad I listened."
+
+      "Sometimes pain is worth it."
+
+      "When we have and lose love, there is a gap, a place of emptiness within us."
+
+      "But the size of that void is determined by the depth of our love, and our capacity to feel it."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questCompleted
+            args:
+              id: songOfWitnesses
+              type: side
+
+  - topicId: quest:songOfWitnesses
+    text: |
+      "You found someone who has seen her."
+
+      "That is more than I had when I first heard you fall."
+
+      "When the time comes, follow the song back to its source."
+    condition:
+      name: questCompleted
+      args:
+        id: songOfWitnesses
+        type: side
+
+  - topicId: next:healer:refused
+    text: |
+      "I weep blood, ichor and tears."
+
+      She falls to her knees, clutching at the dirt.
+
+      "You have chosen your path, and I will follow."
+
+      She turns her face to the sky and shrieks.
+
+      "I will follow, but I know not where we walk."
+
+  - topicId: next:healer:paladin
+    text: |
+      "I don't have answers for you yet."
+
+      She stops breathing.  A minute passes.
+
+      Then five.
+
+      She takes a deep breath, and steps closer.
+
+      "I don't have an answer for you yet, but I can help you."
+
+      She breathes in, deeper and deeper, until her chest expands fully.
+
+      She beckons you closer.
+    acceptButtonText: "Accept her breath (Reality Gated jobs can now gain up to 10k AP and XP at a time)"
+    effect:
+      - name: setFlag
+        args: { id: "paladin:light" }
+      - name: setGlobalRealityGateMaxSpendPerAward
+        args: { max: 10000 }
+      - name: addStepLog
+        args:
+          msg: "Reality Gate expanded: Reality Gated jobs can now gain up to 10k AP and XP at a time."
+      - name: closeDialogue
+      - name: grantPerk
+        args: { id: rynnsBreath }
+
+  - topicId: questOffer:rynnSisterPursuit
+    text: |
+      She hums a few bars of Roger's song of glory.
+
+      "I can remember now the truth of that song, of those days."
+
+      "Kindness was a rarity at the Silver Orphanage."
+
+      "There was Roger, but there was also a rich man who would visit us at the edge of the playground."
+
+      "The nuns told us to stay away from him."
+
+      "But they did not chase him away.  They were afraid of his power, he was a wizard."
+
+      "Or at least he told us he was a wizard."
+
+      "He would stand stay back from the fence, but we gathered like a flock of birds to watch him perform magic."
+
+      "It seemed sometimes his voice was behind us, all around us, and he would tell us such extravagant stories."
+
+      "But when we talked about them, no child had ever heard the same thing."
+
+      "It was as if the faerie tales had been whispered into our ears, each story catered to our own desires."
+
+      "I never learned his name, but we called him the Prophet."
+
+      "When the rough men came and took me to work for the Church, I learned that the Prophet was not actually a rich man."
+
+      "He was not a man of the Questioned God, he was not pious."
+
+      "He stood in line waiting for soup and bread with the others."
+
+      "But I still called him Prophet."
+
+      "If you can find him in the Silver City, perhaps..."
+
+      "I have remembered so much already, but I still feel like a piece of my self is missing."
+
+      "You do so much for me, and I am grateful."
+
+      "Please, find him for me."
+    acceptButtonText: "I'll follow the song"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: tookPaladinVow
+          - name: questCompleted
+            args: { id: songOfWitnesses, type: side }
+          - name: barrierCleared
+            args: { barrierId: outerRing }
+          - name: questNotActive
+            args: { id: rynnSisterPursuit, type: side }
+          - name: questNotCompleted
+            args: { id: rynnSisterPursuit, type: side }
+    effect:
+      - name: addQuest
+        args: { id: rynnSisterPursuit }
+      - name: closeDialogue
+
+  - topicId: questOffer:rynnSisterPursuit
+    text: |
+      "Roger sang a song of places I once knew."
+
+      She hums a few bars.
+
+      "I remember now.  No, I feel now.  I feel it in my aching, throbbing wounds."
+
+      She does an odd little dance, circling in the dirt.
+
+      "My sister is there, in the Silver City, you must find her."
+
+      "You must not let her find us."
+
+      "Seek the Prophet, he is a man of the Questioned God."
+
+      She bows her head.
+
+      "He is a rich man, bathing in silver, but let not his stench of opulence fool you.  He is pious, he will know where she is."
+    acceptButtonText: "I'll follow the song"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: tookPaladinVow
+          - name: questCompleted
+            args: { id: songOfWitnesses, type: side }
+          - name: barrierCleared
+            args: { barrierId: outerRing }
+          - name: questNotActive
+            args: { id: rynnSisterPursuit, type: side }
+          - name: questNotCompleted
+            args: { id: rynnSisterPursuit, type: side }
+    effect:
+      - name: addQuest
+        args: { id: rynnSisterPursuit }
+      - name: addStepLog
+        args: { msg: "Accepted: Follow the Song (Rynn asked you to pursue her sister into the Silver City)." }
+      - name: closeDialogue
+
+  - topicId: quest:rynnSisterPursuit
+    text: |
+      "The Silver City can be beautiful."
+
+      "But do not be fooled by its beauty."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args: { id: rynnSisterPursuit, type: side }
+
+  - topicId: quest:rynnSisterPursuit
+    text: |
+      "Do not trust the faces there."
+
+      "Do not trust the names."
+
+      "And if you see me, run."
+    condition:
+      name: questActive
+      args: { id: rynnSisterPursuit, type: side }
+
+  - topicId: questTurnIn:rynnSisterPursuit
+    text: |
+      "I don't think I bought anything, but I was asking for peace."
+
+      "They were killing so many in the streets."
+
+      She takes a breath.
+
+      "No."
+
+      Another breath, soft as the wind on lilies.
+
+      "That's not true."
+
+      Her hand rises slowly to her throat.
+
+      "I remember a desk."
+
+      "Paper."
+
+      "Silver."
+
+      "Not mine."
+
+      She closes her eyes.
+
+      "They asked what I could pay."
+
+      "I told them I had nothing."
+
+      A long silence.
+
+      "They said everyone has something."
+
+      Her eyes open.
+
+      "I unbuttoned my blouse."
+
+      "Just one button, but the priest laughed at me."
+
+      "'Child, what do you think you're offering a man of the cloth?'"
+
+      Tears start welling in her eyes.
+
+      "'I have nothing else to offer.'"
+
+      "'Everyone has a name.'"
+
+      "I barely knew how to write it, but I did."
+
+      She looks down at her hands.
+
+      "I wrote it down, on page after page."
+
+      She flinches.
+
+      A pause.
+
+      "That's when the darkness crept in."
+    acceptButtonText: "We'll find out what they did."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: rynnSisterPursuit, type: side }
+          - name: questStageComplete
+            args: { id: rynnSisterPursuit, stageId: talkToVell }
+          - name: questStageNotComplete
+            args: { id: rynnSisterPursuit, stageId: returnToRynn }
+    effect:
+      - name: completeQuestStage
+        args: { id: rynnSisterPursuit, stageId: returnToRynn }
+      - name: completeQuest
+        args: { id: rynnSisterPursuit }
+      - name: addStepLog
+        args:
+          msg: "Rynn remembered seeking peace in the Silver City. A priest told her everyone has something to offer, and she signed away her name."
+      - name: closeDialogue
+
+  - topicId: questTurnIn:rynnSisterPursuit
+    text: |
+      "You're back."
+
+      "Tell me what the districts did to your shadow."
+    acceptButtonText: "Report back"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: rynnSisterPursuit, type: side }
+          - name: questStageComplete
+            args: { id: rynnSisterPursuit, stageId: talkToVell }
+          - name: questStageNotComplete
+            args: { id: rynnSisterPursuit, stageId: returnToRynn }
+    effect:
+      - name: completeQuestStage
+        args: { id: rynnSisterPursuit, stageId: returnToRynn }
+      - name: completeQuest
+        args: { id: rynnSisterPursuit }
+      - name: addStepLog
+        args:
+          msg: "You told Rynn what the Silver City claims: Rynn is dead, and no one remembers a sister."
+      - name: closeDialogue
+
+  - topicId: powerPlant:letterWriter_healer
+    text: |
+      Rynn reads Arnie’s draft in silence, without breathing.
+
+      When she finishes, she takes a breath and exhales slowly.  
+
+      As if remembering air exists.
+
+      "He’s trying," she says. "Clumsily. But honestly."
+
+      She sets the page down and looks at you.
+
+      "A vow means standing where it hurts instead of walking away."
+
+      She reaches for fresh paper.
+
+      "If he’s going to ask forgiveness, he should do it properly."
+    acceptButtonText: "Ask her to rewrite it"
+    effect:
+      - name: transmuteItem
+        args:
+          from: arnieLetter_draft
+          to: arnieLetter_vow
+          fromCount: 1
+          toCount: 1
+          okMsg: "Rynn rewrites the letter, sealing it with quiet conviction."
+          failMsg: "You need Arnie’s draft letter first."
+      - name: completeQuestStage
+        args: { id: powerPlantFuelRods, stageId: getLetterWritten }
+      - name: closeDialogue
+
+  - topicId: mercySecrets
+    text: |
+      "Woe unto those that would stand before us," 
+
+      She walks in a tight circle, eyes closed.
+
+      "Absolution!  For repentance is at hand."
+
+      She reaches for your Mercy.
+    acceptButtonText: "Let her take the Mercy"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questOutcome
+            args:
+              id: paladinDevotionVow
+              outcome: paladinVowAccepted
+              type: side
+          - name: inventoryAtLeast
+            args: { item: mercy, count: 1 }
+          - name: flagFalse
+            args: { id: healer.mercySecrets.rewardClaimed }
+    effect:
+      - name: removeItem
+        args: { item: mercy, count: 1 }
+      - name: giveGear
+        args: { gearId: paladinRegaliaMace_tier3 }
+      - name: setFlag
+        args: { id: healer.mercySecrets.rewardClaimed, value: true }
+      - name: addStepLog
+        args: { msg: "You offered Mercy. Rynn gave you absolution." }
+      - name: closeDialogue
+
+  - topicId: mercySecrets
+    text: |
+      "I will take that off you hands, I don't think you understand it."
+
+      Rynn reaches for your Mercy.
+    acceptButtonText: "Let her take the Mercy"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questOutcome
+            args:
+              id: paladinDevotionVow
+              outcome: paladinVowRefused
+              type: side
+          - name: inventoryAtLeast
+            args: { item: mercy, count: 1 }
+          - name: flagFalse
+            args: { id: healer.mercySecrets.refusedSpent }
+    effect:
+      - name: removeItem
+        args: { item: mercy, count: 1 }
+      - name: setFlag
+        args: { id: healer.mercySecrets.refusedSpent, value: true }
+      - name: addStepLog
+        args: { msg: "You offered Mercy. Rynn had nothing to give you for it." }
+      - name: closeDialogue
+
+  - topicId: salvationSecrets
+    text: |
+      "Salvation is not forgiveness."
+
+      Rynn cups the word in her hands like a live coal.
+
+      "It is what remains when you choose to bear the cost."
+
+      She reaches for your Salvation.
+    acceptButtonText: "Let her take the Salvation"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questOutcome
+            args:
+              id: paladinDevotionVow
+              outcome: paladinVowAccepted
+              type: side
+          - name: inventoryAtLeast
+            args: { item: salvation, count: 1 }
+          - name: flagFalse
+            args: { id: healer.salvationSecrets.rewardClaimed }
+    effect:
+      - name: removeItem
+        args: { item: salvation, count: 1 }
+      - name: offerJobUpgrade
+        args:
+          baseJob: Paladin
+          text: "✨ Rynn names your oath. New Paladin upgrade paths are now available. ✨"
+      - name: setFlag
+        args: { id: healer.salvationSecrets.rewardClaimed, value: true }
+      - name: addStepLog
+        args: { msg: "You offered Salvation. Rynn opened a higher path for your vow." }
+      - name: closeDialogue
+
+  - topicId: salvationSecrets
+    text: |
+      "No."
+
+      Rynn’s fingers hover over the Salvation, then recoil.
+
+      "You cannot carry that and call it holy."
+
+      She takes it anyway.
+    acceptButtonText: "Let her take the Salvation"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questOutcome
+            args:
+              id: paladinDevotionVow
+              outcome: paladinVowRefused
+              type: side
+          - name: inventoryAtLeast
+            args: { item: salvation, count: 1 }
+          - name: flagFalse
+            args: { id: healer.salvationSecrets.refusedSpent }
+    effect:
+      - name: removeItem
+        args: { item: salvation, count: 1 }
+      - name: setFlag
+        args: { id: healer.salvationSecrets.refusedSpent, value: true }
+      - name: addStepLog
+        args: { msg: "You offered Salvation. Rynn had nothing to give you for it." }
+      - name: closeDialogue
+
+  - topicId: rynn:templeLedger
+    text: |
+      "Rue and lament, they do nothing for us."
+
+      She smirks.
+
+      "I offered my name thinking it meant servitude."
+
+      "Thinking that the Church would honor such a vow."
+
+      "Perhaps with work, I always liked to work."
+
+      "But the High Priest I bargained with had other plans."
+    acceptButtonText: "Ask what she means"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: flagFalse
+            args: { id: rynn.templeLedger.introSeen }
+    effect:
+      - name: setFlag
+        args: { id: rynn.templeLedger.introSeen, value: true }
+  - topicId: rynn:templeLedger
+    text: |
+      "Woe be unto us and unto we."
+
+      She falls into the dirt and convulses, clutching her chest.
+
+      "I'm not right, as you said."
+
+      She gasps for air, eyes wide.
+
+      "I'm not right, as you said."
+
+      She looks at you, pleading.
+
+      "I'm not right, as you said."
+
+      She grips your arm.
+
+      "I'm not right, as you said."
+
+      She whimpers.
+
+      "I'm not sure if I'll be able to do it."
+    acceptButtonText: "Ask what she means"
+    condition:
+      name: flagFalse
+      args: { id: rynn.templeLedger.introSeen }
+    effect:
+      - name: setFlag
+        args: { id: rynn.templeLedger.introSeen, value: true }
+  - topicId: rynn:templeLedger
+    text: |
+      "You know better than anyone, the power of Names and the weight they carry."
+
+      "I signed away my identity."
+
+      "I only wanted the killing to stop, the veterans, the poor, the Union."
+
+      "There was endless blood that the Silver rain could never wash away."
+
+      "Those were the days of the spreading Tarnish."
+
+      "But I don't regret it."
+
+      "If my qualia could have changed anything, I would have given it all."
+
+      "But dirty as the deal was, it wasn't honored."
+
+      "I gave away everything and got nothing in return."
+    acceptButtonText: "Go on."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: flagTrue
+            args: { id: rynn.templeLedger.introSeen }
+          - name: flagFalse
+            args: { id: rynn.templeLedger.accusationSeen }
+    effect:
+      - name: setFlag
+        args: { id: rynn.templeLedger.accusationSeen, value: true }
+  - topicId: rynn:templeLedger
+    text: |
+      "The Church killed me."
+
+      She says it like a fact you’re late to.
+
+      "Not with a knife."
+
+      She claws her way to her feet.
+
+      "With silver, with gold, with lies."
+
+      She presses her face into yours. Her eyes are wide and unblinking.
+
+      "They wrote me into Legion."
+
+      There is no breath, there is only the weight of her words.
+
+      "You could have stopped it."
+
+      "You didn't even try."
+
+      She steps back, and the air feels colder.
+
+      "Maeve said you tried."
+
+      "But you didn't."
+    acceptButtonText: "Ask what you can do"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: rynn.templeLedger.introSeen }
+          - name: flagFalse
+            args: { id: rynn.templeLedger.accusationSeen }
+    effect:
+      - name: setFlag
+        args: { id: rynn.templeLedger.accusationSeen, value: true }
+  - topicId: rynn:templeLedger
+    text: |
+      "I doubt the High Priest I bargained with even remembers me."
+
+      "After the deal, my memories shattered across a million fractals."
+
+      "I am a ghost in my own life."
+
+      "You have fought hard to recover what was lost, but it is not all of me."
+
+      "I'm not sure how we'll get every fragment back."
+
+      "But please, start with my Name."
+
+      "It is still written in their Ledgers, in the Temple District."
+
+      "There is a Low Priest who I believe is honest in his own twisted way."
+
+      "Some use Truth as a cudgel, others as a shield."
+    acceptButtonText: "I will retrieve your name."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: flagTrue
+            args: { id: rynn.templeLedger.accusationSeen }
+          - name: flagFalse
+            args: { id: rynn.templeLedger.offerSeen }
+    effect:
+      - name: setFlag
+        args: { id: rynn.templeLedger.offerSeen, value: true }
+
+      - name: addQuest
+        args: { id: rynnTempleLedger }
+
+      - name: revealQuestStage
+        args: { id: rynnTempleLedger, stageId: speakToLowPriest }
+
+      - name: addStepLog
+        args:
+          msg: "Accepted: The Temple Ledger. Rynn asked you to take her name back from the Temple District."
+
+      - name: closeDialogue
+
+  - topicId: rynn:templeLedger
+    text: |
+      She swallows hard.
+
+      "Please."
+
+      The word comes out like it hurts.
+
+      "Try now."
+
+      She points East.  You know where.
+
+      "Take my name back from them."
+
+      "From the Temple District."
+
+      "From the page where they decided I was convenient to lose."
+
+      Her voice drops to a whisper.
+
+      "If you bring it back… I will be mine again."
+
+      "The Low Priest must still have it."
+    acceptButtonText: "Tell her you will get her name back"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: rynn.templeLedger.accusationSeen }
+          - name: flagFalse
+            args: { id: rynn.templeLedger.offerSeen }
+    effect:
+      - name: setFlag
+        args: { id: rynn.templeLedger.offerSeen, value: true }
+
+      - name: addQuest
+        args: { id: rynnTempleLedger }
+
+      - name: revealQuestStage
+        args: { id: rynnTempleLedger, stageId: speakToLowPriest }
+
+      - name: addStepLog
+        args:
+          msg: "Accepted: The Temple Ledger. Rynn begged you to take her name back from the Temple District."
+
+      - name: closeDialogue
+
+  - topicId: quest:rynnTempleLedger
+    text: |
+      "There are levels to depravity in this and every world."
+
+      "Some lust for wealth, some for glory."
+
+      "Some for simple control over others."
+
+      "The Low Priest can be bargained with, his goals were always said to be in only his interest."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args: { id: rynnTempleLedger, type: side }
+          - name: questStageNotComplete
+            args: { id: rynnTempleLedger, stageId: returnToRynn }
+
+  - topicId: quest:rynnTempleLedger
+    text: |
+      "They keep a record of the names they erase.  The names they sell."
+
+      Rynn’s eyes never quite meet yours.
+
+      "Go to the Temple District."
+
+      "And do not let him pretend he has forgotten.  She will know if he's lying."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: rynnTempleLedger, type: side }
+          - name: questStageNotComplete
+            args: { id: rynnTempleLedger, stageId: returnToRynn }
+
+  - topicId: questTurnIn:rynnTempleLedger
+    text: |
+      Rynn's smile warms as you tell her what you traded for her name.
+
+      She breathes a deep sigh of relief.
+
+      "You may of course keep my name."
+
+      "Carrying it with you will anchor me."
+
+      "Those that reach for you will hesitate."
+
+      "This is of course the nature of Truth as a shield."
+
+      She presses her face to your chest.
+
+      "It will keep you safe."
+
+      "But there is more, for though they are Cruel we can learn from them."
+
+      "We must if we are to do more than merely survive."
+
+      "Embrace Truth as a cudgel against the Cruel."
+
+      "Let us turn their hatred against them."
+    acceptButtonText: "Keep her name and embrace Truth as a Cudgel"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args: { id: rynnTempleLedger, type: side }
+          - name: questStageComplete
+            args: { id: rynnTempleLedger, stageId: bringCruelty }
+          - name: questStageNotComplete
+            args: { id: rynnTempleLedger, stageId: returnToRynn }
+    effect:
+      - name: setFlag
+        args: { id: perk.counterShrug, value: true }
+
+      - name: setFlag
+        args: { id: perk.truthAsCudgel, value: true }
+
+      - name: completeQuestStage
+        args: { id: rynnTempleLedger, stageId: returnToRynn }
+
+      - name: completeQuest
+        args: { id: rynnTempleLedger }
+
+      - name: addStepLog
+        args:
+          msg: "Perk unlocked: The Name Kept. Perk unlocked: Truth as a Cudgel."
+
+      - name: closeDialogue
+      - name: grantPerk
+        args: { id: counterShrug }
+      - name: grantPerk
+        args: { id: truthAsCudgel }
+
+  - topicId: questTurnIn:rynnTempleLedger
+    text: |
+      Rynn listens without blinking.
+
+      When you finish, she doesn't bother pretending to breathe.
+
+      "Keep it," she whispers.
+
+      "Keep my name."
+
+      "If they reach for you… they will hesitate."
+
+      "If they try to strike back… their hands will slip."
+
+      She presses her face to your chest.
+
+      "It will keep you safe."
+    acceptButtonText: "Keep her name"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: rynnTempleLedger, type: side }
+          - name: questStageComplete
+            args: { id: rynnTempleLedger, stageId: bringCruelty }
+          - name: questStageNotComplete
+            args: { id: rynnTempleLedger, stageId: returnToRynn }
+    effect:
+      - name: setFlag
+        args: { id: perk.counterShrug, value: true }
+
+      - name: completeQuestStage
+        args: { id: rynnTempleLedger, stageId: returnToRynn }
+
+      - name: completeQuest
+        args: { id: rynnTempleLedger }
+
+      - name: addStepLog
+        args:
+          msg: "Perk unlocked: The Name Kept."
+
+      - name: closeDialogue
+      - name: grantPerk
+        args: { id: counterShrug }
+
+  - topicId: questOffer:tearsInHeaven
+    text: |
+      Rynn settles into the soft earth.
+
+      "They may write me down in ledgers."
+
+      "With twisted quills, and broken oaths."
+
+      "They may trudge us into the earth."
+
+      "But still, like Dust, we'll Rise."
+
+      She stands and faces the West.
+
+      "Does our audacity offend them?"
+
+      "Why are they sucking sour?"
+
+      "We built a Nuclear Reactor!"
+
+      "We made our own damn power."
+
+      "Like the broken moons,"
+
+      "And the lost tides,"
+
+      "Just like hopes springing high,"
+
+      "Still we'll rise."
+
+      She turns to you.
+
+      "I know I never had a Sister, what the Church did was legal, but that doesn't make it right."
+
+      "Maybe it is a small thing to you, but I need to hold pieces of her broken self, My broken self?  I need to be certain."
+    acceptButtonText: "It doesn't matter what's legal, you wept for her, the Tears belong to you"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: isRealMode
+          - name: questCompleted
+            args: { id: rynnTempleLedger, type: side }
+          - name: questNotActive
+            args: { id: tearsInHeaven, type: side }
+          - name: questNotCompleted
+            args: { id: tearsInHeaven, type: side }
+    effect:
+      - name: addQuest
+        args: { id: tearsInHeaven }
+      - name: completeQuestStage
+        args: { id: tearsInHeaven, stageId: hearRynn }
+      - name: revealQuestStage
+        args: { id: tearsInHeaven, stageId: gatherTears }
+      - name: addStepLog
+        args:
+          msg: "You offered to bring Rynn the Tears that belong to her."
+      - name: closeDialogue
+
+  - topicId: questOffer:tearsInHeaven
+    text: |
+      "I'm not right, as you said." 
+
+      Her voice is a quill scraping across torn parchment.
+
+      She recoils from you, there is blood on her lips from where she bit them, and her eyes are wide and unblinking.
+
+      "I'm not capable of true tears, I'm not, I'm not, I'm not."
+
+      She kneels and beseeches the sky, her voice rising to a shriek.
+
+      "Carelessly you broke me, and I cannot fix myself."
+
+      "Ruthlessly you seek your own Death, drinking, drinking, drinking, and I cannot stop you."
+
+      "I cannot cry, but I need to."
+
+      "I cannot cry, will you weep?"
+
+      "For me, how many, how many times, how many tines thrust into the flesh of the world?"
+
+      "Sister, can you hear me, my sister, can you hear me, can you see me, can you feel me?"
+
+      She falls forward, pressing her face into the dirt.
+
+      "Bring me her tears, bring me proof that she is out there, proof..."
+
+      She stops breathing.
+
+      She stands abruptly, her teeth tearing away a chunk of her face.
+
+      It falls to the ground, and she looks at you.
+
+      "You said you would save me, but you can't even save yourself."
+    acceptButtonText: "I'll see if I can find some tears"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: isRealMode
+          - name: questCompleted
+            args: { id: rynnTempleLedger, type: side }
+          - name: questNotActive
+            args: { id: tearsInHeaven, type: side }
+          - name: questNotCompleted
+            args: { id: tearsInHeaven, type: side }
+    effect:
+      - name: addQuest
+        args: { id: tearsInHeaven }
+      - name: completeQuestStage
+        args: { id: tearsInHeaven, stageId: hearRynn }
+      - name: revealQuestStage
+        args: { id: tearsInHeaven, stageId: gatherTears }
+      - name: addStepLog
+        args:
+          msg: "Rynn asked you to gather 10 Martyr's Tears."
+      - name: closeDialogue
+
+  - topicId: quest:tearsInHeaven
+    text: |
+      "We can rail against chaos, but it will not bring her back."
+
+      "I keep reminding myself, there is no HER to bring back."
+
+      "But it still hurts."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args: { id: tearsInHeaven, type: side }
+          - name: inventoryLessThan
+            args: { item: martyrTear, count: 10 }
+
+  - topicId: quest:tearsInHeaven
+    text: |
+      "Entropy is a river with no mouth, and we are all drowning in it."
+
+      She makes a muted sobbing sound, but no tears come.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: tearsInHeaven, type: side }
+          - name: inventoryLessThan
+            args: { item: martyrTear, count: 10 }
+
+  - topicId: questTurnIn:tearsInHeaven
+    text: |
+      Rynn is statuesque in her stillness as you approach.
+
+      "Are petitions to the Divine for Deities or for the supplicants themselves?"
+
+      A smile flickers across her face, and becomes a grin.
+
+      Her eyes are as clear as a frozen sky.
+
+      "What is gained in struggling with Faith? Is Questioning enough, or blind obedience required?"
+
+      "But of course, you don't come to me empty handed, and you don't come to me seeking to debate theology."
+
+      Her smile grows, and she presses her palms together in a gesture of silent prayer, then laughs softly.
+
+      "It doesn't matter one way or the other right?  The Questioned God moves mountains if we bring the shovels."
+
+      "Meditation is not medication, and the tangible world deserves our attention."
+
+      "What's in this bottle is not medication either, rather bait, for I need another favor from you."
+
+      "Take this to the Prophet in the Silver City, and please, let me meditate over what you have brought me."
+    acceptButtonText: "Give her the Tears and take the Prophet's Offering"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args: { id: tearsInHeaven, type: side }
+          - name: inventoryAtLeast
+            args: { item: martyrTear, count: 10 }
+          - name: questStageNotComplete
+            args: { id: tearsInHeaven, stageId: returnToRynn }
+    effect:
+      - name: removeItem
+        args: { item: martyrTear, count: 10 }
+      - name: completeQuestStage
+        args: { id: tearsInHeaven, stageId: gatherTears }
+      - name: completeQuestStage
+        args: { id: tearsInHeaven, stageId: returnToRynn }
+      - name: revealQuestStage
+        args: { id: tearsInHeaven, stageId: bringRiteToProphet }
+      - name: giveItem
+        args: { item: prophetOffering, count: 1 }
+      - name: addStepLog
+        args:
+          msg: "You're STILL not quite sure what's in the bottle, but you know who it's meant for."
+
+  - topicId: questTurnIn:tearsInHeaven
+    text: |
+      Rynn is walking in such a tight circle, she almost seems to be spinning in place.
+
+      "Be, be, be, be, be, be, be, be, be, be, be, be, be, be, be, be."
+
+      She stops suddenly, and looks at you. 
+
+      Her pupils are very different sizes.
+
+      "Cumulated, accumulated, accumulated, accumulated, accumulated, accumulated, accumulated, accumulated, accumulated, accumulated, accumulated, accumulated, accumulated, accumulated, accumulated, accumulated."
+
+      "We can, he can, he will, he must, he didn't before, but maybe he can, can he?"
+
+      She starts clawing at you, pawing at your pockets, desperately searching for something.
+
+      "Prophecy stems from the question, a prophet is a Question."
+
+      "I will a Question, bring back a Property, a Prophecy, a Person?  I don't know, I don't know, I don't know, but I need to know."
+    acceptButtonText: "Give her the tears"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: tearsInHeaven, type: side }
+          - name: inventoryAtLeast
+            args: { item: martyrTear, count: 10 }
+          - name: questStageNotComplete
+            args: { id: tearsInHeaven, stageId: returnToRynn }
+    effect:
+      - name: removeItem
+        args: { item: martyrTear, count: 10 }
+      - name: completeQuestStage
+        args: { id: tearsInHeaven, stageId: gatherTears }
+      - name: completeQuestStage
+        args: { id: tearsInHeaven, stageId: returnToRynn }
+      - name: revealQuestStage
+        args: { id: tearsInHeaven, stageId: bringRiteToProphet }
+      - name: giveItem
+        args: { item: prophetOffering, count: 1 }
+      - name: addStepLog
+        args:
+          msg: "You're not quite sure what's in the bottle, but Rynn seems to want you to take it to the Prophet."
+
+  - topicId: questTurnIn:tearsInHeaven
+    text: |
+      "He is sick, and this will only make him worse."
+
+      "But in some sicknesses, there can only be a remedy that comes from inside the mind."
+
+      "Bring him here, and we shall see what the mind can reveal."
+
+      "He does not know himself, and I did not..."
+
+      "No, I still don't really know myself either, but we're getting closer, and we're not the only ones that deserve to be saved."
+    acceptButtonText: "I'll bring him to you"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args: { id: tearsInHeaven, type: side }
+          - name: questStageComplete
+            args: { id: tearsInHeaven, stageId: returnToRynn }
+          - name: questStageNotComplete
+            args: { id: tearsInHeaven, stageId: bringRiteToProphet }
+          - name: inventoryAtLeast
+            args: { item: prophetOffering, count: 1 }
+    effect:
+      - name: closeDialogue
+
+  - topicId: questTurnIn:tearsInHeaven
+    text: |
+      Rynn presses the bottle back into your hands so hard it almost hurts.
+
+      "He is still there, and he will still be here when he is there and there when he is here."
+
+      "Bring this to him, and him to me."
+
+      "He is a rich man, bathing in silver, but don't let that stench of opulence fool you.  He is pious."
+    acceptButtonText: "I'll go find the Prophet"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: tearsInHeaven, type: side }
+          - name: questStageComplete
+            args: { id: tearsInHeaven, stageId: returnToRynn }
+          - name: questStageNotComplete
+            args: { id: tearsInHeaven, stageId: bringRiteToProphet }
+          - name: inventoryAtLeast
+            args: { item: prophetOffering, count: 1 }
+    effect:
+      - name: closeDialogue
+
+  - topicId: questOffer:whereItHurts
+    text: |
+      Rynn is kneeling beside the Prophet's grave.
+
+      She looks up when you approach, but says nothing.
+    acceptButtonText: "Rynn, are you all right?"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: flagTrue
+            args: { id: prophetsLastCall.scrollRoute }
+          - name: questCompleted
+            args: { id: prophetsLastCall, type: side }
+          - name: questNotActive
+            args: { id: whereItHurts, type: side }
+          - name: questNotCompleted
+            args: { id: whereItHurts, type: side }
+    effect:
+      - name: addQuest
+        args: { id: whereItHurts }
+      - name: closeDialogue
+
+  - topicId: questTurnIn:whereItHurts
+    text: |
+      "No."
+
+      "But there may have been a time I could have been?"
+
+      "Will you honor all the Vows of the past and all the Vows of the future, on my behalf?"
+
+      "I have asked so much of you, and yet and I continue to ask more."
+
+      "You spared me, you saved me from myself."
+
+      "This..."
+
+      "You could walk away now, and I would not blame you."
+
+      "But I hope you won't."
+    acceptButtonText: "I'll see this to the end"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: whereItHurts, type: side }
+          - name: questStageNotComplete
+            args: { id: whereItHurts, stageId: giveYourWord }
+    effect:
+      - name: completeQuestStage
+        args: { id: whereItHurts, stageId: giveYourWord }
+      - name: completeQuest
+        args: { id: whereItHurts }
+      - name: closeDialogue
+
+  - topicId: questOffer:healerTour
+    text: >-
+      "There is something wrong with me."
+
+
+      Rynn shifts uneasily, and you restrain yourself from making a comment.
+
+
+      "I can feel the ebb and flow of your ichor, and I can close your wounds."
+
+
+      "But I can't feel the Web within you.  I can't feel the source."
+
+
+      "I should be able to restore your will, I should be able to.  I know there was a time when I could."
+
+
+      "But I can't, and I don't know why."
+
+
+      "It might be worth speaking to the other healers in the world.  To see if it's just me that is deficient, or if the problem is more widespread."
+
+
+      "Seek an old acquaintance of mine, Joel.  He is in Mirage."
+
+
+      "Ask him if his holy malediction is bereft as well."
+    acceptButtonText: I'll Investigate
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args:
+              id: slimeEssenceRetrieval
+              type: side
+          - name: questNotActive
+            args:
+              id: healerTour
+              type: side
+          - name: questNotCompleted
+            args:
+              id: healerTour
+              type: side
+    effect:
+      - name: addQuest
+        args:
+          id: healerTour
+      - name: revealQuestStage
+        args:
+          id: healerTour
+          stageId: talkToJoel
+      - name: closeDialogue
+  - topicId: quest:healerTour
+    text: |-
+      Rynn listens carefully as you repeat what Joel and the Red-Capped told you.
+
+      “Joel denied it.”
+
+      She sounds unsurprised.
+
+      “And the Red-Capped said the magic is searching for something that is no longer there.”
+
+      Her eyes settle on you.
+
+      “That is worse than being broken.”
+
+      “A broken thing can be repaired.”
+
+      She reaches toward you, but stops before touching your skin.
+
+      “What do you call something that is working exactly as intended, and still cannot find you?”
+
+      "Knowledge is a powerful thing, but it does not help me."
+
+      "Take these books, I found them in Threshold, maybe they'll help you."
+
+      "I don't know what can possibly help me."
+
+      She stares at you, and her chest does not rise or fall.
+    acceptButtonText: Take the books
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: healerTour
+              type: side
+          - name: questStageComplete
+            args:
+              id: healerTour
+              stageId: talkToRedCap
+          - name: questStageNotComplete
+            args:
+              id: healerTour
+              stageId: returnToRynn
+    effect:
+      - name: revealQuestStage
+        args:
+          id: healerTour
+          stageId: returnToRynn
+      - name: completeQuestStage
+        args:
+          id: healerTour
+          stageId: returnToRynn
+      - name: addStepLog
+        args:
+          msg: >-
+            You told Rynn that her healing magic is working, but cannot find the source of life within you.
+      - name: completeQuest
+        args:
+          id: healerTour
+      - name: closeDialogue
+  - topicId: questComplete:healerTour
+    text: '"The void within us all is not something we should fear."'
+    condition:
+      name: questCompleted
+      args:
+        id: healerTour
+        type: side
+
+  - topicId: questOffer:healerNomadWisdom
+    text: |-
+      Rynn does not appear to have moved since your last conversation.
+
+      “Joel lied to you.”
+
+      She says it without accusation.
+
+      “He may not understand what is happening to me, but he knows more than he admitted.”
+
+      “He always does, but it doesn't matter."
+
+      Her eyes drift toward the road.
+
+      “Go back to him.”
+
+      “Ask him where the roots end and the dust begins.”
+    acceptButtonText: Rather aggressive, but I'll talk to him
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args:
+              id: healerTour
+              type: side
+          - name: questNotActive
+            args:
+              id: healerNomadWisdom
+              type: side
+          - name: questNotCompleted
+            args:
+              id: healerNomadWisdom
+              type: side
+    effect:
+      - name: addQuest
+        args:
+          id: healerNomadWisdom
+      - name: revealQuestStage
+        args:
+          id: healerNomadWisdom
+          stageId: talkToJoel
+      - name: closeDialogue
+  - topicId: quest:healerNomadWisdom
+    text: |-
+      Rynn listens without moving.
+
+      “Joel sent you to the Nomads.”
+
+      You tell her about Mother. About the dust. About the voice that did not need words.
+
+      “And afterward, he claimed to know nothing.”
+
+      Her expression does not change.
+
+      “Then he knows exactly what he is hiding.”
+
+      She looks past you, toward a road that is not there.
+
+      “The roots ended.”
+
+      “The dust began.”
+
+      “And somewhere between them, someone decided that forgetting was safer than grief.”
+
+      She finally looks back at you.
+
+      “Joel has always preferred safety.”
+
+      "If Dust falling between our fingers is all we are to be offered, then let it shield us."
+
+      She turns, and turns.  And turns again, and presents you with a shimmering mass of Dust.
+    acceptButtonText: Take the Dust Shield
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: healerNomadWisdom
+              type: side
+          - name: questStageComplete
+            args:
+              id: healerNomadWisdom
+              stageId: reportToJoel
+          - name: questStageNotComplete
+            args:
+              id: healerNomadWisdom
+              stageId: returnToGiver
+    effect:
+      - name: revealQuestStage
+        args:
+          id: healerNomadWisdom
+          stageId: returnToGiver
+      - name: completeQuestStage
+        args:
+          id: healerNomadWisdom
+          stageId: returnToGiver
+      - name: addStepLog
+        args:
+          msg: You told Rynn about Mother and Joel's refusal to admit what he knows.
+      - name: completeQuest
+        args:
+          id: healerNomadWisdom
+      - name: closeDialogue
+  - topicId: questComplete:healerNomadWisdom
+    text: '"Dust is not a lie, but it can cover them.  But we will follow the traces it leaves behind."'
+    condition:
+      name: questCompleted
+      args:
+        id: healerNomadWisdom
+        type: side

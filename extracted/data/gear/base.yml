@@ -1,0 +1,7 @@
+id: base
+name: Base
+heartWeight: 99
+slot: accessory
+description: "Be unapologetically yourself, no matter who that might happen to be.  Your Job cannot change."
+grants:
+  - lockJob

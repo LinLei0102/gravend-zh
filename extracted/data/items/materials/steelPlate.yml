@@ -1,0 +1,5 @@
+id: steelPlate
+name: Steel Plate
+description: A heavy plate of rolled steel, useful for advanced construction.
+category: material
+basePrice: 9000

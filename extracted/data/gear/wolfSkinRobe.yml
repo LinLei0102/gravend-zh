@@ -1,0 +1,12 @@
+id: wolfSkinRobe
+name: Wolfskin Robe
+heartWeight: 6
+slot: body
+description: A heavy robe lined with fur.
+allowedJobs:
+  - Monk
+statBonus:
+  def: 50
+  sta: 8
+cosmicEffects:
+  - vaultStats

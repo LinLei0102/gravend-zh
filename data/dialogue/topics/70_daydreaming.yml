@@ -1,0 +1,22 @@
+topics:
+  - id: monica:dayDreaming
+    label: "Day Dreaming?"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 4, y: 1 }
+          - name: flagFalse
+            args: { id: snowBunny.dayDream.claimed }
+          - name: exactGearEquipped
+            args:
+              gear:
+                - { slot: accessory, gearId: cashmereScarf }
+                - { slot: head, gearId: chitinMask }
+                - { slot: legs, gearId: pumpkinPants }
+                - { slot: weapon, gearId: woodenStick }
+                - { slot: body, gearId: tatteredShirt }
+              emptySlots:
+                - shield

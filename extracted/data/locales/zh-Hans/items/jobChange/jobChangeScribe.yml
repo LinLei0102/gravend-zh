@@ -1,0 +1,6 @@
+id: jobChangerScribe
+name: 墨水记忆
+description: 一段让你回忆起储存记忆之处的记忆。它似乎能帮助你成为抄写员，无论你是否已解锁该职业。
+use:
+- message: 你成为了抄写员。
+  lockedMessage: 你还无法理解那道符印的含义。

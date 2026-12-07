@@ -1,0 +1,5 @@
+id: crackedFire
+label: 裂纹之火
+description: 火焰自裂纹烧瓶溢出。每秒对敌人造成其当前生命的 1% 伤害。
+onTick:
+- null

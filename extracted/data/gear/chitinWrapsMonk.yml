@@ -1,0 +1,21 @@
+id: chitinWrapsMonk
+name: Chitin Wraps
+heartWeight: 8
+slot: weapon
+description: Layered ant-silk and carapace plates that harden on impact.
+allowedJobs:
+  - Monk
+statBonus:
+  str: 41
+  agi: 16
+grantsAbilities:
+  - chitinFlurry
+combatMods:
+  extraAttacks:
+    count: 1
+    damageMult: 0.5
+    label: Left Jab
+setId: mycelialSeizureSet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

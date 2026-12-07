@@ -1,0 +1,8 @@
+id: painAmplifier
+name: "Pain Amplifier"
+heartWeight: 48
+slot: shield
+description: >
+  You deal 10x damage with physical attacks.
+grants:
+  - amplifyPhysicalDamage

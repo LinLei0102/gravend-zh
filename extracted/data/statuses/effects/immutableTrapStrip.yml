@@ -1,0 +1,9 @@
+id: immutableTrapStrip
+label: Errata
+description: "Your changes are struck out. Every status is removed."
+duration: 5
+isPositive: true
+icon: "¿"
+onApply:
+  - action: clearAllStatuses
+    text: "¿ Errata: every status is struck from the record."

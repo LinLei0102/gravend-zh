@@ -1,0 +1,10 @@
+id: steelWatch
+name: Steel Watch
+heartWeight: 59
+slot: accessory
+description: >
+  Multiplies normal attack damage by the number of Rail Roads built. At least the trains run on time.
+cosmicEffects:
+  - vaultSpecial
+grants:
+  - railRoadDamageMultiplier

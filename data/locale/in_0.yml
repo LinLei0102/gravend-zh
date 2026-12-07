@@ -1,0 +1,262 @@
+title: 一场仍在进行的对话
+eyebrow: The Seventh Page
+speakers:
+  hollow: Hollow
+  riverQueen: River Queen
+  smith: Smith
+actions:
+  previous: Previous fragment
+  next: Listen
+  skipToEnd: Skip to end
+  replay: Listen again
+  close: Close
+progress:
+  fragment: Fragment {current} of {total}
+scene:
+  id: hollow-river-queen-knife
+  completion:
+    flag: dwarfQueen.hollowConversationHeard
+    effects:
+    - name: triggerScreenShatter
+      args:
+        variant: explosive
+        intensity: 3
+        durationMs: 1300
+    - name: addStepLog
+      args:
+        msg: 你现在可以在宇宙宝库中为装备注入力量。
+    - name: grantPerk
+      args:
+        id: myLaborIsMyOwn
+  beats:
+  - id: hollow-greeting
+    speaker: hollow
+    ink: shadow
+    text: '愿阁下今日午后安好。
+
+      '
+  - id: queen-asks-why
+    speaker: riverQueen
+    ink: silver
+    text: '你来做什么？
+
+      '
+  - id: hollow-follows-up
+    speaker: hollow
+    ink: shadow
+    text: '我来跟进那柄刀的委托。
+
+
+      若能有什么办法加快到手，我随时听候差遣。
+
+      '
+  - id: queen-did-not-request
+    speaker: riverQueen
+    ink: silver
+    text: '你的效劳与你的到场，皆非所求。
+
+      '
+  - id: smith-mentions-ethan
+    speaker: smith
+    ink: rust
+    text: '你不像伊桑。
+
+      '
+  - id: hollow-ethan-regards
+    speaker: hollow
+    ink: shadow
+    text: '伊桑托我问候您。
+
+
+      还有货款。
+
+
+      他又一次不便亲至。
+
+      '
+  - id: queen-asks-contract
+    speaker: riverQueen
+    ink: silver
+    text: '你与谁谈的这桩买卖？
+
+      '
+  - id: smith-personal-matter
+    speaker: smith
+    ink: rust
+    text: '这是私事……陛下。
+
+      '
+  - id: queen-no-personal-matters
+    speaker: riverQueen
+    ink: silver
+    text: '联盟之内，没有私事。
+
+
+      还是你忘了自己的誓言？
+
+      '
+  - id: hollow-work-completed
+    speaker: hollow
+    ink: shadow
+    text: '我是否该理解为，这活已经做完了？
+
+      '
+  - id: queen-silences-hollow
+    speaker: riverQueen
+    ink: silver
+    text: '住口，乞求者。
+
+
+      回答我，铁匠。
+
+
+      额外的契约即是渎职。
+
+      '
+  - id: smith-labor-own
+    speaker: smith
+    ink: rust
+    text: '我的劳作属于我自己。
+
+      '
+  - id: queen-hammer-not-own
+    speaker: riverQueen
+    ink: silver
+    text: '你的锤子不属于你自己。
+
+
+      你的铁砧搁在联盟的厅堂里。
+
+
+      你的床铺，你的饭食。
+
+      '
+  - id: smith-fealty-boundaries
+    speaker: smith
+    ink: rust
+    text: '我效忠的边界似乎一天一变。
+
+
+      我的活计难道不属于我？
+
+      '
+  - id: queen-agrees
+    speaker: riverQueen
+    ink: silver
+    text: '不属于。
+
+      '
+  - id: hollow-offers-percentage
+    speaker: hollow
+    ink: shadow
+    text: '若我该理解为要抽一份成，我完全同意补偿。
+
+      '
+  - id: queen-loyalty
+    speaker: riverQueen
+    ink: silver
+    text: '这不是补偿的问题。
+
+
+      这是忠诚的问题。
+
+      '
+  - id: smith-loyalty-to-what
+    speaker: smith
+    ink: rust
+    text: '忠于什么！
+
+      '
+  - id: queen-station
+    speaker: riverQueen
+    ink: silver
+    text: '铁匠，你忘了自己的身份。
+
+      '
+  - id: smith-queen-station
+    speaker: smith
+    ink: rust
+    text: '而您忘了您的。
+
+
+      我若把锤子放下，它不会自己举起来。
+
+
+      谁知道会有多少把锤子跟着一起歇下？
+
+      '
+  - id: queen-treason
+    speaker: riverQueen
+    ink: silver
+    text: '你在说叛国的话。
+
+      '
+  - id: smith-relic
+    speaker: smith
+    ink: rust
+    text: '您是个老古董了。
+
+
+      白银联盟也这样看。
+
+      '
+  - id: queen-claims-silver
+    speaker: riverQueen
+    ink: silver
+    text: '我不受白银约束。
+
+      '
+  - id: hollow-material-desires
+    speaker: hollow
+    ink: shadow
+    text: '我的欲望是实在的。
+
+
+      那件东西还在吗？
+
+      '
+  - id: smith-confirms
+    speaker: smith
+    ink: rust
+    text: '在。
+
+      '
+  - id: queen-demands-knife
+    speaker: riverQueen
+    ink: silver
+    text: '铁匠，把它交给我。
+
+      '
+  - id: smith-location-arbitrary
+    speaker: smith
+    ink: rust
+    text: '它放在何处，无关紧要。
+
+      '
+  - id: queen-suspends-smith
+    speaker: riverQueen
+    ink: silver
+    text: '你被停职了。即刻生效。
+
+      '
+  - id: smith-leaves
+    speaker: smith
+    ink: rust
+    text: '那我告辞了。
+
+      '
+  - id: hollow-asks-dismissed
+    speaker: hollow
+    ink: shadow
+    text: '我这是被遣退了？
+
+      '
+  - id: queen-never-requested
+    speaker: riverQueen
+    ink: silver
+    text: '你的到场，从来不是我所愿，学者。
+
+
+      你的双手和你的话一样，又软又空。
+
+      '

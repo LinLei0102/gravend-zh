@@ -1,0 +1,18 @@
+topics:
+  - id: composureRewards
+    label: "Composure"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: inventoryAtLeast
+            args:
+              item: composure
+              count: 1
+          - name: atPosition
+            args:
+              x: 5
+              y: 5
+          - name: flagFalse
+            args: { id: karen.composureRewards.rewardClaimed }

@@ -1,0 +1,5 @@
+id: emptyTrapFungalSporeMist
+label: 宇宙尘埃
+description: 虚空充满敌意的尘埃，每秒消耗 5% 当前生命。
+onTick:
+- null

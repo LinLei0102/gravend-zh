@@ -1,0 +1,5 @@
+id: cosmicEnvelope
+name: 宇宙信封
+description: 这个信封的重量远超一个信封应有的重量。
+use:
+- message: 宝库在你面前打开了。

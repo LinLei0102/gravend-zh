@@ -1,0 +1,3547 @@
+[
+[
+"dialogue/npcs/amie.yml",
+"entries[9].effect[1].args.msg",
+"Accepted quest: Power for the Town (Blueprint)."
+],
+[
+"dialogue/npcs/amie.yml",
+"entries[11].effect[3].args.msg",
+"Unlocked blueprint: Power Plant."
+],
+[
+"dialogue/npcs/amie.yml",
+"entries[12].effect[3].args.msg",
+"Unlocked blueprint: Power Plant."
+],
+[
+"dialogue/npcs/amie.yml",
+"entries[14].effect[4].args.msg",
+"You handed Arnie’s letter to Amie."
+],
+[
+"dialogue/npcs/amie.yml",
+"entries[15].effect[5].args.msg",
+"You received Amie’s reply for Arnie."
+],
+[
+"dialogue/npcs/amie.yml",
+"entries[16].effect[4].args.msg",
+"You handed Arnie’s letter to Amie."
+],
+[
+"dialogue/npcs/amie.yml",
+"entries[17].effect[5].args.msg",
+"You received Amie’s reply for Arnie."
+],
+[
+"dialogue/npcs/amie.yml",
+"entries[18].effect[4].args.msg",
+"You handed Arnie’s letter to Amie."
+],
+[
+"dialogue/npcs/amie.yml",
+"entries[20].effect[9].args.msg",
+"You gave the charged capacitor to Amie. Unlocked r"
+],
+[
+"dialogue/npcs/amie.yml",
+"entries[21].effect[2].args.msg",
+"Amie said Hollow left for the MycoFolk, maybe Ambe"
+],
+[
+"dialogue/npcs/amie.yml",
+"entries[23].effect[6].args.msg",
+"Amie thinks she can build a real second heart, if "
+],
+[
+"dialogue/npcs/amie.yml",
+"entries[26].text",
+"You see the past, you see the future.\n\nThe War, fo"
+],
+[
+"dialogue/npcs/amie.yml",
+"entries[26].effect[10].args.msg",
+"Perk unlocked: Second Heart (Amie)."
+],
+[
+"dialogue/npcs/amie.yml",
+"entries[27].text",
+"The second Hollow page shifts.\n\nThe dinner party i"
+],
+[
+"dialogue/npcs/arnie.yml",
+"entries[6].effect[3].args.msg",
+"Arnie handed you a draft letter addressed to Amie."
+],
+[
+"dialogue/npcs/arnie.yml",
+"entries[7].effect[4].args.msg",
+"You handed Amie’s reply to Arnie."
+],
+[
+"dialogue/npcs/arnie.yml",
+"entries[9].effect[4].args.msg",
+"You handed Amie’s reply to Arnie."
+],
+[
+"dialogue/npcs/arnie.yml",
+"entries[11].effect[4].args.msg",
+"You handed Amie’s reply to Arnie."
+],
+[
+"dialogue/npcs/arnie.yml",
+"entries[15].effect[5].args.msg",
+"Arnie gave you an Uncharged Capacitor. It wants Po"
+],
+[
+"dialogue/npcs/arnie.yml",
+"entries[17].effect[3].args.msg",
+"Perk unlocked: Cruel Second Heart (Arnie)."
+],
+[
+"dialogue/npcs/arnie.yml",
+"entries[21].effect[10].args.msg",
+"Perk unlocked: Second Heart (Arnie)."
+],
+[
+"dialogue/npcs/babyGirl.yml",
+"entries[0].text",
+"Baby Girl appears to be asleep on the bed.\n\nOr per"
+],
+[
+"dialogue/npcs/babyGirl.yml",
+"entries[1].text",
+"Baby Girl watches you before Blue Boy seems to not"
+],
+[
+"dialogue/npcs/babyGirl.yml",
+"entries[2].text",
+"\"We don't like talking about money,\" Baby Girl say"
+],
+[
+"dialogue/npcs/babyGirl.yml",
+"entries[3].text",
+"Baby Girl smiles.\n\n\"You want to contribute?\"\n\nBlue"
+],
+[
+"dialogue/npcs/babyGirl.yml",
+"entries[3].effect[2].args.msg",
+"Unlocked: Every Little Bit Helps. Contract damage "
+],
+[
+"dialogue/npcs/babyGirl.yml",
+"entries[4].text",
+"Baby Girl looks toward the Stranger.\n\n“He’s been c"
+],
+[
+"dialogue/npcs/babyGirl.yml",
+"entries[5].text",
+"Baby Girl glances at your hands.\n\n“You don’t have "
+],
+[
+"dialogue/npcs/babyGirl.yml",
+"entries[6].text",
+"Baby Girl stares at the mountain of feathers.\n\n“Yo"
+],
+[
+"dialogue/npcs/babyGirl.yml",
+"entries[7].text",
+"Baby Girl is stretched out across the new feather "
+],
+[
+"dialogue/npcs/babyGirl.yml",
+"entries[8].text",
+"Baby Girl is pooled across the feather bed.  Her e"
+],
+[
+"dialogue/npcs/babyGirl.yml",
+"entries[9].text",
+"“Negotiations are ongoing,” Baby Girl says.\n\nBlue "
+],
+[
+"dialogue/npcs/babyGirl.yml",
+"entries[10].text",
+"Baby Girl looks over the ten stacks of tokens.\n\n“G"
+],
+[
+"dialogue/npcs/babyGirl.yml",
+"entries[11].text",
+"“The new rate is holding,” Baby Girl says.\n\nBlue B"
+],
+[
+"dialogue/npcs/babyGirl.yml",
+"entries[12].text",
+"Baby Girl is awake.\n\nHer eyes are clear. She is qu"
+],
+[
+"dialogue/npcs/babyGirl.yml",
+"entries[12].effect[1].args.msg",
+"Blue Boy and Baby Girl have left the Den."
+],
+[
+"dialogue/npcs/barista.yml",
+"entries[3].choices[0].effect[1].args.msg",
+"The barista in Mirage is dead. No witnesses."
+],
+[
+"dialogue/npcs/barista.yml",
+"entries[4].effect[2].args.msg",
+"Joel wasn't much help at all.  He said to go to Sp"
+],
+[
+"dialogue/npcs/barista.yml",
+"entries[5].text",
+"\"You already killed the only woman I know of that "
+],
+[
+"dialogue/npcs/barista.yml",
+"entries[5].effect[6].args.msg",
+"Joel still claims to know nothing.  Good coffee th"
+],
+[
+"dialogue/npcs/barista.yml",
+"entries[6].text",
+"Joel watches you approach and immediately begins w"
+],
+[
+"dialogue/npcs/barista.yml",
+"entries[6].effect[2].args.msg",
+"Joel reluctantly sent you to seek Mother among the"
+],
+[
+"dialogue/npcs/barista.yml",
+"entries[7].text",
+"Joel looks at the dust clinging to your clothes.\n\n"
+],
+[
+"dialogue/npcs/barista.yml",
+"entries[7].effect[4].args.msg",
+"Joel seems incredibly cagey, but you should probab"
+],
+[
+"dialogue/npcs/barista.yml",
+"entries[8].text",
+"\"Rynn send you again?\"\n\nJoel looks around, and beh"
+],
+[
+"dialogue/npcs/barista.yml",
+"entries[9].text",
+"Joel glances at the Dust Box.\n\n“Still waiting on t"
+],
+[
+"dialogue/npcs/barista.yml",
+"entries[10].text",
+"Joel counts the Rail Horns.\n\nOne at a time.\n\nHe se"
+],
+[
+"dialogue/npcs/barista.yml",
+"entries[11].text",
+"Joel continues polishing the counter.\n\n“The cup is"
+],
+[
+"dialogue/npcs/barista.yml",
+"entries[12].text",
+"\"If you think it's empty, that's between you and t"
+],
+[
+"dialogue/npcs/barista.yml",
+"entries[13].text",
+"\"You still seem stressed.  I don't know what to te"
+],
+[
+"dialogue/npcs/barista.yml",
+"entries[14].text",
+"\"Feel better?\"\n\n\"Coffee is a state of mind, you kn"
+],
+[
+"dialogue/npcs/barista.yml",
+"entries[15].text",
+"\"It's delicious, isn't it?\""
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[0].text",
+"Blue Boy mumbles something incoherent."
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[1].text",
+"Baby Girl is a languid presence on the bed.\n\n\"It's"
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[2].text",
+"The couple rearranges themselves as you approach.\n"
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[3].text",
+"Blue Boy looks uneasy.\n\nIt is a look that comes to"
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[4].text",
+"\"Don't worry, you won't wake her up like this.\""
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[5].sequence[0].text",
+"Blue Boy sees the steel before he sees you.\n\nHis m"
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[5].sequence[1].text",
+"\"Did I authorize this.\"\n\nIt isn't a question.\n\nThe"
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[5].sequence[2].text",
+"\"It's for a project, it's STEEL.\"\n\nHe sounds like "
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[5].sequence[3].text",
+"The Stranger isn't smoking.\n\n\"Wake her up.\""
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[5].sequence[4].text",
+"\"I can't, you know how she...\""
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[5].sequence[5].text",
+"\"Wake her up.\""
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[5].sequence[6].text",
+"Blue Boy rifles around under the bed, and stands b"
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[5].sequence[7].text",
+"\"What! What?\""
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[5].sequence[8].text",
+"He tosses a steel plate onto the bed next to her.\n"
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[5].sequence[9].text",
+"She shrinks from the plate, as if it were a venomo"
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[5].sequence[10].text",
+"Blue Boy kneels at the edge of the bed."
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[5].sequence[11].text",
+"\"Shame. Seems like it might have been useful for s"
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[6].text",
+"\"I don't think he was really mad per se.\"\n\n\"Just, "
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[7].sequence[0].text",
+"The Traitors have set up a folding table outside t"
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[7].sequence[1].text",
+"Baby Girl tips the collection jar into the street."
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[7].effect[1].args.msg",
+"The Traitors got away in Bohemia."
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[8].sequence[0].text",
+"There is a corner in the Slums where nobody stands"
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[8].sequence[1].text",
+"She doesn't flinch. She has been waiting for this "
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[8].sequence[2].text",
+"The crowd doesn't part.\n\nA woman with a bucket. A "
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[8].effect[1].args.msg",
+"The Traitors got away in the Slums."
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[9].sequence[0].text",
+"Among the red caps, there is a place where the hea"
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[9].sequence[1].text",
+"Amber Morel kneels beside them.\n\n\"The Red Cap retu"
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[9].sequence[2].text",
+"Baby Girl straightens. Some of the old voice comes"
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[9].sequence[3].text",
+"Amber smiles.\n\n\"Things grow well from decay.\""
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[9].sequence[4].text",
+"\"We have a lot to offer,\" Baby Girl says. \"We're v"
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[9].sequence[5].text",
+"Amber nudges the carpet bag. Glass shifts inside i"
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[9].sequence[6].text",
+"Baby Girl doesn't move. Her voice cracks.\n\n\"Not he"
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[9].sequence[7].text",
+"Amber stands, and brushes away soil.\n\n\"The Web wil"
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[9].sequence[8].text",
+"\"It isn't fair.\"\n\nBaby Girl whispers the words.\n\n\""
+],
+[
+"dialogue/npcs/blueBoy.yml",
+"entries[9].effect[2].args.msg",
+"The Traitors are dead. Report back to the Stranger"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[7].effect[2].args.msg",
+"You received 10 × Giga Potion from the bounty dwar"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[9].effect[2].args.msg",
+"You received the Slime Egg Helmet from the bounty "
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[14].effect[2].args.msg",
+"You received the Miner's Helmet from the bounty dw"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[28].effect[2].args.msg",
+"You received the Waiting Room Robe from the bounty"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[30].effect[2].args.msg",
+"You received the Waiting Room Sweatpants from the "
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[32].effect[2].args.msg",
+"You received the Waiting Room Magazine from the bo"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[34].effect[2].args.msg",
+"You received the Waiting Room Headphones from the "
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[36].effect[2].args.msg",
+"You received the Waiting Room Slippers from the bo"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[38].effect[2].args.msg",
+"You received 1 × Potato Seed from the bounty dwarf"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[47].effect[2].args.msg",
+"You received the Ant Cap from the bounty dwarf."
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[49].effect[2].args.msg",
+"You received the Ant Strap from the bounty dwarf."
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[51].effect[2].args.msg",
+"You received the Ant Wrap from the bounty dwarf."
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[60].effect[2].args.msg",
+"You received the Stone Beret from the bounty dwarf"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[62].effect[2].args.msg",
+"You received the Stone Leggings from the bounty dw"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[64].effect[2].args.msg",
+"You received the Stone Shirt from the bounty dwarf"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[73].effect[2].args.msg",
+"You received the Riot Shield from the bounty dwarf"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[75].effect[2].args.msg",
+"You received the Service Revolver from the bounty "
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[77].effect[2].args.msg",
+"You received the Holdout from the bounty dwarf."
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[82].effect[2].args.msg",
+"You gained Vaccinations: 50% chance to shrug off a"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[91].effect[2].args.msg",
+"You received 100 × Length from the bounty dwarf."
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[93].effect[2].args.msg",
+"You received 200 × Length from the bounty dwarf."
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[95].effect[2].args.msg",
+"You received 500 × Length from the bounty dwarf."
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[100].effect[2].args.msg",
+"You received 110 × Coolant Cell from the bounty dw"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[101].choices[0].label",
+"Take the Monster Platemail"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[101].choices[0].effect[3].args.msg",
+"You traded Tenacity to the bounty dwarf for Monste"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[101].choices[1].label",
+"Take the Monster Helmet"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[101].choices[1].effect[3].args.msg",
+"You traded Tenacity to the bounty dwarf for Monste"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[101].choices[2].label",
+"Take the Monster Greaves"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[101].choices[2].effect[3].args.msg",
+"You traded Tenacity to the bounty dwarf for Monste"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[106].effect[2].args.msg",
+"You received 1 × Cosmic Stamp from the bounty dwar"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[111].effect[2].args.msg",
+"You received 1 × License from the bounty dwarf."
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[128].effect[2].args.msg",
+"You received 16 × Martyr Fragment from the bounty "
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[130].effect[2].args.msg",
+"You received the Time Card from the bounty dwarf."
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[132].text",
+"West of Wise, sounds like you're going to fit righ"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[133].text",
+"West of Wise, sounds like you're going to fit righ"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[134].text",
+"You are a masochist, I'll give you that.\n"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[135].text",
+"That’s the only West of Wise payout I offer, at le"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[136].text",
+"Seventy-seven clears.\n\nI don’t even know what to s"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[136].effect[2].args.msg",
+"You received 1 × Weapon Rack from the bounty dwarf"
+],
+[
+"dialogue/npcs/bountyDwarf.yml",
+"entries[137].text",
+"Already paid you for that rack.\n"
+],
+[
+"dialogue/npcs/crookedMerchant.yml",
+"entries[2].effect[2].args.msg",
+"Vell confirms it: the Silver City considers Rynn l"
+],
+[
+"dialogue/npcs/crookedMerchant.yml",
+"entries[4].text",
+"\"Never was a 'sister', at least not anything you'd"
+],
+[
+"dialogue/npcs/crookedMerchant.yml",
+"entries[5].text",
+"\"A new name?\"\n\nVell smiles like she just found a l"
+],
+[
+"dialogue/npcs/crookedMerchant.yml",
+"entries[5].choices[0].label",
+"Walk away"
+],
+[
+"dialogue/npcs/crookedMerchant.yml",
+"entries[5].choices[1].label",
+"Ask the price"
+],
+[
+"dialogue/npcs/crookedMerchant.yml",
+"entries[5].choices[1].effect[0].args.msg",
+"Vell quoted you a price for a name that made your "
+],
+[
+"dialogue/npcs/crookedMerchant.yml",
+"entries[5].choices[2].label",
+"Kill Vell and take a name for free"
+],
+[
+"dialogue/npcs/crookedMerchant.yml",
+"entries[5].choices[2].effect[2].args.msg",
+"Vell is dead. You took her ledger, and with it a h"
+],
+[
+"dialogue/npcs/denWizard.yml",
+"entries[0].text",
+"The Carpenter takes a long look at you.\n\n\"You ever"
+],
+[
+"dialogue/npcs/denWizard.yml",
+"entries[1].text",
+"\"Just glad to be here.\""
+],
+[
+"dialogue/npcs/denWizard.yml",
+"entries[2].text",
+"\"It's not exactly fair.  Some people can hardly un"
+],
+[
+"dialogue/npcs/denWizard.yml",
+"entries[3].text",
+"\"It's not a big deal if you don't want to get the "
+],
+[
+"dialogue/npcs/denWizard.yml",
+"entries[4].text",
+"\"Damn thing is getting so hot, do you have some CL"
+],
+[
+"dialogue/npcs/denWizard.yml",
+"entries[5].text",
+"\"All right, cool, mind if I take those and get to "
+],
+[
+"dialogue/npcs/denWizard.yml",
+"entries[6].text",
+"\"That ought to be enough water if I build a closed"
+],
+[
+"dialogue/npcs/denWizard.yml",
+"entries[7].text",
+"\"I'm not sure that worked out the way I wanted it "
+],
+[
+"dialogue/npcs/denWizard.yml",
+"entries[8].text",
+"\"Compute?  What?\"\n\nThe Carpenter is working on a s"
+],
+[
+"dialogue/npcs/denWizard.yml",
+"entries[9].text",
+"\"It's no problem if you can't find a ruby, I have "
+],
+[
+"dialogue/npcs/denWizard.yml",
+"entries[10].text",
+"\"Any luck with the University? No rush, man. Light"
+],
+[
+"dialogue/npcs/denWizard.yml",
+"entries[11].text",
+"\"They cut it? Oh, man. Bring it here, I gotta see "
+],
+[
+"dialogue/npcs/denWizard.yml",
+"entries[12].text",
+"He takes the ruby and holds it up to the light, tu"
+],
+[
+"dialogue/npcs/denWizard.yml",
+"entries[13].text",
+"He takes the rod and slides it into the aperture. "
+],
+[
+"dialogue/npcs/destroyingAngel.yml",
+"entries[0].text",
+"\"Wherever I am, by my presence alone, death follow"
+],
+[
+"dialogue/npcs/destroyingAngel.yml",
+"entries[1].text",
+"\"The ants beneath Dream Hill are an older enemy th"
+],
+[
+"dialogue/npcs/destroyingAngel.yml",
+"entries[1].effect[1].args.msg",
+"The Destroying Angel ordered you to attack Dream H"
+],
+[
+"dialogue/npcs/destroyingAngel.yml",
+"entries[2].text",
+"\"Do not count the ants.\"\n\n\"They are legion, but th"
+],
+[
+"dialogue/npcs/destroyingAngel.yml",
+"entries[3].text",
+"The Destroying Angel is silent for a long time.\n\n\""
+],
+[
+"dialogue/npcs/destroyingAngel.yml",
+"entries[3].effect[5].args.msg",
+"The Destroying Angel gave you the Deathcap Lancet."
+],
+[
+"dialogue/npcs/destroyingAngel.yml",
+"entries[4].text",
+"\"You want to die?\"\n\n\"You can die.\"\n\n\"Not here thou"
+],
+[
+"dialogue/npcs/destroyingAngel.yml",
+"entries[5].text",
+"The Destroying Angel studies you for a long moment"
+],
+[
+"dialogue/npcs/dockBoss.yml",
+"entries[2].effect[2].args.msg",
+"Tommy says Rynn really is dead, but not from union"
+],
+[
+"dialogue/npcs/dockBoss.yml",
+"entries[4].text",
+"\"Vell knows the city's price tags.\"\n\n\"She'll know "
+],
+[
+"dialogue/npcs/dockBoss.yml",
+"entries[5].text",
+"\"Spare parts?\"\n\nTommy squints at you like you're a"
+],
+[
+"dialogue/npcs/dockBoss.yml",
+"entries[5].choices[0].label",
+"Walk away"
+],
+[
+"dialogue/npcs/dockBoss.yml",
+"entries[5].choices[1].label",
+"Kill Tommy and take what you need"
+],
+[
+"dialogue/npcs/dockBoss.yml",
+"entries[5].choices[1].effect[2].args.msg",
+"You took more than spare parts from Tommy, but bet"
+],
+[
+"dialogue/npcs/dwarfForeman.yml",
+"entries[9].effect[5].args.msg",
+"The River Queen waived the tribute. Steel has been"
+],
+[
+"dialogue/npcs/dwarfForeman.yml",
+"entries[14].effect[3].args.msg",
+"The River Queen waived the tribute. Steel has been"
+],
+[
+"dialogue/npcs/dwarfForeman.yml",
+"entries[15].effect[4].args.msg",
+"The River Queen remembered steel into your bones."
+],
+[
+"dialogue/npcs/dwarfForeman.yml",
+"entries[18].text",
+"The River Queen’s eyes settle on your hands.\n\n\"Per"
+],
+[
+"dialogue/npcs/dwarfForeman.yml",
+"entries[18].choices[0].label",
+"Take Eighty Arms"
+],
+[
+"dialogue/npcs/dwarfForeman.yml",
+"entries[18].choices[0].effect[3].args.msg",
+"You traded Perseverance to the River Queen for Eig"
+],
+[
+"dialogue/npcs/dwarfForeman.yml",
+"entries[18].choices[1].label",
+"Ask for the Steel Reminescence blueprint"
+],
+[
+"dialogue/npcs/dwarfForeman.yml",
+"entries[18].choices[1].effect[3].args.msg",
+"You traded Perseverance to the River Queen. She pe"
+],
+[
+"dialogue/npcs/dwarfForeman.yml",
+"entries[18].choices[2].label",
+"Ask for the Long Road blueprint"
+],
+[
+"dialogue/npcs/dwarfForeman.yml",
+"entries[18].choices[2].effect[3].args.msg",
+"You traded Perseverance to the River Queen. She pe"
+],
+[
+"dialogue/npcs/dwarfForeman.yml",
+"entries[19].text",
+"\"You already took what I allowed.\"\n\n\"Do not ask tw"
+],
+[
+"dialogue/npcs/dwarfForeman.yml",
+"entries[20].text",
+"The River Queen does not look at the journal.\n\nA d"
+],
+[
+"dialogue/npcs/dwarfForeman.yml",
+"entries[21].text",
+"The seventh page shifts in your hand.\n\nA dwarf in "
+],
+[
+"dialogue/npcs/dwarfHealer.yml",
+"entries[10].text",
+"The Body Smith looks at your hands.\n\n\"You have ret"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[0].effect[6].args.msg",
+"You retroactively accepted ‘Cleanse the Temple’ an"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[7].effect[2].args.msg",
+"The Elder suggested you speak to the Scarecrow on "
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[9].effect[2].args.msg",
+"The Elder believes the marching circles are being "
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[14].effect[2].args.msg",
+"The Elder told you to seek the Night Owl in Dreams"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[15].effect[2].args.msg",
+"The Elder told you to seek the Night Owl in Dreams"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[22].effect[2].args.msg",
+"Accepted quest: Breach the Mountain."
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[23].effect[2].args.msg",
+"Maeve accepted your other arrangement. You can ent"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[24].effect[2].args.msg",
+"Maeve accepted your other arrangement. You can ent"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[28].effect[1].args.msg",
+"You reported the mountain breach to the Elder."
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[30].choices[0].label",
+"Take the Telescope"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[30].choices[0].effect[3].args.msg",
+"You traded Perspective to Maeve's Shadow for a tel"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[30].choices[1].label",
+"Take the Plumb Line"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[30].choices[1].effect[3].args.msg",
+"You traded Perspective to Maeve's Shadow for a plu"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[30].choices[2].label",
+"Take the Memory Journal"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[30].choices[2].effect[3].args.msg",
+"You traded Perspective to Maeve's Shadow for a mem"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[34].text",
+"His shadow perks up, forms a flag on the wall and "
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[34].effect[2].args.msg",
+"The Elder sent you to the Atrophic Sanctum (5,-3)."
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[35].text",
+"Maeve’s eyes narrow slightly.\n\n“You have already c"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[35].effect[4].args.msg",
+"You’ve already cleared the Atrophic Sanctum. Retur"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[36].text",
+"Maeve’s shadow draws a little map on the wall: a c"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[37].text",
+"\"The people here, they just want food and wood to "
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[37].effect[5].args.msg",
+"Maeve warned you: diplomacy earns Influence — and "
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[38].text",
+"\"Hordes have been marching in the desert, in circl"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[38].effect[3].args.msg",
+"Maeve spoke of marching circles. Follow the riddle"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[39].text",
+"\"I never trusted the Body Smith.\"\n\nHis shadow beco"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[39].effect[2].args.msg",
+"You reported the broken pattern back to Maeve."
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[40].text",
+"\"No, I didn't send for you.\"\n\nMaeve goes rigid.  H"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[40].effect[2].args.msg",
+"Maeve's shadow gave you a folded note."
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[41].text",
+"\"Sometimes it happens like that.\"\n\nMaeve forces a "
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[42].text",
+"The first Hollow page shifts.\n\nA woman lies beneat"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[43].sequence[0].text",
+"Smoke test · Maeve is talking. Her portrait should"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[43].sequence[1].text",
+"Smoke test · Rynn interrupts. The portrait and nam"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[43].sequence[2].text",
+"Smoke test · Maeve responds. Her portrait and name"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[43].sequence[2].choices[0].label",
+"Ask Rynn for the last word"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[43].sequence[2].choices[1].label",
+"Finish the smoke test"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[43].sequence[3].text",
+"Smoke test · Rynn gets the last word. Choose Done "
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[44].text",
+"\"In Dreams? I can't possibly...\"\n\nHis shadow fills"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[44].effect[2].args.msg",
+"You gave Maeve a Day Dream."
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[45].text",
+"\"In Dreams? I can't possibly...\"\n\nHis shadow fills"
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[45].effect[2].args.msg",
+"You gave Maeve a Day Dream."
+],
+[
+"dialogue/npcs/elder.yml",
+"entries[46].text",
+"\"No. Not for years. Not since Rose...\"\n"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[3].effect[2].args.msg",
+"The Gutter Prophet says Rynn died years ago, kille"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[6].choices[0].label",
+"Walk away"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[6].choices[1].label",
+"Kill the Prophet and take his face"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[6].choices[1].effect[2].args.msg",
+"You ripped the Gutter Prophet's face a bit, maybe "
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[7].effect[4].args.msg",
+"The Gutter Prophet has agreed to come home with yo"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[8].effect[4].args.msg",
+"The Gutter Prophet has agreed to come home with yo"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[9].sequence[0].text",
+"\"The journey here sobered me up a lot.\"\n\n\"I can th"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[9].sequence[1].text",
+"Rynn lays a hand on your shoulder.\n\nShe turns to t"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[9].sequence[2].text",
+"\"It's not about what I'd find, little girl. It's a"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[9].sequence[3].text",
+"\"Oh yes, I remember. The memories come flooding ba"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[9].sequence[4].text",
+"\"You grew up strong, little girl.\"\n\n\"No more broke"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[13].sequence[0].text",
+"\"Pisspoor, quality.\"\n\n\"Who still makes these anywa"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[13].sequence[1].text",
+"\"Patience, and care, I am only begging you to try."
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[13].sequence[2].text",
+"He coughs, shaking his whole body violently.\n\nLyin"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[13].sequence[3].text",
+"She kneels beside him, her hands hovering over his"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[13].sequence[4].text",
+"He laughs, and chokes.\n\n\"No drink did that, it's a"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[13].effect[4].args.msg",
+"The Prophet shakes the world.  You are acutely awa"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[14].text",
+"He reaches for the bottle with the hesitation of a"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[14].effect[3].args.msg",
+"You gave the Gutter Prophet 1 Ethanol."
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[15].text",
+"\"Damn.  Damn it.\"\n\nHe coughs, and spits.\n\n\"Not eno"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[16].text",
+"\"To two is what four is for, if you know what I me"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[17].sequence[0].text",
+"He's still retching.\n\nThere is blood mingling with"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[17].sequence[1].text",
+"\"No!  Enough, I said!\"\n\nRynn tries to intervene, b"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[17].sequence[2].text",
+"\"A hundred, at least.\"\n\n\"Matters to me, yes.\"\n\n\"Sh"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[17].sequence[3].text",
+"Rynn looks to you, pleading.\n\n\"I want to know, but"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[17].sequence[4].text",
+"\"Hush, little girl.\"\n\n\"No worries, I've done this "
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[17].effect[4].args.msg",
+"The Prophet shakes the universe.  You are acutely "
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[18].text",
+"The first bottle was always empty.\n\n\"I thought you"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[18].effect[3].args.msg",
+"You gave the Gutter Prophet a second Ethanol."
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[19].text",
+"He seems to be frozen in place, staring into the v"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[20].text",
+"\"Three times three is six you know.\"\n"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[21].sequence[0].text",
+"His legs seem to have finally given up on him.\n\nOn"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[21].sequence[1].text",
+"Rynn is only weeping now, unable to do anything bu"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[21].sequence[2].text",
+"\"Skinny little ghosts...\"\n"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[21].sequence[3].text",
+"\"We should stop him...\"\n"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[21].sequence[4].text",
+"\"But I can't stop now.\"\n\n\"I never had a scrap of f"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[21].effect[5].args.msg",
+"You know nothing.  You never have.  Not even your "
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[22].text",
+"There is a pause as he reaches for the third bottl"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[22].effect[3].args.msg",
+"The Gutter Prophet opened something beneath your h"
+],
+[
+"dialogue/npcs/gutterProphet.yml",
+"entries[23].text",
+"\"Down by the swamp, the key is in your soul now, d"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[11].effect[1].args.msg",
+"You feel refreshed."
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[14].choices[0].label",
+"Warn her"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[14].choices[0].effect[1].args.msg",
+"You warned Rynn. She called the guards. You're luc"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[14].choices[1].label",
+"Kill her"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[14].choices[1].effect[1].args.msg",
+"Acolyte Rynn is no more. You made your choice."
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[16].effect[2].args.msg",
+"Accepted: Restoring What Was Lost"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[17].effect[2].args.msg",
+"Accepted: Restoring What Was Lost"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[22].effect[2].args.msg",
+"Accepted: Slime Essence Retrieval (10x Slime Essen"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[24].effect[4].args.msg",
+"Turned in 10 Slime Essence to Rynn."
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[26].effect[3].args.msg",
+"Accepted: The New Pattern."
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[26].effect[4].args.msg",
+"Unlocked: What We Build Remains. All buildings at "
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[28].effect[2].args.msg",
+"You told Rynn what the Body Smith made from the st"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[29].effect[1].args.msg",
+"You reported the broken pattern back to Rynn."
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[30].choices[0].label",
+"I accept the vow."
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[30].choices[0].effect[7].args.msg",
+"Rynn remembered the vow as it was meant to be. You"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[30].choices[1].label",
+"No. I refuse the vow."
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[30].choices[1].effect[6].args.msg",
+"Rynn remembered the vow as it was meant to be. You"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[31].choices[0].label",
+"I'll find your memories."
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[31].choices[0].effect[1].args.msg",
+"You followed the missing pieces of Rynn's memory t"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[31].choices[1].label",
+"I accept the vow as you remember it."
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[31].choices[2].label",
+"No. I refuse the vow."
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[32].effect[3].args.msg",
+"Rynn has begun to speak of a terrible vow."
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[35].choices[0].label",
+"I swear it."
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[35].choices[1].label",
+"I can't do this."
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[36].choices[0].label",
+"I swear it."
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[36].choices[1].label",
+"I can't do this."
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[37].effect[2].args.msg",
+"Accepted: A Song of Witnesses (Rynn asked you to f"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[41].effect[2].args.msg",
+"You sang the song you learned from Roger."
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[52].effect[2].args.msg",
+"You told Rynn what the Silver City claims: Rynn is"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[53].text",
+"Rynn reads Arnie’s draft in silence, without breat"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[54].text",
+"\"Woe unto those that would stand before us,\" \n\nShe"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[54].effect[3].args.msg",
+"You offered Mercy. Rynn gave you absolution."
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[55].text",
+"\"I will take that off you hands, I don't think you"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[55].effect[2].args.msg",
+"You offered Mercy. Rynn had nothing to give you fo"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[56].text",
+"\"Salvation is not forgiveness.\"\n\nRynn cups the wor"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[56].effect[1].args.text",
+"✨ Rynn names your oath. New Paladin upgrade paths "
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[56].effect[3].args.msg",
+"You offered Salvation. Rynn opened a higher path f"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[57].text",
+"\"No.\"\n\nRynn’s fingers hover over the Salvation, th"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[57].effect[2].args.msg",
+"You offered Salvation. Rynn had nothing to give yo"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[58].text",
+"\"Rue and lament, they do nothing for us.\"\n\nShe smi"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[59].text",
+"\"Woe be unto us and unto we.\"\n\nShe falls into the "
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[60].text",
+"\"You know better than anyone, the power of Names a"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[61].text",
+"\"The Church killed me.\"\n\nShe says it like a fact y"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[62].text",
+"\"I doubt the High Priest I bargained with even rem"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[62].effect[3].args.msg",
+"Accepted: The Temple Ledger. Rynn asked you to tak"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[63].text",
+"She swallows hard.\n\n\"Please.\"\n\nThe word comes out "
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[63].effect[3].args.msg",
+"Accepted: The Temple Ledger. Rynn begged you to ta"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[64].text",
+"\"There are levels to depravity in this and every w"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[65].text",
+"\"They keep a record of the names they erase.  The "
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[66].text",
+"Rynn's smile warms as you tell her what you traded"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[66].effect[4].args.msg",
+"Perk unlocked: The Name Kept. Perk unlocked: Truth"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[67].text",
+"Rynn listens without blinking.\n\nWhen you finish, s"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[67].effect[3].args.msg",
+"Perk unlocked: The Name Kept."
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[68].text",
+"Rynn settles into the soft earth.\n\n\"They may write"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[68].effect[3].args.msg",
+"You offered to bring Rynn the Tears that belong to"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[69].text",
+"\"I'm not right, as you said.\" \n\nHer voice is a qui"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[69].effect[3].args.msg",
+"Rynn asked you to gather 10 Martyr's Tears."
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[70].text",
+"\"We can rail against chaos, but it will not bring "
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[71].text",
+"\"Entropy is a river with no mouth, and we are all "
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[72].text",
+"Rynn is statuesque in her stillness as you approac"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[72].effect[5].args.msg",
+"You're STILL not quite sure what's in the bottle, "
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[73].text",
+"Rynn is walking in such a tight circle, she almost"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[73].effect[5].args.msg",
+"You're not quite sure what's in the bottle, but Ry"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[74].text",
+"\"He is sick, and this will only make him worse.\"\n\n"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[75].text",
+"Rynn presses the bottle back into your hands so ha"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[76].text",
+"Rynn is kneeling beside the Prophet's grave.\n\nShe "
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[77].text",
+"\"No.\"\n\n\"But there may have been a time I could hav"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[78].text",
+"\"There is something wrong with me.\"\n\nRynn shifts u"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[79].text",
+"Rynn listens carefully as you repeat what Joel and"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[79].effect[2].args.msg",
+"You told Rynn that her healing magic is working, b"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[80].text",
+"\"The void within us all is not something we should"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[81].text",
+"Rynn does not appear to have moved since your last"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[82].text",
+"Rynn listens without moving.\n\n“Joel sent you to th"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[82].effect[2].args.msg",
+"You told Rynn about Mother and Joel's refusal to a"
+],
+[
+"dialogue/npcs/healer.yml",
+"entries[83].text",
+"\"Dust is not a lie, but it can cover them.  But we"
+],
+[
+"dialogue/npcs/hermit.yml",
+"entries[3].choices[2].effect[3].args.msg",
+"You gave Harmony to the hermit and received a Teap"
+],
+[
+"dialogue/npcs/hunter.yml",
+"entries[9].effect[1].args.msg",
+"Accepted quest: Eight Arms"
+],
+[
+"dialogue/npcs/hunter.yml",
+"entries[10].effect[1].args.msg",
+"Turned in 8 Tentacles to the Hunter."
+],
+[
+"dialogue/npcs/hunter.yml",
+"entries[15].choices[0].effect[3].args.msg",
+"You traded Patience to the hunter for a cloak."
+],
+[
+"dialogue/npcs/hunter.yml",
+"entries[15].choices[1].effect[3].args.msg",
+"You traded Patience to the hunter for a hat."
+],
+[
+"dialogue/npcs/hunter.yml",
+"entries[15].choices[2].effect[3].args.msg",
+"You traded Patience to the hunter for a pair of bo"
+],
+[
+"dialogue/npcs/hunter.yml",
+"entries[22].text",
+"\"You already killed the Walking Roots?  You might "
+],
+[
+"dialogue/npcs/hunter.yml",
+"entries[23].text",
+"\"There's a nasty tree thing just south of here, yo"
+],
+[
+"dialogue/npcs/hunter.yml",
+"entries[24].text",
+"\"Just south of here, there's something crawling be"
+],
+[
+"dialogue/npcs/hunter.yml",
+"entries[25].text",
+"\"I knew you had the right stuff, you're a good per"
+],
+[
+"dialogue/npcs/hunter.yml",
+"entries[26].text",
+"\"Keep fighting the good fights.\""
+],
+[
+"dialogue/npcs/hunter.yml",
+"entries[27].text",
+"\"I was going to ask you about that crab thing that"
+],
+[
+"dialogue/npcs/hunter.yml",
+"entries[28].text",
+"\"There's a ghost crab thing wandering a little too"
+],
+[
+"dialogue/npcs/hunter.yml",
+"entries[29].text",
+"\"Still seeing ghosts?\" \n\n\"The Phantom's out there "
+],
+[
+"dialogue/npcs/hunter.yml",
+"entries[30].text",
+"\"You look a little less haunted than before.\" \n\n\"I"
+],
+[
+"dialogue/npcs/hunter.yml",
+"entries[31].text",
+"\"Ghosts are easier to deal with once they're gone."
+],
+[
+"dialogue/npcs/karen.yml",
+"entries[5].choices[0].effect[3].args.msg",
+"You gave Composure to Karen and received a Bookmar"
+],
+[
+"dialogue/npcs/karen.yml",
+"entries[5].choices[1].effect[3].args.msg",
+"You gave Composure to Karen and received a Newspap"
+],
+[
+"dialogue/npcs/lowPriest.yml",
+"entries[5].effect[2].args.msg",
+"The Low Priest will only deal in payment. He wants"
+],
+[
+"dialogue/npcs/lowPriest.yml",
+"entries[8].effect[3].args.msg",
+"You paid the Low Priest. He may be honest, but he "
+],
+[
+"dialogue/npcs/lowPriest.yml",
+"entries[9].text",
+"The Low Priest’s eyes flick to what you’re carryin"
+],
+[
+"dialogue/npcs/lowPriest.yml",
+"entries[9].effect[3].args.msg",
+"You paid the Low Priest. Return to Rynn."
+],
+[
+"dialogue/npcs/lowPriest.yml",
+"entries[10].text",
+"\"Look, I know you're on the run, or chasing someth"
+],
+[
+"dialogue/npcs/lowPriest.yml",
+"entries[10].effect[1].args.msg",
+"Accepted: A Loud Request. Kill the Stranger at (0,"
+],
+[
+"dialogue/npcs/lowPriest.yml",
+"entries[11].text",
+"\"I guess you didn't kill him after all,\" the Low P"
+],
+[
+"dialogue/npcs/lowPriest.yml",
+"entries[11].effect[3].args.msg",
+"The Low Priest is dead."
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[4].effect[4].args.msg",
+"Night Owl fronted you a pouch of silver. He defini"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[8].choices[0].label",
+"Take the Gold Watch"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[8].choices[0].effect[3].args.msg",
+"You traded Detachment to the Night Owl for a gold "
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[8].choices[1].label",
+"Take the Silver Watch"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[8].choices[1].effect[3].args.msg",
+"You traded Detachment to the Night Owl for a silve"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[8].choices[2].label",
+"Take the Plastic Watch"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[8].choices[2].effect[3].args.msg",
+"You traded Detachment to the Night Owl for a plast"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[10].effect[3].args.msg",
+"Night Owl handed you the Scary Knife. The Scarecro"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[11].text",
+"\"Yeah, I bet he does, that was the day everything "
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[12].text",
+"\"That's impressive, over a million of yourself mar"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[12].effect[2].args.msg",
+"The Night Owl judged your army large enough to mat"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[13].text",
+"The fifth Hollow page shifts.\n\nA table at the ski "
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[14].text",
+"\"Seems like you're already playing a game, and not"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[15].text",
+"\"I barely know how to shuffle, but I'll see if I c"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[16].text",
+"\"You don't seem like you've been through enough.\"\n"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[0].text",
+"\"Anthony, you finally have a face to suit your per"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[1].text",
+"\"You finally have a name you can live up to.\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[2].text",
+"\"It's more of a description.\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[3].text",
+"\"Suits you as well as your coat.\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[4].text",
+"\"What's wrong with my coat?\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[5].text",
+"Straw drifts from Anthony's sleeve. Nobody mention"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[6].text",
+"\"I'm sure there is a reason we were asked to be he"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[7].text",
+"\"I don't... I'm sorry. I don't know why I'm here. "
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[8].text",
+"\"Everybody remembers what I did. Nobody remembers "
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[9].text",
+"Maeve's shadow becomes a knife, and then a pool on"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[10].text",
+"\"I remember why, and I still believe it was the ri"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[11].text",
+"\"I remember why. Because you're an idiot.\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[12].text",
+"\"You know, we shared a womb. That's not a very nic"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[13].text",
+"\"I don't think I know the what, or the why. Is any"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[14].text",
+"\"You know more than you're letting on, but you're "
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[15].text",
+"\"Don't be Cruel.\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[16].text",
+"\"Is honesty Cruel?\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[17].text",
+"\"The way you deliver it is.\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[18].text",
+"\"I'd still like an explanation.\"\n\nHe turns to you."
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[19].text",
+"Anthony shakes his sack, and dust falls to the gro"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[20].text",
+"\"Did we?\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[21].text",
+"\"We did.\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[22].text",
+"\"Are you certain, Anthony!? Are you certain? You'r"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[23].text",
+"\"It's fine. It doesn't hurt. That's the problem.\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[24].text",
+"\"Mon.\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[25].text",
+"Maeve's shadow climbs the wall. It draws a ledger."
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[26].text",
+"\"Stop it.\"\n\nThe shadow draws a bed. A woman beneat"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[27].text",
+"\"STOP it.\"\n\nThe shadow stops. Maeve is shaking. Mo"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[28].text",
+"\"His wife.\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[29].text",
+"\"I know.\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[30].text",
+"\"You knew?\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[31].text",
+"\"I know where all the bodies are. I buried most of"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[32].text",
+"\"Yes, you take pride in what you take from the wor"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[33].text",
+"\"Sometimes the only way to build something is to b"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[34].text",
+"\"Don't.\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[35].text",
+"\"We all agreed. We stayed up night after night tal"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[36].text",
+"Maeve's shadow pools on the ground again."
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[37].text",
+"\"Contrition is such a waste. Why not just own your"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[38].text",
+"\"Please. We did what we had to do to save who we c"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[39].text",
+"\"The math was right... I know that...\"\n\nShe stops."
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[40].text",
+"\"Monica.\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[41].text",
+"\"I know it. I don't feel it. I only feel...\"\n\nShe "
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[42].text",
+"\"Anthony, I still...\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[43].text",
+"\"Don't. Please. It belonged to another man.\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[44].text",
+"\"It doesn't hurt. Except that. That's the only thi"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[45].text",
+"Anthony's burlap creases. He is silent as he turns"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[46].text",
+"\"So that's the quorum. A murderer, the shadow of a"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[47].text",
+"\"Rude.\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[48].text",
+"\"What?\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[49].text",
+"\"You know, I missed you. I missed the barbs.\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[50].text",
+"\"I... I missed you too, Anthony.\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[51].text",
+"Maeve's shadow lifts from the floor. It points at "
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[52].text",
+"He looks at his shadow for a long moment.\n\n\"I... I"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[53].text",
+"\"Yeah. He never did.\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[54].text",
+"\"Proof?\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[55].text",
+"\"Proof is usually just a taste on the tip of a kni"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[56].text",
+"\"There's no way to know! There's no way to know if"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[57].text",
+"\"He... says there's a way.\"\n\nEveryone turns to Mae"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[58].text",
+"\"Of course he does.\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[59].text",
+"\"What way?\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[60].text",
+"The shadow stretches across the floor toward the N"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[61].text",
+"\"What?\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[62].text",
+"\"This is Dreams. Things that didn't happen wash up"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[63].text",
+"\"Somewhere down there is the one where I kept my h"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[64].text",
+"\"You can't.\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[65].text",
+"\"I can't. Someone could.\"\n\nHe looks at you. They a"
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[66].text",
+"\"Is that what we decided?\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[67].text",
+"\"It's not our decision.\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[68].text",
+"\"Even if it works, we'd never know.\""
+],
+[
+"dialogue/npcs/nightOwl.yml",
+"entries[17].sequence[69].text",
+"\"At least someone would.\""
+],
+[
+"dialogue/npcs/popper.yml",
+"entries[0].text",
+"Popper smiles, it does not reach his eyes.\n\nBut th"
+],
+[
+"dialogue/npcs/popper.yml",
+"entries[1].text",
+"{{popperJobTownName}}\n"
+],
+[
+"dialogue/npcs/popper.yml",
+"entries[2].text",
+"{{popperJobTownName}}\n"
+],
+[
+"dialogue/npcs/popper.yml",
+"entries[3].text",
+"Popper holds out his hand.\n"
+],
+[
+"dialogue/npcs/popper.yml",
+"entries[4].text",
+"{{popperJobTownName}}\n"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[1].effect[1].args.msg",
+"Accepted quest: The Ontologist"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[5].choices[0].effect[3].args.msg",
+"You offered Defiance. The professor gave you a jac"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[10].text",
+"\"If we are studying Reality, we must engage with i"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[11].text",
+"\"You already defeated the Real Wolf? I hope you we"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[12].text",
+"\"Good. Tell me what you learned about the Real Wol"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[13].text",
+"\"If we are studying Reality, we must engage with i"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[14].text",
+"\"You already defeated the Real Viper? I hope you w"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[15].text",
+"\"Good. Tell me what you learned about the Real Vip"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[16].text",
+"\"If we are studying Reality, we must engage with i"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[17].text",
+"\"You already defeated the Real Grizzly? I hope you"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[18].text",
+"\"Good. Tell me what you learned about the Real Gri"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[19].text",
+"\"If we are studying Reality, we must engage with i"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[20].text",
+"\"You already defeated the Real Hound? I hope you w"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[21].text",
+"\"Good. Tell me what you learned about the Real Hou"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[22].text",
+"\"If we are studying Reality, we must engage with i"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[23].text",
+"\"You already defeated the Real Spider? I hope you "
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[24].text",
+"\"Good. Tell me what you learned about the Real Spi"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[25].text",
+"\"If we are studying Reality, we must engage with i"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[26].text",
+"\"You already defeated the Real Elephant? I hope yo"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[27].text",
+"\"Good. Tell me what you learned about the Real Ele"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[28].text",
+"\"If we are studying Reality, we must engage with i"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[29].text",
+"\"You already defeated the Real Raven? I hope you w"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[30].text",
+"\"Good. Tell me what you learned about the Real Rav"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[31].text",
+"\"If we are studying Reality, we must engage with i"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[32].text",
+"\"You already defeated the Real Horse? I hope you w"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[33].text",
+"\"Good. Tell me what you learned about the Real Hor"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[34].text",
+"\"If we are studying Reality, we must engage with i"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[35].text",
+"\"You already defeated the Real Honey Badger? I hop"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[36].text",
+"\"Good. Tell me what you learned about the Real Hon"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[37].text",
+"\"If we are studying Reality, we must engage with i"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[38].text",
+"\"You already defeated the Real Great Owl? I hope y"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[39].text",
+"\"Good. Tell me what you learned about the Real Gre"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[40].text",
+"The Professor is musing at his desk.\n\nPapers, prev"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[41].text",
+"\"You are fearless, brave, or stupid. No offense.\"\n"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[42].text",
+"\"Copies?\"\n\nThe word comes out as a gasp.\n\nHe consi"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[43].text",
+"\"That's what they tell you, isn't it.\"\n\nHe studies"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[44].text",
+"The Professor is bent over his desk, examining a c"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[45].text",
+"\"Yes. Yes, I suppose I did.\"\n\nHe looks somewhat un"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[46].text",
+"The Professor is standing at the window with his b"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[47].text",
+"The Professor and the 0 seem to be enraptured with"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[48].text",
+"The third Hollow page shifts.\n\nA university office"
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[49].text",
+"The Professor turns the ruby over in his fingers, "
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[50].text",
+"\"Ten. Not nine. I would rather not explain to the "
+],
+[
+"dialogue/npcs/professor.yml",
+"entries[51].text",
+"The Professor disappears into the Quarter with the"
+],
+[
+"dialogue/npcs/roger.yml",
+"entries[2].effect[2].args.msg",
+"Roger recognized Rynn’s song and told you to ask t"
+],
+[
+"dialogue/npcs/roger.yml",
+"entries[5].effect[3].args.msg",
+"You paid Roger's rent in silver. He played you the"
+],
+[
+"dialogue/npcs/roger.yml",
+"entries[6].text",
+"\"And so, the rich get richer, and the pockets of t"
+],
+[
+"dialogue/npcs/roger.yml",
+"entries[6].effect[3].args.msg",
+"You paid Roger's rent in silver. He played you the"
+],
+[
+"dialogue/npcs/roger.yml",
+"entries[7].text",
+"\"Find glory in a song that reigns true\"\n\"Truth lik"
+],
+[
+"dialogue/npcs/roger.yml",
+"entries[8].text",
+"\"I told you what I know.\"\n\n\"If she’s still out the"
+],
+[
+"dialogue/npcs/roger.yml",
+"entries[9].text",
+"Roger stops playing mid-note.\n\n\"Precarity,\" he say"
+],
+[
+"dialogue/npcs/roger.yml",
+"entries[9].choices[0].label",
+"Take the cat"
+],
+[
+"dialogue/npcs/roger.yml",
+"entries[9].choices[0].effect[3].args.msg",
+"You gave Precarity to Roger and took his cat."
+],
+[
+"dialogue/npcs/roger.yml",
+"entries[9].choices[1].label",
+"Take the dog"
+],
+[
+"dialogue/npcs/roger.yml",
+"entries[9].choices[1].effect[3].args.msg",
+"You gave Precarity to Roger and took his dog."
+],
+[
+"dialogue/npcs/roger.yml",
+"entries[9].choices[2].label",
+"Take the bird"
+],
+[
+"dialogue/npcs/roger.yml",
+"entries[9].choices[2].effect[3].args.msg",
+"You gave Precarity to Roger and took his bird."
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[12].effect[1].args.msg",
+"You claimed the scarecrow's pumpkin set reward."
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[19].choices[0].label",
+"Take the Flute"
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[19].choices[0].effect[3].args.msg",
+"You traded Discord to the scarecrow for a flute."
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[19].choices[1].label",
+"Take the Trumpet"
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[19].choices[1].effect[3].args.msg",
+"You traded Discord to the scarecrow for a trumpet."
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[19].choices[2].label",
+"Take the Violin"
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[19].choices[2].effect[3].args.msg",
+"You traded Discord to the scarecrow for a violin."
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[21].effect[12].args.msg",
+"The Scarecrow decided you clearly didn't need the "
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[21].effect[13].args.msg",
+"You take his shirt, and part of his post comes awa"
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[22].effect[3].args.msg",
+"The scarecrow told you to return to the Temple."
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[23].effect[4].args.msg",
+"The scarecrow handed you some starter gear for the"
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[23].effect[5].args.msg",
+"The scarecrow told you to test yourself in the Are"
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[25].effect[2].args.msg",
+"The scarecrow says Arena fights are repeatable, us"
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[34].effect[7].args.msg",
+"You silenced the buzzing nest north of your land."
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[35].effect[2].args.msg",
+"The scarecrow warned you about buzzing north of yo"
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[39].effect[3].args.msg",
+"The Scarecrow told you to find Monica in Mirage."
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[40].effect[6].args.msg",
+"You retroactively completed ‘Across the River.’"
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[43].effect[3].args.msg",
+"You reported back to the scarecrow about the Drown"
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[44].effect[6].args.msg",
+"Since you’ve already reached Collapsed Dreams once"
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[46].effect[2].args.msg",
+"The Scarecrow sent you to Mist to prepare for Mini"
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[49].effect[2].args.msg",
+"The Scarecrow told you to speak with the Elder abo"
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[50].effect[6].args.msg",
+"You retroactively completed ‘Measure Twice.’"
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[53].effect[3].args.msg",
+"You reported back to the scarecrow about the Empty"
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[56].effect[2].args.msg",
+"Anthony seems to be at peace with his failures, bu"
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[57].effect[2].args.msg",
+"The Scarecrow asked you to build 30 of each basic "
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[59].text",
+"The scarecrow surveys the crowd for a long while.\n"
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[60].text",
+"\"You should go talk to Maeve in Threshold.\"\n\nHe lo"
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[60].effect[3].args.msg",
+"The Scarecrow told you to speak to Maeve in Thresh"
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[61].text",
+"The sixth Hollow page shifts in your hand.\n"
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[62].text",
+"Anthony starts to speak, but he seems to think bet"
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[62].effect[2].args.msg",
+"You gave Anthony a Day Dream."
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[63].text",
+"Anthony starts to speak, but he seems to think bet"
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[63].effect[2].args.msg",
+"You gave Anthony a Day Dream."
+],
+[
+"dialogue/npcs/scarecrow.yml",
+"entries[64].text",
+"Anthony glances at Monica and just shakes his burl"
+],
+[
+"dialogue/npcs/snowBunny.yml",
+"entries[12].effect[2].args.msg",
+"You handed Providence to Monica."
+],
+[
+"dialogue/npcs/snowBunny.yml",
+"entries[13].effect[3].args.msg",
+"Monica unlocked a job upgrade."
+],
+[
+"dialogue/npcs/snowBunny.yml",
+"entries[14].effect[5].args.msg",
+"You gave Monica the four offerings."
+],
+[
+"dialogue/npcs/snowBunny.yml",
+"entries[15].effect[3].args.msg",
+"Monica gave you the Crown."
+],
+[
+"dialogue/npcs/snowBunny.yml",
+"entries[23].text",
+"The fourth Hollow page shifts.\n\nTwo strangers wait"
+],
+[
+"dialogue/npcs/snowBunny.yml",
+"entries[24].text",
+"\"I think I might have already been planning on a t"
+],
+[
+"dialogue/npcs/snowBunny.yml",
+"entries[24].effect[2].args.msg",
+"You gave Monica a Day Dream."
+],
+[
+"dialogue/npcs/snowBunny.yml",
+"entries[25].text",
+"\"I think I might have already been planning on a t"
+],
+[
+"dialogue/npcs/snowBunny.yml",
+"entries[25].effect[2].args.msg",
+"You gave Monica a Day Dream."
+],
+[
+"dialogue/npcs/snowBunny.yml",
+"entries[26].text",
+"\"Why wouldn't I be?\"\n"
+],
+[
+"dialogue/npcs/snowBunny.yml",
+"entries[27].text",
+"\"Already have a game?  I guess I can just play wit"
+],
+[
+"dialogue/npcs/snowBunny.yml",
+"entries[28].text",
+"\"I don't really know how to play, do you want to s"
+],
+[
+"dialogue/npcs/snowBunny.yml",
+"entries[29].text",
+"\"It's ok, not everyone can afford everything.\"\n\n(Y"
+],
+[
+"dialogue/npcs/sporeBotanist.yml",
+"entries[1].effect[8].args.msg",
+"You retroactively accepted ‘Purify the Fungal Sanc"
+],
+[
+"dialogue/npcs/sporeBotanist.yml",
+"entries[11].choices[0].label",
+"Take the Pain Amplifier"
+],
+[
+"dialogue/npcs/sporeBotanist.yml",
+"entries[11].choices[0].effect[3].args.msg",
+"You traded Affliction to Amber Morel for the Pain "
+],
+[
+"dialogue/npcs/sporeBotanist.yml",
+"entries[11].choices[1].label",
+"Take the Pain Dampener"
+],
+[
+"dialogue/npcs/sporeBotanist.yml",
+"entries[11].choices[1].effect[3].args.msg",
+"You traded Affliction to Amber Morel for the Pain "
+],
+[
+"dialogue/npcs/sporeBotanist.yml",
+"entries[11].choices[2].label",
+"Take the Pain Inverter"
+],
+[
+"dialogue/npcs/sporeBotanist.yml",
+"entries[11].choices[2].effect[3].args.msg",
+"You traded Affliction to Amber Morel for the Pain "
+],
+[
+"dialogue/npcs/sporeBotanist.yml",
+"entries[13].effect[7].args.msg",
+"Amber Morel rewarded you with 20 Iron Ingots for k"
+],
+[
+"dialogue/npcs/sporeBotanist.yml",
+"entries[14].effect[1].args.msg",
+"Amber Morel asked you to kill the Cordyceps Possum"
+],
+[
+"dialogue/npcs/sporeBotanist.yml",
+"entries[18].effect[5].args.msg",
+"Amber Morel rewarded you with 20 Iron Ingots for k"
+],
+[
+"dialogue/npcs/sporeBotanist.yml",
+"entries[19].text",
+"\"The Web remembers the shape of your violence.\"\n\n\""
+],
+[
+"dialogue/npcs/sporeBotanist.yml",
+"entries[20].text",
+"\"The Web remembers the shape of your violence.\"\n\n\""
+],
+[
+"dialogue/npcs/sporeBotanist.yml",
+"entries[21].text",
+"\"Hollow did not care about the Web.\"\n\n\"He did not "
+],
+[
+"dialogue/npcs/sporeBotanist.yml",
+"entries[21].effect[3].args.msg",
+"Amber Morel gave you Hollow’s Journal."
+],
+[
+"dialogue/npcs/sporemender.yml",
+"entries[3].choices[0].effect[1].args.msg",
+"The Red-Capped in Spore is dead. No witnesses."
+],
+[
+"dialogue/npcs/sporemender.yml",
+"entries[4].text",
+"The Red-Capped Mushroom listens without moving.\n\nT"
+],
+[
+"dialogue/npcs/sporemender.yml",
+"entries[4].effect[2].args.msg",
+"The Red-Capped Mushroom said Rynn's healing magic "
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[6].effect[1].args.msg",
+"You accepted a job from the Stranger."
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[12].effect[1].args.msg",
+"You accepted another job from the Stranger."
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[14].effect[1].args.msg",
+"You reported back to the Stranger."
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[16].effect[1].args.msg",
+"You accepted a third job from the Stranger."
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[18].effect[1].args.msg",
+"You reported back to the Stranger."
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[21].effect[1].args.msg",
+"You reported the broken pattern back to the Strang"
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[23].choices[0].label",
+"I’ll take care of it. (Promise to go blow up the M"
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[23].choices[0].effect[0].args.msg",
+"You promised the Stranger you would deal with the "
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[23].choices[1].label",
+"I’m not doing this (Refusing is a permanent choice"
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[23].choices[1].effect[0].args.msg",
+"You tell the Stranger you won’t erase the Mall."
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[24].effect[5].args.msg",
+"You told the Stranger what became of the Mall."
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[25].effect[2].args.msg",
+"The Stranger paid you in silver. He said not to sp"
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[26].effect[3].args.msg",
+"Accepted: A New Look."
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[31].effect[2].args.msg",
+"You offered Cruelty. The Stranger had nothing for "
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[32].effect[1].args.text",
+"✨ The Stranger teaches you a cleaner way. New Assa"
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[32].effect[3].args.msg",
+"You offered Damnation. The Stranger showed you a h"
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[33].effect[2].args.msg",
+"You offered Damnation. The Stranger had nothing fo"
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[39].effect[0].args.msg",
+"The Stranger’s agents toss you into a canyon, mayb"
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[40].effect[2].args.msg",
+"New objective: Kill the Low Priest at (7,7)."
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[41].effect[2].args.msg",
+"Completed: A Loud Request."
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[44].effect[5].args.msg",
+"You gave the Stranger 10 Giant Fingers. He gave yo"
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[46].text",
+"\"Why are you here?\"\n\nHe squints at you through the"
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[47].text",
+"\"Can't actually destroy a place like that.\"\n\n\"That"
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[47].effect[4].args.msg",
+"You reported back after wrecking the Ecclesial Lab"
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[48].text",
+"\"At least I have plans.\"\n\nThe Stranger reaches int"
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[48].effect[1].args.msg",
+"Accepted: No New Ideas. You ate the eye of a red-c"
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[49].text",
+"The Stranger doesn't even look at you.\n\nHe stares "
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[49].effect[5].args.msg",
+"You made another promise, but after what you've do"
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[50].text",
+"\"It changed nothing, yet.\"\n\nHe isn't smoking.  He "
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[50].effect[5].args.msg",
+"Unlocked: Cruel Doctrine. Enemy passive abilities "
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[51].text",
+"\"Two names.\"\n\n\"Barely names.\"\n\nHe flicks ash onto "
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[52].text",
+"The Stranger sniffs."
+],
+[
+"dialogue/npcs/stranger.yml",
+"entries[53].text",
+"The feather bed is burning.\n\nNo one in the Den is "
+],
+[
+"dialogue/topics/01_shareTrauma.yml",
+"topics[0].label",
+"Share Trauma"
+],
+[
+"dialogue/topics/01_shareTrauma.yml",
+"topics[1].label",
+"Share Trauma"
+],
+[
+"dialogue/topics/01_shareTrauma.yml",
+"topics[2].label",
+"Share Trauma"
+],
+[
+"dialogue/topics/01_shareTrauma.yml",
+"topics[3].label",
+"Share Trauma"
+],
+[
+"dialogue/topics/10_bountyDwarf.yml",
+"topics[43].label",
+"Bounty: Operating Room (100)"
+],
+[
+"dialogue/topics/10_bountyDwarf.yml",
+"topics[44].label",
+"Bounty: Operating Room (1000)"
+],
+[
+"dialogue/topics/66_whereItHurts.yml",
+"topics[0].label",
+"Ask Rynn if she's all right"
+],
+[
+"dialogue/topics/66_whereItHurts.yml",
+"topics[1].label",
+"Rynn's final request"
+],
+[
+"dialogue/topics/70_daydreaming.yml",
+"topics[0].label",
+"Day Dreaming?"
+],
+[
+"dialogue/topics/71_denFundraiser.yml",
+"topics[0].label",
+"The Fundraiser"
+],
+[
+"dialogue/topics/72_crawlingRoots.yml",
+"topics[0].label",
+"I have a job for you"
+],
+[
+"dialogue/topics/72_crawlingRoots.yml",
+"topics[1].label",
+"Defeat the Walking Roots"
+],
+[
+"dialogue/topics/72_crawlingRoots.yml",
+"topics[2].label",
+"Defeat the Walking Roots"
+],
+[
+"dialogue/topics/72_crawlingRoots.yml",
+"topics[3].label",
+"Defeat the Walking Roots"
+],
+[
+"dialogue/topics/73_healerTour.yml",
+"topics[0].label",
+"A Question of Healing"
+],
+[
+"dialogue/topics/73_healerTour.yml",
+"topics[1].label",
+"Questions of Life"
+],
+[
+"dialogue/topics/73_healerTour.yml",
+"topics[2].label",
+"Questions of Life"
+],
+[
+"dialogue/topics/74_healerNomadWisdom.yml",
+"topics[0].label",
+"About healing?"
+],
+[
+"dialogue/topics/74_healerNomadWisdom.yml",
+"topics[1].label",
+"Questions of Dust"
+],
+[
+"dialogue/topics/74_healerNomadWisdom.yml",
+"topics[2].label",
+"Questions of Dust"
+],
+[
+"dialogue/topics/75_dirtyCoffee.yml",
+"topics[0].label",
+"We need to talk"
+],
+[
+"dialogue/topics/75_dirtyCoffee.yml",
+"topics[1].label",
+"Dirty Coffee"
+],
+[
+"dialogue/topics/75_dirtyCoffee.yml",
+"topics[2].label",
+"Dirty Coffee"
+],
+[
+"dialogue/topics/75_dirtyCoffee.yml",
+"topics[3].label",
+"Dirty Coffee"
+],
+[
+"dialogue/topics/76_featherBed.yml",
+"topics[0].label",
+"Do you need anything else?"
+],
+[
+"dialogue/topics/76_featherBed.yml",
+"topics[1].label",
+"Feather Bed"
+],
+[
+"dialogue/topics/76_featherBed.yml",
+"topics[2].label",
+"Feather Bed"
+],
+[
+"dialogue/topics/76_featherBed.yml",
+"topics[3].label",
+"Feather Bed"
+],
+[
+"dialogue/topics/77_destroyingAngelDreamHill.yml",
+"topics[0].label",
+"About the ants"
+],
+[
+"dialogue/topics/77_destroyingAngelDreamHill.yml",
+"topics[1].label",
+"The war beneath Dream Hill"
+],
+[
+"dialogue/topics/77_destroyingAngelDreamHill.yml",
+"topics[2].label",
+"Dream Hill remembers me"
+],
+[
+"dialogue/topics/78_cruelArtillery.yml",
+"topics[0].label",
+"Your plan failed."
+],
+[
+"dialogue/topics/78_cruelArtillery.yml",
+"topics[1].label",
+"We have danced this dance before."
+],
+[
+"dialogue/topics/78_cruelArtillery.yml",
+"topics[2].label",
+"What did that change?"
+],
+[
+"dialogue/topics/79_friendlySparring.yml",
+"topics[0].label",
+"Friendly Sparring"
+],
+[
+"dialogue/topics/80_coldCompany.yml",
+"topics[0].label",
+"While you're at it..."
+],
+[
+"dialogue/topics/80_coldCompany.yml",
+"topics[1].label",
+"Cold Company"
+],
+[
+"dialogue/topics/80_coldCompany.yml",
+"topics[2].label",
+"Cold Company"
+],
+[
+"dialogue/topics/80_coldCompany.yml",
+"topics[3].label",
+"Cold Company"
+],
+[
+"dialogue/topics/81_hollowPage7RiverQueen.yml",
+"topics[0].label",
+"The Seventh Page"
+],
+[
+"dialogue/topics/82_hollowPage1Maeve.yml",
+"topics[0].label",
+"The First Page"
+],
+[
+"dialogue/topics/83_hollowPage3Professor.yml",
+"topics[0].label",
+"The Third Page"
+],
+[
+"dialogue/topics/83_popperJobs.yml",
+"topics[0].label",
+"Any work?"
+],
+[
+"dialogue/topics/83_popperJobs.yml",
+"topics[2].label",
+"Where was the job?"
+],
+[
+"dialogue/topics/84_joelCoffeeLakeQuest.yml",
+"topics[0].label",
+"What use is an empty cup?"
+],
+[
+"dialogue/topics/84_joelCoffeeLakeQuest.yml",
+"topics[1].label",
+"What use is an empty cup?"
+],
+[
+"dialogue/topics/84_joelCoffeeLakeQuest.yml",
+"topics[2].label",
+"Returning the empty cup"
+],
+[
+"dialogue/topics/84_joelCoffeeLakeQuest.yml",
+"topics[3].label",
+"The idea of Coffee"
+],
+[
+"dialogue/topics/85_hollowPage2Amie.yml",
+"topics[0].label",
+"The Second Page"
+],
+[
+"dialogue/topics/86_hollowPage4Monica.yml",
+"topics[0].label",
+"The Fourth Page"
+],
+[
+"dialogue/topics/86_professorRealLurkerResearch.yml",
+"topics[0].label",
+"Study the Real Wolf"
+],
+[
+"dialogue/topics/86_professorRealLurkerResearch.yml",
+"topics[1].label",
+"Real Wolf Study"
+],
+[
+"dialogue/topics/86_professorRealLurkerResearch.yml",
+"topics[2].label",
+"Study the Real Viper"
+],
+[
+"dialogue/topics/86_professorRealLurkerResearch.yml",
+"topics[3].label",
+"Real Viper Study"
+],
+[
+"dialogue/topics/86_professorRealLurkerResearch.yml",
+"topics[4].label",
+"Study the Real Grizzly"
+],
+[
+"dialogue/topics/86_professorRealLurkerResearch.yml",
+"topics[5].label",
+"Real Grizzly Study"
+],
+[
+"dialogue/topics/86_professorRealLurkerResearch.yml",
+"topics[6].label",
+"Study the Real Hound"
+],
+[
+"dialogue/topics/86_professorRealLurkerResearch.yml",
+"topics[7].label",
+"Real Hound Study"
+],
+[
+"dialogue/topics/86_professorRealLurkerResearch.yml",
+"topics[8].label",
+"Study the Real Spider"
+],
+[
+"dialogue/topics/86_professorRealLurkerResearch.yml",
+"topics[9].label",
+"Real Spider Study"
+],
+[
+"dialogue/topics/86_professorRealLurkerResearch.yml",
+"topics[10].label",
+"Study the Real Elephant"
+],
+[
+"dialogue/topics/86_professorRealLurkerResearch.yml",
+"topics[11].label",
+"Real Elephant Study"
+],
+[
+"dialogue/topics/86_professorRealLurkerResearch.yml",
+"topics[12].label",
+"Study the Real Raven"
+],
+[
+"dialogue/topics/86_professorRealLurkerResearch.yml",
+"topics[13].label",
+"Real Raven Study"
+],
+[
+"dialogue/topics/86_professorRealLurkerResearch.yml",
+"topics[14].label",
+"Study the Real Horse"
+],
+[
+"dialogue/topics/86_professorRealLurkerResearch.yml",
+"topics[15].label",
+"Real Horse Study"
+],
+[
+"dialogue/topics/86_professorRealLurkerResearch.yml",
+"topics[16].label",
+"Study the Real Honey Badger"
+],
+[
+"dialogue/topics/86_professorRealLurkerResearch.yml",
+"topics[17].label",
+"Real Honey Badger Study"
+],
+[
+"dialogue/topics/86_professorRealLurkerResearch.yml",
+"topics[18].label",
+"Study the Real Great Owl"
+],
+[
+"dialogue/topics/86_professorRealLurkerResearch.yml",
+"topics[19].label",
+"Real Great Owl Study"
+],
+[
+"dialogue/topics/86_professorRealLurkerResearch.yml",
+"topics[20].label",
+"Ambassadors to the Fracture"
+],
+[
+"dialogue/topics/86_professorRealLurkerResearch.yml",
+"topics[21].label",
+"Report on the Diplomat Golems"
+],
+[
+"dialogue/topics/87_collectiveBargaining.yml",
+"topics[0].label",
+"Collective Bargaining"
+],
+[
+"dialogue/topics/87_collectiveBargaining.yml",
+"topics[1].label",
+"Collective Bargaining"
+],
+[
+"dialogue/topics/87_collectiveBargaining.yml",
+"topics[2].label",
+"Collective Bargaining"
+],
+[
+"dialogue/topics/87_collectiveBargaining.yml",
+"topics[3].label",
+"Collective Bargaining"
+],
+[
+"dialogue/topics/88_hollowPage6Scarecrow.yml",
+"topics[0].label",
+"The Sixth Page"
+],
+[
+"dialogue/topics/89_hollowPage5NightOwl.yml",
+"topics[0].label",
+"The Fifth Page"
+],
+[
+"dialogue/topics/90_denWizardMachine.yml",
+"topics[0].label",
+"Democratizing Thinking"
+],
+[
+"dialogue/topics/90_denWizardMachine.yml",
+"topics[1].label",
+"Democratizing Thinking"
+],
+[
+"dialogue/topics/90_denWizardMachine.yml",
+"topics[2].label",
+"Democratizing Thinking"
+],
+[
+"dialogue/topics/90_denWizardMachine.yml",
+"topics[3].label",
+"Democratizing Thinking"
+],
+[
+"dialogue/topics/91_doItUpBig.yml",
+"topics[0].label",
+"Do It Up Big"
+],
+[
+"dialogue/topics/91_doItUpBig.yml",
+"topics[1].label",
+"Do It Up Big"
+],
+[
+"dialogue/topics/91_doItUpBig.yml",
+"topics[2].label",
+"Do It Up Big"
+],
+[
+"dialogue/topics/91_doItUpBig.yml",
+"topics[3].label",
+"Do It Up Big"
+],
+[
+"dialogue/topics/92_ambassadorZero.yml",
+"topics[0].label",
+"Look what I found"
+],
+[
+"dialogue/topics/92_ambassadorZero.yml",
+"topics[1].label",
+"How is it going, you two?"
+],
+[
+"dialogue/topics/93_denWizardLaser.yml",
+"topics[0].label",
+"How's the Compute going?"
+],
+[
+"dialogue/topics/93_denWizardLaser.yml",
+"topics[1].label",
+"Rubies huh?"
+],
+[
+"dialogue/topics/93_denWizardLaser.yml",
+"topics[2].label",
+"A ruby."
+],
+[
+"dialogue/topics/93_denWizardLaser.yml",
+"topics[3].label",
+"Need Cutting"
+],
+[
+"dialogue/topics/93_denWizardLaser.yml",
+"topics[4].label",
+"The rubies"
+],
+[
+"dialogue/topics/93_denWizardLaser.yml",
+"topics[5].label",
+"Ten rubies"
+],
+[
+"dialogue/topics/94_theQuorum.yml",
+"topics[0].label",
+"We need to talk"
+],
+[
+"dialogue/topics/94_theQuorum.yml",
+"topics[1].label",
+"We need to talk"
+],
+[
+"dialogue/topics/94_theQuorum.yml",
+"topics[2].label",
+"We need to talk"
+],
+[
+"dialogue/topics/94_theQuorum.yml",
+"topics[3].label",
+"Are you ok?"
+],
+[
+"dialogue/topics/94_theQuorum.yml",
+"topics[4].label",
+"Everyone's here."
+],
+[
+"dialogue/topics/95_heldSpace.yml",
+"topics[0].label",
+"Living Arrangements"
+],
+[
+"dialogue/topics/95_heldSpace.yml",
+"topics[1].label",
+"Another Contract"
+],
+[
+"dialogue/topics/95_heldSpace.yml",
+"topics[2].label",
+"Held Space"
+],
+[
+"dialogue/topics/95_heldSpace.yml",
+"topics[3].label",
+"Report Back"
+],
+[
+"items/paperwork/dmvApplication.yml",
+"use[0].note",
+"{enemy}"
+],
+[
+"jobs/definitions/combat/priest.yml",
+"description",
+"¿\n"
+],
+[
+"towns/definitions/divineSerpent.yml",
+"description",
+"¿¿¿¿¿¿¿\n"
+]
+]

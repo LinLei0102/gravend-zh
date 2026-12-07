@@ -1,0 +1,9 @@
+id: paladinSetBonus
+onApply:
+- null
+- text: 你的信仰坚定了你的决心。
+onExpire:
+- null
+- text: 你的神圣庇护消退了。
+description: 穿戴全套圣骑士盛装时，防御翻倍。
+label: 信仰壁垒

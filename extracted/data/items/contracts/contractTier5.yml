@@ -1,0 +1,12 @@
+id: contractTier5
+name: "Contract, Tier 5"
+description: >
+  Seals a contract with a random Tier 5 foe. While the contract is active, you deal 10× damage to that target. You will receive a reward of 250 Assassin Tokens upon completion. You cannot accept another contract until this one is fulfilled.
+category: consumable
+tags:
+  - contract
+basePrice: 50000
+use:
+  - action: startContract
+    tier: 5
+    message: "You sign a Tier 5 contract. The ink crawls toward a distant name..."

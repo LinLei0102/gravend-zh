@@ -1,0 +1,79 @@
+topics:
+  - id: questOffer:coldCompany
+    label: While you're at it...
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 0
+              y: 1
+          - name: questCompleted
+            args:
+              id: crawlingRoots
+              type: side
+          - name: questNotActive
+            args:
+              id: coldCompany
+              type: side
+          - name: questNotCompleted
+            args:
+              id: coldCompany
+              type: side
+  - id: quest:coldCompany
+    label: Cold Company
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 0
+              y: 1
+          - name: questActive
+            args:
+              id: coldCompany
+              type: side
+          - name: lurkerNotDefeated
+            args:
+              id: phantom
+  - id: questTurnIn:coldCompany
+    label: Cold Company
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 0
+              y: 1
+          - name: questActive
+            args:
+              id: coldCompany
+              type: side
+          - name: questNotCompleted
+            args:
+              id: coldCompany
+              type: side
+          - name: lurkerDefeated
+            args:
+              id: phantom
+  - id: questComplete:coldCompany
+    label: Cold Company
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 0
+              y: 1
+          - name: questCompleted
+            args:
+              id: coldCompany
+              type: side

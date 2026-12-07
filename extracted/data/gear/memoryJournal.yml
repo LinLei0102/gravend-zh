@@ -1,0 +1,8 @@
+id: memoryJournal
+name: "Memory Journal"
+heartWeight: 12
+slot: shield
+description: >
+  A journal filled with memories, you can almost remember the events written within. Your MAG increases your maximum MP much more.
+grants:
+  - strongerMagToMp

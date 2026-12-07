@@ -1,0 +1,7 @@
+id: longRoadSetBonus
+label: Long Way Home
+description: "If a Positive Status effect would expire, there is a 50% chance an hour is added to its duration instead.  Take the Long Way Home."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: "···"

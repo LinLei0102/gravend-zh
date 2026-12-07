@@ -1,0 +1,38 @@
+id: carapaceCache
+name: Carapace Cache
+description: >
+  A sealed box that smells faintly of resin and honey. [Loot Possible: Iron Ingots, Honey, Giga Potions, Camel Pack, Goggles, Ant Pants]
+category: loot
+basePrice: 0
+use:
+  - action: rollLoot
+    rolls: 1
+    dryProtection: true
+    banner: ":sparkles: Treasure spills out!"
+    table:
+      - kind: item
+        id: ironIngot
+        weight: 30
+        qty: { min: 2, max: 50 }
+
+      - kind: item
+        id: honey
+        weight: 50
+        qty: { min: 1, max: 3 }
+
+      - kind: item
+        id: gigaPotion
+        weight: 25
+        qty: { min: 1, max: 2 }
+
+      - kind: gear
+        id: camelPack
+        weight: 5
+
+      - kind: gear
+        id: goggles
+        weight: 5
+
+      - kind: gear
+        id: antPants
+        weight: 1

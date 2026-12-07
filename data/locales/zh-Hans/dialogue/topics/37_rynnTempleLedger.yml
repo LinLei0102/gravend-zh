@@ -1,0 +1,9 @@
+topics:
+  - id: 'rynn:templeLedger'
+    label: '账簿'
+  - id: 'quest:rynnTempleLedger'
+    label: '关于账簿'
+  - id: 'lowPriest:templeLedger'
+    label: '账簿中的一个名字'
+  - id: 'questTurnIn:rynnTempleLedger'
+    label: '归还名字'

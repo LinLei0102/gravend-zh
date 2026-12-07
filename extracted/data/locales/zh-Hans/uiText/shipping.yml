@@ -1,0 +1,72 @@
+header:
+  tab: Shipping
+  title: 商队远航
+  intro: Underwrite a fleet leaving Dockward. Each fleet shares one outcome, regardless of how many ships it contains. Time in the space where the Water used to be operates independently.  Temporal changes will not affect the fleets.
+  possibleReturns: 'Possible returns: {outcomes}'
+  availableSilver: 'Available silver: {silver}'
+  quantity: Ships per voyage
+  quantityLimit: Max {max}
+table:
+  ship: Ship
+  route: Route / odds
+  stake: Per ship
+  duration: Voyage
+  investment: Fleet stake
+  maximumPayout: Best return
+  status: Status
+  action: Action
+labels:
+  outcomePreview: '{name} {multiplier}×'
+  chance: '{name}: {percent}%'
+  stake: '{amount} silver'
+  activeShips: '{quantity} ships financed'
+  pending: At sea · {time} remaining
+  ready: '{outcome} · {description}'
+  payment: 'Payment: {amount} silver'
+  collection: '{outcome}: {amount} silver collected ({profit} net).'
+  insuredName: Insured Passage
+  insuredDescription: Original insured contract completed.
+  noVoyage: Available
+  outcomesSeparator: ' · '
+  amountUnavailable: —
+actions:
+  underwrite: Underwrite Voyage
+  inProgress: Voyage in Progress
+  settle: Settle Voyage
+messages:
+  fundedToast: 'Fleet funded: {quantity} {ship}.'
+  fundedLog: 'Shipping: financed {quantity} {ship} for {investment} silver.'
+  arrivalToast: Your {ship} fleet has returned to Dockward.
+  arrivalLog: 'Shipping: {ship} fleet has returned. Collect its proceeds at Dockward.'
+  collectedToast: '{outcome}: {payout} silver collected.'
+  collectedLog: 'Shipping: {ship} voyage settled ({outcome}); {payout} silver paid, {profit} net.'
+  fundFailedToast: Unable to finance that voyage. Check your silver and fleet size.
+  collectFailedToast: That voyage is not ready to settle.
+ships:
+  knarr: Knarr
+  cog: Cog
+  caravel: Caravel
+  carrack: Carrack
+  fluyt: Fluyt
+  brigantine: Brigantine
+  galleon: Galleon
+  xebec: Xebec
+  frigate: Frigate
+  clipper: Clipper
+routes:
+  coastal: Coastal Route
+  openSea: Open Sea
+  dangerous: Dangerous Waters
+outcomes:
+  favorableWinds:
+    name: 顺风
+    description: 整支船队满载贵重货物归来。
+  pirateRaid:
+    name: 海盗劫掠
+    description: 船只与货物被掠走；只收回部分本钱。
+  devastatingStorm:
+    name: 毁灭风暴
+    description: 船队大半损失；打捞所得寥寥。
+  lostAtSea:
+    name: 葬身大海
+    description: 船队消失无踪。全部投入尽数损失。

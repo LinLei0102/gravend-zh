@@ -1,0 +1,11 @@
+id: stoneHelmet
+name: Stone Beret
+heartWeight: 32
+slot: head
+description: This is a pretty beret made of stone. It is far heavier than it has any right to be.
+statBonus:
+  def: 10000
+setId: stoneSkinSet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

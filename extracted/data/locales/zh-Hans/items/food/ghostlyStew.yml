@@ -1,0 +1,5 @@
+id: ghostlyStew
+name: 幽灵炖菜
+description: 一道发光而令人不安的菜肴，赋予隐身效果。
+use:
+- message: 食用了这道诡异的炖菜后，你从视野中消失了。

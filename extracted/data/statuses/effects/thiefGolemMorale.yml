@@ -1,0 +1,8 @@
+id: thiefGolemMorale
+label: Thief Morale
+description: Thief golems provide twice their normal stat bonuses.
+duration: 600
+isPositive: true
+icon: ":sated1:"
+tags:
+  - boostThiefGolemBonus

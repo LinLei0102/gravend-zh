@@ -1,0 +1,22 @@
+id: swampRot
+label: Swamp Rot
+description: "Damp rot creeps under your clothes. Your magic defense is nearly gone."
+duration: 0
+isPositive: false
+isPersistent: true
+icon: "🫧"
+
+onApply:
+  - action: scaleStats
+    statusId: swampRot
+    stat: mdef
+    factor: 0.05
+  - action: log
+    text: "🫧 The damp soaks in. Something feels wrong under your skin."
+
+onExpire:
+  - action: restoreStats
+    statusId: swampRot
+    stat: mdef
+  - action: log
+    text: "You dry out. The itch fades."

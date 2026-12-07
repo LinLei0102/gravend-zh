@@ -1,0 +1,7 @@
+id: liminalRevolvingDoor
+label: 旋转门
+description: 当此效果结束时，门只让你带着不超过最大生命的部分出去。超出的部分留在里面。
+onApply:
+- text: 一扇旋转门开始绕着你转动。
+onExpire:
+- text: 旋转门放你出去了。你多出的生命留在了后面。

@@ -1,0 +1,12 @@
+topics:
+  - id: detachmentRewards
+    label: "Detachment"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: inventoryAtLeast
+            args: { item: detachment, count: 1 }
+          - name: atPosition
+            args: { x: -3, y: 0 }

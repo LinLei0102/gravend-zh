@@ -1,0 +1,11 @@
+id: waitingRoomSweatpants
+name: Waiting Room Sweatpants
+heartWeight: 24
+slot: legs
+description: Soft, worn sweats for endless pacing. AGI increases by 0.5% per Waiting Room clear.
+statBonus:
+  agi: 2000
+grantsStatuses:
+  - waitingRoomRestlessness
+cosmicEffects:
+  - vaultStats

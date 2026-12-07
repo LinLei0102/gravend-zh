@@ -1,0 +1,14 @@
+id: forbiddenManual
+name: Forbidden Manual
+description: |
+  A forbidden volume passed hand-to-hand in alley shadows.
+  Reading it grants 10k AP to your current job.
+
+category: consumable
+basePrice: 0
+
+use:
+  - action: gainAP
+    amount: 10000
+    mode: any
+    message: You absorb illicit doctrine and feel your mastery deepen.

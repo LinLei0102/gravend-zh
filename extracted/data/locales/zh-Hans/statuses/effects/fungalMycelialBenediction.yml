@@ -1,0 +1,6 @@
+id: fungalMycelialBenediction
+label: 菌丝祝祷
+description: 菌落在活组织与垂死组织里同样扎根。每一秒，它索取你最大与当前生命的 5%。
+onTick:
+- null
+- null

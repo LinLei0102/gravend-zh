@@ -1,0 +1,22 @@
+id: hollowPage7
+name: Hollow Page VII
+description: The entries are written in different colored inks.
+category: quest
+basePrice: 0
+consumeOnUse: false
+use:
+  - action: openItemNote
+    message: "You unfold the page."
+    title: "Hollow Page VII"
+    note: |
+      I stopped briefly in Kem on my journey.
+
+      Nell confessed everything to me, everything I already knew.
+
+      I didn't know what to say to her, or how to comfort her.
+
+      This place will change, and perhaps shrivel on the vine and die. If Ethan's contact is to be believed, I must press on.
+
+      I will stop in Spore on my way to Mist.
+
+      The MycoFolk are foreign to me, but I must check every contingency if the plan is to succeed.

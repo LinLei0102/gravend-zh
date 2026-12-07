@@ -1,0 +1,6 @@
+id: soCool
+label: So Cool
+description: "Your abilties have no cooldown.  What's cooler than being cool? Ice cold!"
+duration: 60
+isPositive: true
+icon: "😎"

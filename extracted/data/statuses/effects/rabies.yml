@@ -1,0 +1,15 @@
+id: rabies
+label: Rabid
+description: "You’re feverish, snarling, and barely in control. You sometimes lash out at yourself and slowly lose HP."
+duration: 8
+isPositive: false
+isPersistent: false
+icon: ":rabies:"
+
+onBeforeAction:
+  - action: confusionAction
+    percent: 35
+
+onTick:
+  - action: percentHpDamage
+    percent: 2

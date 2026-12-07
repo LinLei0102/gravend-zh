@@ -1,0 +1,9 @@
+topics:
+- id: questOffer:biggerFungalFishHunt
+  label: 钓鱼……？
+- id: quest:biggerFungalFishHunt
+  label: 巨型蕈鱼
+- id: questTurnIn:biggerFungalFishHunt
+  label: 巨型蕈鱼
+- id: questComplete:biggerFungalFishHunt
+  label: 巨型蕈鱼

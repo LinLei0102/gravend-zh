@@ -1,0 +1,13 @@
+id: fungalRotEnemy
+label: Fungal Rot
+description: "Parasitic fungus feeds on the host, dealing 20% of CURRENT HP each second."
+duration: 2
+isPositive: false
+icon: ":mushroom:"
+
+onTick:
+  - action: percentHpDamage
+    percent: 20
+    target: enemy
+  - action: log
+    text: "The fungus gnaws hungrily at the flesh."

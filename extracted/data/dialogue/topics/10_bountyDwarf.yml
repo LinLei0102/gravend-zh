@@ -1,0 +1,422 @@
+topics:
+  - id: slimePitGoals
+    label: "Slime Pit Goals"
+    unlockedByDefault: true
+
+  - id: dreamHillGoals
+    label: "Dream Hill Goals"
+    unlockedByDefault: true
+
+  - id: trollHoleGoals
+    label: "Troll Hole Goals"
+    unlockedByDefault: true
+
+  - id: waitingRoomGoals
+    label: "Waiting Room Goals"
+    unlockedByDefault: true
+
+  - id: museumGoals
+    label: "Museum Goals"
+    unlockedByDefault: true
+
+  - id: backAlleyGoals
+    label: "Back Alley Goals"
+    unlockedByDefault: true
+
+  - id: examRoomGoals
+    label: "Exam Room Goals"
+    unlockedByDefault: true
+
+  - id: planckSpaceGoals
+    label: "Planck Space Goals"
+    unlockedByDefault: true
+
+  - id: deadStationGoals
+    label: "Dead Station Goals"
+    unlockedByDefault: true
+
+  - id: operatingRoomGoals
+    label: "Operating Room Goals"
+    unlockedByDefault: true
+
+  - id: westOfOperationsGoals
+    label: "West of Operations Goals"
+    unlockedByDefault: true
+
+  - id: westOfWiseGoals
+    label: "West of Wise Goals"
+    unlockedByDefault: true
+
+  - id: cosmicPostGoals
+    label: "Cosmic Post Goals"
+    unlockedByDefault: true
+
+  - id: ecclesialCompanyTownGoals
+    label: "Ecclesial Company Town Goals"
+    unlockedByDefault: true
+
+  - id: dmvGoals
+    label: "DMV Goals"
+    unlockedByDefault: false
+    condition:
+      name: ngPlusRunsCompletedAtLeast
+      args: { runs: 11 }
+
+  - id: bounty:dmv1
+    label: "Bounty: DMV (1)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: dmv, clears: 1 }
+          - name: flagFalse
+            args: { id: bounty.dmv.1.claimed }
+
+  - id: bounty:ecclesialCompanyTown50
+    label: "Bounty: Ecclesial Company Town (50)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: ecclesialCompanyTownDQD, clears: 50 }
+          - name: flagFalse
+            args: { id: bounty.ecclesialCompanyTown.50.claimed }
+
+  - id: bounty:ecclesialCompanyTown150
+    label: "Bounty: Ecclesial Company Town (150)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: ecclesialCompanyTownDQD, clears: 150 }
+          - name: flagFalse
+            args: { id: bounty.ecclesialCompanyTown.150.claimed }
+  - id: bounty:slimePit5
+    label: "Bounty: Slime Pit (5)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: slimePit, clears: 5 }
+          - name: flagFalse
+            args: { id: bounty.slimePit.5.claimed }
+
+  - id: bounty:slimePit100
+    label: "Bounty: Slime Pit (100)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: slimePit, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.slimePit.100.claimed }
+
+  - id: bounty:trollHole50
+    label: "Bounty: Troll Hole (50)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: trollHole, clears: 50 }
+          - name: flagFalse
+            args: { id: bounty.trollHole.50.claimed }
+
+  - id: bounty:waitingRoom10
+    label: "Bounty: Waiting Room (10)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 10 }
+          - name: flagFalse
+            args: { id: bounty.waitingRoom.10.claimed }
+
+  - id: bounty:waitingRoom25
+    label: "Bounty: Waiting Room (25)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 25 }
+          - name: flagFalse
+            args: { id: bounty.waitingRoom.25.claimed }
+
+  - id: bounty:waitingRoom50
+    label: "Bounty: Waiting Room (50)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 50 }
+          - name: flagFalse
+            args: { id: bounty.waitingRoom.50.claimed }
+
+  - id: bounty:waitingRoom100
+    label: "Bounty: Waiting Room (100)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.waitingRoom.100.claimed }
+
+  - id: bounty:waitingRoom500
+    label: "Bounty: Waiting Room (500)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 500 }
+          - name: flagFalse
+            args: { id: bounty.waitingRoom.500.claimed }
+
+  - id: bounty:waitingRoom1000
+    label: "Bounty: Waiting Room (1000)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 1000 }
+          - name: flagFalse
+            args: { id: bounty.waitingRoom.1000.claimed }
+
+  - id: bounty:dreamHill5
+    label: "Bounty: Dream Hill (5)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: dreamHill, clears: 5 }
+          - name: flagFalse
+            args: { id: bounty.dreamHill.5.claimed }
+
+  - id: bounty:dreamHill25
+    label: "Bounty: Dream Hill (25)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: dreamHill, clears: 25 }
+          - name: flagFalse
+            args: { id: bounty.dreamHill.25.claimed }
+
+  - id: bounty:dreamHill100
+    label: "Bounty: Dream Hill (100)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: dreamHill, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.dreamHill.100.claimed }
+
+  - id: bounty:museum5
+    label: "Bounty: Museum (5)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: stoneQuarry, clears: 5 }
+          - name: flagFalse
+            args: { id: bounty.museum.5.claimed }
+
+  - id: bounty:museum25
+    label: "Bounty: Museum (25)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: stoneQuarry, clears: 25 }
+          - name: flagFalse
+            args: { id: bounty.museum.25.claimed }
+
+  - id: bounty:museum100
+    label: "Bounty: Museum (100)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: stoneQuarry, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.museum.100.claimed }
+
+  - id: bounty:backAlley50
+    label: "Bounty: Back Alley (50)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: backAlley, clears: 50 }
+          - name: flagFalse
+            args: { id: bounty.backAlley.50.claimed }
+
+  - id: bounty:backAlley100
+    label: "Bounty: Back Alley (100)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: backAlley, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.backAlley.100.claimed }
+
+  - id: bounty:backAlley200
+    label: "Bounty: Back Alley (200)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: backAlley, clears: 200 }
+          - name: flagFalse
+            args: { id: bounty.backAlley.200.claimed }
+
+  - id: bounty:examRoom100
+    label: "Bounty: Exam Room (100)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: examRoomDQD, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.examRoom.100.claimed }
+
+  - id: bounty:planckSpace10
+    label: "Bounty: Planck Space (10)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: planckSpaceDQD, clears: 10 }
+          - name: flagFalse
+            args: { id: bounty.planckSpace.10.claimed }
+
+  - id: bounty:planckSpace20
+    label: "Bounty: Planck Space (20)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: planckSpaceDQD, clears: 20 }
+          - name: flagFalse
+            args: { id: bounty.planckSpace.20.claimed }
+
+  - id: bounty:planckSpace50
+    label: "Bounty: Planck Space (50)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: planckSpaceDQD, clears: 50 }
+          - name: flagFalse
+            args: { id: bounty.planckSpace.50.claimed }
+
+  - id: bounty:deadStation100
+    label: "Bounty: Dead Station (100)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: deadStationDQD, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.deadStation.100.claimed }
+
+  - id: bounty:cosmicPost7
+    label: "Bounty: Cosmic Post (7)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: cosmicPost, clears: 7 }
+          - name: flagFalse
+            args: { id: bounty.cosmicPost.7.claimed }
+
+  - id: bounty:westOfWise77
+    label: "Bounty: West of Wise (77)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: westOfWiseDQD, clears: 77 }
+          - name: flagFalse
+            args: { id: bounty.westOfWise.77.claimed }
+
+  - id: bounty:operatingRoom100
+    label: "Bounty: Operating Room (100)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: operatingRoomDQD, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.operatingRoom.100.claimed }
+
+  - id: bounty:operatingRoom1000
+    label: "Bounty: Operating Room (1000)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: operatingRoomDQD, clears: 1000 }
+          - name: flagFalse
+            args: { id: bounty.operatingRoom.1000.claimed }

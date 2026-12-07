@@ -1,0 +1,5 @@
+id: emerald
+name: Emerald
+description: A precious green gemstone.
+category: material
+basePrice: 10000000

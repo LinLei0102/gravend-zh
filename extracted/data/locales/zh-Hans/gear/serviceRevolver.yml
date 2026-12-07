@@ -1,0 +1,6 @@
+id: serviceRevolver
+name: 制式左轮
+description: 当你有一把枪的时候，谁还需要勇气？
+combatMods:
+  extraAttacks:
+    label: 扇动击锤

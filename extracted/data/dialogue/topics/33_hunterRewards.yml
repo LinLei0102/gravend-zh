@@ -1,0 +1,12 @@
+topics:
+  - id: patienceRewards
+    label: "Patience"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: inventoryAtLeast
+            args: { item: patience, count: 1 }
+          - name: atPosition
+            args: { x: 0, y: 1 }

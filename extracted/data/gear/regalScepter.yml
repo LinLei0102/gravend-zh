@@ -1,0 +1,16 @@
+id: regalScepter
+name: Regal Scepter
+heartWeight: 64
+slot: weapon
+description: A scepter forged from the stolen valor of fallen knights and peasants.
+allowedJobs:
+  - Knight
+statBonus:
+  def: 40000
+  str: 1000
+setId: knightRegalia
+grantsAbilities:
+  - regalJudgment
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

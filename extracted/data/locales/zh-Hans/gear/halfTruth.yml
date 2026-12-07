@@ -1,0 +1,8 @@
+id: halfTruth
+name: 半真
+heartWeight: 99
+slot: accessory
+description: 西方的虚幻敌人强度减半。又或许比那还弱。
+grants:
+- tag: halveRealModeScaling
+  when: equipped

@@ -1,0 +1,19 @@
+topics:
+  - id: denCouple:fundraiser
+    label: "The Fundraiser"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+
+          - name: questOutcome
+            args:
+              id: firstAssassination
+              outcome: killedRynn
+              type: side
+
+          - name: flagFalse
+            args: { id: perk.everyLittleBitHelps }

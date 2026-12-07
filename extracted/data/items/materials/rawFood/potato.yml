@@ -1,0 +1,9 @@
+id: potato
+label: Potato
+name: Potato
+description: A fresh potato. Can be eaten raw to heal 5 HP or cooked.
+category: food
+basePrice: 3
+use:
+  - action: heal
+    amount: 5

@@ -1,0 +1,11 @@
+id: jobChangerFleshMerchant
+name: Memory of Quiet Procurement
+description: A memory of sealed crates, soft contracts, and things best left unnamed. It feels like it could help you become a Flesh Merchant, regardless of whether you've unlocked the job or not.
+category: consumable
+basePrice: 0
+use:
+  - action: switchJob
+    job: FleshMerchant
+    requireUnlocked: false
+    message: "You become a Flesh Merchant."
+    lockedMessage: "You don't yet understand the sigil's meaning."

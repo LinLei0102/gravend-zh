@@ -1,0 +1,13 @@
+id: emptyCryogenicLock
+label: Cryogenic Lock
+description: Frozen spacetime prevents action and drains 5% current HP per second.
+duration: 3
+isPositive: false
+icon: ':milky_way:'
+onBeforeAction:
+  - action: cancelAction
+    log: ':milky_way: Cryogenic Lock freezes your every action.'
+onTick:
+  - action: percentCurrentHpDamage
+    percent: 5
+    icon: ':milky_way:'

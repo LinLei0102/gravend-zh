@@ -1,0 +1,6 @@
+id: fungalRotEnemy
+onTick:
+- null
+- text: 真菌贪婪地啃噬着血肉。
+description: 寄生真菌以宿主为食，每秒造成当前生命值 20% 的伤害。
+label: 真菌腐蚀

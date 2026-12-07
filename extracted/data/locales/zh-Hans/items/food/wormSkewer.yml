@@ -1,0 +1,6 @@
+id: wormSkewer
+name: 虫肉串
+description: 吃的时候尽量不要去想它是什么。恢复 100 点生命值，并施加中等的“饱足”增益。
+use:
+- null
+- message: 你吃了虫串，感到相当饱足！

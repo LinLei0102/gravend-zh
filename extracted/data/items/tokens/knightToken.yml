@@ -1,0 +1,5 @@
+id: knightToken
+name: Knight Token
+description: A token given to those who uphold their oaths in the face of impossible odds. Or at least pay some lip service to the idea. Can be exchanged at the Prize Counter.
+category: token
+basePrice: 0

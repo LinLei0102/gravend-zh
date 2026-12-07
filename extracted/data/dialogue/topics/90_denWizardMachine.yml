@@ -1,0 +1,94 @@
+topics:
+  - id: questOffer:denWizardMachine
+    label: Democratizing Thinking
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: jobIs
+            args: { job: Wizard }
+          - name: questNotActive
+            args: { id: denWizardMachine, type: side }
+          - name: questNotCompleted
+            args: { id: denWizardMachine, type: side }
+
+  - id: quest:denWizardMachine
+    label: Democratizing Thinking
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: jobIs
+            args: { job: Wizard }
+          - name: questActive
+            args: { id: denWizardMachine, type: side }
+          - name: or
+            args:
+              conditions:
+                - name: and
+                  args:
+                    conditions:
+                      - name: questStageNotComplete
+                        args: { id: denWizardMachine, stageId: bringCpus }
+                      - name: inventoryLessThan
+                        args: { item: cpu, count: 10 }
+                - name: and
+                  args:
+                    conditions:
+                      - name: questStageComplete
+                        args: { id: denWizardMachine, stageId: bringCpus }
+                      - name: inventoryLessThan
+                        args: { item: cleanWater, count: 50000 }
+
+  - id: questTurnIn:denWizardMachine
+    label: Democratizing Thinking
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: jobIs
+            args: { job: Wizard }
+          - name: questActive
+            args: { id: denWizardMachine, type: side }
+          - name: questNotCompleted
+            args: { id: denWizardMachine, type: side }
+          - name: or
+            args:
+              conditions:
+                - name: and
+                  args:
+                    conditions:
+                      - name: questStageNotComplete
+                        args: { id: denWizardMachine, stageId: bringCpus }
+                      - name: inventoryAtLeast
+                        args: { item: cpu, count: 10 }
+                - name: and
+                  args:
+                    conditions:
+                      - name: questStageComplete
+                        args: { id: denWizardMachine, stageId: bringCpus }
+                      - name: inventoryAtLeast
+                        args: { item: cleanWater, count: 50000 }
+
+  - id: questComplete:denWizardMachine
+    label: Democratizing Thinking
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: jobIs
+            args: { job: Wizard }
+          - name: questCompleted
+            args: { id: denWizardMachine, type: side }

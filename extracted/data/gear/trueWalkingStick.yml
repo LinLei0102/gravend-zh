@@ -1,0 +1,9 @@
+id: trueWalkingStick
+name: True Walking Stick
+heartWeight: 65
+slot: weapon
+description: >-
+  A stick for every road you may walk.
+
+grantsAbilities:
+  - wandererShift

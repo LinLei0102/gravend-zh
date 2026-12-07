@@ -1,0 +1,97 @@
+id: dreams
+name: Collapsed Dreams
+description: |
+  It is unfathomably dark in here, and you had to dig your way in. The air tastes of regret.
+
+npcs:
+  - id: nightOwl
+    name: Night Owl
+    dialogueStarter: background
+
+  - id: scarecrow
+    name: Anthony
+    dialogueStarter: quorum:waiting
+    condition:
+      type: questActive
+      params: { questId: theQuorum, type: main }
+
+  - id: snowBunny
+    name: Monica
+    dialogueStarter: quorum:waiting
+    condition:
+      type: questActive
+      params: { questId: theQuorum, type: main }
+
+  - id: elder
+    name: Elder Maeve
+    dialogueStarter: quorum:waiting
+    condition:
+      type: questActive
+      params: { questId: theQuorum, type: main }
+
+shops:
+  - id: generalStore
+    name: Minder's Supplies
+    type: item
+    inventory:
+      - ironIngot
+      - ore
+      - dayDream
+  - id: dreamKillerShop
+    name: Nightmares
+    type: item
+    condition:
+      type: perkActive
+      params:
+        id: cruelDoctrine
+    inventory:
+      - dreamKiller
+
+  - id: nightOwlExchange
+    name: Quiet Exchange
+    type: exchange
+    condition:
+      type: isQuestStageComplete
+      params:
+        questId: songOfWitnesses
+        stageId: talkToNightOwl
+
+    offers:
+      - id: goldToSilver
+        name: Trade Gold → Silver
+        description: "50,000 gold → 1 silver"
+        currencyCost: { currency: gold, qty: 50000 }
+        currencyReward: { currency: silver, qty: 1 }
+        okMsg: "Night Owl pockets your gold and slides some silver your way."
+        failMsg: "You don't have enough gold to make that trade."
+
+      - id: silverToGold
+        name: Trade Silver → Gold
+        description: "1 silver → 20,000 gold"
+        currencyCost: { currency: silver, qty: 1 }
+        currencyReward: { currency: gold, qty: 20000 }
+        okMsg: "Night Owl takes the silver and returns some gold to you with a nod."
+        failMsg: "You don't have any silver to trade."
+
+exits:
+  - direction: East
+    unlockedLabel: To Suffield
+    destinationCoord: "-2,0"
+  - direction: South
+    unlockedLabel: To Dream Hill
+    destinationCoord: "-3,-1"
+  - direction: North
+    unlockedLabel: To The Waiting Room
+    destinationCoord: "-3,1"
+  - direction: West
+    unlockedLabel: To The Outer Barrier
+    destinationCoord: "-4,0"
+
+propertiesForSale:
+  - id: dreamCatcher
+    name: Dream Catcher
+    description: "Pleasant dreams guaranteed, no nightmares!"
+    cost: 15000000
+    currency: gold
+    dividendPerTick: 2500
+    maxOwned: 10

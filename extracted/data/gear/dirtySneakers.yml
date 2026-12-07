@@ -1,0 +1,15 @@
+id: dirtySneakers
+name: Dirty Sneakers
+heartWeight: 52
+slot: accessory
+description: All the other kids with the pumped up kicks, you better run, better run...
+statBonus:
+  agi: 1800000
+combatMods:
+  extraAttacks:
+    count: 2
+    damageMult: 1
+    label: Kick with both feet
+ignoreTileAttackIntervalClamp: true
+cosmicEffects:
+  - vaultStats

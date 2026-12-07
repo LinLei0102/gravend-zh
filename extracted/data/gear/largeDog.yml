@@ -1,0 +1,22 @@
+id: largeDog
+name: Two Huge Dogs
+heartWeight: 17
+slot: weapon
+description: You wouldn't think two large dogs could be useful to an assassin.  Or maybe you would.
+allowedJobs:
+  - Assassin
+setId: assassinRegalia
+statBonus:
+  str: 30
+  agi: 35
+  eva: 20
+combatMods:
+  extraAttacks:
+    count: 2
+    damageMult: 0.05
+    label: One of the Huge Dogs
+grantsAbilities:
+  - sicEm
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

@@ -1,0 +1,73 @@
+id: tarnishedMarket
+name: Tarnished City, Old Market
+description: |
+  Rotten awnings and loud whispers. If it has a price, it has a story—usually false.
+
+propertiesForSale:
+  - id: marketCounterfeitPress
+    name: Counterfeit Press
+    description: "Ink, plates, and a quiet understanding. The guard takes a cut; you take the rest."
+    cost: 140000
+    currency: silver
+    dividendPerTick: 18
+    maxOwned: 10
+
+npcs:
+  - id: crookedMerchant
+    name: Vell
+    dialogueStarter: background
+    condition:
+      type: not
+      params:
+        condition:
+          type: or
+          params:
+            conditions:
+              - type: questStageCompleteActive
+                params:
+                  questId: aNewLook
+                  stageId: talkToVell
+              - type: questCompleted
+                params:
+                  questId: aNewLook
+                  type: side
+shops:
+  - id: generalStore
+    name: Proper Provisions
+    type: item
+    currency: silver
+    inventory:
+      - gigaPotion
+
+  - id: vellGear
+    name: Vell’s Back Room
+    type: gear
+    currency: silver
+    inventory:
+      - vellHelmet
+      - vellGreaves
+      - vellCape
+      - vellShield
+      - kevlarVest
+    prices:
+      vellHelmet: 500000
+      vellGreaves: 500000
+      vellCape: 500000
+      vellShield: 500000
+      kevlarVest: 2000000
+    condition:
+      type: questCompleted
+      params:
+        questId: rynnSisterPursuit
+        type: side
+
+exits:
+  - direction: West
+    unlockedLabel: To The Slums
+    destinationCoord: "7,7"
+  - direction: North
+    unlockedLabel: To Dockward
+    destinationCoord: "7,7"
+  - direction: East
+    unlockedLabel: Back to the Streets
+    destinationCoord: "7,7"

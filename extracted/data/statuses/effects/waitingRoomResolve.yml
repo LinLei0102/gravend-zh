@@ -1,0 +1,21 @@
+id: waitingRoomResolve
+label: Waiting Room Resolve
+description: "Your STR increases by 0.5% for every Waiting Room clear."
+icon: ":waitingRoomResolve:"
+duration: 0
+isPositive: true
+isPersistent: true
+
+onApply:
+  - action: scaleStatsByDeathQuestClears
+    stat: str
+    perClearPercent: 0.5
+    deathQuestId: waitingRoomDQD
+  - action: log
+    text: "You drown out the noise and clench your fists."
+
+onExpire:
+  - action: restoreStats
+    stat: str
+  - action: log
+    text: "You pull the headphones off and your focus slips."

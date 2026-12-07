@@ -1,0 +1,14 @@
+id: blackHoodThief
+name: Black Hood
+heartWeight: 6
+slot: head
+description: A shadowy hood that conceals the wearer's identity.
+allowedJobs:
+  - Thief
+  - Assassin
+statBonus:
+  meva: 50
+setId: shadySet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

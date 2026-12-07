@@ -1,0 +1,11 @@
+id: jobChangerMycologist
+name: Memory of Spores
+description: A memory that reminds you of the importance of decay and the Web. It feels like it could help you become a Mycologist, regardless of whether you've unlocked the job or not.
+category: consumable
+basePrice: 0
+use:
+  - action: switchJob
+    job: Mycologist
+    requireUnlocked: false
+    message: "You become a Mycologist."
+    lockedMessage: "You don't yet understand the sigil's meaning."

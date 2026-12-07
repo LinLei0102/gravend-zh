@@ -1,0 +1,9 @@
+id: rabbitLuck
+description: 千敌王子。+1500 闪避。
+label: 野兔之运
+onExpire:
+- null
+- text: ':rabbitLuck: 你的幸运消退了。'
+onApply:
+- null
+- text: ':rabbitLuck: 你感到更幸运了！'

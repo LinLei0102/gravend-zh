@@ -1,0 +1,5 @@
+id: wizardSetBonus
+description: 穿戴全套巫师盛装时，每秒恢复 300 法力值。
+onApply:
+- text: 魔力在你华丽的衣装周围闪耀。
+label: 大法师盛装

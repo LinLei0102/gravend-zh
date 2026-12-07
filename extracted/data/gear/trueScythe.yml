@@ -1,0 +1,9 @@
+id: trueScythe
+name: Verifiable Scythe
+heartWeight: 65
+slot: weapon
+description: >-
+  Sometimes you need to reap.
+
+grantsAbilities:
+  - assassinShift

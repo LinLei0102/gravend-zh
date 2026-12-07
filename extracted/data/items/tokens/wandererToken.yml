@@ -1,0 +1,5 @@
+id: wandererToken
+name: Wanderer Token
+description: A token given to those who have journeyed far and wide. Can be exchanged at the Prize Counter.
+category: token
+basePrice: 0

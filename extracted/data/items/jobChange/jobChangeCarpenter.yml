@@ -1,0 +1,11 @@
+id: jobChangerCarpenter
+name: Memory of Timber
+description: A memory that reminds you of structure raised from raw wood. It feels like it could help you become a Carpenter, regardless of whether you've unlocked the job or not.
+category: consumable
+basePrice: 0
+use:
+  - action: switchJob
+    job: Carpenter
+    requireUnlocked: false
+    message: "You become a Carpenter."
+    lockedMessage: "You don't yet understand the sigil's meaning."

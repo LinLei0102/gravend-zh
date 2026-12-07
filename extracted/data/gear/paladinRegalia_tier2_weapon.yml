@@ -1,0 +1,16 @@
+id: paladinRegaliaMace_tier2
+name: Paladin Mace
+heartWeight: 18
+slot: weapon
+description: >-
+  Awfully bold, and perhaps foolish. Not only are you wearing that symbol, but now you're swinging it around as a weapon?
+allowedJobs:
+  - Paladin
+statBonus:
+  str: 100
+setId: paladinRegalia
+grantsAbilities:
+  - smite
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

@@ -1,0 +1,18 @@
+header:
+  inventory: "Inventory"
+  useMultiple: "Use multiple {itemName}"
+
+instructions:
+  inventory: "Enter how many you want to use (max {maxQuantity})."
+  generic: "Enter quantity (max {maxQuantity})."
+
+labels:
+  maxAllowed: "Max allowed"
+  quantity: "Quantity"
+
+actions:
+  close: "Close"
+  useQuantity: "Use {quantity}"
+
+fallbacks:
+  itemName: "items"

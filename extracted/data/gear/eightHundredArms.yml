@@ -1,0 +1,16 @@
+id: eightHundredArms
+name: Eight Hundred Arms
+heartWeight: 99
+slot: accessory
+description: A reminder of the Depth of the River.
+statBonus:
+  str: 8000000
+  agi: 8000000
+  sta: 8000000
+  mag: 8000000
+  def: 8000000
+  eva: 8000000
+  mdef: 8000000
+  meva: 8000000
+cosmicEffects:
+  - vaultStats

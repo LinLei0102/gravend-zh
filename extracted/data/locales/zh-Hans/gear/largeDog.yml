@@ -1,0 +1,22 @@
+id: largeDog
+name: 两只巨犬
+heartWeight: 17
+slot: weapon
+description: 你大概想不到两条大狗对刺客有什么用。也许你想得到。
+allowedJobs:
+- Assassin
+setId: assassinRegalia
+statBonus:
+  str: 30
+  agi: 35
+  eva: 20
+combatMods:
+  extraAttacks:
+    count: 2
+    damageMult: 0.05
+    label: 其中一条巨犬
+grantsAbilities:
+- sicEm
+cosmicEffects:
+- vaultStats
+- vaultSetPieces

@@ -1,0 +1,34 @@
+id: kem
+name: Kem
+description: |
+  A small town populated by caterpillars and other insects.  They seem friendly enough.  
+  There are signs everywhere advertising armor manufactured here.
+
+shops:
+  - id: generalStore
+    name: Kem Surplus
+    type: item
+    currency: silver
+    inventory:
+      - coal
+      - ironIngot
+      - charcoal
+
+npcs:
+  - id: amie
+    name: Amie
+    dialogueStarter: background
+
+exits:
+  - direction: North
+    unlockedLabel: To Outer Barrier
+    destinationCoord: "-4,-4"
+  - direction: South
+    unlockedLabel: To The Dead Station
+    destinationCoord: "-4,-6"
+  - direction: East
+    unlockedLabel: To Shine on You
+    destinationCoord: "-3,-5"
+  - direction: West
+    unlockedLabel: To West of Kem
+    destinationCoord: "-5,-5"

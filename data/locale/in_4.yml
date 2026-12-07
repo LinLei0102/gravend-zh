@@ -1,0 +1,523 @@
+title: 一场仍在进行的对话
+eyebrow: The Fifth Page
+speakers:
+  hollow: Hollow
+  monica: Monica
+  ethan: Ethan
+actions:
+  previous: Previous fragment
+  next: Listen
+  skipToEnd: Skip to end
+  replay: Listen again
+  close: Close
+progress:
+  fragment: Fragment {current} of {total}
+scene:
+  id: hollow-ethan-ski-dinner
+  completion:
+    flag: perk.authorityOnPropriety
+    effects:
+    - name: triggerScreenShatter
+      args:
+        variant: explosive
+        intensity: 3
+        durationMs: 1300
+    - name: addStepLog
+      args:
+        msg: 已解锁特长：礼数权威。北侧或南侧缺口处，将提供「军官指挥」的替代选项。
+    - name: grantPerk
+      args:
+        id: authorityOnPropriety
+  beats:
+  - id: ethan-dinner-01
+    speaker: ethan
+    ink: rust
+    text: '这是滑雪场！还以为你们这种人喜欢雪！
+
+      '
+  - id: ethan-dinner-02
+    speaker: hollow
+    ink: shadow
+    text: '走廊里刚才有人吗？
+
+      '
+  - id: ethan-dinner-03
+    speaker: monica
+    ink: silver
+    text: '显然有。
+
+      '
+  - id: ethan-dinner-04
+    speaker: hollow
+    ink: shadow
+    text: '你看起来并不怎么在意。
+
+      '
+  - id: ethan-dinner-05
+    speaker: monica
+    ink: silver
+    text: '三十二年养出来的一池漠然。
+
+      '
+  - id: ethan-dinner-06
+    speaker: hollow
+    ink: shadow
+    text: '我还以为最多二十五。
+
+      '
+  - id: ethan-dinner-07
+    speaker: monica
+    ink: silver
+    text: '恭维这种手段，不适合你这样的——
+
+      '
+  - id: ethan-dinner-08
+    speaker: ethan
+    ink: rust
+    text: '那是小费！
+
+      '
+  - id: ethan-dinner-09
+    speaker: hollow
+    ink: shadow
+    text: '该不该叫个人来？
+
+      '
+  - id: ethan-dinner-10
+    speaker: monica
+    ink: silver
+    text: '该。
+
+      '
+  - id: ethan-dinner-11
+    speaker: hollow
+    ink: shadow
+    text: '你会叫吗？
+
+      '
+  - id: ethan-dinner-12
+    speaker: monica
+    ink: silver
+    text: '我以前从没叫过。
+
+      '
+  - id: ethan-dinner-13
+    speaker: hollow
+    ink: shadow
+    text: '那你认识那个人？一个士兵？
+
+      '
+  - id: ethan-dinner-14
+    speaker: monica
+    ink: silver
+    text: '我兄弟。
+
+      '
+  - id: ethan-dinner-15
+    speaker: ethan
+    ink: rust
+    text: '那就还回来！
+
+      '
+  - id: ethan-dinner-16
+    speaker: hollow
+    ink: shadow
+    text: '他听起来更近了。
+
+      '
+  - id: ethan-dinner-17
+    speaker: monica
+    ink: silver
+    text: '对，我请了我的双胞胎兄弟一起来。
+
+      '
+  - id: ethan-dinner-18
+    speaker: hollow
+    ink: shadow
+    text: '我还以为我们在等你那位年轻的追求者？
+
+      '
+  - id: ethan-dinner-19
+    speaker: monica
+    ink: silver
+    text: '也在等他，不过我怀疑他赶不上。
+
+      '
+  - id: ethan-dinner-20
+    speaker: ethan
+    ink: rust
+    text: '莫妮卡！我知道你在里面！有人告诉我你在跟一个老男人吃晚饭！
+
+      '
+  - id: ethan-dinner-21
+    speaker: hollow
+    ink: shadow
+    text: '老？
+
+      '
+  - id: ethan-dinner-22
+    speaker: monica
+    ink: silver
+    text: '别往心里去。
+
+      '
+  - id: ethan-dinner-23
+    speaker: ethan
+    ink: rust
+    text: '他不可能比我们更有钱，你到底在干什么？
+
+      '
+  - id: ethan-dinner-24
+    speaker: hollow
+    ink: shadow
+    text: '真迷人。
+
+      '
+  - id: ethan-dinner-25
+    speaker: monica
+    ink: silver
+    text: '他可能还真是。
+
+      '
+  - id: ethan-dinner-26
+    speaker: ethan
+    ink: rust
+    text: '你在那儿！上帝总算应了。这地方是个迷宫。
+
+      '
+  - id: ethan-dinner-27
+    speaker: monica
+    ink: silver
+    text: '清醒的人不这么觉得。
+
+      '
+  - id: ethan-dinner-28
+    speaker: ethan
+    ink: rust
+    text: '霍洛教授？
+
+      '
+  - id: ethan-dinner-29
+    speaker: hollow
+    ink: shadow
+    text: '看来在提供消息和引见这件事上，莫妮卡对你比对我客气得多。
+
+      '
+  - id: ethan-dinner-30
+    speaker: ethan
+    ink: rust
+    text: '什么？什么？谁这么说话？
+
+      '
+  - id: ethan-dinner-31
+    speaker: monica
+    ink: silver
+    text: '伊桑，坐下。
+
+      '
+  - id: ethan-dinner-32
+    speaker: hollow
+    ink: shadow
+    text: '你当过我的学生吗？这些年，脸都模糊了。抱歉，我想不起来——
+
+      '
+  - id: ethan-dinner-33
+    speaker: ethan
+    ink: rust
+    text: '你的名字在名单上，照片下面标着一个数字，而那数字远远不够大。
+
+      '
+  - id: ethan-dinner-34
+    speaker: monica
+    ink: silver
+    text: '伊桑。坐。下。
+
+      '
+  - id: ethan-dinner-35
+    speaker: ethan
+    ink: rust
+    text: '是，妈。
+
+      '
+  - id: ethan-dinner-36
+    speaker: monica
+    ink: silver
+    text: '什么？
+
+      '
+  - id: ethan-dinner-37
+    speaker: ethan
+    ink: rust
+    text: '是，莫。坐下了。看见没？椅子，全套都有。
+
+      '
+  - id: ethan-dinner-38
+    speaker: hollow
+    ink: shadow
+    text: '我猜你和店员起了争执。
+
+      '
+  - id: ethan-dinner-39
+    speaker: ethan
+    ink: rust
+    text: '没有争执。我们彼此理解得很透彻。他们觉得我是个混蛋，我觉得他们薪水太低。
+
+      '
+  - id: ethan-dinner-40
+    speaker: monica
+    ink: silver
+    text: '那你为什么喊？
+
+      '
+  - id: ethan-dinner-41
+    speaker: ethan
+    ink: rust
+    text: '因为我身上没带钱，我就说给他们点——
+
+      '
+  - id: ethan-dinner-42
+    speaker: monica
+    ink: silver
+    text: '伊桑！
+
+      '
+  - id: ethan-dinner-43
+    speaker: ethan
+    ink: rust
+    text: '价值就是价值，他们下了班做什么，与你无关。
+
+      '
+  - id: ethan-dinner-44
+    speaker: monica
+    ink: silver
+    text: '这座山上发生的一切都是我的……不，算了。安东尼来吗？
+
+      '
+  - id: ethan-dinner-45
+    speaker: ethan
+    ink: rust
+    text: '我他妈的怎么会知道？
+
+      '
+  - id: ethan-dinner-46
+    speaker: monica
+    ink: silver
+    text: '他是你最好的朋友。
+
+      '
+  - id: ethan-dinner-47
+    speaker: ethan
+    ink: rust
+    text: '他是你男朋友，你却不知道他在哪儿。
+
+      '
+  - id: ethan-dinner-48
+    speaker: monica
+    ink: silver
+    text: '你跟我说你今天要见他。
+
+      '
+  - id: ethan-dinner-49
+    speaker: ethan
+    ink: rust
+    text: '今天还没过完。
+
+      '
+  - id: ethan-dinner-50
+    speaker: monica
+    ink: silver
+    text: '再过两小时就过完了。
+
+      '
+  - id: ethan-dinner-51
+    speaker: ethan
+    ink: rust
+    text: '两小时里能发生很多事。
+
+      '
+  - id: ethan-dinner-52
+    speaker: hollow
+    ink: shadow
+    text: '也许其中一件就是我们的开胃菜上桌。
+
+      '
+  - id: ethan-dinner-53
+    speaker: monica
+    ink: silver
+    text: '我们才点了没多久。
+
+      '
+  - id: ethan-dinner-54
+    speaker: hollow
+    ink: shadow
+    text: '已经过了相当久了。侍者！侍者！
+
+      '
+  - id: ethan-dinner-55
+    speaker: ethan
+    ink: rust
+    text: '你再那样做一次，那只手就没了。
+
+      '
+  - id: ethan-dinner-56
+    speaker: hollow
+    ink: shadow
+    text: '你说什么？
+
+      '
+  - id: ethan-dinner-57
+    speaker: monica
+    ink: silver
+    text: '教授，请不要对店员打响指。
+
+      '
+  - id: ethan-dinner-58
+    speaker: hollow
+    ink: shadow
+    text: '我只是想引起他的注意。
+
+      '
+  - id: ethan-dinner-59
+    speaker: ethan
+    ink: rust
+    text: '喏，你至少引起了我的注意。
+
+      '
+  - id: ethan-dinner-60
+    speaker: hollow
+    ink: shadow
+    text: '有问题吗？
+
+      '
+  - id: ethan-dinner-61
+    speaker: ethan
+    ink: rust
+    text: '他端着六个盘子，你这自命不凡的蠢货。你想让他怎么办，再长一条胳膊？
+
+      '
+  - id: ethan-dinner-62
+    speaker: monica
+    ink: silver
+    text: '伊桑！
+
+      '
+  - id: ethan-dinner-63
+    speaker: ethan
+    ink: rust
+    text: '怎么？他把那可怜虫当狗一样唤。
+
+      '
+  - id: ethan-dinner-64
+    speaker: hollow
+    ink: shadow
+    text: '我很难认为请求服务算得上冒犯。
+
+      '
+  - id: ethan-dinner-65
+    speaker: monica
+    ink: silver
+    text: '这相当无礼，教授。
+
+      '
+  - id: ethan-dinner-66
+    speaker: hollow
+    ink: shadow
+    text: '你总不至于是在暗示，你兄弟在礼数上很有权威吧？
+
+      '
+  - id: ethan-dinner-67
+    speaker: ethan
+    ink: rust
+    text: '不。我是个缺觉的怪人。
+
+      '
+  - id: ethan-dinner-68
+    speaker: monica
+    ink: silver
+    text: '难得，我们意见一致。
+
+      '
+  - id: ethan-dinner-69
+    speaker: ethan
+    ink: rust
+    text: '但我不会四处冲着那些没法叫我滚蛋的人打响指。
+
+      '
+  - id: ethan-dinner-70
+    speaker: hollow
+    ink: shadow
+    text: '你刚才还在走廊里冲着店员大喊。
+
+      '
+  - id: ethan-dinner-71
+    speaker: ethan
+    ink: rust
+    text: '我是冲他们喊，不是低头冲他们喊。
+
+      '
+  - id: ethan-dinner-72
+    speaker: hollow
+    ink: shadow
+    text: '而你却胆敢给我讲礼数？
+
+      '
+  - id: ethan-dinner-73
+    speaker: ethan
+    ink: rust
+    text: '不是礼数，教授。  是人身安全。我只对我视为平等的人提高嗓门。我的手是另一回事。
+
+      '
+  - id: ethan-dinner-74
+    speaker: monica
+    ink: silver
+    text: '他说得对。
+
+      '
+  - id: ethan-dinner-75
+    speaker: hollow
+    ink: shadow
+    text: '你同意他？
+
+      '
+  - id: ethan-dinner-76
+    speaker: monica
+    ink: silver
+    text: '在他正确的时候。
+
+      '
+  - id: ethan-dinner-77
+    speaker: ethan
+    ink: rust
+    text: '有些人得靠本事赢得认同，而不是靠身份白拿。
+
+      '
+  - id: ethan-dinner-78
+    speaker: hollow
+    ink: shadow
+    text: '你难道不认为，你的财富和地位给了你一种旁人负担不起的社会宽容？
+
+      '
+  - id: ethan-dinner-79
+    speaker: ethan
+    ink: rust
+    text: '谁他妈这么说话？！
+
+      '
+  - id: ethan-dinner-80
+    speaker: hollow
+    ink: shadow
+    text: '……
+
+      '
+  - id: ethan-dinner-81
+    speaker: ethan
+    ink: rust
+    text: '我当然知道钱能买到什么，精确到盎司。
+
+      '
+  - id: ethan-dinner-82
+    speaker: monica
+    ink: silver
+    text: '或者说，克。
+
+      '

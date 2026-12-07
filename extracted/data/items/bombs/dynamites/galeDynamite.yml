@@ -1,0 +1,24 @@
+id: galeDynamite
+name: Gale Dynamite
+description: >
+  Dynamite bundled with oversized feathers that catch every violent current. Deals 1,000 base damage. Each 20 AGI adds 1,000 damage. Max damage 1B under normal circumstances. Ignores defense. Chemists only.
+category: consumable
+basePrice: 100000
+
+allowedJobs:
+  - Chemist
+
+tags:
+  - bomb
+
+use:
+  - action: damageEnemy
+    amount: 1000
+    ignoreDef: true
+    statScaling:
+      stat: agi
+      scalingPerStat: 0.05
+      onlyJobs:
+        - Chemist
+    message: "🪶🧨 You hurl gale dynamite! Feathered shrapnel rides the blast for {damageCompact} damage."
+    killMessage: "🪶🧨 The gale dynamite launches the {enemyName} into regrettable weather. ({damageCompact} damage)"

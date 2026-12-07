@@ -1,0 +1,70 @@
+topics:
+  - id: rynn:templeLedger
+    label: "The Ledger"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+
+          - name: inventoryAtLeast
+            args: { item: silverTemplePass, count: 1 }
+
+          - name: questCompleted
+            args: { id: rynnSisterPursuit, type: side }
+
+          - name: questNotActive
+            args: { id: rynnTempleLedger, type: side }
+          - name: questNotCompleted
+            args: { id: rynnTempleLedger, type: side }
+
+  - id: quest:rynnTempleLedger
+    label: "About the Ledger"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: rynnTempleLedger, type: side }
+          - name: questNotCompleted
+            args: { id: rynnTempleLedger, type: side }
+
+  - id: lowPriest:templeLedger
+    label: "A Name in the Ledger"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 7, y: 7 }
+
+          - name: questActive
+            args: { id: rynnTempleLedger, type: side }
+          - name: questNotCompleted
+            args: { id: rynnTempleLedger, type: side }
+
+          - name: questStageNotComplete
+            args: { id: rynnTempleLedger, stageId: bringCruelty }
+
+  - id: questTurnIn:rynnTempleLedger
+    label: "Return the Name"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+
+          - name: questActive
+            args: { id: rynnTempleLedger, type: side }
+          - name: questStageComplete
+            args: { id: rynnTempleLedger, stageId: bringCruelty }
+          - name: questStageNotComplete
+            args: { id: rynnTempleLedger, stageId: returnToRynn }

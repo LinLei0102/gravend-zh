@@ -1,0 +1,7 @@
+id: underWater
+label: 沉溺于水
+onExpire:
+- text: 你又能正常呼吸了。
+description: 你沉入水下，无法呼吸。每秒损失最大生命值的 5%。
+onApply:
+- text: 你正沉入水下，无法呼吸。

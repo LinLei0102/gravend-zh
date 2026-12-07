@@ -1,0 +1,12 @@
+id: wizardFocus
+name: Wizard’s Brain
+description: "Restores 5% MP. Only usable by Wizards.  This is an intact piece of the brain of a powerful wizard, radiating magical energy.  Only another Wizard would eat such a thing."
+category: consumable
+basePrice: 5000
+
+allowedJobs:
+  - Wizard
+
+use:
+  - action: restoreMPPercent
+    percent: 5

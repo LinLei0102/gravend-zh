@@ -1,0 +1,20 @@
+id: stoneSkinSetBonus
+label: Stone Skin Set Bonus
+description: "+50% DEF, you also look like a promiscuous statue."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: "🗿"
+
+onApply:
+  - action: scaleStats
+    stat: def
+    factor: 1.5
+  - action: log
+    text: "Your skin is hard as stone, and quite visibly so."
+
+onExpire:
+  - action: restoreStats
+    stat: def
+  - action: log
+    text: "Your skin returns to normal, and your defenses soften."

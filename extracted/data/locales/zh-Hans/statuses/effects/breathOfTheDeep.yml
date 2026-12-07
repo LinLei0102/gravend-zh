@@ -1,0 +1,8 @@
+id: breathOfTheDeep
+label: 深渊之息
+description: 深渊灌满你的肺，将你完全锢住。每一秒，它索取你最大与当前生命的 15%，且你无法行动。
+onTick:
+- null
+- null
+onBeforeAction:
+- null

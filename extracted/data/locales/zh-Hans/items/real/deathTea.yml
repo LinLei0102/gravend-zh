@@ -1,0 +1,6 @@
+id: deathTea
+name: 死亡之茶
+description: 一杯苦涩的终末之饮。一旦咽下，世界便不再伪装。
+use:
+- message: 世界变得坚硬。如果你死了，你将不再处于真实状态。尽量别死。
+  alreadyMessage: 现实已经降临。

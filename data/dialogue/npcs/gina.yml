@@ -1,0 +1,344 @@
+npcId: gina
+entries:
+  - topicId: background
+    text: |
+      Gina keeps her back to where the water used to be when there was water.
+
+      "You feel it, right? The city’s… counting bodies."
+      Her eyes flick to the dock lanes, then away.
+
+      "I don’t care who started it. I don’t care what side they call it.
+      I just know Dockward’s gotten brave about murder."
+
+      She swallows. "I’m leaving before I end up as an example."
+    condition:
+      name: questCompleted
+      args:
+        id: aNewLook
+        type: side
+
+  - topicId: background
+    text: |
+      Gina laughs once, sharp and tired.
+
+      "Tommy runs the docks. Tommy runs the deals. Tommy runs his mouth."
+      She spits into the place where the water should be.
+
+      "Me? I’m trying to run away"
+
+      She taps her coinpurse like it’s an insult.
+
+      "A million silver buys a ticket out. That’s all I want.
+      Not glory. Not vengeance. Just distance."
+
+      Her smile turns mean. "And a life where my husband can’t ‘find himself’ on my tab."
+
+      "I have some trinkets, I'll sell you ONE then I'm getting out of here forever."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: gina.ticketBought }
+          - name: questNotCompleted
+            args: { id: aNewLook, type: side }
+
+  - topicId: gina:ampouleOfVows
+    text: |
+      Gina rolls a tiny sealed ampoule between two fingers.
+
+      "People interested in staying alive, Chemists and Paladins, they like this one.
+    acceptButtonText: "Buy Gina a ticket (1,000,000 silver)  Take the Ampoule of Vows"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: gina.ticketBought }
+          - name: silverAtLeast
+            args: { amount: 1000000 }
+    effect:
+      - name: spendSilver
+        args: { amount: 1000000 }
+      - name: giveGear
+        args: { gearId: ampouleOfVows }
+      - name: setFlag
+        args: { id: gina.ticketBought }
+      - name: addStepLog
+        args:
+          msg: "You bought Gina a ticket out of Dockward (1,000,000 silver) and received the Ampoule of Vows."
+      - name: closeDialogue
+
+  - topicId: gina:ampouleOfVows
+    text: |
+      Gina doesn’t even look at your purse.
+
+      "A million silver. Not a story about how close you are."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: gina.ticketBought }
+          - name: silverLessThan
+            args: { amount: 1000000 }
+
+  - topicId: gina:ampouleOfVows
+    text: |
+      Gina is gone.
+    condition:
+      name: flagTrue
+      args: { id: gina.ticketBought }
+
+  - topicId: gina:burningBook
+    text: |
+      Gina produces a scorched tome like she’s done it before.
+
+      "My mother was a Witch," Gina says. "They burned her books first."
+
+      "First... they burn the books. Then they burn the people who read them."
+
+      "In any case, this one’s good for WitchHunters and Wizards."
+      She flips it open to a random page.
+
+    acceptButtonText: "Buy Gina a ticket (1,000,000 silver)  Take the Burning Book"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: gina.ticketBought }
+          - name: silverAtLeast
+            args: { amount: 1000000 }
+    effect:
+      - name: spendSilver
+        args: { amount: 1000000 }
+      - name: giveGear
+        args: { gearId: burningBook }
+      - name: setFlag
+        args: { id: gina.ticketBought }
+      - name: addStepLog
+        args:
+          msg: "You bought Gina a ticket out of Dockward (1,000,000 silver) and received the Burning Book."
+      - name: closeDialogue
+
+  - topicId: gina:burningBook
+    text: |
+      "A million," Gina repeats, and the book’s pages hiss like agreement.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: gina.ticketBought }
+          - name: silverLessThan
+            args: { amount: 1000000 }
+
+  - topicId: gina:burningBook
+    text: |
+      Gina is gone.
+    condition:
+      name: flagTrue
+      args: { id: gina.ticketBought }
+
+  - topicId: gina:confiscationWarrant
+    text: |
+      Gina holds up a stamped document, edges greasy from too many pockets.
+
+      "Official-looking paper is the sharpest blade in Dockward."
+      She taps the seal. "This one says you’re allowed to take what's theirs."
+
+      Her eyes flick up.
+
+      "Thieves and Knights find it useful."
+    acceptButtonText: "Buy Gina a ticket (1,000,000 silver)  Take the Confiscation Warrant"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: gina.ticketBought }
+          - name: silverAtLeast
+            args: { amount: 1000000 }
+    effect:
+      - name: spendSilver
+        args: { amount: 1000000 }
+      - name: giveGear
+        args: { gearId: confiscationWarrant }
+      - name: setFlag
+        args: { id: gina.ticketBought }
+      - name: addStepLog
+        args:
+          msg: "You bought Gina a ticket out of Dockward (1,000,000 silver) and received the Confiscation Warrant."
+      - name: closeDialogue
+
+  - topicId: gina:confiscationWarrant
+    text: |
+      Gina folds the warrant back up.
+
+      "No million, no paperwork."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: gina.ticketBought }
+          - name: silverLessThan
+            args: { amount: 1000000 }
+
+  - topicId: gina:confiscationWarrant
+    text: |
+      Gina is gone.
+    condition:
+      name: flagTrue
+      args: { id: gina.ticketBought }
+
+  - topicId: gina:eyepatch
+    text: |
+      Gina drapes an eyepatch across her knuckles.
+
+      "You ever notice how Dockward trains you?"
+      She smiles. "You learn to ignore the obvious. To turn a blind eye on purpose."
+
+      She lifts the strap.
+
+      "This will help Officers and Assassins do that a lifetime longer.  Keep turning blind eyes
+      until you can’t miss a thing."
+    acceptButtonText: "Buy Gina a ticket (1,000,000 silver)  Take the Eyepatch"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: gina.ticketBought }
+          - name: silverAtLeast
+            args: { amount: 1000000 }
+    effect:
+      - name: spendSilver
+        args: { amount: 1000000 }
+      - name: giveGear
+        args: { gearId: eyepatch }
+      - name: setFlag
+        args: { id: gina.ticketBought }
+      - name: addStepLog
+        args:
+          msg: "You bought Gina a ticket out of Dockward (1,000,000 silver) and received the Eyepatch."
+      - name: closeDialogue
+
+  - topicId: gina:eyepatch
+    text: |
+      "Still short," Gina says. "Keep both eyes open until you aren't."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: gina.ticketBought }
+          - name: silverLessThan
+            args: { amount: 1000000 }
+
+  - topicId: gina:eyepatch
+    text: |
+      Gina is gone.
+    condition:
+      name: flagTrue
+      args: { id: gina.ticketBought }
+
+  - topicId: gina:misalignedCompass
+    text: |
+      Gina flips a compass. The needle jitters like it’s lying.
+
+      "This thing never points home," she says. "It points at desire.
+      Which is worse."
+
+      She palms it.
+
+      "Might be useful to a Wanderer. If you trust it."
+    acceptButtonText: "Buy Gina a ticket (1,000,000 silver)  Take the Misaligned Compass"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: gina.ticketBought }
+          - name: silverAtLeast
+            args: { amount: 1000000 }
+    effect:
+      - name: spendSilver
+        args: { amount: 1000000 }
+      - name: giveGear
+        args: { gearId: misalignedCompass }
+      - name: setFlag
+        args: { id: gina.ticketBought }
+      - name: addStepLog
+        args:
+          msg: "You bought Gina a ticket out of Dockward (1,000,000 silver) and received the Misaligned Compass."
+      - name: closeDialogue
+
+  - topicId: gina:misalignedCompass
+    text: |
+      Gina watches the compass needle.
+
+      "It says you’re not ready."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: gina.ticketBought }
+          - name: silverLessThan
+            args: { amount: 1000000 }
+
+  - topicId: gina:misalignedCompass
+    text: |
+      Gina is gone.
+    condition:
+      name: flagTrue
+      args: { id: gina.ticketBought }
+
+  - topicId: gina:sermonInAFlask
+    text: |
+      Gina holds up a cheap bottle that looks like it’s lost more fights than it’s won.
+
+      "Sermon in a flask," she says. "Costs nothing. Takes everything."
+
+      "Monks and Berserkers like it, or so I hear."
+    acceptButtonText: "Buy Gina a ticket (1,000,000 silver)  Take the Sermon in a Flask"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: gina.ticketBought }
+          - name: silverAtLeast
+            args: { amount: 1000000 }
+    effect:
+      - name: spendSilver
+        args: { amount: 1000000 }
+      - name: giveGear
+        args: { gearId: sermonInAFlask }
+      - name: setFlag
+        args: { id: gina.ticketBought }
+      - name: addStepLog
+        args:
+          msg: "You bought Gina a ticket out of Dockward (1,000,000 silver) and received the Sermon in a Flask."
+      - name: closeDialogue
+
+  - topicId: gina:sermonInAFlask
+    text: |
+      "No million, no sermon," Gina says. "Try faith somewhere cheaper."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: gina.ticketBought }
+          - name: silverLessThan
+            args: { amount: 1000000 }
+
+  - topicId: gina:sermonInAFlask
+    text: |
+      Gina is gone.
+    condition:
+      name: flagTrue
+      args: { id: gina.ticketBought }

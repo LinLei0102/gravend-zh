@@ -1,0 +1,34 @@
+id: lengthCache
+name: Length Cache
+description: >
+  A thin container that feels bigger on the inside. It rattles like distance.
+   [Loot Possible: Length [10-30], or Long Road gear pieces (Odds 1/25,000 each)]
+category: loot
+basePrice: 0
+use:
+  - action: rollLoot
+    rolls: 1
+    dryProtection: true
+    maxRerollsPerPick: 20
+    banner: ":sparkles: The cache unfolds into space!"
+    table:
+      - kind: item
+        id: length
+        weight: 24996
+        qty: { min: 10, max: 30 }
+
+      - kind: gear
+        id: longBelt
+        weight: 1
+
+      - kind: gear
+        id: longHat
+        weight: 1
+
+      - kind: gear
+        id: longPants
+        weight: 1
+
+      - kind: gear
+        id: longShirt
+        weight: 1

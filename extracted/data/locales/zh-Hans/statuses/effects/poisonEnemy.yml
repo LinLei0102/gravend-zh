@@ -1,0 +1,3 @@
+id: poisonEnemy
+description: 毒素削弱了敌人，每秒造成其当前生命值 5% 的伤害。
+label: 中毒

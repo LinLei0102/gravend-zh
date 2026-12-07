@@ -1,0 +1,13 @@
+id: thiefRegaliaHood
+name: Thief Regalia Hood
+heartWeight: 18
+slot: head
+description: Did you cut the hood off of a hoody?  That's weird.  I like it, but it's weird.
+allowedJobs:
+  - Thief
+statBonus:
+  def: 2000
+setId: thiefRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

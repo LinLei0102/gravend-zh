@@ -1,0 +1,20 @@
+id: fangNecklace
+name: Fang Necklace
+heartWeight: 18
+slot: accessory
+description: >-
+  This doesn't look very scientific at all, but somehow you make it work with the outfit. 15% chance to afflict the enemy with venom each combat turn.
+allowedJobs:
+  - Chemist
+statBonus:
+  mag: 100
+  def: 4000
+setId: chemistRegalia
+grantsImmunities:
+  - venom
+grantsStatuses:
+  - fangNecklaceCurse
+cosmicEffects:
+  - vaultStats
+  - vaultImmunities
+  - vaultSetPieces

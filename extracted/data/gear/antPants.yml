@@ -1,0 +1,11 @@
+id: antPants
+name: Ant Pants
+heartWeight: 18
+slot: legs
+description: Very sturdy pants, made of Chitin.
+statBonus:
+  def: 10000
+setId: antDanceSet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

@@ -1,0 +1,24 @@
+id: dynamite
+name: Dynamite
+description: >
+  A sweating stick of certainty. Deals 1,000 damage, ignoring defense. 30% chance to kill you outright. Chemists only.
+category: consumable
+basePrice: 100000
+allowedJobs:
+  - Chemist
+
+tags:
+  - bomb
+
+use:
+  - action: damageEnemy
+    amount: 1000
+    ignoreDef: true
+    message: "🧨 You hurl dynamite! The blast hits for 1,000 damage."
+    killMessage: "🧨 The dynamite turns the enemy into a memory."
+
+  - action: chance
+    percent: 30
+    then:
+      - action: killPlayer
+        message: "🧨 The dynamite was closer than you remember."

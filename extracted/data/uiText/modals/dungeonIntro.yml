@@ -1,0 +1,74 @@
+fallbacks:
+  unknownLocation: "Unknown"
+
+header:
+  eyebrow: "Dungeon Entry"
+  title: "Enter {tileName}"
+  entryFrom: "Entry from {entryTile} ({direction})."
+  recorded: "Recorded: {shown} / {total} defeated."
+
+modes:
+  deathQuest: "Death Quest"
+  standard: "Standard"
+  deathQuestTitle: "Death Quest Dungeon"
+  standardTitle: "Standard Dungeon"
+
+directions:
+  north: "North"
+  south: "South"
+  east: "East"
+  west: "West"
+
+route:
+  missingTitle: "No route configured for entry direction ({direction})."
+  missingBody: "You can’t enter from here. Backing away…"
+  invalidEntry: "No valid route for this entry direction."
+
+hoardFight:
+  title: "⚠️ Hoard Fight: Your golems burn first ⚠️"
+  body: "This is the first Hoard Battle. The enemy will attack your combat golems before you lose any HP. Each hit can permanently destroy golems from your workshop before your own health is touched."
+  warning: "Enter only if you’re willing to lose golems in this war."
+
+rules:
+  title: "Rules"
+  deathQuest: "Death Quest: Even if you clear the dungeon, you will still DIE, but your victory will be recorded."
+  standard: "Standard run: On victory you exit at the designated tile; on defeat you respawn as normal."
+
+encounters:
+  title: "Encounter Preview"
+  totalFights: "Total fights: {count}"
+  noneConfigured: "No enemies configured."
+
+randomized:
+  title: "Randomized Death Quest"
+  description: "Encounters are rolled when you enter. This dungeon does not have a fixed enemy list."
+  rolls: "Rolls: {count}"
+  relativeOdds: "Relative odds per roll"
+  emptyRoll: "No encounter (empty roll)"
+
+carry:
+  title: "Carry one consumable"
+  capacity: "Capacity: {capacity}"
+
+  summarySingular: "You can carry up to {capacity} charge."
+  summaryPlural: "You can carry up to {capacity} charges."
+  summaryWithOwnedSingular: "You can carry up to {capacity} charge (owned: {owned})."
+  summaryWithOwnedPlural: "You can carry up to {capacity} charges (owned: {owned})."
+
+  influenceHint: "(Influence in Mirage can increase this limit.)"
+  emptyInventory: "You have no consumables or food. You can still enter, but you won’t carry any item."
+
+  quantity: "Quantity:"
+  zeroMeansNone: "(0 = none)"
+  enterWithoutConsumable: "Enter with no consumable"
+
+  rememberChoice: "Remember this choice and automatically enter Death Quest dungeons using it (can be disabled in Settings)"
+
+abilities:
+  title: "Abilities"
+  description: "Review your actives or use any abilities before entering."
+
+actions:
+  close: "Close"
+  backAway: "Back Away"
+  enter: "Enter"

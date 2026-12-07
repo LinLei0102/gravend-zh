@@ -1,0 +1,14 @@
+id: liminalDoNotDisturb
+label: Do Not Disturb
+description: >
+  The room politely asks you not to disturb it. You can't use active abilities or items.
+duration: 9999
+isPositive: true
+icon: "¿"
+
+tags:
+  - suppressCombatActions
+
+onApply:
+  - action: log
+    text: "A small sign forbids you from doing anything."

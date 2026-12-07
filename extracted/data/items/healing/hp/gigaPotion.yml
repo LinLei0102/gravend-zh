@@ -1,0 +1,9 @@
+id: gigaPotion
+name: Giga Potion
+description: Restores 10000 HP.
+category: consumable
+basePrice: 10000
+
+use:
+  - action: heal
+    amount: 10000

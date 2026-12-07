@@ -1,0 +1,9 @@
+id: compressedCoolantCell
+name: Compressed Coolant Cell
+description: >
+  A highly compressed sample of still living cells from the Nuclear Trolls, used in elite cooling systems. When consumed, it instantly resets the cooldowns of all pets.
+category: consumable
+basePrice: 150000
+use:
+  - action: petCooldownResetAll
+    message: "A soothing chill spreads out. Every pet is ready again."

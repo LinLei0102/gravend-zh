@@ -1,0 +1,9 @@
+id: chainBelt
+name: Chain Belt
+heartWeight: 5
+slot: accessory
+description: This is a chain.  You can wear it around your waist, and attach two large dogs to the ends.  You can wear it like that to a funeral.
+statBonus:
+  str: 160
+cosmicEffects:
+  - vaultStats

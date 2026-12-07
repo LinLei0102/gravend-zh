@@ -1,0 +1,14 @@
+id: paladinRegaliaCharm
+name: Paladin Regalia Charm
+heartWeight: 18
+slot: accessory
+description: I'm shocked you would wear that symbol.  Then again, nothing surprises me anymore.
+allowedJobs:
+  - Paladin
+statBonus:
+  str: 50
+  def: 2000
+setId: paladinRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

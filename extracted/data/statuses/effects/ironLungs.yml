@@ -1,0 +1,20 @@
+id: ironLungs
+label: Iron Lungs
+description: "Increases your stamina by 10."
+duration: 60
+isPositive: true
+icon: ":ironLungs:"
+
+onApply:
+  - action: modifyStats
+    deltas:
+      sta: 10
+  - action: log
+    text: ":ironLungs: You fill your lungs with grit and resolve."
+
+onExpire:
+  - action: modifyStats
+    deltas:
+      sta: -10
+  - action: log
+    text: ":ironLungs: Your breath returns to normal."

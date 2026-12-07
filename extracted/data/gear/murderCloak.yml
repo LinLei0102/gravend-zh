@@ -1,0 +1,13 @@
+id: murderCloak
+name: Blood Stained Cloak
+heartWeight: 6
+slot: body
+description: Heal 10% of the damage you deal with killing blows. You are walking a fine line, aren't you?
+allowedJobs:
+  - Assassin
+statBonus:
+  str: 30
+grantsStatuses:
+  - vampireCloak
+cosmicEffects:
+  - vaultStats

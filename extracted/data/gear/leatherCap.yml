@@ -1,0 +1,10 @@
+id: leatherCap
+name: Leather Cap
+heartWeight: 2
+slot: head
+description: A simple cap that offers light protection.
+statBonus:
+  def: 10
+  str: 2
+cosmicEffects:
+  - vaultStats

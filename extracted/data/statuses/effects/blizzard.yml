@@ -1,0 +1,23 @@
+id: blizzard
+label: Blizzard
+description: >
+  You are caught in a swirling blizzard. You take 2 damage per second.
+duration: 0
+isPositive: false
+icon: ":blizzard:"
+isPersistent: true
+
+onApply:
+  - action: log
+    text: "A freezing wind descends, where is it coming from?"
+
+onTick:
+  - action: adjustResources
+    deltas:
+      currentHP: -2
+  - action: log
+    text: ":blizzard: The cold bites at your skin. -2 HP"
+
+onExpire:
+  - action: log
+    text: "The air warms slightly, and the wind dies down."

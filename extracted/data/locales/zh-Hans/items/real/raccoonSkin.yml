@@ -1,0 +1,5 @@
+id: raccoonSkin
+name: 浣熊皮
+description: 一块来自真正的浣熊的柔软皮毛。真正的浣熊。不知为何，仅仅握着它就让你感到虚弱。
+use:
+- message: 现实渗入你体内。（+1 现实）

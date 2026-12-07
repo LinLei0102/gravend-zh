@@ -1,0 +1,6 @@
+id: antidote
+name: 解毒剂
+description: 治愈中毒。
+use:
+- message: 你感到毒素正在消退。
+- message: 你不再中毒了。

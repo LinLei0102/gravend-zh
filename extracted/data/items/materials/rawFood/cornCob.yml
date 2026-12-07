@@ -1,0 +1,8 @@
+id: cornCob
+name: Corn Cob
+description: A fresh ear of corn. Can be eaten raw to heal 5 HP or cooked.
+category: food
+basePrice: 3
+use:
+  - action: heal
+    amount: 5

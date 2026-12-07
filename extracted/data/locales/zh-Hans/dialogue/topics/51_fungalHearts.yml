@@ -1,0 +1,9 @@
+topics:
+- id: questOffer:fungalHearts
+  label: 真菌之心
+- id: quest:fungalHearts
+  label: 真菌之心
+- id: questTurnIn:fungalHearts
+  label: 回来报告
+- id: questComplete:fungalHearts
+  label: 真菌之心

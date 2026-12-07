@@ -1,0 +1,546 @@
+[
+{
+"i": 0,
+"en": "Disabled in Settings."
+},
+{
+"i": 1,
+"en": "Real Mode: golem bonuses are suppressed."
+},
+{
+"i": 2,
+"en": "Real Mode: status effects are not Real."
+},
+{
+"i": 3,
+"en": "Restored persistent additive stats after tile hard-set."
+},
+{
+"i": 4,
+"en": "Choose which golem stat bonuses are included."
+},
+{
+"i": 5,
+"en": "Toggle stat bonuses granted by each golem specialization."
+},
+{
+"i": 6,
+"en": "One side will make you grow taller, and the other side will make you grow shorter."
+},
+{
+"i": 7,
+"en": "Force ticks uses existing catchUp batching. If time stop is active, ticks will no-op (by design)."
+},
+{
+"i": 8,
+"en": "Authentic even depth: all Aura penalties apply at full strength. Monuments and Welcome to Academia cannot mitigate or invert them."
+},
+{
+"i": 9,
+"en": "Too enraged to cast."
+},
+{
+"i": 10,
+"en": "Not enough MP. Auto-cast will trigger once you have enough."
+},
+{
+"i": 11,
+"en": "Ready to auto-cast."
+},
+{
+"i": 12,
+"en": "No encounters spawn out here, you're lingering just outside the dungeon entrance."
+},
+{
+"i": 13,
+"en": "The monsters inside are probably laughing about how you backed away. Walk it off in shame, or come back when you're ready to knock again."
+},
+{
+"i": 14,
+"en": "This road can be improved. Better roads mean faster travel."
+},
+{
+"i": 15,
+"en": "This can happen when the game has been open for a long time. Refreshing the page fixes it."
+},
+{
+"i": 16,
+"en": "WebGL context was lost at creation."
+},
+{
+"i": 17,
+"en": "Construction is already in progress here."
+},
+{
+"i": 18,
+"en": "This tile must be cleansed before you can begin farming."
+},
+{
+"i": 19,
+"en": "Restore the soil with mycelium to make it plowable."
+},
+{
+"i": 20,
+"en": "Something is already growing here."
+},
+{
+"i": 21,
+"en": "This crop is ready to harvest."
+},
+{
+"i": 22,
+"en": "This tile already has a crop planted."
+},
+{
+"i": 23,
+"en": "Owner action failed: not enough legitimacy to charter travel to the Country Club."
+},
+{
+"i": 24,
+"en": "They can't breathe underwater, though, so no work crews for submerged tiles, unless you yourself want to play foreman."
+},
+{
+"i": 25,
+"en": "Your deed is still yours, but all owner actions are locked by Temporal Circumstances."
+},
+{
+"i": 26,
+"en": "This tile is already cleansed, but ownership still lets you extract resources, dispatch crews, and stage controlled fights."
+},
+{
+"i": 27,
+"en": "Your golems can't possibly acquire this, you'll have to get it yourself. If you can even get it at all."
+},
+{
+"i": 28,
+"en": "Plan for 100, move the slider to see how demand and rewards scale with Influence."
+},
+{
+"i": 29,
+"en": "Requisition item-shop goods and exchange rewards with legitimacy at their base item value."
+},
+{
+"i": 30,
+"en": "MiniGameHostProvider is missing from the app tree."
+},
+{
+"i": 31,
+"en": "A third guard came in through the front. You have lingered badly."
+},
+{
+"i": 32,
+"en": "Cannot pick from an empty burglary collection."
+},
+{
+"i": 33,
+"en": "Double-click or double-tap your current square to drop smoke and block guard vision."
+},
+{
+"i": 34,
+"en": "Enter an affordable amount of Prestige."
+},
+{
+"i": 35,
+"en": "Enter at least 1 gold."
+},
+{
+"i": 36,
+"en": "Could not convert gold to XP."
+},
+{
+"i": 37,
+"en": "A sanctified relay that can seal one item beyond the boundary of the current run."
+},
+{
+"i": 38,
+"en": "This stored item remains bound to the temple. Withdrawal does not remove it, but you may only withdraw once per run from this temple."
+},
+{
+"i": 39,
+"en": "Withdrawal does not remove the stored template, but only one copy may be taken per run from this temple."
+},
+{
+"i": 40,
+"en": "Applies Armor Break (6s)."
+},
+{
+"i": 41,
+"en": "Applies Toxic (2s)."
+},
+{
+"i": 42,
+"en": "Applies Armor Break (30s)."
+},
+{
+"i": 43,
+"en": "Grants Iron Guard (17s)."
+},
+{
+"i": 44,
+"en": "Applies Judged (8s)."
+},
+{
+"i": 45,
+"en": "Applies Toxic (3s)."
+},
+{
+"i": 46,
+"en": "Includes Monk multiplier (variable)."
+},
+{
+"i": 47,
+"en": "That installed ability could not be found."
+},
+{
+"i": 48,
+"en": "Install a weapon rack and chosen weapon imprint together. The weapon is not consumed, but the rack item is."
+},
+{
+"i": 49,
+"en": "Emptying the armory removes the installed weapon imprint. It does not consume or return the source weapon."
+},
+{
+"i": 50,
+"en": "This installs the rack and the selected weapon imprint together. The weapon itself is not consumed."
+},
+{
+"i": 51,
+"en": "Installed in this temple armory."
+},
+{
+"i": 52,
+"en": "The Undeniable waits. Even depths ignore all Aura mitigation; odd depths turn damaging statuses into healing for enemies."
+},
+{
+"i": 53,
+"en": "They are safely held until you leave, die, or retreat. Challenge cannot buy them back."
+},
+{
+"i": 54,
+"en": "The Middle Manager cleanses ordinary statuses at the start of every stair fight. Persistent effects are preserved."
+},
+{
+"i": 55,
+"en": "Time your catch inside the zone."
+},
+{
+"i": 56,
+"en": "Spore Breakout: keep the spore orb contained!"
+},
+{
+"i": 57,
+"en": "Spore Breakout: containment lost."
+},
+{
+"i": 58,
+"en": "Spore Breakout failed: spores dispersed."
+},
+{
+"i": 59,
+"en": "Guide the spore through the culture. Break every colony without letting containment fail."
+},
+{
+"i": 60,
+"en": "Click the spots to reveal what you find."
+},
+{
+"i": 61,
+"en": "Not enough words to anchor the thought."
+},
+{
+"i": 62,
+"en": "Type what you see."
+},
+{
+"i": 63,
+"en": "Stability failed before the breach reached depth."
+},
+{
+"i": 64,
+"en": "Open the artillery upgrade network."
+},
+{
+"i": 65,
+"en": "Finish or abort the current breach before modifying the artillery."
+},
+{
+"i": 66,
+"en": "It is faster."
+},
+{
+"i": 67,
+"en": "The Resonance Ring is dormant. Awaken it to let aligned Memories trigger Remembrance."
+},
+{
+"i": 68,
+"en": "Unknown hireling type."
+},
+{
+"i": 69,
+"en": "The Silver Market is open for business."
+},
+{
+"i": 70,
+"en": "Brokers deal in contracts. Your silver changes hands elsewhere. The hirelings never see the coin."
+},
+{
+"i": 71,
+"en": "Tip: Your selection and quantity are remembered."
+},
+{
+"i": 72,
+"en": "Pick exactly which parts the broker takes."
+},
+{
+"i": 73,
+"en": "Normal bouts grant no additional tile kills."
+},
+{
+"i": 74,
+"en": "House math: payout includes stake return. Challenges use tiny stakes because the odds are brutal."
+},
+{
+"i": 75,
+"en": "A broker runs illegal bouts beneath the city."
+},
+{
+"i": 76,
+"en": "So “11 on 10” means: they hand you back your 10, plus 1 profit."
+},
+{
+"i": 77,
+"en": "Start a gauntlet run."
+},
+{
+"i": 78,
+"en": "Not enough reality."
+},
+{
+"i": 79,
+"en": "Not enough silver."
+},
+{
+"i": 80,
+"en": "Not enough kills available."
+},
+{
+"i": 81,
+"en": "Some idiot broke the barriers. The shadows got out."
+},
+{
+"i": 82,
+"en": "Bet must be at least 1."
+},
+{
+"i": 83,
+"en": "Place a Pass Line bet first."
+},
+{
+"i": 84,
+"en": "Odds already placed for this round."
+},
+{
+"i": 85,
+"en": "Odds must be at least 1."
+},
+{
+"i": 86,
+"en": "Craps: The shiny pebble vibrates seven times."
+},
+{
+"i": 87,
+"en": "Set a Point first, then you can place Odds."
+},
+{
+"i": 88,
+"en": "Not enough silver for Odds."
+},
+{
+"i": 89,
+"en": "A roulette bet is already active."
+},
+{
+"i": 90,
+"en": "Straight bet number must be between 0 and 36."
+},
+{
+"i": 91,
+"en": "Place a bet first."
+},
+{
+"i": 92,
+"en": "Roulette: The wheel seems to listen."
+},
+{
+"i": 93,
+"en": "The Rising Sun glows like a promise."
+},
+{
+"i": 94,
+"en": "Place a single bet, then spin the wheel. If the ball lands on your outcome, you get paid. If not, the house thanks you for your donation."
+},
+{
+"i": 95,
+"en": "The ground is stable. Water is nearby. Enough space to build."
+},
+{
+"i": 96,
+"en": "The village is small, stubborn, and quietly profitable."
+},
+{
+"i": 97,
+"en": "You made your own opening."
+},
+{
+"i": 98,
+"en": "Masons to raise a village."
+},
+{
+"i": 99,
+"en": "Found the village first."
+},
+{
+"i": 100,
+"en": "The village keeps records now."
+},
+{
+"i": 101,
+"en": "The village is ready to be shaped."
+},
+{
+"i": 102,
+"en": "Quest started: Find a Real Estate Agent."
+},
+{
+"i": 103,
+"en": "The Measure: destabilized."
+},
+{
+"i": 104,
+"en": "Are you seriously going to drink strange wine?"
+},
+{
+"i": 105,
+"en": "This will begin a new timeline."
+},
+{
+"i": 106,
+"en": "Trade job tokens for prizes."
+},
+{
+"i": 107,
+"en": "It's annoying how the really good prizes always cost so many tokens..."
+},
+{
+"i": 108,
+"en": "For mastery rewards, spend tokens to improve your stats while using that job."
+},
+{
+"i": 109,
+"en": "Choose at least 1 token to redeem."
+},
+{
+"i": 110,
+"en": "Redeemed all available tokens for golems."
+},
+{
+"i": 111,
+"en": "Before you can speak to the attendant, she waves you over to what looks like a vending machine."
+},
+{
+"i": 112,
+"en": "Legal action has been initiated against the malfeasant Silver City Orphanage, the new Matron will be brought to count for her actions."
+},
+{
+"i": 113,
+"en": "The shopkeep eyes your gold coins with a faint sneer."
+},
+{
+"i": 114,
+"en": "The shopkeep glances at your purse and snorts."
+},
+{
+"i": 115,
+"en": "I don't deal in gold here, only silver."
+},
+{
+"i": 116,
+"en": "Unlock recipes with Chef AP. Story recipes still unlock through their normal conditions."
+},
+{
+"i": 117,
+"en": "Why is auto-consume locked?"
+},
+{
+"i": 118,
+"en": "Search by gear name, slot, job, set, stats, description, grants, statuses, or immunities."
+},
+{
+"i": 119,
+"en": "Already processing another manual task. This certainly seems like work better suited to copies of yourself."
+},
+{
+"i": 120,
+"en": "Pick at least one target stat."
+},
+{
+"i": 121,
+"en": "Not enough Special Leather."
+},
+{
+"i": 122,
+"en": "Sometimes the only thing you want to wear is rust, and the Corruption agrees."
+},
+{
+"i": 123,
+"en": "Sometimes the only thing you want to wear is yourself."
+},
+{
+"i": 124,
+"en": "Twisted Arena chooses a random enemy for you. It continues chaining fights while your effective corruption is above 0."
+},
+{
+"i": 125,
+"en": "Not enough gold!"
+},
+{
+"i": 126,
+"en": "Accounting fee on the withdrawn amount. Claiming the entire pool has no fee."
+},
+{
+"i": 127,
+"en": "They do not bring back items; instead, they attempt to add Reality directly to your Reality pool."
+},
+{
+"i": 128,
+"en": "They do not bring back items; instead, they attempt to add Plancks directly to your Planck pool."
+},
+{
+"i": 129,
+"en": "Check Arm to enable Imprint Max."
+},
+{
+"i": 130,
+"en": "Requires at least 1 Blank and enough AP."
+},
+{
+"i": 131,
+"en": "Send combat golems to clear scouted Death Quests and bring back loot."
+},
+{
+"i": 132,
+"en": "You need a Blank Golem."
+},
+{
+"i": 133,
+"en": "Fleshsmith crafts blanks by draining HP (auto-chains until you stop or hit 1 HP). Switch jobs to imprint blanks into specialized golems."
+},
+{
+"i": 134,
+"en": "Build Heart Home (Mason) to unlock."
+},
+{
+"i": 135,
+"en": "Build all river dam segments to bring this generator online."
+}
+]

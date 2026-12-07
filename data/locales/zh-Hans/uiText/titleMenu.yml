@@ -1,0 +1,51 @@
+header:
+  gameTitle: "Gravend"
+  byline: "作者：FootoftheHare"
+  buildLabel: "构建"
+  blurb: "抢先体验开发中的游戏。"
+
+controller:
+  label: "手柄输入？"
+  title: "如果另一个游戏也在接收手柄输入，请关闭此项。"
+
+language:
+  title: "重新加载游戏，以应用可用的已翻译 YAML。"
+  english: "语言：英文"
+  zhHans: "语言：中文"
+
+intro:
+  chooseSlot: "选择一个栏位来开始新游戏、继续游戏或管理存档。"
+
+slots:
+  title: "存档栏位 {slotNumber}"
+  existingSaveAlert: "栏位 {slotNumber} 已经有存档。请先删除它，再开始新游戏。"
+  existingSaveNewGameBlocked: "请先删除此存档，才能开始新游戏"
+  noSaveData: "没有存档数据"
+  noSaveFound: "该栏位没有找到存档！"
+  deletePrompt: "输入 {token} 以永久删除栏位 {slotNumber} 中的存档。"
+  noSaveToExport: "没有可导出的存档"
+  noSaveToDelete: "没有可删除的存档"
+  saveSummary: "{timestamp} — {job} — 等级 {level}{ngPlus} — {tileName}"
+  ngPlusSuffix: " — NG+{runs}"
+
+buttons:
+  newGame: "新游戏"
+  continue: "继续"
+  export: "导出"
+  import: "导入"
+  delete: "删除"
+
+vanity:
+  title: "虚荣模式"
+  viewPoints: "查看虚荣点数"
+  shop: "虚荣商店"
+  continueRun: "继续虚荣挑战"
+  cashOutAndDelete: "结算并删除"
+  chooseCombatJob: "选择一个战斗职业"
+  startRun: "开始虚荣挑战"
+  noRunActive: "当前没有虚荣挑战"
+  description: >
+    虚荣挑战使用独立的挑战栏位，不能导入或导出。选择一个战斗职业，并在整轮挑战中坚持使用它： 其他职业无法在挑战期间解锁，通常也无法切换职业。结算会删除本轮挑战，并只为所选职业授予虚荣。 虚荣点数将来会用于购买外观奖励，但现在它主要只是用来炫耀！
+
+errors:
+  importFailed: "导入失败——代码无效。"

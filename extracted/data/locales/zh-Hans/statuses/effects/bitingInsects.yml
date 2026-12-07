@@ -1,0 +1,9 @@
+id: bitingInsects
+onExpire:
+- null
+- text: 嗡鸣声消退了。
+description: 蚊虫无孔不入。你的防御近乎瓦解。
+label: 蚊虫叮咬
+onApply:
+- null
+- text: ':bitingInsects: 虫群来袭。你无法建立起有效的防御。'

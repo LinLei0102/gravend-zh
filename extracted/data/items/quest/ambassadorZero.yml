@@ -1,0 +1,7 @@
+id: ambassadorZero
+name: Zero
+description: "Adding a decimal place is one use for it."
+category: consumable
+basePrice: 0
+use:
+  - action: openZeroStatModal

@@ -1,0 +1,15 @@
+id: giantSlimeBlessing
+label: Giant Slime’s Blessing
+description: "Your attacks coat foes in corrosive slime, causing them to lose 50% of their CURRENT HP each second. You must penetrate enemy defense."
+duration: 1800
+isPositive: true
+icon: ":giantSlimeBlessing:"
+
+onCombatTurn:
+  - action: chance
+    percent: 100
+    then:
+      - action: addEnemyStatus
+        statusId: slimeCoreToxic
+      - action: log
+        text: "Your Giant Slime's Blessing coats the enemy in corrosive slime!"

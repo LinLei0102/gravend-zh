@@ -1,0 +1,6 @@
+id: length
+name: Length
+description: |
+  A segment of distance resolved at the smallest meaningful scale.
+category: material
+basePrice: 0

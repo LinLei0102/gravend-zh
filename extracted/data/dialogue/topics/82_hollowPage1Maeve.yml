@@ -1,0 +1,13 @@
+topics:
+  - id: hollowPage1:maeve
+    label: "The First Page"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+
+          - name: inventoryAtLeast
+            args: { item: hollowPage1, count: 1 }

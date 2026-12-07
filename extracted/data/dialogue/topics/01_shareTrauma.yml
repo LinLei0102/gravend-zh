@@ -1,0 +1,48 @@
+topics:
+  - id: shareTrauma:elderMaeve
+    label: "Share Trauma"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: jobIs
+            args: { job: "Diplomat" }
+
+  - id: shareTrauma:amberMorel
+    label: "Share Trauma"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -3, y: -2 }
+          - name: jobIs
+            args: { job: "Diplomat" }
+
+  - id: shareTrauma:nightOwl
+    label: "Share Trauma"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -3, y: 0 }
+          - name: jobIs
+            args: { job: "Diplomat" }
+
+  - id: shareTrauma:monica
+    label: "Share Trauma"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 4, y: 1 }
+          - name: jobIs
+            args: { job: "Diplomat" }

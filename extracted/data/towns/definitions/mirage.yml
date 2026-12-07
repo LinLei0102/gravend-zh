@@ -1,0 +1,63 @@
+id: mirage
+name: Mirage
+description: |
+  No one here seems to know how they got here. Good coffee, though.
+npcs:
+  - id: barista
+    name: Joel
+    dialogueStarter: healing
+    condition:
+      type: questNotComplete
+      params:
+        questId: secondAssassination
+        stage: killBarista
+  - id: snowBunny
+    name: Monica
+    dialogueStarter: quest:desertSanctum
+shops:
+  - id: generalStore
+    name: Delightful Boutique
+    type: item
+    inventory:
+      - healingPotion
+      - megaPotion
+      - bandage
+  - id: clothingStore
+    name: Northwind Apparel
+    type: gear
+    inventory:
+      - thermalPants
+      - woolCoat
+      - furHat
+      - thermosOfCocoa
+      - cashmereScarf
+      - goldSword
+    prices:
+      thermalPants: 4000
+      woolCoat: 6000
+      furHat: 8000
+      thermosOfCocoa: 10000
+      cashmereScarf: 15000
+      goldSword: 50000000
+exits:
+  - direction: West
+    unlockedLabel: To the Oasis
+    destinationCoord: "3,1"
+  - direction: South
+    unlockedLabel: To the Scorched Dunes
+    destinationCoord: "4,0"
+  - direction: East
+    unlockedLabel: To the Plush Sands
+    destinationCoord: "5,1"
+  - direction: North
+    unlockedLabel: To Seams like It
+    destinationCoord: "4,2"
+
+propertiesForSale:
+  - id: iceStand
+    name: Snow Cone Stand
+    description: "They aren't even flavored!"
+    cost: 50000
+    currency: gold
+    dividendPerTick: 15
+    maxOwned: 10

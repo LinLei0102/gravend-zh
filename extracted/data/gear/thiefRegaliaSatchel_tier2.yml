@@ -1,0 +1,15 @@
+id: thiefRegaliaSatchel
+name: Thief Regalia Satchel
+heartWeight: 32
+slot: shield
+description: >-
+  This satchel is very clearly not stolen. Absolutely legitimate.  Conveniently doubles loot drop rates for the wearer.
+allowedJobs:
+  - Thief
+statBonus:
+  def: 4000
+  agi: 2000
+setId: thiefRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

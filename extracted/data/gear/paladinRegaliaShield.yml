@@ -1,0 +1,14 @@
+id: paladinRegaliaShield
+name: Paladin Regalia Shield
+heartWeight: 18
+slot: shield
+description: Polished to a mirror finish.  So you can stare at yourself out in combat.
+allowedJobs:
+  - Paladin
+statBonus:
+  str: 50
+  def: 2000
+setId: paladinRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

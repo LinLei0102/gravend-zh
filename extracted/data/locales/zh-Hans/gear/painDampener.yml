@@ -1,0 +1,3 @@
+id: painDampener
+name: 疼痛减弱器
+description: 防止物理攻击在你满血时瞬间杀死你，至少给你留下 1% 的生命值。

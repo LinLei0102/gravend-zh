@@ -1,0 +1,11 @@
+id: jobChangerFarmer
+name: Memory of Soil
+description: A memory that reminds you of the importance of deep roots and hard work. It feels like it could help you become a Farmer, regardless of whether you've unlocked the job or not.
+category: consumable
+basePrice: 0
+use:
+  - action: switchJob
+    job: Farmer
+    requireUnlocked: false
+    message: "You become a Farmer."
+    lockedMessage: "You don't yet understand the sigil's meaning."

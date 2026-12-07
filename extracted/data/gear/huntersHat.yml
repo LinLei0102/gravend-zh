@@ -1,0 +1,10 @@
+id: huntersHat
+name: Hunter's Hat
+heartWeight: 32
+slot: head
+description: >
+  A hat that keeps the sun out of your eyes while you're tracking prey.  Allows passive abilities like counterattack to trigger even if you take no damage.
+cosmicEffects:
+  - vaultSpecial
+grants:
+  - onPlayerDamagedOnAnyHit

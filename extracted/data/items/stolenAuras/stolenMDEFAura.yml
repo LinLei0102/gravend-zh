@@ -1,0 +1,8 @@
+id: stolenMDEFAura
+name: Aura of Magic Defense
+description: An aura of magic defense.  Stolen or farmed, it doesn't matter.  It just makes you more resistant to magic.
+category: aura
+basePrice: 2
+
+ownedStatBonus:
+  mdef: 1000000

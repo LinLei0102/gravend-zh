@@ -1,0 +1,18 @@
+id: sated5
+label: Deliciously Full
+description: "You feel deliciously full. (+250k HP per second.)"
+duration: 30
+isPositive: true
+icon: ":sated5:"
+
+onApply:
+  - action: log
+    text: "Your hunger eases."
+
+onTick:
+  - action: heal
+    amount: 250000
+
+onExpire:
+  - action: log
+    text: "You no longer feel deliciously full."

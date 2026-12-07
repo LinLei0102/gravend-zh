@@ -1,0 +1,13 @@
+id: chitinKiteShieldKnight
+name: Chitin Kite Shield
+heartWeight: 8
+slot: shield
+description: The artisan swore it took “three whole colonies” to make and charged accordingly.
+allowedJobs:
+  - Knight
+statBonus:
+  def: 1000
+setId: mycelialSeizureSet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

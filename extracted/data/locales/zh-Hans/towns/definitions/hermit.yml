@@ -1,0 +1,19 @@
+name: 隐士小屋
+description: 树林间的一座小木屋，住着一位隐居的隐士。
+exits:
+  East:
+    unlockedLabel: 前往峡谷之底
+  West:
+    unlockedLabel: 前往山隘
+  South:
+    unlockedLabel: 前往丰饶谷台地
+shops:
+- name: 隐士的种子铺
+- name: 隐士的水壶
+  offers:
+  - name: 冲泡死亡茶
+    description: 每种凋零之花各 100 → 10 死亡茶
+  - name: 冲泡生命茶
+    description: 4 份稀有供品 → 1 生命茶
+npcs:
+- name: 隐士

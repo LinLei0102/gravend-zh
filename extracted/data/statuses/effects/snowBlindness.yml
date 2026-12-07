@@ -1,0 +1,22 @@
+id: snowBlindness
+label: Snowblindness
+description: "The glare washes the world white. Your agility is nearly gone."
+duration: 0
+isPositive: false
+isPersistent: true
+icon: ":snowBlindness:"
+
+onApply:
+  - action: scaleStats
+    statusId: snowBlindness
+    stat: agi
+    factor: 0.05
+  - action: log
+    text: ":snowBlindness: The glare burns your eyes, and you stumble."
+
+onExpire:
+  - action: restoreStats
+    statusId: snowBlindness
+    stat: agi
+  - action: log
+    text: "Your footing steadies as your vision clears."

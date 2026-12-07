@@ -1,0 +1,8 @@
+id: cornMeal
+name: Corn Meal
+description: Ground corn, used as a food ingredient.  I suppose you could eat it raw, but why would you want to?  Heals 2 HP.
+category: food
+basePrice: 5
+use:
+  - action: heal
+    amount: 2

@@ -1,0 +1,9 @@
+id: shadowstepBuff
+onExpire:
+- null
+- text: 你重新现身。
+description: 你身形化作残影，获得 +300 闪避。移动途中不再遭遇敌人。
+label: 影步
+onApply:
+- null
+- text: ':shadowstepBuff: 你穿梭于暗影之中！'

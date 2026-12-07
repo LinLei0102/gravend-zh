@@ -1,0 +1,9 @@
+topics:
+- id: questOffer:scarecrowArmyIntro
+  label: 最后一课
+- id: quest:scarecrowArmyIntro_nightOwl
+  label: 安东尼记得你的生日
+- id: quest:scarecrowArmyIntro_monica
+  label: 夜鸮说让我来找你
+- id: questTurnIn:scarecrowArmyIntro
+  label: 莫妮卡说……

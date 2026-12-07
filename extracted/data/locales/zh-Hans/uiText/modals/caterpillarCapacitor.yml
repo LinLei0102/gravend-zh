@@ -1,0 +1,23 @@
+header:
+  eyebrow: 任务物品
+  title: 为电容器充能
+  spendPerCharge: 每次充能消耗 {power} 点能量。
+warnings:
+  inCombat: 战斗中无法为其充能。
+  missingCapacitor: 你已不再持有未充能的电容器。
+labels:
+  charge: 充能进度
+  power: 能量
+status:
+  needMorePower: 还需要 {power} 点能量。
+  fullyCharged: 已充满。
+autoCharge:
+  label: 窗口打开期间自动充能
+  active: 自动充能已开启。系统会等待能量达到 {power} 点，然后自动消耗。
+hint:
+  title: 提示
+  body: 阿尼说，充满后要把它带回给他，千万不要交给艾米……
+actions:
+  spendPower: 消耗能量
+  close: 关闭
+  back: 返回

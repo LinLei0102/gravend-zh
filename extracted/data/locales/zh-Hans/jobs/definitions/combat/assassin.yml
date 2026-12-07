@@ -1,0 +1,6 @@
+key: Assassin
+name: 刺客
+description: 暗影中的杀手。出手迅捷，在反击到来之前便已消失无踪。
+upgrades:
+- label: 幽灵
+- label: 收割者

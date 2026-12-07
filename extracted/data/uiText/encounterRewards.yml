@@ -1,0 +1,19 @@
+title: "Rewards & Drops"
+
+rewards:
+  gold: "Gold"
+  silver: "Silver"
+  xp: "XP"
+  ap: "AP"
+  reality: "Reality"
+
+messages:
+  westRewardsWithheld: "West rewards require being Real. Otherwise, rewards are withheld."
+
+drops:
+  heading: "Drops"
+  none: "None"
+  owned: "Owned"
+  steal: "Steal"
+  dropChance: "Drop"
+  quantity: "Quantity"

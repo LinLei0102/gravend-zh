@@ -1,0 +1,310 @@
+[
+{
+"i": 5395,
+"en": "Begin Mission"
+},
+{
+"i": 5396,
+"en": "Begin Puzzle"
+},
+{
+"i": 5397,
+"en": "Begin a Different Choice"
+},
+{
+"i": 5398,
+"en": "Berserker Golems"
+},
+{
+"i": 5399,
+"en": "Berserker missing-HP scaling (no armor restriction)."
+},
+{
+"i": 5400,
+"en": "Best"
+},
+{
+"i": 5401,
+"en": "Best depth"
+},
+{
+"i": 5402,
+"en": "Bet Type"
+},
+{
+"i": 5403,
+"en": "Bet:"
+},
+{
+"i": 5404,
+"en": "Between the Covers"
+},
+{
+"i": 5405,
+"en": "Bitter Cold"
+},
+{
+"i": 5406,
+"en": "Blacksmithing"
+},
+{
+"i": 5407,
+"en": "Blacksmiths"
+},
+{
+"i": 5408,
+"en": "Blank Golems:"
+},
+{
+"i": 5409,
+"en": "Blank Scrolls"
+},
+{
+"i": 5410,
+"en": "Blanks after imprint"
+},
+{
+"i": 5411,
+"en": "Blanks:"
+},
+{
+"i": 5412,
+"en": "Bleeding Edge"
+},
+{
+"i": 5413,
+"en": "Blessings"
+},
+{
+"i": 5414,
+"en": "Blinding Glare"
+},
+{
+"i": 5415,
+"en": "Blocked"
+},
+{
+"i": 5416,
+"en": "Blood Forge"
+},
+{
+"i": 5417,
+"en": "Body"
+},
+{
+"i": 5554,
+"en": "Combat timing:"
+},
+{
+"i": 5555,
+"en": "Combat will use normal simulation while these effects are active."
+},
+{
+"i": 5556,
+"en": "Combat-only ability, will not be useable from this armory."
+},
+{
+"i": 5557,
+"en": "Come-Out roll"
+},
+{
+"i": 5558,
+"en": "Coming Soon"
+},
+{
+"i": 5559,
+"en": "Command Tower"
+},
+{
+"i": 5560,
+"en": "Commons"
+},
+{
+"i": 5561,
+"en": "Communal Hearths"
+},
+{
+"i": 5562,
+"en": "Companions"
+},
+{
+"i": 5563,
+"en": "Compare stats"
+},
+{
+"i": 5564,
+"en": "Compass"
+},
+{
+"i": 5565,
+"en": "Complete"
+},
+{
+"i": 5566,
+"en": "Complete ✓"
+},
+{
+"i": 5567,
+"en": "Complete: Choose a Job"
+},
+{
+"i": 5568,
+"en": "Complete: Defeat Lurker"
+},
+{
+"i": 5569,
+"en": "Complete: Found a Stick"
+},
+{
+"i": 5570,
+"en": "Complete: Found a Town"
+},
+{
+"i": 5571,
+"en": "Complete: Kill Monsters"
+},
+{
+"i": 5572,
+"en": "Complete: Tutorial Quest"
+},
+{
+"i": 5573,
+"en": "Completed"
+},
+{
+"i": 5574,
+"en": "Composite"
+},
+{
+"i": 5575,
+"en": "Compress Coolant Cells"
+},
+{
+"i": 5576,
+"en": "Compress Giga Potions"
+},
+{
+"i": 5577,
+"en": "Compress Grenades"
+},
+{
+"i": 5578,
+"en": "Compress Healing Potions"
+},
+{
+"i": 5579,
+"en": "Compress Length → Ontologist's Mind"
+},
+{
+"i": 5580,
+"en": "Compress Mega Potions"
+},
+{
+"i": 5581,
+"en": "Compress Real Stone → Mind of the Hare"
+},
+{
+"i": 5582,
+"en": "Compress Reinforced Concrete"
+},
+{
+"i": 5583,
+"en": "Compress Steel Ingots"
+},
+{
+"i": 5584,
+"en": "Compress Steel Plates"
+},
+{
+"i": 5585,
+"en": "Compress Stone Blocks"
+},
+{
+"i": 5586,
+"en": "Compress Trout"
+},
+{
+"i": 5587,
+"en": "Compress matter into useful forms."
+},
+{
+"i": 5588,
+"en": "Compression Pattern"
+},
+{
+"i": 5589,
+"en": "Compressor"
+},
+{
+"i": 5590,
+"en": "Concrete Mixer"
+},
+{
+"i": 5591,
+"en": "Confirm Job"
+},
+{
+"i": 5592,
+"en": "Confirm Recalibration"
+},
+{
+"i": 8941,
+"en": "That room’s sat on your mind long enough. Here, something to keep the pressure in."
+},
+{
+"i": 8942,
+"en": "Hopefully those help a bit.  Give you something to listen to, at least."
+},
+{
+"i": 8943,
+"en": "If you’re still going back in, I can’t help you."
+},
+{
+"i": 8944,
+"en": "I'm going to go ahead and give you these socks.  Someone was bound to.  You can call them slippers if that makes you feel better."
+},
+{
+"i": 8945,
+"en": "That’s it. That’s the payout."
+},
+{
+"i": 8946,
+"en": "Maybe you can find some use for it."
+},
+{
+"i": 8947,
+"en": "Dream Hill, eh? Inverted mound full of ants."
+},
+{
+"i": 8948,
+"en": "Five clears gets you paid first. You're not there yet."
+},
+{
+"i": 8949,
+"en": "You’ve cleared Dream Hill at least five times."
+},
+{
+"i": 8950,
+"en": "First bounty’s paid. Next mark is twenty-five clears."
+},
+{
+"i": 8951,
+"en": "Past that, you start dreaming in mandibles."
+},
+{
+"i": 8952,
+"en": "Twenty-five clears. Ants don’t scare you anymore."
+},
+{
+"i": 8953,
+"en": "Claim your 25-clear bounty while you’re still you."
+},
+{
+"i": 8954,
+"en": "Second bounty’s paid. Next mark is one hundred clears."
+},
+{
+"i": 8955,
+"en": "Don’t ask what I think that says about you."
+}
+]

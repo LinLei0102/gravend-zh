@@ -1,0 +1,8 @@
+id: blackHoleSun
+name: Black Hole Sun
+heartWeight: 99
+slot: weapon
+description: >
+  And I'll hear you scream again.
+grantsAbilities:
+  - indisposed

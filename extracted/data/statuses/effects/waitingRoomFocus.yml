@@ -1,0 +1,21 @@
+id: waitingRoomFocus
+label: Waiting Room Focus
+description: "Your MAG increases by 0.5% for every Waiting Room clear."
+icon: ":waitingRoomFocus:"
+duration: 0
+isPositive: true
+isPersistent: true
+
+onApply:
+  - action: scaleStatsByDeathQuestClears
+    stat: mag
+    perClearPercent: 0.5
+    deathQuestId: waitingRoomDQD
+  - action: log
+    text: "You start actually reading the fine print."
+
+onExpire:
+  - action: restoreStats
+    stat: mag
+  - action: log
+    text: "You close the magazine and your mind wanders."

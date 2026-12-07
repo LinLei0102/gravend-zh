@@ -1,0 +1,12 @@
+id: owlFeather
+name: Owl Feather
+description: Feather from a real owl.  A REAL owl.  You feel less wise and more alone just holding it, somehow.
+category: consumable
+basePrice: 10000
+tags:
+  - real
+  - feather
+use:
+  - action: gainReality
+    amount: 1
+    message: "Reality seeps into you. (+1 Reality)"

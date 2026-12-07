@@ -1,0 +1,10 @@
+id: chefApron
+name: Chef's Apron
+heartWeight: 2
+slot: body
+description: Messy apron, clean sleeves.  That is the mark of a Chef! +20 Cooking Bonus.
+allowedJobs:
+  - Chef
+cookingBonus: 20
+cosmicEffects:
+  - vaultBonuses

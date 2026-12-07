@@ -1,0 +1,9 @@
+id: stoneSkinSetBonus
+onExpire:
+- null
+- text: 你的皮肤恢复正常，防御也软化了。
+onApply:
+- null
+- text: 你的皮肤坚硬如石，而且相当显眼。
+label: 石肤套装加成
+description: 防御力 +50%，并且你看上去像一尊风情万种的雕像。

@@ -1,0 +1,15 @@
+id: rabbitTreat
+name: Rabbit Treat
+tags:
+  - petTreat
+description: >
+  Crunchy greens and sweet roots, for a very lucky Rabbit.  Reduces Lucky Rabbit cooldown by 10 minutes.
+category: consumable
+basePrice: 0
+use:
+  - action: petCooldown
+    petId: rabbit
+    mode: reduce
+    reduceByTicks: 6000
+    message: "The rabbit nibbles.  It's too cute, should be illegal."
+    failMessage: "They’re already ready."

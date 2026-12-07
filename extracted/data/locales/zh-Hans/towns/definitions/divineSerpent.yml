@@ -1,0 +1,9 @@
+name: 神圣之蛇
+description: ¿¿¿¿¿¿¿
+exits:
+  South:
+    unlockedLabel: 前往第七隘口
+  North:
+    lockedLabel: 前往第六隘口
+shops:
+- name: 毒蛇之涎

@@ -1,0 +1,11 @@
+id: ghostShirt
+name: Ghost Shirt
+heartWeight: 52
+slot: body
+description: The Stranger said he wanted to see you in this.  At least it's comfortable.
+statBonus:
+  eva: 400000000
+setId: assassinRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

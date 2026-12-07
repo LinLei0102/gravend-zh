@@ -1,0 +1,12 @@
+id: contractTier1
+name: "Contract, Tier 1"
+description: >
+  Seals a contract with a random Tier 1 foe. While the contract is active, you deal 10× damage to that target.  You will receive a reward of 10 Assassin Tokens upon completion. You cannot accept another contract until this one is fulfilled.
+category: consumable
+tags:
+  - contract
+basePrice: 1000
+use:
+  - action: startContract
+    tier: 1
+    message: "You sign a Tier 1 contract. The ink crawls toward a distant name..."

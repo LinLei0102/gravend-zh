@@ -1,0 +1,7 @@
+id: halfTruth
+name: Half-Truth
+heartWeight: 99
+slot: accessory
+description: "Unreal Enemies in the West are Half as Strong.  Or perhaps less Strong than that."
+grants:
+  - { tag: halveRealModeScaling, when: equipped }

@@ -1,0 +1,5 @@
+id: liminalLostWages
+label: 白做工
+description: 这里的账簿上没有你的名字。你的任何倍数都不被计入。
+onApply:
+- text: 账簿上没有任何关于你加成的记录。

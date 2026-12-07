@@ -1,0 +1,21 @@
+key: Accountant
+name: Accountant
+type: administration
+description: |
+  Masters of numbers and ledgers, Accountants ensure the financial health of organizations through meticulous record-keeping and analysis.
+abilities:
+  - id: "accountantCounterfeit"
+    type: "Active"
+    cost: 1000000000
+  - id: "accountantCounterfeitBulk"
+    type: "Active"
+    cost: 50000000000
+statGrowth:
+  str: 0
+  mag: 0
+  sta: 0
+  agi: 0
+  def: 0
+  mdef: 0
+  eva: 0
+  meva: 0

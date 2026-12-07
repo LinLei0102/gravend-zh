@@ -1,0 +1,47 @@
+topics:
+  - id: questOffer:healerTour
+    label: A Question of Healing
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: -1
+              y: 1
+          - name: questCompleted
+            args:
+              id: slimeEssenceRetrieval
+              type: side
+          - name: questNotActive
+            args:
+              id: healerTour
+              type: side
+          - name: questNotCompleted
+            args:
+              id: healerTour
+              type: side
+  - id: quest:healerTour
+    label: Questions of Life
+    unlockedByDefault: false
+    condition:
+      name: questActive
+      args:
+        id: healerTour
+        type: side
+  - id: questComplete:healerTour
+    label: Questions of Life
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: -1
+              y: 1
+          - name: questCompleted
+            args:
+              id: healerTour
+              type: side

@@ -1,0 +1,5 @@
+id: stone
+name: Stone
+description: A hard, solid substance found in the ground.
+category: material
+basePrice: 1

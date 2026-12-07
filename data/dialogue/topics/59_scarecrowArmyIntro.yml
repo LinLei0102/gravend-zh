@@ -1,0 +1,62 @@
+topics:
+  - id: questOffer:scarecrowArmyIntro
+    label: "One Last Lesson"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questCompleted
+            args: { id: emptyEngineeringIntro, type: main }
+          - name: questNotActive
+            args: { id: scarecrowArmyIntro, type: main }
+          - name: questNotCompleted
+            args: { id: scarecrowArmyIntro, type: main }
+
+  - id: quest:scarecrowArmyIntro_nightOwl
+    label: "Anthony Remembers your Birthday"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -3, y: 0 }
+          - name: questActive
+            args: { id: scarecrowArmyIntro, type: main }
+          - name: questStageNotComplete
+            args: { id: scarecrowArmyIntro, stageId: talkToNightOwl }
+
+  - id: quest:scarecrowArmyIntro_monica
+    label: "The Night Owl said I should talk to you"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 4, y: 1 }
+          - name: questActive
+            args: { id: scarecrowArmyIntro, type: main }
+          - name: questStageComplete
+            args: { id: scarecrowArmyIntro, stageId: talkToNightOwl }
+          - name: questStageNotComplete
+            args: { id: scarecrowArmyIntro, stageId: talkToMonica }
+
+  - id: questTurnIn:scarecrowArmyIntro
+    label: "Monica said..."
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: scarecrowArmyIntro, type: main }
+          - name: questStageComplete
+            args: { id: scarecrowArmyIntro, stageId: talkToMonica }
+          - name: questNotCompleted
+            args: { id: scarecrowArmyIntro, type: main }

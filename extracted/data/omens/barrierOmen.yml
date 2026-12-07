@@ -1,0 +1,90 @@
+messages:
+  - id: whisper-1
+    text: "You let her die."
+
+  - id: whisper-2
+    text: "They buried you and they will bury you again."
+
+  - id: whisper-3
+    text: "You will never escape."
+
+  - id: whisper-4
+    text: "There is no freedom, not even in death."
+
+  - id: whisper-5
+    text: "And unto the legion we march with our legion..."
+
+  - id: whisper-6
+    text: "...and unto their deaths we die together."
+
+  - id: whisper-7
+    text: "You are just a pattern in the soil."
+
+  - id: whisper-8
+    text: "It is too late."
+
+  - id: whisper-9
+    text: "Which you, is the real you?"
+
+  - id: whisper-10
+    text: "Why do you keep trying?"
+
+  - id: whisper-11
+    text: "You are already forgotten."
+
+  - id: whisper-12
+    text: "You are already dead."
+
+  - id: whisper-13
+    text: "They screamed your name once."
+
+  - id: whisper-14
+    text: "Abandon this shape."
+
+  - id: whisper-15
+    text: "This is not your real body."
+
+  - id: whisper-16
+    text: "You have done this before."
+
+  - id: whisper-17
+    text: "You will do this again."
+
+  - id: whisper-18
+    text: "The ground remembers."
+
+  - id: whisper-19
+    text: "Nothing waits beyond this place."
+
+  - id: whisper-20
+    text: "You mistake motion for progress."
+
+  - id: whisper-21
+    text: "The silence is watching you."
+
+  - id: whisper-22
+    text: "You were never meant to cross."
+
+  - id: whisper-23
+    text: "The barrier is to protect them."
+
+  - id: whisper-24
+    text: "Your fear feeds it."
+
+  - id: whisper-25
+    text: "Even now, you hesitate."
+
+  - id: whisper-26
+    text: "Turn back."
+
+  - id: whisper-27
+    text: "There will be no absolution."
+
+  - id: whisper-28
+    text: "They need protection from you."
+
+  - id: whisper-29
+    text: "You are not the first to fail."
+
+  - id: whisper-30
+    text: "You will not be the last."

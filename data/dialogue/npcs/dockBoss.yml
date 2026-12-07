@@ -1,0 +1,185 @@
+npcId: dockBoss
+entries:
+  - topicId: background
+    text: |
+      "I used to work on these docks."
+
+      He takes off his hat, and shifts it in his hands.
+
+      "Unions been on strike you know.  Years now."
+
+      He looks out over the black water.
+
+      "I'm down on my luck, it's tough."
+
+      He puts his hat back on.
+
+      "Gina, my wife, she works at the diner all day, you know.  But it's not enough."
+
+      He looks you in the eye.
+
+  - topicId: quest:rynnSisterPursuit
+    text: |
+      "Rynn?"
+
+      "Girl from the Langar?"
+
+      He takes off his hat. Turns it once in his hands.
+
+      "Yeah. I knew her."
+
+      "Not well."
+
+      "She was for the Union, sure."
+
+      He lowers his voice.
+
+      "But the Prophet’s wrong."
+
+      "Rynn wasn’t there when the strikebreakers came."
+
+      "I was."
+
+      "She wasn’t."
+
+      "Heard later she’d gotten herself mixed up in some deal."
+
+      "Bad one."
+
+      "Wrong people."
+
+      "That’s Silver for you."
+
+      He puts his hat back on.
+
+      "Ask Vell."
+    acceptButtonText: "I'll find Vell"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args: { id: rynnSisterPursuit, type: side }
+          - name: questStageComplete
+            args: { id: rynnSisterPursuit, stageId: talkToProphet }
+          - name: questStageNotComplete
+            args: { id: rynnSisterPursuit, stageId: talkToDockBoss }
+    effect:
+      - name: completeQuestStage
+        args: { id: rynnSisterPursuit, stageId: talkToDockBoss }
+      - name: revealQuestStage
+        args: { id: rynnSisterPursuit, stageId: talkToVell }
+      - name: addStepLog
+        args:
+          msg: "Tommy says Rynn wasn't there when the strikebreakers attacked. He heard she later died after a deal went wrong, and sent you to Vell."
+
+  - topicId: quest:rynnSisterPursuit
+    text: |
+      "Rynn?"
+
+      He flinches at the name.
+
+      "Yeah. She's dead."
+
+      "But it wasn't union busters."
+
+      He leans in, voice low.
+
+      "Bad deal. Wrong buyer. Someone wanted her quiet."
+
+      "If you want names, you talk to Vell."
+    acceptButtonText: "I'll find Vell"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: rynnSisterPursuit, type: side }
+          - name: questStageComplete
+            args: { id: rynnSisterPursuit, stageId: talkToProphet }
+          - name: questStageNotComplete
+            args: { id: rynnSisterPursuit, stageId: talkToDockBoss }
+    effect:
+      - name: completeQuestStage
+        args: { id: rynnSisterPursuit, stageId: talkToDockBoss }
+      - name: revealQuestStage
+        args: { id: rynnSisterPursuit, stageId: talkToVell }
+      - name: addStepLog
+        args:
+          msg: "Tommy says Rynn really is dead, but not from union busters.  She died over a bad deal. He sent you to Vell."
+
+  - topicId: quest:rynnSisterPursuit
+    text: |
+      "I already told you more than I should have."
+
+      "Ask Vell in the Market."
+
+      "She might remember something. It's safer for me to forget."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args: { id: rynnSisterPursuit, type: side }
+          - name: questStageComplete
+            args: { id: rynnSisterPursuit, stageId: talkToDockBoss }
+          - name: questStageNotComplete
+            args: { id: rynnSisterPursuit, stageId: talkToVell }
+
+  - topicId: quest:rynnSisterPursuit
+    text: |
+      "Vell knows the city's price tags."
+
+      "She'll know who got paid."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: rynnSisterPursuit, type: side }
+          - name: questStageComplete
+            args: { id: rynnSisterPursuit, stageId: talkToDockBoss }
+          - name: questStageNotComplete
+            args: { id: rynnSisterPursuit, stageId: talkToVell }
+
+  - topicId: quest:aNewLook
+    text: |
+      "Spare parts?"
+
+      Tommy squints at you like you're a paycheck written in blood.
+
+      "I mean, for the right price, I might have some things lying around."
+
+    acceptButtonText: "..."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: aNewLook, type: side }
+          - name: questStageNotComplete
+            args: { id: aNewLook, stageId: talkToDockBoss }
+          - name: questStageComplete
+            args: { id: aNewLook, stageId: talkToProphet }
+    choices:
+      - label: "Walk away"
+        effect:
+          - name: closeDialogue
+
+      - label: "Kill Tommy and take what you need"
+        effect:
+          - name: completeQuestStage
+            args: { id: aNewLook, stageId: talkToDockBoss }
+
+          - name: revealQuestStage
+            args: { id: aNewLook, stageId: talkToVell }
+
+          - name: addStepLog
+            args:
+              msg: "You took more than spare parts from Tommy, but between the two you can sew something new together.  You should head to the Market and see about an Alias."
+
+          - name: closeDialogue

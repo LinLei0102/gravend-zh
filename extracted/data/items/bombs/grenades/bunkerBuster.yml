@@ -1,0 +1,23 @@
+id: bunkerBuster
+name: Bunker Buster
+description: >
+  A grenade sealed inside an unreasonable amount of reinforced concrete. If you need to bust a bunker, sometimes you need to provide the bunker to bust. Adds 10 kills to the current tile, then kills you. Chemists only.
+category: consumable
+basePrice: 1000000000
+
+allowedJobs:
+  - Chemist
+
+tags:
+  - bomb
+
+use:
+  - action: addTileKills
+    quantity: 10
+    message: "🧨💥 You throw a literal bunker. And bust it. {tileCoord} gains +{quantityRaw} kills."
+    toastMessage: "Bunker Buster. (+{quantityRaw} tile kills)"
+    toastDurationMs: 1400
+
+  - action: killPlayer
+    immediateRespawn: true
+    message: "🧨💥 You were standing much too close to the Bunker Buster."

@@ -1,0 +1,11 @@
+id: antStrap
+name: Ant Strap
+heartWeight: 18
+slot: accessory
+description: Very sturdy belt, made of Chitin.
+statBonus:
+  def: 2000
+setId: antDanceSet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

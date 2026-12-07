@@ -1,0 +1,73 @@
+topics:
+  - id: questOffer:cruelArtillery
+    label: "Your plan failed."
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+
+          - name: questCompleted
+            args: { id: labGiantJob, type: side }
+
+          - name: questNotActive
+            args: { id: cruelArtillery, type: side }
+
+          - name: questNotCompleted
+            args: { id: cruelArtillery, type: side }
+
+          - name: lacksPerk
+            args: { id: cruelDoctrine }
+
+  - id: questOffer:cruelArtilleryFastPath
+    label: "We have danced this dance before."
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+
+          - name: questCompleted
+            args: { id: labGiantJob, type: side }
+
+          - name: questNotActive
+            args: { id: cruelArtillery, type: side }
+
+          - name: questNotCompleted
+            args: { id: cruelArtillery, type: side }
+
+          - name: hasPerk
+            args: { id: cruelDoctrine }
+
+  - id: questTurnIn:cruelArtillery
+    label: "What did that change?"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+
+          - name: questActive
+            args: { id: cruelArtillery, type: side }
+
+          - name: or
+            args:
+              conditions:
+                - name: cruelArtilleryUpgradeLevelAtLeast
+                  args:
+                    id: cruelDoctrine
+                    level: 1
+
+                - name: hasPerk
+                  args: { id: cruelDoctrine }
+
+          - name: questStageNotComplete
+            args:
+              id: cruelArtillery
+              stageId: returnToStranger

@@ -1,0 +1,6 @@
+id: uranium
+name: Uranium
+description: >
+  A dense, radioactive metal. Dangerous in its raw form.
+category: material
+basePrice: 5000

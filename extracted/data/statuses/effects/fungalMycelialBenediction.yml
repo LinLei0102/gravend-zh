@@ -1,0 +1,14 @@
+id: fungalMycelialBenediction
+label: Mycelial Benediction
+description: "The colony takes root in living and dying tissue alike. Each second, it claims 5% of your maximum and current HP."
+duration: 5
+isPositive: true
+icon: ":mushroom:"
+
+onTick:
+  - action: percentHpDamage
+    percent: 5
+    icon: ":mushroom:"
+  - action: percentCurrentHpDamage
+    percent: 5
+    icon: ":mushroom:"

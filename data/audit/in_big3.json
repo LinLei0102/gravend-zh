@@ -1,0 +1,522 @@
+[
+{
+"i": 0,
+"en": "Time is already stopped."
+},
+{
+"i": 1,
+"en": "Only a Flesh Merchant has the contacts for this kind of transaction."
+},
+{
+"i": 2,
+"en": "A new Blank Golem has been delivered to your workshop."
+},
+{
+"i": 3,
+"en": "Defeat at least one enemy on this tile before using Ten Thousand Steps."
+},
+{
+"i": 4,
+"en": "Some of You May Die cannot be used on Lurkers."
+},
+{
+"i": 5,
+"en": "Distilled 1 Giga Potion."
+},
+{
+"i": 6,
+"en": "Bound 1 Metaphysical Tome."
+},
+{
+"i": 7,
+"en": "Only a corrupted Temple can receive this rite."
+},
+{
+"i": 8,
+"en": "This temple is already cleansed."
+},
+{
+"i": 9,
+"en": "This tile is already cleansed."
+},
+{
+"i": 10,
+"en": "Worship Self can only be used on Barrier tiles."
+},
+{
+"i": 11,
+"en": "This Barrier tile cannot be cleansed."
+},
+{
+"i": 12,
+"en": "Cannot use Push On during combat."
+},
+{
+"i": 13,
+"en": "Choose a movement direction first."
+},
+{
+"i": 14,
+"en": "Push On can't be used right now (no steps remaining)."
+},
+{
+"i": 15,
+"en": "ABILITY SUPPRESSED ! Temporal drift here prevents all active abilities."
+},
+{
+"i": 16,
+"en": "ABILITY SUPPRESSED! Even depths of Empty silence all active abilities."
+},
+{
+"i": 17,
+"en": "Active abilities are suppressed here."
+},
+{
+"i": 18,
+"en": "Reality stirs, but you remain unchanged."
+},
+{
+"i": 19,
+"en": "Depth escrow was restored and the invalid run was ended."
+},
+{
+"i": 20,
+"en": "Malformed Depth run state was discarded because it contained no readable escrow."
+},
+{
+"i": 21,
+"en": "Unsupported Depth run version was frozen with its raw escrow preserved."
+},
+{
+"i": 22,
+"en": "Each turn: optionally Repress one card, Manifest or Invoke one card, and Set one free Trap."
+},
+{
+"i": 23,
+"en": "Night Owl pockets your gold and slides some silver your way."
+},
+{
+"i": 24,
+"en": "Night Owl takes the silver and returns some gold to you with a nod."
+},
+{
+"i": 25,
+"en": "A bundle of reactor-ready fuel rods drops into your hands."
+},
+{
+"i": 26,
+"en": "A pulse from the outer barrier bends the magic and throws you back to its edge."
+},
+{
+"i": 27,
+"en": "Popper's transportation arrangements appear to have fallen through."
+},
+{
+"i": 28,
+"en": "Please leave me to my work."
+},
+{
+"i": 29,
+"en": "Hi, I'm Amie. Welcome to Kem!"
+},
+{
+"i": 30,
+"en": "And the River Queen won't trade with us."
+},
+{
+"i": 31,
+"en": "If the Queen remembers steel… then maybe the war-towns can pretend they're towns again."
+},
+{
+"i": 32,
+"en": "We still need power."
+},
+{
+"i": 33,
+"en": "How familiar are you with zero-point energy derived from the residual interference patterns of an impenetrable metaphysical barrier?"
+},
+{
+"i": 34,
+"en": "When the Barrier went up, all that leftover potential got scraped off the world."
+},
+{
+"i": 35,
+"en": "Pressure, motion, intent. All that force, nowhere to go."
+},
+{
+"i": 36,
+"en": "And they kept sending us more orders for armor, always more advanced designs."
+},
+{
+"i": 37,
+"en": "Well we can't make power armor without power, can we?"
+},
+{
+"i": 38,
+"en": "Regardless, two lifetimes ago the barrier goes down, and our power plants all just… quit."
+},
+{
+"i": 39,
+"en": "But they send us more orders, and we can't feed the larvae without fulfilling them."
+},
+{
+"i": 40,
+"en": "But I've got an idea.  I just need someone to help me gather the materials."
+},
+{
+"i": 41,
+"en": "We build a new power plant, one that can draw energy from the power of matter itself."
+},
+{
+"i": 42,
+"en": "Most of this stuff is pretty basic, but Steel Plates and Coolant Cells might be tricky."
+},
+{
+"i": 43,
+"en": "Especially because Steel is a lost memory here in Kem.  The Coolant Cells though, I've heard you can extract from Nuclear Trolls."
+},
+{
+"i": 44,
+"en": "A power plant is just a promise until it has weight."
+},
+{
+"i": 45,
+"en": "Bring me what I asked for. Then we talk diagrams."
+},
+{
+"i": 46,
+"en": "For something you can't even use yourself."
+},
+{
+"i": 47,
+"en": "Sometimes you think there's a reason for something, a reason to do something."
+},
+{
+"i": 48,
+"en": "A reason to stay somewhere."
+},
+{
+"i": 49,
+"en": "But there isn't."
+},
+{
+"i": 50,
+"en": "I digress, for some reason I was thinking about the past, and the past should stay where it is."
+},
+{
+"i": 51,
+"en": "What you need is refinement. Alignment. Containment."
+},
+{
+"i": 52,
+"en": "Arnie handles that, I miss him sometimes, I really do but it wasn't meant to be."
+},
+{
+"i": 53,
+"en": "Kern still has the presses. Conversion furnaces. The tools for turning heavy stone into something polite."
+},
+{
+"i": 54,
+"en": "Or something incredibly impolite, when the orders come down.  But we all craft what we must."
+},
+{
+"i": 55,
+"en": "Talk to him. Tell him I sent you."
+},
+{
+"i": 56,
+"en": "And tell him I miss him.  No, wait, no you don't need to mention me. Just ask for fuel rods."
+},
+{
+"i": 57,
+"en": "I know why he stole it, and I don't hate him."
+},
+{
+"i": 58,
+"en": "I could never hate my first love.  But logic is the most important thing."
+},
+{
+"i": 59,
+"en": "But if you give it to me… I can use it to get OUR factories online."
+},
+{
+"i": 60,
+"en": "And I will give you a shield such as you have never seen before."
+},
+{
+"i": 61,
+"en": "He was a traitor in the end, but she said it wasn't his fault, not really.  She defended him to her dying day."
+},
+{
+"i": 62,
+"en": "She blamed that circle of rich snobs in Mirage, I guess they got what was coming to them?"
+},
+{
+"i": 63,
+"en": "I do miss watching the sun setting behind the mountains."
+},
+{
+"i": 64,
+"en": "Mother was a good person, but she was a little… dramatic.  I don't know how much of anything is true, and I've learned to stop caring."
+},
+{
+"i": 65,
+"en": "I really didn't know what to say at her eulogy."
+},
+{
+"i": 66,
+"en": "I was still in my apprenticeship when he left the first time, and went West into the Mountains."
+},
+{
+"i": 67,
+"en": "He politely listened, stood up from the table, and said he needed to go for a walk.  He never came back."
+},
+{
+"i": 68,
+"en": "If I can just..."
+},
+{
+"i": 69,
+"en": "No, no, the housing is wrong."
+},
+{
+"i": 70,
+"en": "A first kiss is small, but it can be beautiful. A single flower, a single note, a single word."
+},
+{
+"i": 71,
+"en": "I don't claim to know everything, it doesn't matter how much I've studied."
+},
+{
+"i": 72,
+"en": "We had a portal once, a gateway through time and space.  It was not a small thing."
+},
+{
+"i": 73,
+"en": "To be honest, it wasn't beautiful either. It was a cruel, evil device used for military logistics."
+},
+{
+"i": 74,
+"en": "But it let me see him.  It let me talk to him.  It let me show him what I was working on. It let me understand what he was going through."
+},
+{
+"i": 75,
+"en": "I want to build something like it, I have the skill, I have mother's notes.  Thanks to you I have the power now."
+},
+{
+"i": 76,
+"en": "I just need to know one thing."
+},
+{
+"i": 77,
+"en": "Did you actually find it?"
+},
+{
+"i": 78,
+"en": "That may be the single most valuable material in the world right now."
+},
+{
+"i": 79,
+"en": "Place it on the dolly here."
+},
+{
+"i": 80,
+"en": "Not solve it, obviously, but isolate it."
+},
+{
+"i": 81,
+"en": "If the lattice holds the shape, I can force the field to hold the opening."
+},
+{
+"i": 82,
+"en": "Or I can prove, conclusively and forever, that I have built an extraordinarily expensive disappointment."
+},
+{
+"i": 83,
+"en": "I can't do it, I can't risk it.  I need you to do it."
+},
+{
+"i": 84,
+"en": "Say a prayer for me, and pull the lever when you're ready."
+},
+{
+"i": 85,
+"en": "Well, I guess that answers the question of whether or not I could build it."
+},
+{
+"i": 86,
+"en": "But I was never suited to the navigation problem."
+},
+{
+"i": 87,
+"en": "But transit needs a destination, I thought my math..."
+},
+{
+"i": 88,
+"en": "To open a portal is only half mathematics. The other half is address resolution."
+},
+{
+"i": 89,
+"en": "And I had what!?  I had the notes my mother left me, from a world that doesn't exist anymore, and a vague memory."
+},
+{
+"i": 90,
+"en": "I could generate the pulse. I could force the opening. I could even hold the topology together for a fraction of a second."
+},
+{
+"i": 91,
+"en": "But without a navigational solution, the system had nowhere true to go."
+},
+{
+"i": 92,
+"en": "So the machine did the only sane thing."
+},
+{
+"i": 93,
+"en": "It refused transit and preserved the viable structure."
+},
+{
+"i": 94,
+"en": "Hi, I'm Arnie. Welcome to Kern!"
+},
+{
+"i": 95,
+"en": "We had an unlimited supply of steel and power before the barrier went down."
+},
+{
+"i": 96,
+"en": "Bring steel back into the world, and Kern will do the rest."
+},
+{
+"i": 97,
+"en": "Steel first. Then we talk about the rest of the world remembering how to breathe."
+},
+{
+"i": 98,
+"en": "Steel is only half the throat."
+},
+{
+"i": 99,
+"en": "But I can't seem to get it right. Could you help me find someone to write it for me?"
+},
+{
+"i": 100,
+"en": "I've drafted something, but it's... rough."
+},
+{
+"i": 101,
+"en": "If you can get that letter written and delivered, I'll make you those fuel rods."
+},
+{
+"i": 102,
+"en": "Did she... understand?"
+},
+{
+"i": 103,
+"en": "Thank you, that's more than I could have hoped for."
+},
+{
+"i": 104,
+"en": "While we're at it... maybe we can find a way to make the world a little less broken, yeah?"
+},
+{
+"i": 105,
+"en": "We don't get any orders for muskets anymore, if you have an army that needs equipping... they're yours for the taking."
+},
+{
+"i": 106,
+"en": "Of course, only those with faith in better days can wield them properly."
+},
+{
+"i": 107,
+"en": "Did she respond?"
+},
+{
+"i": 108,
+"en": "Bring me uranium."
+},
+{
+"i": 109,
+"en": "It fights being useful."
+},
+{
+"i": 110,
+"en": "But I can make it behave."
+},
+{
+"i": 111,
+"en": "One unit in."
+},
+{
+"i": 112,
+"en": "One hundred rods out."
+},
+{
+"i": 113,
+"en": "Bring them over to my Press, and we can get to work."
+},
+{
+"i": 114,
+"en": "Amie thinks armor solves everything."
+},
+{
+"i": 115,
+"en": "Weapons end arguments."
+},
+{
+"i": 116,
+"en": "I've been helping you, offering to anyway, making fuel rods and all that."
+},
+{
+"i": 117,
+"en": "Charge this capacitor, and I'll make you a weapon that hums with power."
+},
+{
+"i": 118,
+"en": "Just bring it straight back to me if you can manage to get it charged, don't tell Amie about it."
+},
+{
+"i": 119,
+"en": "Is it actually charged?"
+},
+{
+"i": 120,
+"en": "Just make sure to give it to me when it is ready. Please."
+},
+{
+"i": 121,
+"en": "But I tried, I said what I could, and I thought."
+},
+{
+"i": 122,
+"en": "But she didn't want to protect what we had."
+},
+{
+"i": 123,
+"en": "That's all you need, that's all you ever need, if a thing has been done, then it can be done again."
+},
+{
+"i": 124,
+"en": "Not boiling water, not splitting atoms, not bending light, but power.  Infinite power.  That's what I need to close the distance to her."
+},
+{
+"i": 125,
+"en": "I heard there is an Onology Professor in the city, one of the last Scholars left honestly, but maybe my only shot at this."
+},
+{
+"i": 126,
+"en": "I need an Impossible Material, something dense enough to survive the pulse."
+},
+{
+"i": 127,
+"en": "It's not done, I mean maybe it is, just the last ten percent, but of course the last ten percent is the hardest part."
+},
+{
+"i": 128,
+"en": "If you want to watch, I could use the emotional support."
+},
+{
+"i": 129,
+"en": "Please, just press the button for me.  If this fails, well nothing lost I suppose, nothing but potential futures."
+}
+]

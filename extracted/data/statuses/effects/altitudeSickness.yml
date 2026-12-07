@@ -1,0 +1,22 @@
+id: altitudeSickness
+label: Altitude Sickness
+description: "Thin air makes your head swim. Your magic evasion is nearly gone."
+duration: 0
+isPositive: false
+isPersistent: true
+icon: ":altitudeSickness:"
+
+onApply:
+  - action: scaleStats
+    statusId: altitudeSickness
+    stat: meva
+    factor: 0.05
+  - action: log
+    text: "⛰️ The thin air makes you dizzy."
+
+onExpire:
+  - action: restoreStats
+    statusId: altitudeSickness
+    stat: meva
+  - action: log
+    text: "You breathe easier as the air thickens."

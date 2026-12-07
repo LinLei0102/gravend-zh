@@ -1,0 +1,5 @@
+id: liminalShiftChange
+label: 换班
+description: 你的班次结束了。你无法施法。
+onApply:
+- text: 时钟把你打了下班卡。不能再施法了。

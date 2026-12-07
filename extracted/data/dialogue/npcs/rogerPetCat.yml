@@ -1,0 +1,17 @@
+npcId: rogerPetCat
+entries:
+  - topicId: background
+    text: |
+      The cat is sitting exactly where you were planning to stand.
+
+      It blinks slowly at you, unbothered by your presence.
+
+  - topicId: petTricks
+    text: |
+      The cat stares at you.
+    acceptButtonText: "Stare back."
+    effect:
+      - name: catGrantRealityAndXP
+        args:
+          amount: 2000
+      - name: closeDialogue

@@ -1,0 +1,9 @@
+id: berserkerRage20x
+onApply:
+- null
+- text: 你舔了舔纹身，把它贴了在身上。力量 ×20。
+onExpire:
+- null
+- text: 当那股不可思议的力量褪去，世界猛然恢复了清晰。
+description: 力量提升二十倍。
+label: 狂战士之力（20 倍）

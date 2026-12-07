@@ -1,0 +1,34 @@
+id: crackedInfernoBurn
+label: Sacred Napalm
+description: "Sacred napalm anoints your body with power. Gain 1,000,000 to every combat stat, but lose 8% of your current and maximum HP each second."
+duration: 8
+isPositive: true
+icon: ":burn:"
+
+onApply:
+  - action: modifyStats
+    deltas:
+      str: 1000000
+      mag: 1000000
+      sta: 1000000
+      agi: 1000000
+      def: 1000000
+      mdef: 1000000
+      eva: 1000000
+      meva: 1000000
+
+  - action: log
+    text: ":burn: The Cracked Temple anoints you with sacred napalm. Power surges through your anointed body!"
+
+onTick:
+  - action: percentCurrentHpDamage
+    percent: 8
+    icon: ":burn:"
+
+  - action: percentHpDamage
+    percent: 8
+    icon: ":burn:"
+
+onExpire:
+  - action: log
+    text: ":burn: The sacred napalm dries up, taking its borrowed power with it."

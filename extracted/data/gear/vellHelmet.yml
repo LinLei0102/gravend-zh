@@ -1,0 +1,12 @@
+id: vellHelmet
+name: Vell's Helmet
+heartWeight: 38
+slot: head
+description: A helmet you bought with your own silence.
+statBonus:
+  sta: 5000
+  def: 1000000
+setId: vellRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

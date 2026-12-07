@@ -1,0 +1,522 @@
+[
+  {
+    "en": "A translucent mass ripples beneath the frost ahead.",
+    "zh": "前方霜层之下，一团半透明的质块缓缓起伏。"
+  },
+  {
+    "en": "Heavy footfalls somehow skid rather than stomp through the passage.",
+    "zh": "沉重的脚步声在通道里并非踏落，而是诡异地滑擦而过。"
+  },
+  {
+    "en": "Hooves clatter across the ice with terrifying speed.",
+    "zh": "蹄声掠过冰面，快得令人胆寒。"
+  },
+  {
+    "en": "Something is moving across the ice much faster than it should.",
+    "zh": "有什么东西在冰面上移动，快得不合常理。"
+  },
+  {
+    "en": "A dusting of beautiful white frost coats the route ahead.",
+    "zh": "前方道路上覆着一层美丽的白霜。"
+  },
+  {
+    "en": "Only one frozen presence waits beyond the passage.",
+    "zh": "通道尽头，只有一具冻僵的存在等待。"
+  },
+  {
+    "en": "Two shapes move beneath the ice ahead.",
+    "zh": "前方冰层之下，两道形影游动。"
+  },
+  {
+    "en": "Several frozen shapes are already beginning to crack free.",
+    "zh": "数具冻结的形影已开始破冰而出。"
+  },
+  {
+    "en": "A whiteout of frozen bodies waits ahead. There are far too many to count.",
+    "zh": "前方是一片冻尸的白茫。多得无法计数。"
+  },
+  {
+    "en": "Only one shape waits ahead. The pristine ice around it feels deliberate.",
+    "zh": "前方只有一道形影等待。它四周完好的冰面像是刻意布置的。"
+  },
+  {
+    "en": "A lurker circles the frozen stairwell below. Whatever it is, it is not the Bank.",
+    "zh": "一道潜伏者绕着下方冻结的楼梯盘旋。无论它是什么，都不是「岸」。"
+  },
+  {
+    "en": "Impossible frost creeps across your body and steals warmth with every second.",
+    "zh": "不可能的霜爬上你的身体，每一秒都在夺走暖意。"
+  },
+  {
+    "en": "Motion itself seems to stop as the oldest cold beneath the desert closes around you.",
+    "zh": "沙漠之下最古老的寒意合拢上来，连动作本身都仿佛停滞。"
+  },
+  {
+    "en": "A many-armed relic waits in the box, earned by reaching Depth -33.",
+    "zh": "一件多臂遗物在箱中等待，抵达深度 -33 即可获得。"
+  },
+  {
+    "en": "Distant bells continue to ring behind the walls.",
+    "zh": "远处的钟声在墙后持续回响。"
+  },
+  {
+    "en": "A cold current circles you without any visible source.",
+    "zh": "一股寒流绕着你打转，看不出源头。"
+  },
+  {
+    "en": "Whispers travel through the water more clearly than they should.",
+    "zh": "低语在水中传递，清晰得不该如此。"
+  },
+  {
+    "en": "One solitary figure waits in a silence that feels carefully arranged.",
+    "zh": "一道孤身身影等待着，身处一种像是被精心摆布的寂静里。"
+  },
+  {
+    "en": "For once, the water lies quiet and nothing strains beneath it.",
+    "zh": "水面难得安静，底下没有任何东西在挣动。"
+  },
+  {
+    "en": "Sightless statues watch from beneath the surface.",
+    "zh": "无眼的雕像从水面之下注视着。"
+  },
+  {
+    "en": "Slow bubbles escape a crack in the floor.",
+    "zh": "缓慢的气泡从地面裂缝中溢出。"
+  },
+  {
+    "en": "A rotted temple rope drifts like riverweed.",
+    "zh": "一根腐朽的神殿绳索如水草般漂荡。"
+  },
+  {
+    "en": "Every doorway is clogged with advancing drowned shapes.",
+    "zh": "每一道门口都塞满了向前推进的溺者形影。"
+  },
+  {
+    "en": "Unbroken silt covers the stones, untouched by any hidden mechanism.",
+    "zh": "完好的淤泥覆盖着石块，没有任何隐藏机关触碰过它。"
+  },
+  {
+    "en": "Floodwater pours through the passage.",
+    "zh": "洪水灌入通道。"
+  },
+  {
+    "en": "Broken stone steps descend into the dark.",
+    "zh": "破碎的石阶向下没入黑暗。"
+  },
+  {
+    "en": "A narrow fissure continues beyond the chamber.",
+    "zh": "一道狭窄的裂隙在石室之外延续。"
+  },
+  {
+    "en": "A barnacled archway stands ahead.",
+    "zh": "前方立着一座覆满藤壶的拱门。"
+  },
+  {
+    "en": "Small waves tap steadily against the walls.",
+    "zh": "细浪有节奏地拍着墙壁。"
+  },
+  {
+    "en": "Something disturbs the current at regular intervals.",
+    "zh": "有什么东西以固定的间隔搅动水流。"
+  },
+  {
+    "en": "A low chant rolls through the flooded corridor.",
+    "zh": "低沉的吟诵滚过被水淹没的走廊。"
+  },
+  {
+    "en": "Quick, hungry ripples race across the surface.",
+    "zh": "急促而饥渴的涟漪掠过水面。"
+  },
+  {
+    "en": "A half-submerged altar blocks part of the passage.",
+    "zh": "一座半沉的祭坛挡住通道的一部分。"
+  },
+  {
+    "en": "Warm bubbles rise from somewhere beneath the stone.",
+    "zh": "温暖的气泡从石下某处升起。"
+  },
+  {
+    "en": "Only one distinct presence answers from the dark.",
+    "zh": "黑暗中只有一道分明的存在回应。"
+  },
+  {
+    "en": "Two distinct movements answer from the dark.",
+    "zh": "黑暗中两道分明的动静回应。"
+  },
+  {
+    "en": "A mass of bodies presses through the water ahead.",
+    "zh": "前方一整群躯体挤过水中。"
+  },
+  {
+    "en": "Only one shape waits ahead. The emptiness around it feels deliberate.",
+    "zh": "前方只有一道形影等待。它周围的空无像是刻意留出的。"
+  },
+  {
+    "en": "A lurker's presence coils around a stairwell descending farther into the sanctum.",
+    "zh": "潜伏者的气息盘绕在一道更深通往圣所的楼梯上。"
+  },
+  {
+    "en": "Water spills from the ruined altar and anoints you with the favor of the Deep.",
+    "zh": "水从残破的祭坛溢出，以深渊的恩宠为你施膏。"
+  },
+  {
+    "en": "Ancient air escapes the flooded stone and settles heavily inside your lungs.",
+    "zh": "古老的空气从积水石隙间逸出，沉沉地落进你的肺里。"
+  },
+  {
+    "en": "Something below notices the Mycelium you carry. You will not be able to damage the enemies without it.",
+    "zh": "下方的某种东西注意到了你携带的菌丝。没有它，你无法伤害敌人。"
+  },
+  {
+    "en": "Spores drift through the air in slow luminous sheets.",
+    "zh": "孢子以缓慢发亮的一片片飘过空气。"
+  },
+  {
+    "en": "Tiny clicks pass through the walls in patterns almost like speech.",
+    "zh": "细小的叩击穿过墙壁，节奏几乎像在说话。"
+  },
+  {
+    "en": "One figure stands perfectly still at the center of a dense fruiting bed.",
+    "zh": "一道身影一动不动地立在茂密的子实体床中央。"
+  },
+  {
+    "en": "Mushroom caps open and close as though tasting the air.",
+    "zh": "菌盖一张一合，仿佛在品尝空气。"
+  },
+  {
+    "en": "Hair-thin mycelial threads stitch every loose stone to the next.",
+    "zh": "发丝般的菌丝把每一块松动的石头缝到下一块上。"
+  },
+  {
+    "en": "Old bones have been incorporated into the walls without distinction.",
+    "zh": "旧骨已被毫无区别地砌进墙里。"
+  },
+  {
+    "en": "Every clear approach crosses a patch of eager white filaments.",
+    "zh": "每一条畅通的通路都要跨过一片急不可待的白色菌丝。"
+  },
+  {
+    "en": "Dry gray caps crumble underfoot without releasing spores.",
+    "zh": "干灰的菌盖在脚下碎裂，却不释放孢子。"
+  },
+  {
+    "en": "A soft tunnel of black loam slopes farther downward.",
+    "zh": "一条松软的黑土隧道继续向下倾斜。"
+  },
+  {
+    "en": "Braided roots form a narrow corridor through the earth.",
+    "zh": "交织的根须在泥土中编出一条狭窄的走廊。"
+  },
+  {
+    "en": "Ancient temple stones continue beneath a carpet of pale growth.",
+    "zh": "古老的殿石在一层苍白生长物之下继续延伸。"
+  },
+  {
+    "en": "A round passage has been bored through the colony itself.",
+    "zh": "一条圆形通道直接从菌群内部钻穿而过。"
+  },
+  {
+    "en": "Only a few spores move in the air ahead.",
+    "zh": "前方空气中只有少许孢子在动。"
+  },
+  {
+    "en": "Heavy impacts travel through the mycelium beneath your feet.",
+    "zh": "沉重的撞击沿着脚下的菌丝传来。"
+  },
+  {
+    "en": "The entire passage flexes around something violently alive.",
+    "zh": "整条通道随某种剧烈活着的东西一同鼓动。"
+  },
+  {
+    "en": "Small jointed legs scratch rapidly against the stone ahead.",
+    "zh": "细小的分节足在前方石面上急速抓挠。"
+  },
+  {
+    "en": "Something wet flops in the dark where there should be no water.",
+    "zh": "在没有水的地方，黑暗中有湿漉漉的东西扑动。"
+  },
+  {
+    "en": "A cloud of fine spores hangs motionless across the route.",
+    "zh": "一片细孢子的云雾横在路中，静止不动。"
+  },
+  {
+    "en": "Thick white cords knot together across the floor like waiting fingers.",
+    "zh": "粗白的菌索在地面上打结，像等着攥紧什么的手指。"
+  },
+  {
+    "en": "Fresh fruiting bodies open as you approach, all at once.",
+    "zh": "你走近时，新鲜的子实体同时绽开。"
+  },
+  {
+    "en": "Only one body disturbs the network ahead.",
+    "zh": "前方只有一具躯体扰动这张网。"
+  },
+  {
+    "en": "Two separate movements tug at the threads ahead.",
+    "zh": "两道不同的动静牵扯着前方的菌丝。"
+  },
+  {
+    "en": "Several bodies move through the colony beyond the passage.",
+    "zh": "数具躯体在通道之外的菌群中移动。"
+  },
+  {
+    "en": "Only one shape waits ahead. The growth around it is much too deliberate.",
+    "zh": "前方只有一道形影等待。它周围的生长物太过刻意。"
+  },
+  {
+    "en": "A powerful host has rooted itself around the stairwell below.",
+    "zh": "一具强壮的宿主已在下方的楼梯周围扎下根来。"
+  },
+  {
+    "en": "A breathing cloud roots itself in your lungs before you can turn away.",
+    "zh": "一团会呼吸的雾在你转身之前，就已在你肺中生根。"
+  },
+  {
+    "en": "Whatever waits below has never been wrong about anything, including you.",
+    "zh": "下方等待的那位从未在任何事上错判，包括你。"
+  },
+  {
+    "en": "Canon waits. Below, each floor answers to one job alone, and nothing about you can exceed what it is.",
+    "zh": "「正典」在等待。下方每一层只服从一项职责，而你身上的任何东西都无法超出它本身。"
+  },
+  {
+    "en": "Every sound you make is written down somewhere.",
+    "zh": "你发出的每一点声音，都被记录在某处。"
+  },
+  {
+    "en": "It is exactly as cold as it was yesterday, and the day before.",
+    "zh": "这里冷得和昨天、和前天分毫不差。"
+  },
+  {
+    "en": "A ledger on a pedestal is already filled in to the bottom of the page.",
+    "zh": "基座上的一本账簿已写至页面最底。"
+  },
+  {
+    "en": "A clock on the wall has no hands, only a stamp reading FINAL.",
+    "zh": "墙上的钟没有指针，只有一枚刻着「终」的印记。"
+  },
+  {
+    "en": "A stack of forms sits in triplicate, every copy identical.",
+    "zh": "一叠表格一式三份，每一份都完全相同。"
+  },
+  {
+    "en": "A plaque reads THIS ROOM HAS ALWAYS BEEN HERE.",
+    "zh": "铜牌上写着：此房间一直在此。"
+  },
+  {
+    "en": "A chair is bolted to the floor, facing the door you came through.",
+    "zh": "一把椅子被螺栓固定在地面，正对着你进来的那道门。"
+  },
+  {
+    "en": "A corridor of numbered flagstones, counting down.",
+    "zh": "一条铺着编号石板的走廊，数字递减。"
+  },
+  {
+    "en": "A staircase whose steps are worn into the exact shape of your feet.",
+    "zh": "一道楼梯，台阶被磨成恰好与你双足相同的形状。"
+  },
+  {
+    "en": "A narrow aisle between shelves that reach out of sight.",
+    "zh": "书架之间一条狭窄的过道，书架高得望不见顶。"
+  },
+  {
+    "en": "A hall of statues, all facing the same way.",
+    "zh": "一座雕像之厅，所有雕像朝向同一处。"
+  },
+  {
+    "en": "Somewhere, a page turns.",
+    "zh": "某处，翻过一页。"
+  },
+  {
+    "en": "A pen scratches somewhere ahead.",
+    "zh": "前方某处，有笔在划写。"
+  },
+  {
+    "en": "A bell tolls once, as if a verdict has been read.",
+    "zh": "钟响一声，仿佛裁决已经宣读。"
+  },
+  {
+    "en": "Something ahead has been catalogued by species, and is pacing its exhibit.",
+    "zh": "前方有某物已被按物种编目，正在自己的展区内踱步。"
+  },
+  {
+    "en": "Someone ahead is checking a warrant. Your name is on it.",
+    "zh": "前方有人在核验一份令状。上面有你的名字。"
+  },
+  {
+    "en": "Ash from a sentence already carried out drifts through the passage.",
+    "zh": "一项已经执行的判决所留的灰烬，在通道中飘荡。"
+  },
+  {
+    "en": "Two voices recite the same passage, word for word, in unison.",
+    "zh": "两个声音齐声背诵同一段，一字不差。"
+  },
+  {
+    "en": "Roots have grown through the flagstones, exactly where the plans said they would.",
+    "zh": "根须穿过了石板，位置与图纸所载分毫不差。"
+  },
+  {
+    "en": "Something ahead is standing exactly where it was written that it would stand.",
+    "zh": "前方有某物正站在它被写明要站的位置。"
+  },
+  {
+    "en": "Something in this passage has been written down ahead of you.",
+    "zh": "这条通道里的某样东西，早于你被写了下来。"
+  },
+  {
+    "en": "Every mark on this wall has been scraped back to bare stone.",
+    "zh": "这面墙上的一切痕迹都被刮回裸露的石面。"
+  },
+  {
+    "en": "An inscription describes exactly what you are doing now.",
+    "zh": "一段铭文描述的正是你此刻在做的事。"
+  },
+  {
+    "en": "A claim ticket lies on the floor, made out in your name.",
+    "zh": "地上躺着一张领取单，抬头写着你的名字。"
+  },
+  {
+    "en": "Somewhere below, a stairwell is guarded by something that has always been guarding it.",
+    "zh": "下方某处，一道楼梯由某个一直在看守它的东西看守着。"
+  },
+  {
+    "en": "Two entries must be struck from the record.",
+    "zh": "须从记录中划去两个条目。"
+  },
+  {
+    "en": "Three entries must be struck from the record.",
+    "zh": "须从记录中划去三个条目。"
+  },
+  {
+    "en": "A name tag with the name left blank. Fill in the Blank: become a random job, any job at all, on a 1-second cooldown.",
+    "zh": "一枚姓名为空的胸牌。填空：随机变成一项职责，任何职责皆可，冷却 1 秒。"
+  },
+  {
+    "en": "Something on the other side is asleep. You get the distinct feeling it is dreaming about you, and losing interest.",
+    "zh": "另一侧的某物睡着了。你分明感到它正梦见你，并渐渐失去兴趣。"
+  },
+  {
+    "en": "Hypnagogia waits. Every blow against it costs a Blank Scroll per point of damage. Below, nothing about you stays the same.",
+    "zh": "「入睡幻觉」在等待。对它造成的每一点伤害都需消耗一张空白卷轴。下方，你身上没有一样东西保持不变。"
+  },
+  {
+    "en": "Every sound arrives slightly late.",
+    "zh": "每一种声音都迟到片刻。"
+  },
+  {
+    "en": "It is warm the way a room is warm after everyone has gone.",
+    "zh": "这里暖着，像所有人离去之后房间残留的暖。"
+  },
+  {
+    "en": "A clock ticks, but only when you aren't looking at it.",
+    "zh": "钟在走，只在你没看它的时候。"
+  },
+  {
+    "en": "A name tag on the floor reads HELLO MY NAME IS, and nothing else.",
+    "zh": "地上的胸牌写着「你好，我的名字是」，此外空白。"
+  },
+  {
+    "en": "A chair is still spinning slowly.",
+    "zh": "一把椅子仍在缓缓旋转。"
+  },
+  {
+    "en": "A coat hangs on a hook. It is your coat.",
+    "zh": "一件外套挂在钩上。它是你的外套。"
+  },
+  {
+    "en": "Exit signs point in every direction, including down.",
+    "zh": "出口指示牌指向每一个方向，包括向下。"
+  },
+  {
+    "en": "A sign-in sheet lists every visitor but you.",
+    "zh": "一张签到表列出了所有访客，唯独没有你。"
+  },
+  {
+    "en": "A hallway that is slightly longer than it looks.",
+    "zh": "一条比看上去略长一点的走廊。"
+  },
+  {
+    "en": "A doorway with no door, only a draft.",
+    "zh": "一道没有门的门口，只有穿堂的风。"
+  },
+  {
+    "en": "A service corridor that smells of carpet glue.",
+    "zh": "一条弥漫着地毯胶气味的员工通道。"
+  },
+  {
+    "en": "Steps that go up, then down, then nowhere.",
+    "zh": "台阶先向上，再向下，然后不通往任何地方。"
+  },
+  {
+    "en": "Something hums faintly.",
+    "zh": "有东西发出微弱的嗡鸣。"
+  },
+  {
+    "en": "Doors ahead open and close on their own.",
+    "zh": "前方的门自行开合。"
+  },
+  {
+    "en": "Something with too many legs for a waiting room is pacing.",
+    "zh": "某个腿多得不该出现在候诊室里的东西在踱步。"
+  },
+  {
+    "en": "Someone ahead is checking a list. Your name isn't on it yet.",
+    "zh": "前方有人在核对名单。你的名字还不在上面。"
+  },
+  {
+    "en": "Pyre smoke drifts through the vents.",
+    "zh": "焚尸的烟从通风口飘出。"
+  },
+  {
+    "en": "Two voices argue softly about whether you deserve this.",
+    "zh": "两个声音轻声争论，你是否有资格得到这一切。"
+  },
+  {
+    "en": "Roots have broken through the linoleum.",
+    "zh": "根须顶破了油毡地面。"
+  },
+  {
+    "en": "Someone is waiting on the other side. They have been waiting a long time.",
+    "zh": "另一侧有人在等。他们已经等了很久。"
+  },
+  {
+    "en": "Beyond the threshold, the floor is only half drawn.",
+    "zh": "门槛之外，地面只被画出半截。"
+  },
+  {
+    "en": "A DO NOT DISTURB sign hangs from the next door handle.",
+    "zh": "下一扇门的把手上挂着一块「请勿打扰」的牌子。"
+  },
+  {
+    "en": "A punch clock beside the door stamps a card by itself.",
+    "zh": "门旁的打卡钟自行在卡片上打出孔来。"
+  },
+  {
+    "en": "A filing cabinet spills reassignment forms into the hallway.",
+    "zh": "一只文件柜把调任表洒进走廊。"
+  },
+  {
+    "en": "A revolving door turns slowly ahead, though no one is pushing it.",
+    "zh": "前方的旋转门缓缓转动，却没有人推它。"
+  },
+  {
+    "en": "An empty pay envelope lies just past the threshold.",
+    "zh": "门槛刚过，便躺着一只空的工资信封。"
+  },
+  {
+    "en": "This corridor goes on longer than it should. Many occupants wait inside.",
+    "zh": "这条走廊比它应有的长度更长。里面等着许多住户。"
+  },
+  {
+    "en": "A lone occupant waits behind a very deliberate doorway.",
+    "zh": "一道格外用心的门后，只有一名住户在等待。"
+  },
+  {
+    "en": "Somewhere below, a stairwell is waiting for a lurker to finish its shift.",
+    "zh": "下方某处，一道楼梯正等着一只潜伏者交班。"
+  },
+  {
+    "en": "One occupant must be checked out.",
+    "zh": "须为一名住户办理退房。"
+  }
+]

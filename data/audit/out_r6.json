@@ -1,0 +1,490 @@
+[
+  {
+    "en": "Close upgrades",
+    "zh": "关闭升级"
+  },
+  {
+    "en": "Run complete",
+    "zh": "本轮完成"
+  },
+  {
+    "en": "In motion",
+    "zh": "运转中"
+  },
+  {
+    "en": "Release memory",
+    "zh": "释放记忆"
+  },
+  {
+    "en": "Start another run",
+    "zh": "开始新一轮"
+  },
+  {
+    "en": "Start 60s run",
+    "zh": "开始 60 秒挑战"
+  },
+  {
+    "en": "Play Rynn's Recollection fullscreen",
+    "zh": "全屏播放「琳恩的回忆」"
+  },
+  {
+    "en": "Unknown hireling type.",
+    "zh": "未知的雇工类型。"
+  },
+  {
+    "en": "Decrease quantity",
+    "zh": "减少数量"
+  },
+  {
+    "en": "Increase quantity",
+    "zh": "增加数量"
+  },
+  {
+    "en": "Set to max affordable",
+    "zh": "设为最大可负担数量"
+  },
+  {
+    "en": "Last contract:",
+    "zh": "最近合约："
+  },
+  {
+    "en": "Underground Fighting (Risky)",
+    "zh": "地下格斗（高风险）"
+  },
+  {
+    "en": "Quick Gauntlet",
+    "zh": "快速试炼"
+  },
+  {
+    "en": "Let the broker “remove your arms”",
+    "zh": "让经纪人「卸下你的手臂」"
+  },
+  {
+    "en": "Let the broker “remove your legs”",
+    "zh": "让经纪人「卸下你的双腿」"
+  },
+  {
+    "en": "Let the broker “remove your head”",
+    "zh": "让经纪人「卸下你的头颅」"
+  },
+  {
+    "en": "Let the broker “remove your skin”",
+    "zh": "让经纪人「剥下你的皮」"
+  },
+  {
+    "en": "Auto-continue OFF",
+    "zh": "自动继续：关闭"
+  },
+  {
+    "en": "Three by three slot-machine grid",
+    "zh": "三乘三老虎机方格"
+  },
+  {
+    "en": "Choose an owned token",
+    "zh": "选择一枚已拥有的代币"
+  },
+  {
+    "en": "You don't have any of that token.",
+    "zh": "你没有这种代币。"
+  },
+  {
+    "en": "Slot-machine wager",
+    "zh": "老虎机赌注"
+  },
+  {
+    "en": "Pass Line bet",
+    "zh": "过线注"
+  },
+  {
+    "en": "Active Odds:",
+    "zh": "有效赔率："
+  },
+  {
+    "en": "Come-out rules apply",
+    "zh": "适用首掷规则"
+  },
+  {
+    "en": "Roulette wheel",
+    "zh": "轮盘"
+  },
+  {
+    "en": "Choose your wager",
+    "zh": "选择你的赌注"
+  },
+  {
+    "en": "Straight bet number",
+    "zh": "单号押注"
+  },
+  {
+    "en": "Roulette bet",
+    "zh": "轮盘赌注"
+  },
+  {
+    "en": "Roulette result",
+    "zh": "轮盘结果"
+  },
+  {
+    "en": "How Slots Work",
+    "zh": "老虎机规则"
+  },
+  {
+    "en": "How Craps Works",
+    "zh": "双骰规则"
+  },
+  {
+    "en": "How Roulette Works",
+    "zh": "轮盘规则"
+  },
+  {
+    "en": "Needs cleansing",
+    "zh": "需要净化"
+  },
+  {
+    "en": "Carpenters and",
+    "zh": "木匠与"
+  },
+  {
+    "en": "Upgrade to Level ",
+    "zh": "升级至等级 "
+  },
+  {
+    "en": "Missing requirements.",
+    "zh": "缺少所需条件。"
+  },
+  {
+    "en": "Quest missing: findRealEstateAgent",
+    "zh": "缺少任务：findRealEstateAgent"
+  },
+  {
+    "en": "You don't own this land yet. Finish the real estate quest.",
+    "zh": "你尚未拥有这片土地。请完成房地产任务。"
+  },
+  {
+    "en": "Click to attempt lock",
+    "zh": "点击尝试开锁"
+  },
+  {
+    "en": "Move away, then return to match again",
+    "zh": "移开，再回来重新配对"
+  },
+  {
+    "en": "Raise to match again",
+    "zh": "提高以重新配对"
+  },
+  {
+    "en": "Lower to match again",
+    "zh": "降低以重新配对"
+  },
+  {
+    "en": "Close ledger",
+    "zh": "合上账本"
+  },
+  {
+    "en": "Ready to file",
+    "zh": "可归档"
+  },
+  {
+    "en": "Nine ledger entries",
+    "zh": "九条账目记录"
+  },
+  {
+    "en": "Match again",
+    "zh": "重新配对"
+  },
+  {
+    "en": "Ledger controls",
+    "zh": "账本操作"
+  },
+  {
+    "en": "File the Books",
+    "zh": "归档账簿"
+  },
+  {
+    "en": "Ledger rules and special entries",
+    "zh": "账本规则与特殊条目"
+  },
+  {
+    "en": "Drink the Wine",
+    "zh": "饮下葡萄酒"
+  },
+  {
+    "en": "Combat exchange rate:",
+    "zh": "战斗兑换率："
+  },
+  {
+    "en": "Confirm purchase",
+    "zh": "确认购买"
+  },
+  {
+    "en": "Major Prize",
+    "zh": "大奖"
+  },
+  {
+    "en": "Pet Treats",
+    "zh": "宠物零食"
+  },
+  {
+    "en": "Hide vaulted",
+    "zh": "隐藏已封存物品"
+  },
+  {
+    "en": "Not enough currency.",
+    "zh": "货币不足。"
+  },
+  {
+    "en": "Not enough items.",
+    "zh": "物品不足。"
+  },
+  {
+    "en": "One recipe",
+    "zh": "单个配方"
+  },
+  {
+    "en": "Loot Boxes",
+    "zh": "战利品箱"
+  },
+  {
+    "en": "Total Stats",
+    "zh": "总属性"
+  },
+  {
+    "en": "Heart Weight",
+    "zh": "心脏重量"
+  },
+  {
+    "en": "Build (missing blueprint)",
+    "zh": "建造（缺少图纸）"
+  },
+  {
+    "en": "Add cycles amount",
+    "zh": "添加循环数量"
+  },
+  {
+    "en": "Already writing",
+    "zh": "已在书写中"
+  },
+  {
+    "en": "Desk not built",
+    "zh": "书桌未建造"
+  },
+  {
+    "en": "Only Scribes can use this desk",
+    "zh": "只有抄写员能使用这张书桌"
+  },
+  {
+    "en": "Modify Tailored Piece",
+    "zh": "改造定制部件"
+  },
+  {
+    "en": "Craft Tailored Piece",
+    "zh": "制作定制部件"
+  },
+  {
+    "en": "Tailored bonuses use",
+    "zh": "定制加成使用"
+  },
+  {
+    "en": "Tailored gear modified!",
+    "zh": "定制装备已改造！"
+  },
+  {
+    "en": "Tailored gear created!",
+    "zh": "定制装备已制成！"
+  },
+  {
+    "en": "Auto-continue arena fights",
+    "zh": "自动继续竞技场战斗"
+  },
+  {
+    "en": "Collapse section",
+    "zh": "折叠区块"
+  },
+  {
+    "en": "Expand section",
+    "zh": "展开区块"
+  },
+  {
+    "en": "Lock mode",
+    "zh": "锁定模式"
+  },
+  {
+    "en": "Special Leather.",
+    "zh": "特殊皮革。"
+  },
+  {
+    "en": "Move all worker loot to inventory",
+    "zh": "将所有工人战利品移入背包"
+  },
+  {
+    "en": "Nothing to collect yet",
+    "zh": "暂无可收集之物"
+  },
+  {
+    "en": "Collect All (",
+    "zh": "全部收集（"
+  },
+  {
+    "en": "Gathering efficiency:",
+    "zh": "采集效率："
+  },
+  {
+    "en": "Claim AP for ",
+    "zh": "领取 AP："
+  },
+  {
+    "en": "Arm to enable Imprint Max",
+    "zh": "装备以启用最大铭刻"
+  },
+  {
+    "en": "Imprint Max ",
+    "zh": "铭刻上限 "
+  },
+  {
+    "en": "DQDs require ",
+    "zh": "DQD 需要 "
+  },
+  {
+    "en": "Send Golems",
+    "zh": "派出魔像"
+  },
+  {
+    "en": "Spend 100 HP over time to create Blank Golems (auto-chains)",
+    "zh": "随时间消耗 100 点生命值以制造空白魔像（自动连锁）"
+  },
+  {
+    "en": "Not enough HP to begin",
+    "zh": "生命值不足，无法开始"
+  },
+  {
+    "en": "Heart Home ",
+    "zh": "心之居所 "
+  },
+  {
+    "en": "Group by Combat/Noncombat",
+    "zh": "按战斗／非战斗分组"
+  },
+  {
+    "en": "Group by Job Type",
+    "zh": "按工作类型分组"
+  },
+  {
+    "en": "Food quantity to add to the Mess Hall",
+    "zh": "加入食堂的食物数量"
+  },
+  {
+    "en": "Claim AP",
+    "zh": "领取 AP"
+  },
+  {
+    "en": "Make Blank (",
+    "zh": "制造空白（"
+  },
+  {
+    "en": "Start Puzzle",
+    "zh": "开始解谜"
+  },
+  {
+    "en": "Can Afford",
+    "zh": "可负担"
+  },
+  {
+    "en": "Main Quests",
+    "zh": "主线任务"
+  },
+  {
+    "en": "Side Quests",
+    "zh": "支线任务"
+  },
+  {
+    "en": "Quest filters",
+    "zh": "任务筛选"
+  },
+  {
+    "en": "Unknown Location",
+    "zh": "未知地点"
+  },
+  {
+    "en": "Timber Enclosure",
+    "zh": "木料围栏"
+  },
+  {
+    "en": "Heavy timbers, iron braces, and reinforced gates. Whatever goes in here is not meant to leave.  Half of the Tier 7 arena, built with real materials.",
+    "zh": "厚重的木料、铁制支撑与加固闸门。进去的东西，从未打算让它出来。 七阶竞技场的一半，以真实的材料筑成。"
+  },
+  {
+    "en": "Cooking Fire",
+    "zh": "炊火"
+  },
+  {
+    "en": "Maple Palisade",
+    "zh": "枫木栅墙"
+  },
+  {
+    "en": "Starter Shelter",
+    "zh": "初始庇护所"
+  },
+  {
+    "en": "Hollow Nursery",
+    "zh": "空心育巢"
+  },
+  {
+    "en": "River Dam Segment",
+    "zh": "河坝段"
+  },
+  {
+    "en": "A peculiar duplicating apparatus for copying Noncombat Scrolls onto blank scrolls. Fueled by Ethanol and held together by questionable engineering.",
+    "zh": "一台古怪的复制装置，用于把非战斗卷轴抄录到空白卷轴上。以乙醇为燃料，靠可疑的工艺勉强拼合。"
+  },
+  {
+    "en": "Coal-Burning Generator",
+    "zh": "燃煤发电机"
+  },
+  {
+    "en": "Ethanol Generator",
+    "zh": "乙醇发电机"
+  },
+  {
+    "en": "Wood-Burning Generator",
+    "zh": "燃木发电机"
+  },
+  {
+    "en": "Restore Soil",
+    "zh": "修复土壤"
+  },
+  {
+    "en": "Nature Trail",
+    "zh": "自然小径"
+  },
+  {
+    "en": "Restore Temple Altar",
+    "zh": "修复神殿祭坛"
+  },
+  {
+    "en": "A fighting pit reinforced with iron and soaked in the blood of fallen foes. Only Tier 4 enemies and previously defeated Tier 4 lurkers may be challenged here.",
+    "zh": "一处以铁加固、浸透败敌之血的战斗坑。此处只可挑战四阶敌人，以及曾击败过的四阶潜伏者。"
+  },
+  {
+    "en": "Stone Ring",
+    "zh": "石环"
+  },
+  {
+    "en": "Steel Reminiscence Press",
+    "zh": "钢铁追忆之压"
+  },
+  {
+    "en": "Lessens Aura penalties. A tall, severe monument that teaches the land to whisper.  Increases the Reality Cap by 1000 and doubles Command Tower limit.",
+    "zh": "减轻光环惩罚。一座高耸而严酷的纪念碑，教这片土地低语。 将现实上限提高 1000，并使指挥塔上限翻倍。"
+  },
+  {
+    "en": "Negates all Aura penalties. A monumental structure built to honor yourself. Increases the Reality Cap by 100,000 and vigintuples Command Tower limit.",
+    "zh": "抵消所有光环惩罚。一座为颂扬你自己而建的宏伟建筑。将现实上限提高 100,000，并使指挥塔上限增至二十倍。"
+  },
+  {
+    "en": "Causal Anchor",
+    "zh": "因果锚"
+  },
+  {
+    "en": "Ontological Press",
+    "zh": "本体之压"
+  }
+]

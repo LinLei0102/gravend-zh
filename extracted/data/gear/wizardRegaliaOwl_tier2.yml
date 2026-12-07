@@ -1,0 +1,16 @@
+id: wizardRegaliaOwl_tier2
+name: Owl Wizard Hat
+heartWeight: 24
+slot: head
+description: This is a hat made out of Owl Feathers.
+allowedJobs:
+  - Wizard
+statBonus:
+  mag: 5000
+  def: 2000
+setId: wizardRegalia
+grantsStatuses:
+  - owlMindStatus
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

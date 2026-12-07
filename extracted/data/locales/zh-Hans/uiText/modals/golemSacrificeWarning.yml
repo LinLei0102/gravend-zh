@@ -1,0 +1,29 @@
+header:
+  eyebrow: 战斗警告
+  title: 魔像前线警告
+  tileLabel: 地块：
+scaled:
+  badge: ⚠️ 等级强化
+  enemyBadge: ⚠️ 强化
+  title: 此地块检测到等级强化敌人
+  body: 此地块包含第 {tier} 阶及以上的敌人。它们的属性会被大幅强化，远超基础数值，包括生命值、防御和伤害。预计它们会造成极高伤害，迅速消灭你的魔像，甚至可能将其全部摧毁。
+explanation:
+  frontline: 此地块属于魔像前线区域。在这里，敌人的每次攻击都会先由你的战斗魔像承受，然后才会伤害你的生命值。
+  damageRule: 在此地块上，你每受到相当于最大生命值 1% 的伤害，就会失去一个战斗魔像。强力攻击或连续遭遇可能会迅速摧毁你的整条前线。
+risk:
+  title: 风险提示
+  body: 在强敌地块上，几场不利的战斗就可能摧毁你的全部战斗魔像。只有在你做好失去魔像，甚至失去所有魔像的准备时才应进入。
+enemies:
+  title: 可能出现的敌人（按常见程度排序）
+stats:
+  hp: 生命
+  speed: 速度
+  secondsShort: 秒
+settings:
+  prefix: 你可以在
+  location: 设置 → 通知与弹窗
+  suffix: 中关闭此警告。
+actions:
+  close: 关闭
+  backAway: 安全撤退
+  confirm: 押上我的魔像

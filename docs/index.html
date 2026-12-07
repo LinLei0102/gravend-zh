@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- PWA polish -->
+    <meta name="theme-color" content="#252230" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+
+    <!-- Icons -->
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="pwa-192.png" />
+
+    <title>墓终</title>
+
+    <!-- gravend.net/?art opens the artist's missing-art list (built by
+         tools/build-art-backlog-site.ts into /art-backlog/). -->
+    <script>
+      if (new URLSearchParams(location.search).has("art")) location.replace("/art-backlog/");
+    </script>
+    <script type="module" crossorigin src="assets/index-dyHaWIeK.js"></script>
+    <link rel="stylesheet" crossorigin href="assets/index-BDXTzlZE.css">
+  <link rel="manifest" href="manifest.webmanifest"></head>
+  <body class="dark bg-dark-navy">
+    <div id="root"></div>
+    <script src="assets/zh-dialogue-patch.1207-081738.js?v=1796602658"></script>
+  </body>
+</html>

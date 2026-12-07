@@ -1,0 +1,30 @@
+key: "Bard"
+name: "Bard"
+type: "combat"
+description: |
+  A charismatic performer who uses music to inspire allies and demoralize foes.
+abilities:
+  - id: "bardicGrowth"
+    type: "Passive"
+    cost: 250000
+  - id: "personalThemeSong"
+    type: "Passive"
+    cost: 10000000
+  - id: "finalFanfare"
+    type: "Passive"
+    cost: 10000000
+  - id: "driverPicksTheMusic"
+    type: "Passive"
+    cost: 10000000
+  - id: "percussiveMaintenance"
+    type: "Passive"
+    cost: 10000000
+statGrowth:
+  str: 11
+  mag: 11
+  sta: 11
+  agi: 11
+  def: 11
+  mdef: 11
+  eva: 11
+  meva: 11

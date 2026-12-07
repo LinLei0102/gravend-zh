@@ -1,0 +1,9 @@
+id: snowBlindness
+onExpire:
+- null
+- text: 视力恢复后，你的脚步稳住了。
+description: 刺目的白光将世界冲刷成一片苍白。你的敏捷近乎瓦解。
+label: 雪盲
+onApply:
+- null
+- text: ':snowBlindness: 强光灼烧着你的眼睛，你踉跄前行。'

@@ -1,0 +1,5 @@
+id: goldWire
+name: Gold Wire
+description: Thin strands of conductive gold, useful for crafting contraptions.
+category: material
+basePrice: 25000

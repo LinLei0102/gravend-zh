@@ -1,0 +1,5 @@
+id: thiefToken
+name: Thief Token
+description: A token given to those who can slip past any lock, seen or unseen. Can be exchanged at the Prize Counter.
+category: token
+basePrice: 0

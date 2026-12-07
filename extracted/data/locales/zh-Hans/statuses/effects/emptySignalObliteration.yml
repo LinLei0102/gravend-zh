@@ -1,0 +1,5 @@
+id: emptySignalObliteration
+label: 信号湮灭
+description: 信号彻底丢失，剥除你整套状态。
+onApply:
+- text: ':milky_way: 所有状态都在星际干扰中丢失。'

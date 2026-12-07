@@ -1,0 +1,23 @@
+id: grenade
+name: Grenade
+description: >
+  You know, you should probably be careful with this. Deals 10m damage, ignoring defense. 5% chance to kill you outright. Chemists only.
+category: consumable
+basePrice: 300000
+allowedJobs:
+  - Chemist
+
+tags:
+  - bomb
+use:
+  - action: damageEnemy
+    amount: 10000000
+    ignoreDef: true
+    message: "🧨 You hurl a grenade! The blast hits for 10,000,000 damage."
+    killMessage: "🧨 The grenade turns the enemy into a memory."
+
+  - action: chance
+    percent: 5
+    then:
+      - action: killPlayer
+        message: "🧨 The grenade was closer than you remember."

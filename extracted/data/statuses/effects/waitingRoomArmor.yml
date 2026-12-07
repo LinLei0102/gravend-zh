@@ -1,0 +1,21 @@
+id: waitingRoomArmor
+label: Waiting Room Resilience
+description: "Your DEF increases by 0.5% for every Waiting Room clear."
+icon: ":waitingRoomArmor:"
+duration: 0
+isPositive: true
+isPersistent: true
+
+onApply:
+  - action: scaleStatsByDeathQuestClears
+    stat: def
+    perClearPercent: 0.5
+    deathQuestId: waitingRoomDQD
+  - action: log
+    text: "The Waiting Room leaves its weight on your shoulders."
+
+onExpire:
+  - action: restoreStats
+    stat: def
+  - action: log
+    text: "You feel the Waiting Room's pressure lift."

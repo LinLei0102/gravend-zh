@@ -1,0 +1,10 @@
+id: badSandwich
+name: Bad Sandwich
+description: You have a feeling eating this might kill you.  It's a strong feeling.
+category: consumable
+basePrice: 80
+
+use:
+  - action: addStatus
+    statusId: foodPoison
+    message: "You feel sick after eating the bad sandwich."

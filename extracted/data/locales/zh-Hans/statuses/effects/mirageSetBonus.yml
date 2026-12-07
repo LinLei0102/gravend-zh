@@ -1,0 +1,9 @@
+id: mirageSetBonus
+onExpire:
+- null
+- text: 你的温暖消退了。
+onApply:
+- null
+- text: 你感到温暖又时髦。
+label: 冬日幻境套装加成
+description: +100 防御，每步 +2 生命值。你感到温暖又时髦。

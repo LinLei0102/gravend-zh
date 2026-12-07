@@ -1,0 +1,19 @@
+header:
+  acquired: "已获得"
+  unknownGearId: "（未知装备 ID：{gearId}）"
+  slotOnly: "【{slot}】"
+  slotAndJobs: "【{slot}｜{jobs}】"
+
+labels:
+  setFallback: "套装"
+
+restrictions:
+  cannotEquipAs: "当前职业为 {job}，无法装备。"
+  cannotEquipAsRequires: "当前职业为 {job}，无法装备 · 需要职业：{allowedJobs}"
+  diamondOverride: "💎 钻石可无视职业限制。"
+
+actions:
+  equipNow: "立即装备"
+  equipped: "已装备"
+  wrongJob: "职业不符"
+  close: "关闭"

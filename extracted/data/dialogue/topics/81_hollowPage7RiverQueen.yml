@@ -1,0 +1,13 @@
+topics:
+  - id: hollowPage7:riverQueen
+    label: "The Seventh Page"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: -3 }
+
+          - name: inventoryAtLeast
+            args: { item: hollowPage7, count: 1 }

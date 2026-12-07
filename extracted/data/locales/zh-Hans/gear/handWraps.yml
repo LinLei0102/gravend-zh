@@ -1,0 +1,6 @@
+id: handWraps
+name: 缠手带
+description: 让你能快速出拳的简单缠带。
+combatMods:
+  extraAttacks:
+    label: 左刺拳

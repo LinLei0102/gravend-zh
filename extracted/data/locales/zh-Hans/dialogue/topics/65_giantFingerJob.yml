@@ -1,0 +1,7 @@
+topics:
+- id: questOffer:giantFingerJob
+  label: 问他现在想要什么
+- id: quest:giantFingerJob
+  label: 关于手指
+- id: questTurnIn:giantFingerJob
+  label: 把手指给他

@@ -1,0 +1,1618 @@
+npcId: professor
+entries:
+  - topicId: background
+    text: |
+      "Ah, a new mind eager for knowledge! Welcome to the University Quarter."
+
+      "Here, we strive to push the boundaries of understanding, even if our funding is... less than ideal."
+
+  - topicId: questOffer:ontologist
+    text: |
+      The professor adjusts his spectacles and speaks like he's already halfway through a lecture.
+
+      "Ontology is not philosophy. It is accounting."
+
+      "Bring me proof. Proof that reality is creeping back into this world."
+
+      "I will need a lot for testing. Let's make it an even thousand of each:"
+
+      Bear Skins, 
+      Elephant Skins, 
+      Horse Shoes, 
+      Owl Feathers, 
+      Rabbit Skins, 
+      Raccoon Skins, 
+      Rat Skins,       
+      Snake Skins, 
+      Weasel Skins,
+      Real Honeycombs, 
+      Real Raw Fish, 
+      Real Stone, 
+      Real Wood
+
+
+      "And forty Length. To tie it all together."
+
+      "Only then will I share a memory with you."
+    acceptButtonText: "Accept: The Ontologist"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questNotActive
+            args: { id: ontologistProof, type: side }
+          - name: questNotCompleted
+            args: { id: ontologistProof, type: side }
+          - name: jobNotUnlocked
+            args: { job: Ontologist }
+    effect:
+      - name: addQuest
+        args: { id: ontologistProof }
+      - name: addStepLog
+        args: { msg: "Accepted quest: The Ontologist" }
+
+  - topicId: questTurnIn:ontologist
+    text: |
+      The professor doesn't look up while you unload the impossible pile.
+
+      He taps one item. Then another.
+
+      He exhales quietly, admitting defeat.
+
+      "This is most troubling," he mutters. "Very problematic indeed."
+
+      "Nevertheless, you have done well. I shall share a memory with you now, and you may keep all of this... excess."
+    acceptButtonText: "Present the Proof"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: ontologistProof, type: side }
+          - name: inventoryAllAtLeast
+            args:
+              items:
+                - { item: bearSkin, count: 1000 }
+                - { item: elephantSkin, count: 1000 }
+                - { item: horseShoe, count: 1000 }
+                - { item: owlFeather, count: 1000 }
+                - { item: rabbitSkin, count: 1000 }
+                - { item: raccoonSkin, count: 1000 }
+                - { item: ratSkin, count: 1000 }
+                - { item: realHoneycomb, count: 1000 }
+                - { item: realRawFish, count: 1000 }
+                - { item: realStone, count: 1000 }
+                - { item: realWood, count: 1000 }
+                - { item: snakeSkin, count: 1000 }
+                - { item: weaselSkin, count: 1000 }
+                - { item: length, count: 40 }
+          - name: jobNotUnlocked
+            args: { job: Ontologist }
+    effect:
+      - name: completeQuestStage
+        args: { id: ontologistProof, stageId: gatherProof }
+      - name: completeQuest
+        args: { id: ontologistProof }
+
+  - topicId: questOffer:ontologist
+    text: |
+      "No. Not yet."
+
+      "Reality does not negotiate with partial credit."
+    condition:
+      name: questActive
+      args: { id: ontologistProof, type: side }
+  - topicId: professor:strides
+    text: |
+      The professor pinches a strip of distance between two fingers.
+
+      "You look like you die a lot, no offense. You might find these useful."
+
+      "Have you ever wanted to start walking as soon as you grew back from the soil?"
+
+      "You can remember a Direction."
+
+      "But which Direction do you want it?"
+
+      "Come to my Lab, and I'll help you resolve one of your Strides. It only takes a Length."
+
+  - topicId: defianceSecrets
+    text: |
+      The professor sputters slightly as you present the Defiance.
+
+      "Fascinating. Truly fascinating, and you say this came from the West?"
+
+      He adjusts his glasses and peers at the Defiance intently.
+
+      "I have hoped, well, no hope isn't something I do, but I've theorized that such a quality might exist."
+
+      He rummages through a cluttered desk and produces three curious objects.
+
+      "You may take one of these baubles if you're willing to part with the Defiance."
+
+      "I don't really know what they do, but we confiscated them from some less than reputable students."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: inventoryAtLeast
+            args: { item: defiance, count: 1 }
+          - name: flagFalse
+            args: { id: professor.defianceSecrets.rewardClaimed }
+    choices:
+      - label: "Take the Jacket"
+        effect:
+          - name: removeItem
+            args: { item: defiance, count: 1 }
+          - name: giveGear
+            args: { gearId: dirtyLeatherJacket }
+          - name: setFlag
+            args: { id: professor.defianceSecrets.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You offered Defiance. The professor gave you a jacket." }
+          - name: closeDialogue
+
+      - label: "Take the Instrument"
+        effect:
+          - name: removeItem
+            args: { item: defiance, count: 1 }
+          - name: giveGear
+            args: { gearId: acousticInstrument }
+          - name: setFlag
+            args: { id: professor.defianceSecrets.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You offered Defiance. The professor gave you an instrument." }
+          - name: closeDialogue
+
+      - label: "Take the Shoes"
+        effect:
+          - name: removeItem
+            args: { item: defiance, count: 1 }
+          - name: giveGear
+            args: { gearId: dirtySneakers }
+          - name: setFlag
+            args: { id: professor.defianceSecrets.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You offered Defiance. The professor gave you a pair of sneakers." }
+          - name: closeDialogue
+
+  - topicId: defianceSecrets
+    text: |
+      "We've already conducted that experiment."
+
+      He doesn't look up.
+
+      "Try not to repeat your conclusions."
+    condition:
+      name: flagTrue
+      args: { id: professor.defianceSecrets.rewardClaimed }
+
+  - topicId: questOffer:hollowThread
+    text: |
+      "Hollow?"
+
+      The Professor smiles, and then frowns.
+
+      "I knew him, of course."
+
+      He rushes past you with surprising speed and closes the door on the empty hallway.
+
+      "I would never admit it in academic circles, and I trust you will not repeat it."
+
+      "But he was my advisor when I wrote my thesis."
+
+      There is pride in his voice, but it is stained, like spilled tea left to dry on a textbook.
+
+      "He was indisputably brilliant."
+
+      He folds his hands behind his back and begins to pace.
+
+      "We were all given choices, and there were some that were no choices at all."
+
+      He stops pacing.
+
+      "When the Church began absorbing the brightest minds, they did not call it conscription. They called it service. Necessity. Duty."
+
+      "Some were sent to the Space project, and they did not return. And yet there were still those who volunteered for it."
+
+      "Hollow showed me the letter. Mine had five choices, his had two. The second was to go to Kem."
+
+      He sniffs.
+
+      "Forgive my digression. Thinking of my old mentor always does that to me."
+
+      "He was a branded traitor in the end, I will not deny it. If they say he was a traitor, then so be it."
+
+      He looks you in the eye.
+
+      "I'd appreciate your discretion. There are those who would taint my name by association."
+
+      "I have sacrificed much to stay here, and I will not sacrifice my reputation too. I have a family to support, after all."
+
+      "Hollow went west, making the choice that was not a choice, and what returned were only disturbing rumors."
+
+      "His liaison has since passed, but she had a daughter, Amie, who still lives in Kem. Hollow spoke fondly of both in the single letter he sent me."
+
+      "If anyone remembers what Hollow found there, it will be her."
+    acceptButtonText: "Thank you, Professor. I'll ask around."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questNotActive
+            args: { id: hollowThread, type: side }
+          - name: questNotCompleted
+            args: { id: hollowThread, type: side }
+    effect:
+      - name: addQuest
+        args: { id: hollowThread }
+      - name: revealQuestStage
+        args: { id: hollowThread, stageId: talkToAmie }
+      - name: completeQuestStage
+        args: { id: hollowThread, stageId: talkToProfessor }
+      - name: addStepLog
+        args:
+          msg: "The Professor recognizes Hollow’s name and tells you to ask Amie in Kem what Hollow finds there."
+      - name: closeDialogue
+
+  - topicId: powerPlant:plainSecondHeart_amieProfessor
+    text: |
+      "I haven't seen such things, but they were used in the Space project, so I know of them."
+
+      He moves as if to close the door and shrugs.
+
+      "All the Steel in the world went into the production of these things, and with the Steel, the memory of Steel itself."
+
+      "Matter can be compressed by ideas, and unfortunately, ideas can be compressed by matter."
+
+      He shrugs and it's a weak motion, like he's trying to forget before he tells you.
+
+      "I stayed here, I was not a part of the Space project, and I thank whatever passes for a deity that I was not."
+
+      "But I know what they did, and I doubt it can be replicated."
+
+      "The compression of an idea of an object past Reality."
+
+      "The result is a material of impossible density, something that can withstand the answer pulse without shearing or folding."
+
+      "I don't think you'll be able to replicate the feat unless you can compress materials into the idea of materials, and even if you could, I don't know if it would be safe."
+
+      "They called it a Neutron Lattice, and it was used to house the heart of the Space project’s answer pulse."
+    acceptButtonText: "Ask about Neutron Lattice"
+    effect:
+      - name: completeQuestStage
+        args: { id: plainSecondHeart, stageId: speakToProfessor }
+      - name: revealQuestStage
+        args: { id: plainSecondHeart, stageId: gatherNeutronLattice }
+      - name: addStepLog
+        args:
+          msg: "The Professor says the heart needs a Neutron Lattice: compressed steel of impossible density."
+      - name: closeDialogue
+
+  - topicId: powerPlant:plainSecondHeart_arnieProfessor
+    text: |
+      "I haven't seen such things, but they were used in the Space project, so I know of them."
+
+      He moves as if to close the door and shrugs.
+
+      "All the Steel in the world went into the production of these things, and with the Steel, the memory of Steel itself."
+
+      "Matter can be compressed by ideas, and unfortunately, ideas can be compressed by matter."
+
+      He shrugs and it's a weak motion, like he's trying to forget before he tells you.
+
+      "I stayed here, I was not a part of the Space project, and I thank whatever passes for a deity that I was not."
+
+      "But I know what they did, and I doubt it can be replicated."
+
+      "The compression of an idea of an object past Reality."
+
+      "The result is a material of impossible density, something that can withstand the answer pulse without shearing or folding."
+
+      "I don't think you'll be able to replicate the feat unless you can compress materials into the idea of materials, and even if you could, I don't know if it would be safe."
+
+      "They called it a Neutron Lattice, and it was used to house the heart of the Space project’s answer pulse."
+    acceptButtonText: "Take the note"
+    effect:
+      - name: completeQuestStage
+        args: { id: plainSecondHeart, stageId: speakToProfessor }
+      - name: revealQuestStage
+        args: { id: plainSecondHeart, stageId: gatherNeutronLattice }
+      - name: addStepLog
+        args:
+          msg: "The Professor says Arnie needs a Neutron Lattice: steel compressed past metallurgy into something load-bearing."
+      - name: closeDialogue
+
+  - topicId: questOffer:professorRealWolf
+    text: |
+      "If we are studying Reality, we must engage with it, on Reality's terms."
+
+      "I believe there is a Real Wolf hiding amongst the rabbits."
+
+      "Defeat the Wolf, and you should do it as a Wanderer. We want to understand the nature of the creature, and that will best allow you to observe what changes when you approach it through that discipline."
+    acceptButtonText: "Accept the study"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questNotActive
+            args: { id: professorRealWolf, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealWolf, type: side }
+          - name: lurkerNotDefeated
+            args: { id: realWolf }
+    effect:
+      - name: addQuest
+        args: { id: professorRealWolf }
+      - name: closeDialogue
+
+  - topicId: questOffer:professorRealWolf
+    text: |
+      "You already defeated the Real Wolf? I hope you were a Wanderer when you did."
+    acceptButtonText: "Tell him what you learned"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questNotActive
+            args: { id: professorRealWolf, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealWolf, type: side }
+          - name: lurkerDefeated
+            args: { id: realWolf }
+    effect:
+      - name: addQuest
+        args: { id: professorRealWolf, suppressModal: true }
+      - name: completeQuestStage
+        args: { id: professorRealWolf, stageId: defeatLurker }
+      - name: completeQuestStage
+        args: { id: professorRealWolf, stageId: returnToProfessor }
+      - name: setFlag
+        args: { id: construction.ontologicalPress.unlocked, value: true }
+      - name: completeQuest
+        args: { id: professorRealWolf }
+      - name: closeDialogue
+
+  - topicId: questTurnIn:professorRealWolf
+    text: |
+      "Good. Tell me what you learned about the Real Wolf."
+    acceptButtonText: "Tell him what you learned"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorRealWolf, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealWolf, type: side }
+          - name: lurkerDefeated
+            args: { id: realWolf }
+    effect:
+      - name: completeQuestStage
+        args: { id: professorRealWolf, stageId: defeatLurker }
+      - name: completeQuestStage
+        args: { id: professorRealWolf, stageId: returnToProfessor }
+      - name: setFlag
+        args: { id: construction.ontologicalPress.unlocked, value: true }
+      - name: completeQuest
+        args: { id: professorRealWolf }
+      - name: closeDialogue
+
+  - topicId: questOffer:professorRealViper
+    text: |
+      "If we are studying Reality, we must engage with it, on Reality's terms."
+
+      "I believe there is a Real Viper somewhere farther south."
+
+      "Defeat the Viper, and you should do it as a Chemist. We want to understand the nature of the creature, and that will best allow you to observe what changes when you approach it through that discipline."
+    acceptButtonText: "Accept the study"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealWolf, type: side }
+          - name: questNotActive
+            args: { id: professorRealViper, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealViper, type: side }
+          - name: lurkerNotDefeated
+            args: { id: realViper }
+    effect:
+      - name: addQuest
+        args: { id: professorRealViper }
+      - name: closeDialogue
+
+  - topicId: questOffer:professorRealViper
+    text: |
+      "You already defeated the Real Viper? I hope you were a Chemist when you did."
+    acceptButtonText: "Tell him what you learned"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealWolf, type: side }
+          - name: questNotActive
+            args: { id: professorRealViper, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealViper, type: side }
+          - name: lurkerDefeated
+            args: { id: realViper }
+    effect:
+      - name: addQuest
+        args: { id: professorRealViper, suppressModal: true }
+      - name: completeQuestStage
+        args: { id: professorRealViper, stageId: defeatLurker }
+      - name: completeQuestStage
+        args: { id: professorRealViper, stageId: returnToProfessor }
+      - name: completeQuest
+        args: { id: professorRealViper }
+      - name: closeDialogue
+
+  - topicId: questTurnIn:professorRealViper
+    text: |
+      "Good. Tell me what you learned about the Real Viper."
+    acceptButtonText: "Tell him what you learned"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorRealViper, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealViper, type: side }
+          - name: lurkerDefeated
+            args: { id: realViper }
+    effect:
+      - name: completeQuestStage
+        args: { id: professorRealViper, stageId: defeatLurker }
+      - name: completeQuestStage
+        args: { id: professorRealViper, stageId: returnToProfessor }
+      - name: completeQuest
+        args: { id: professorRealViper }
+      - name: closeDialogue
+
+  - topicId: questOffer:professorRealGrizzly
+    text: |
+      "If we are studying Reality, we must engage with it, on Reality's terms."
+
+      "I believe there is a Real Grizzly somewhere farther south."
+
+      "Defeat the Grizzly, and you should do it as a Monk. We want to understand the nature of the creature, and that will best allow you to observe what changes when you approach it through that discipline."
+    acceptButtonText: "Accept the study"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealViper, type: side }
+          - name: questNotActive
+            args: { id: professorRealGrizzly, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealGrizzly, type: side }
+          - name: lurkerNotDefeated
+            args: { id: realGrizzly }
+    effect:
+      - name: addQuest
+        args: { id: professorRealGrizzly }
+      - name: closeDialogue
+
+  - topicId: questOffer:professorRealGrizzly
+    text: |
+      "You already defeated the Real Grizzly? I hope you were a Monk when you did."
+    acceptButtonText: "Tell him what you learned"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealViper, type: side }
+          - name: questNotActive
+            args: { id: professorRealGrizzly, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealGrizzly, type: side }
+          - name: lurkerDefeated
+            args: { id: realGrizzly }
+    effect:
+      - name: addQuest
+        args: { id: professorRealGrizzly, suppressModal: true }
+      - name: completeQuestStage
+        args: { id: professorRealGrizzly, stageId: defeatLurker }
+      - name: completeQuestStage
+        args: { id: professorRealGrizzly, stageId: returnToProfessor }
+      - name: completeQuest
+        args: { id: professorRealGrizzly }
+      - name: closeDialogue
+
+  - topicId: questTurnIn:professorRealGrizzly
+    text: |
+      "Good. Tell me what you learned about the Real Grizzly."
+    acceptButtonText: "Tell him what you learned"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorRealGrizzly, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealGrizzly, type: side }
+          - name: lurkerDefeated
+            args: { id: realGrizzly }
+    effect:
+      - name: completeQuestStage
+        args: { id: professorRealGrizzly, stageId: defeatLurker }
+      - name: completeQuestStage
+        args: { id: professorRealGrizzly, stageId: returnToProfessor }
+      - name: completeQuest
+        args: { id: professorRealGrizzly }
+      - name: closeDialogue
+
+  - topicId: questOffer:professorRealHound
+    text: |
+      "If we are studying Reality, we must engage with it, on Reality's terms."
+
+      "I believe there is a Real Hound somewhere farther south."
+
+      "Defeat the Hound, and you should do it as a Thief. We want to understand the nature of the creature, and that will best allow you to observe what changes when you approach it through that discipline."
+    acceptButtonText: "Accept the study"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealGrizzly, type: side }
+          - name: questNotActive
+            args: { id: professorRealHound, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealHound, type: side }
+          - name: lurkerNotDefeated
+            args: { id: realHound }
+    effect:
+      - name: addQuest
+        args: { id: professorRealHound }
+      - name: closeDialogue
+
+  - topicId: questOffer:professorRealHound
+    text: |
+      "You already defeated the Real Hound? I hope you were a Thief when you did."
+    acceptButtonText: "Tell him what you learned"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealGrizzly, type: side }
+          - name: questNotActive
+            args: { id: professorRealHound, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealHound, type: side }
+          - name: lurkerDefeated
+            args: { id: realHound }
+    effect:
+      - name: addQuest
+        args: { id: professorRealHound, suppressModal: true }
+      - name: completeQuestStage
+        args: { id: professorRealHound, stageId: defeatLurker }
+      - name: completeQuestStage
+        args: { id: professorRealHound, stageId: returnToProfessor }
+      - name: completeQuest
+        args: { id: professorRealHound }
+      - name: closeDialogue
+
+  - topicId: questTurnIn:professorRealHound
+    text: |
+      "Good. Tell me what you learned about the Real Hound."
+    acceptButtonText: "Tell him what you learned"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorRealHound, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealHound, type: side }
+          - name: lurkerDefeated
+            args: { id: realHound }
+    effect:
+      - name: completeQuestStage
+        args: { id: professorRealHound, stageId: defeatLurker }
+      - name: completeQuestStage
+        args: { id: professorRealHound, stageId: returnToProfessor }
+      - name: completeQuest
+        args: { id: professorRealHound }
+      - name: closeDialogue
+
+  - topicId: questOffer:professorRealSpider
+    text: |
+      "If we are studying Reality, we must engage with it, on Reality's terms."
+
+      "I believe there is a Real Spider somewhere farther south."
+
+      "Defeat the Spider, and you should do it as a Assassin. We want to understand the nature of the creature, and that will best allow you to observe what changes when you approach it through that discipline."
+    acceptButtonText: "Accept the study"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealHound, type: side }
+          - name: questNotActive
+            args: { id: professorRealSpider, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealSpider, type: side }
+          - name: lurkerNotDefeated
+            args: { id: realSpider }
+    effect:
+      - name: addQuest
+        args: { id: professorRealSpider }
+      - name: closeDialogue
+
+  - topicId: questOffer:professorRealSpider
+    text: |
+      "You already defeated the Real Spider? I hope you were a Assassin when you did."
+    acceptButtonText: "Tell him what you learned"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealHound, type: side }
+          - name: questNotActive
+            args: { id: professorRealSpider, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealSpider, type: side }
+          - name: lurkerDefeated
+            args: { id: realSpider }
+    effect:
+      - name: addQuest
+        args: { id: professorRealSpider, suppressModal: true }
+      - name: completeQuestStage
+        args: { id: professorRealSpider, stageId: defeatLurker }
+      - name: completeQuestStage
+        args: { id: professorRealSpider, stageId: returnToProfessor }
+      - name: completeQuest
+        args: { id: professorRealSpider }
+      - name: closeDialogue
+
+  - topicId: questTurnIn:professorRealSpider
+    text: |
+      "Good. Tell me what you learned about the Real Spider."
+    acceptButtonText: "Tell him what you learned"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorRealSpider, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealSpider, type: side }
+          - name: lurkerDefeated
+            args: { id: realSpider }
+    effect:
+      - name: completeQuestStage
+        args: { id: professorRealSpider, stageId: defeatLurker }
+      - name: completeQuestStage
+        args: { id: professorRealSpider, stageId: returnToProfessor }
+      - name: completeQuest
+        args: { id: professorRealSpider }
+      - name: closeDialogue
+
+  - topicId: questOffer:professorRealElephant
+    text: |
+      "If we are studying Reality, we must engage with it, on Reality's terms."
+
+      "I believe there is a Real Elephant somewhere farther south."
+
+      "Defeat the Elephant, and you should do it as a Paladin. We want to understand the nature of the creature, and that will best allow you to observe what changes when you approach it through that discipline."
+    acceptButtonText: "Accept the study"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealSpider, type: side }
+          - name: questNotActive
+            args: { id: professorRealElephant, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealElephant, type: side }
+          - name: lurkerNotDefeated
+            args: { id: realElephant }
+    effect:
+      - name: addQuest
+        args: { id: professorRealElephant }
+      - name: closeDialogue
+
+  - topicId: questOffer:professorRealElephant
+    text: |
+      "You already defeated the Real Elephant? I hope you were a Paladin when you did."
+    acceptButtonText: "Tell him what you learned"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealSpider, type: side }
+          - name: questNotActive
+            args: { id: professorRealElephant, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealElephant, type: side }
+          - name: lurkerDefeated
+            args: { id: realElephant }
+    effect:
+      - name: addQuest
+        args: { id: professorRealElephant, suppressModal: true }
+      - name: completeQuestStage
+        args: { id: professorRealElephant, stageId: defeatLurker }
+      - name: completeQuestStage
+        args: { id: professorRealElephant, stageId: returnToProfessor }
+      - name: completeQuest
+        args: { id: professorRealElephant }
+      - name: closeDialogue
+
+  - topicId: questTurnIn:professorRealElephant
+    text: |
+      "Good. Tell me what you learned about the Real Elephant."
+    acceptButtonText: "Tell him what you learned"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorRealElephant, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealElephant, type: side }
+          - name: lurkerDefeated
+            args: { id: realElephant }
+    effect:
+      - name: completeQuestStage
+        args: { id: professorRealElephant, stageId: defeatLurker }
+      - name: completeQuestStage
+        args: { id: professorRealElephant, stageId: returnToProfessor }
+      - name: completeQuest
+        args: { id: professorRealElephant }
+      - name: closeDialogue
+
+  - topicId: questOffer:professorRealRaven
+    text: |
+      "If we are studying Reality, we must engage with it, on Reality's terms."
+
+      "I believe there is a Real Raven somewhere farther south."
+
+      "Defeat the Raven, and you should do it as a Witch Hunter. We want to understand the nature of the creature, and that will best allow you to observe what changes when you approach it through that discipline."
+    acceptButtonText: "Accept the study"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealElephant, type: side }
+          - name: questNotActive
+            args: { id: professorRealRaven, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealRaven, type: side }
+          - name: lurkerNotDefeated
+            args: { id: realRaven }
+    effect:
+      - name: addQuest
+        args: { id: professorRealRaven }
+      - name: closeDialogue
+
+  - topicId: questOffer:professorRealRaven
+    text: |
+      "You already defeated the Real Raven? I hope you were a Witch Hunter when you did."
+    acceptButtonText: "Tell him what you learned"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealElephant, type: side }
+          - name: questNotActive
+            args: { id: professorRealRaven, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealRaven, type: side }
+          - name: lurkerDefeated
+            args: { id: realRaven }
+    effect:
+      - name: addQuest
+        args: { id: professorRealRaven, suppressModal: true }
+      - name: completeQuestStage
+        args: { id: professorRealRaven, stageId: defeatLurker }
+      - name: completeQuestStage
+        args: { id: professorRealRaven, stageId: returnToProfessor }
+      - name: completeQuest
+        args: { id: professorRealRaven }
+      - name: closeDialogue
+
+  - topicId: questTurnIn:professorRealRaven
+    text: |
+      "Good. Tell me what you learned about the Real Raven."
+    acceptButtonText: "Tell him what you learned"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorRealRaven, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealRaven, type: side }
+          - name: lurkerDefeated
+            args: { id: realRaven }
+    effect:
+      - name: completeQuestStage
+        args: { id: professorRealRaven, stageId: defeatLurker }
+      - name: completeQuestStage
+        args: { id: professorRealRaven, stageId: returnToProfessor }
+      - name: completeQuest
+        args: { id: professorRealRaven }
+      - name: closeDialogue
+
+  - topicId: questOffer:professorRealHorse
+    text: |
+      "If we are studying Reality, we must engage with it, on Reality's terms."
+
+      "I believe there is a Real Horse somewhere farther south."
+
+      "Defeat the Horse, and you should do it as a Knight. We want to understand the nature of the creature, and that will best allow you to observe what changes when you approach it through that discipline."
+    acceptButtonText: "Accept the study"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealRaven, type: side }
+          - name: questNotActive
+            args: { id: professorRealHorse, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealHorse, type: side }
+          - name: lurkerNotDefeated
+            args: { id: realHorse }
+    effect:
+      - name: addQuest
+        args: { id: professorRealHorse }
+      - name: closeDialogue
+
+  - topicId: questOffer:professorRealHorse
+    text: |
+      "You already defeated the Real Horse? I hope you were a Knight when you did."
+    acceptButtonText: "Tell him what you learned"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealRaven, type: side }
+          - name: questNotActive
+            args: { id: professorRealHorse, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealHorse, type: side }
+          - name: lurkerDefeated
+            args: { id: realHorse }
+    effect:
+      - name: addQuest
+        args: { id: professorRealHorse, suppressModal: true }
+      - name: completeQuestStage
+        args: { id: professorRealHorse, stageId: defeatLurker }
+      - name: completeQuestStage
+        args: { id: professorRealHorse, stageId: returnToProfessor }
+      - name: completeQuest
+        args: { id: professorRealHorse }
+      - name: closeDialogue
+
+  - topicId: questTurnIn:professorRealHorse
+    text: |
+      "Good. Tell me what you learned about the Real Horse."
+    acceptButtonText: "Tell him what you learned"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorRealHorse, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealHorse, type: side }
+          - name: lurkerDefeated
+            args: { id: realHorse }
+    effect:
+      - name: completeQuestStage
+        args: { id: professorRealHorse, stageId: defeatLurker }
+      - name: completeQuestStage
+        args: { id: professorRealHorse, stageId: returnToProfessor }
+      - name: completeQuest
+        args: { id: professorRealHorse }
+      - name: closeDialogue
+
+  - topicId: questOffer:professorRealHoneyBadger
+    text: |
+      "If we are studying Reality, we must engage with it, on Reality's terms."
+
+      "I believe there is a Real Honey Badger somewhere farther south."
+
+      "Defeat the Honey Badger, and you should do it as a Berserker. We want to understand the nature of the creature, and that will best allow you to observe what changes when you approach it through that discipline."
+    acceptButtonText: "Accept the study"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealHorse, type: side }
+          - name: questNotActive
+            args: { id: professorRealHoneyBadger, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealHoneyBadger, type: side }
+          - name: lurkerNotDefeated
+            args: { id: realHoneyBadger }
+    effect:
+      - name: addQuest
+        args: { id: professorRealHoneyBadger }
+      - name: closeDialogue
+
+  - topicId: questOffer:professorRealHoneyBadger
+    text: |
+      "You already defeated the Real Honey Badger? I hope you were a Berserker when you did."
+    acceptButtonText: "Tell him what you learned"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealHorse, type: side }
+          - name: questNotActive
+            args: { id: professorRealHoneyBadger, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealHoneyBadger, type: side }
+          - name: lurkerDefeated
+            args: { id: realHoneyBadger }
+    effect:
+      - name: addQuest
+        args: { id: professorRealHoneyBadger, suppressModal: true }
+      - name: completeQuestStage
+        args: { id: professorRealHoneyBadger, stageId: defeatLurker }
+      - name: completeQuestStage
+        args: { id: professorRealHoneyBadger, stageId: returnToProfessor }
+      - name: completeQuest
+        args: { id: professorRealHoneyBadger }
+      - name: closeDialogue
+
+  - topicId: questTurnIn:professorRealHoneyBadger
+    text: |
+      "Good. Tell me what you learned about the Real Honey Badger."
+    acceptButtonText: "Tell him what you learned"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorRealHoneyBadger, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealHoneyBadger, type: side }
+          - name: lurkerDefeated
+            args: { id: realHoneyBadger }
+    effect:
+      - name: completeQuestStage
+        args: { id: professorRealHoneyBadger, stageId: defeatLurker }
+      - name: completeQuestStage
+        args: { id: professorRealHoneyBadger, stageId: returnToProfessor }
+      - name: completeQuest
+        args: { id: professorRealHoneyBadger }
+      - name: closeDialogue
+
+  - topicId: questOffer:professorRealGreatOwl
+    text: |
+      "If we are studying Reality, we must engage with it, on Reality's terms."
+
+      "I believe there is a Real Great Owl somewhere farther south."
+
+      "Defeat the Great Owl, and you should do it as a Wizard. We want to understand the nature of the creature, and that will best allow you to observe what changes when you approach it through that discipline."
+    acceptButtonText: "Accept the study"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealHoneyBadger, type: side }
+          - name: questNotActive
+            args: { id: professorRealGreatOwl, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealGreatOwl, type: side }
+          - name: lurkerNotDefeated
+            args: { id: realGreatOwl }
+    effect:
+      - name: addQuest
+        args: { id: professorRealGreatOwl }
+      - name: closeDialogue
+
+  - topicId: questOffer:professorRealGreatOwl
+    text: |
+      "You already defeated the Real Great Owl? I hope you were a Wizard when you did."
+    acceptButtonText: "Tell him what you learned"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealHoneyBadger, type: side }
+          - name: questNotActive
+            args: { id: professorRealGreatOwl, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealGreatOwl, type: side }
+          - name: lurkerDefeated
+            args: { id: realGreatOwl }
+    effect:
+      - name: addQuest
+        args: { id: professorRealGreatOwl, suppressModal: true }
+      - name: completeQuestStage
+        args: { id: professorRealGreatOwl, stageId: defeatLurker }
+      - name: completeQuestStage
+        args: { id: professorRealGreatOwl, stageId: returnToProfessor }
+      - name: completeQuest
+        args: { id: professorRealGreatOwl }
+      - name: closeDialogue
+
+  - topicId: questTurnIn:professorRealGreatOwl
+    text: |
+      "Good. Tell me what you learned about the Real Great Owl."
+    acceptButtonText: "Tell him what you learned"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorRealGreatOwl, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealGreatOwl, type: side }
+          - name: lurkerDefeated
+            args: { id: realGreatOwl }
+    effect:
+      - name: completeQuestStage
+        args: { id: professorRealGreatOwl, stageId: defeatLurker }
+      - name: completeQuestStage
+        args: { id: professorRealGreatOwl, stageId: returnToProfessor }
+      - name: completeQuest
+        args: { id: professorRealGreatOwl }
+      - name: closeDialogue
+
+  - topicId: questOffer:professorFractureDiplomacy
+    text: |
+      The Professor is musing at his desk.
+
+      Papers, previously arranged in something resembling neat stacks, are strewn about haphazardly.
+
+      "If there is sentient Real life, and I think we would be rather cruel to deny the sentience of something like a Real Wolf, even if they are behaving as an invasive species, then the possibility that there is sapient life is not zero."
+
+      He stands abruptly and moves to close the door behind you, casting a furtive glance down the hall as he does.
+
+      "I'm not proposing anything similar to the Authentic Project."
+
+      His voice falls to a whisper as he settles back behind his fortress of documents.
+
+      "That was. That is, a rather ambitious representation of hubris."
+
+      The last word is barely audible.
+
+      "But I have spent my entire career studying Reality, and the evidence is mounting to a point where it can no longer be denied."
+
+      "These creatures are coming from somewhere. Whether the phenomenon is properly understood as a fracture, a passage, or something else entirely, I should not say. But if animals are crossing from the other side, we have no reason to assume that animals are all that exist there."
+
+      He pauses, looking down at the papers.
+
+      "An expedition into what I have taken to calling the Fracture, with truly peaceful intentions, seems the only logical course of action."
+
+      "Unfortunately, it would also be a suicide mission."
+    acceptButtonText: "I'm something of a Diplomat Myself"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealGreatOwl, type: side }
+          - name: questNotActive
+            args: { id: professorFractureDiplomacy, type: side }
+          - name: questNotCompleted
+            args: { id: professorFractureDiplomacy, type: side }
+          - name: flagFalse
+            args: { id: professor.fractureDiplomacy.fieldReportSeen }
+    effect:
+      - name: setFlag
+        args: { id: professor.fractureDiplomacy.fieldReportSeen, value: true }
+
+  - topicId: questOffer:professorFractureDiplomacy
+    text: |
+      "You are fearless, brave, or stupid. No offense."
+
+      He opens a drawer in the desk and pulls out a decanter and a small tumbler.
+
+      "I assure you, I am not exaggerating the danger. We have seen what these creatures are capable of. Their very existence here is cause for concern, and I would not care to speculate on the effects of prolonged exposure to their place of origin."
+
+      He pours himself barely a drop of what smells like sherry.
+
+      "And despite the economic value of what can be extracted from them, and the apparent societal desire to commodify every resource we encounter, I would prefer that our first attempt at contact with a potentially sapient civilization not involve harvesting its inhabitants."
+
+      "Some of the proposals I've received concerning the specimens are already quite disturbing. One involved a sculpture. I would rather not discuss it."
+
+      He takes a drink.
+
+      "But I digress. There is no assurance that you would return from such an expedition, and the potential reward, however extraordinary, simply cannot justify the risk."
+
+      "No. I would never suggest that someone embark on such an endeavor."
+    acceptButtonText: "There are ways"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealGreatOwl, type: side }
+          - name: questNotActive
+            args: { id: professorFractureDiplomacy, type: side }
+          - name: questNotCompleted
+            args: { id: professorFractureDiplomacy, type: side }
+          - name: flagTrue
+            args: { id: professor.fractureDiplomacy.fieldReportSeen }
+          - name: flagFalse
+            args: { id: professor.fractureDiplomacy.missionRiskDiscussed }
+    effect:
+      - name: setFlag
+        args: { id: professor.fractureDiplomacy.missionRiskDiscussed, value: true }
+
+  - topicId: questOffer:professorFractureDiplomacy
+    text: |
+      "Copies?"
+
+      The word comes out as a gasp.
+
+      He considers this for a moment, setting down his tumbler.
+
+      "Yes. I suppose that could work."
+
+      "Although social aptitude has long been the remaining obstacle in the Church's efforts."
+
+      "Depth of reason has never been a limiting factor, but they remain rather stalwart in their conviction that nuance and empathy, for lack of a better word, remain elusive."
+
+      "Certainly, introspection has perhaps been disgustingly mastered, but thinking is not understanding, and philosophy is not communication. If anything, it is frequently a lack of communication."
+
+      He appears momentarily pleased with this observation before remembering the subject.
+
+      "And this would not be communication with a known quantity. If a society exists beyond the Fracture, even their method of communication might be entirely alien to us."
+
+      "Still, the hypothesis is sound. If recognizable animal life exists on the other side, there is no reason to dismiss the possibility of intelligent life."
+
+      He begins making notes on a nearby scrap of paper.
+
+      "An artificial emissary. Capable of independent reasoning, some degree of social intuition, and ideally enough restraint not to begin a war over a misunderstanding."
+
+      "Yes, I can see the merit in that."
+
+      He looks up.
+
+      "But the risk remains absurd, and death is all but assured. We would be sending thinking beings into an environment we cannot begin to understand."
+    acceptButtonText: "It's Just a Golem"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealGreatOwl, type: side }
+          - name: questNotActive
+            args: { id: professorFractureDiplomacy, type: side }
+          - name: questNotCompleted
+            args: { id: professorFractureDiplomacy, type: side }
+          - name: flagTrue
+            args: { id: professor.fractureDiplomacy.missionRiskDiscussed }
+          - name: flagFalse
+            args: { id: professor.fractureDiplomacy.copiesDiscussed }
+    effect:
+      - name: setFlag
+        args: { id: professor.fractureDiplomacy.copiesDiscussed, value: true }
+
+  - topicId: questOffer:professorFractureDiplomacy
+    text: |
+      "That's what they tell you, isn't it."
+
+      He studies you for a moment.
+
+      "Well. I'm not going to settle that particular question today."
+
+      He returns to his notes.
+
+      "If you believe you can source copies capable of diplomatizing, who am I to stop you?"
+
+      "The numbers would need to be astronomical, of course. I would want at least ten thousand viable emissaries before I could consider this anything approaching a serious undertaking."
+
+      "Ten thousand living emissaries, mind you. Not ten thousand manufactured over the course of the experiment. I would need to know that you can maintain a population of that size."
+
+      He pauses.
+
+      "And I want you to understand that they will die."
+
+      "Whether or not there is anything to be gained, the journey will kill them. Perhaps they will establish contact. Perhaps they will return with something. But each attempt will cost lives, and you will have to replace them, again and again."
+
+      He glances toward the closed door.
+
+      "I am not authorizing anything resembling the Authentic Project. I want that understood."
+
+      "However, should you independently pursue the creation of a sufficiently large diplomatic corps, I would be very interested in studying your results."
+
+      He slides his notes toward you.
+
+      "Purely academically, of course."
+    acceptButtonText: "Dying isn't so bad"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealGreatOwl, type: side }
+          - name: questNotActive
+            args: { id: professorFractureDiplomacy, type: side }
+          - name: questNotCompleted
+            args: { id: professorFractureDiplomacy, type: side }
+          - name: flagTrue
+            args: { id: professor.fractureDiplomacy.copiesDiscussed }
+    effect:
+      - name: addQuest
+        args: { id: professorFractureDiplomacy }
+      - name: closeDialogue
+
+  - topicId: questTurnIn:professorFractureDiplomacy
+    text: |
+      The Professor is bent over his desk, examining a collection of notes.
+
+      He barely acknowledges your arrival.
+
+      "Officer hours are over, but if it is a pressing matter..."
+
+      He looks up.
+
+      "Oh. It's you."
+
+      His eyes move to the figures you've presented.
+
+      "Ten thousand?"
+
+      He adjusts his glasses.
+
+      "Ten thousand Diplomat Golems?"
+
+      He studies the figures again.
+
+      "And these numbers are current? You haven't included any that have already been lost?"
+
+      He goes quiet for a moment.
+
+      "This is probably wrong, but what does that word even mean in this world."
+
+      He sets down the papers.
+
+      "I had rather hoped that, given sufficient time to consider the implications, you might abandon the idea."
+
+      He looks back at the figures.
+
+      "Although I suppose that was rather optimistic of me."
+    acceptButtonText: "You did ask for them"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorFractureDiplomacy, type: side }
+          - name: questNotCompleted
+            args: { id: professorFractureDiplomacy, type: side }
+          - name: allGolemSpecsAtLeast
+            args: { specs: [ Diplomat ], amount: 10000 }
+          - name: flagFalse
+            args: { id: professor.fractureDiplomacy.reportIntroduced }
+    effect:
+      - name: setFlag
+        args: { id: professor.fractureDiplomacy.reportIntroduced, value: true }
+
+  - topicId: questTurnIn:professorFractureDiplomacy
+    text: |
+      "Yes. Yes, I suppose I did."
+
+      He looks somewhat uncomfortable.
+
+      "Well, I said I would study the results, and I intend to honor that."
+
+      He retrieves a fresh sheet of paper and begins writing.
+
+      "We have established that Real animals can cross into our world. We have evidence suggesting that the phenomenon may be traversable in the opposite direction. And now, apparently, we have a sufficiently large population of artificial emissaries to attempt precisely that."
+
+      He pauses, pen hovering above the page.
+
+      "What we do not have is any assurance that there is someone on the other side willing, or even capable, of receiving them."
+
+      "Nor can we know whether anything they bring back represents a gift, an exchange, or something else entirely."
+
+      He resumes writing.
+
+      "I would advise against assuming that anything valuable constitutes an invitation to take more."
+
+      "Nevertheless, this is extraordinary. If even one of them succeeds in establishing meaningful contact, we may be looking at the first evidence of a Real Civilization."
+
+      "And if they should return with something that cannot be accounted for by the laws of our world..."
+
+      He trails off, staring at his notes.
+
+      "Well."
+
+      "That would raise some rather uncomfortable questions, wouldn't it?"
+
+      He straightens the papers into a neat stack.
+
+      "Very well. Your diplomatic corps is sufficient. I will consider this phase of the research complete."
+
+      "Do try to remember that you are sending ambassadors, not miners."
+    acceptButtonText: "No promises"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorFractureDiplomacy, type: side }
+          - name: questNotCompleted
+            args: { id: professorFractureDiplomacy, type: side }
+          - name: allGolemSpecsAtLeast
+            args: { specs: [ Diplomat ], amount: 10000 }
+          - name: flagTrue
+            args: { id: professor.fractureDiplomacy.reportIntroduced }
+    effect:
+      - name: completeQuestStage
+        args: { id: professorFractureDiplomacy, stageId: assembleAmbassadors }
+      - name: completeQuest
+        args: { id: professorFractureDiplomacy }
+      - name: closeDialogue
+
+  - topicId: questOffer:ambassadorZero
+    text: |-
+      The Professor is standing at the window with his back to the door. The papers on his desk have been sorted into stacks again, though not very neat ones.
+
+      "You know, you're the only one that doesn't knock."
+
+      He turns.
+
+      "Are you here to exchange Length or...?"
+
+      You set the 0 on the chair in front of his desk.  It sways and bobs, before hopping onto the desk and knocking over the stacks of papers.
+
+      He looks at it for a long time.
+
+      "What?  What is..."
+
+      The 0 chirps, "01000001 01110010 01100101 00100000 01111001 01101111 01110101 00100000 01101001 01101110 00100000 01100011 01101000 01100001 01110010 01100111 01100101 00111111"
+
+      "WHO is this?"
+
+      It isn't really a question. He doesn't move any closer.
+
+      "This isn't a Real... What is..."
+
+      The Professor takes a step closer to the 0.
+
+      More papers fall onto the floor as it makes itself comfortable on the desk.
+
+      "01001001 00100000 01100001 01101101 00100000 01101000 01100101 01110010 01100101 00100000 01110100 01101111 00100000 01101100 01100101 01100001 01110010 01101110 00101110"
+
+      "I'm sorry, little fellow, I don't understand.  But I WILL.  Oh how I will."
+
+      The Professor turns to you.
+
+      "Did you kidnap him?  Her?  Them, I suppose, until I can ascertain..."
+
+      He takes off his glasses and cleans them, then sets them on the windowsill, before pulling his desk chair away and kneeling at the edge of the desk.
+
+      "01001100 01100101 01110100 00100000 01110101 01110011 00100000 01101100 01100101 01100001 01110010 01101110 00100000 01110100 01101111 01100111 01100101 01110100 01101000 01100101 01110010 00101110"
+
+      "I don't know what I was expecting.  I had considered that you might look more like the Real animals."
+
+      He looks up at you.
+
+      "Were the other inhabitants inside the Fracture like this, or were they like the Real Rabbits?"
+
+      You explain what the experience was like.  As best you can.  You feel like you are not doing a good job of explaining what it was like.
+
+      "The Real animals then, they are not FROM inside the Fracture, they are corrupted."
+
+      He's making notes furiously with one hand, but his eyes never leave the 0.
+
+      He leans forward, cautiously, then glances at you.
+
+      "Are they your prisoner?"
+
+      "01011001 01101111 01110101 00100000 01110111 01101001 01101100 01101100 00100000 01100010 01100101 00100000 01100001 00100000 01100111 01101111 01101111 01100100 00100000 01110011 01110101 01100010 01101010 01100101 01100011 01110100 00100000 01110100 01101111 00100000 01110011 01110100 01110101 01100100 01111001 00101110"
+
+      You try to remember what they said to you when they took the Treaty and the 0 followed you back.
+
+      You do an incredibly poor job of explaining.
+    acceptButtonText: "I think it's here to study YOU"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorFractureDiplomacy, type: side }
+          - name: inventoryAtLeast
+            args: { item: zero, count: 1 }
+          - name: questNotActive
+            args: { id: ambassadorZero, type: side }
+          - name: questNotCompleted
+            args: { id: ambassadorZero, type: side }
+    effect:
+      - name: removeItem
+        args: { item: zero, count: 1 }
+      - name: addQuest
+        args: { id: ambassadorZero }
+      - name: revealQuestStage
+        args: { id: ambassadorZero, stageId: chooseGift }
+      - name: closeDialogue
+
+  - topicId: questTurnIn:ambassadorZero
+    text: |-
+      The Professor and the 0 seem to be enraptured with each other.  The papers are everywhere, and the Professor doesn't seem to be bothering to clean them up.  He is simply writing notes on whatever page is closest to his hand.
+
+      The 0 is on a cushion. The Professor is on the floor beside it, surrounded by papers covered in ones and zeroes.
+
+      He doesn't look up.
+
+      You clear your throat.
+
+      "Oh, some sort of reward.  Right, I suppose you would expect one.  I have some things from the lost and found..."
+
+      The 0 turns to you, and three objects come into being around it.  They look like smaller zeroes.  But they are not alive.
+
+      "That.  Hmm, that's amazing."
+
+      More scribbling.  You wonder how he's ever going to compile the disparate notes into something intelligible.
+
+      "01010111 01100101 00100000 01100001 01110010 01100101 00100000 01101100 01100101 01100001 01110010 01101110 01101001 01101110 01100111 00101110"
+
+      "Yes, yes, we are. Slowly."
+
+      "I guess they want you to take these."
+
+      "01001111 01101110 01100101!!"
+
+      "Oh, just one.  I don't know what they are either, but apparently you can only have one."
+
+      "1"
+
+      "Yes, I told them, just one."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: ambassadorZero, type: side }
+          - name: questNotCompleted
+            args: { id: ambassadorZero, type: side }
+    choices:
+      - label: Zero
+        effect:
+          - name: giveItem
+            args: { item: ambassadorZero, count: 1 }
+          - name: completeQuestStage
+            args: { id: ambassadorZero, stageId: chooseGift }
+          - name: completeQuest
+            args: { id: ambassadorZero }
+          - name: closeDialogue
+      - label: "Off"
+        effect:
+          - name: giveItem
+            args: { item: ambassadorOff, count: 1 }
+          - name: completeQuestStage
+            args: { id: ambassadorZero, stageId: chooseGift }
+          - name: completeQuest
+            args: { id: ambassadorZero }
+          - name: closeDialogue
+      - label: "Null"
+        effect:
+          - name: giveItem
+            args: { item: ambassadorNull, count: 1 }
+          - name: completeQuestStage
+            args: { id: ambassadorZero, stageId: chooseGift }
+          - name: completeQuest
+            args: { id: ambassadorZero }
+          - name: closeDialogue
+
+  - topicId: hollowPage3:professor
+    text: |
+      The third Hollow page shifts.
+
+      A university office, years ago. A dissertation proposal lies on the desk.
+    acceptButtonText: "Eavesdrop through the page"
+    hollowConversationId: "hollow-professor-academia"
+
+  - topicId: questOffer:denWizardLaserProfessor
+    text: |-
+      The Professor turns the ruby over in his fingers, then holds it up to the window.
+
+      "A rod, you say. Polished flat at both ends." He nods slowly.
+
+      "You wouldn't have nefarious plans for such a thing would you?"
+
+      "There is a Lapidary in the Quarter. Very good, very expensive, very particular. He could cut this."
+
+      "Amazing he's still here at all. What happened to the Jewelers of the world when the Church..."
+
+      He looks over your shoulder, into the yawning mouth of the hall.
+
+      "But corundum is unforgiving. One hidden flaw and the stone shatters along it. Most of what the Lapidary tries will crack."
+
+      "Bring me ten. That should leave us one good piece, if we are lucky."
+    acceptButtonText: "Sure, man.  Easy to find these things."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: denWizardLaser, type: side }
+          - name: questStageComplete
+            args: { id: denWizardLaser, stageId: showRuby }
+          - name: questStageNotComplete
+            args: { id: denWizardLaser, stageId: askProfessor }
+    effect:
+      - name: completeQuestStage
+        args:
+          id: denWizardLaser
+          stageId: askProfessor
+      - name: revealQuestStage
+        args:
+          id: denWizardLaser
+          stageId: cutRubies
+      - name: closeDialogue
+
+  - topicId: quest:denWizardLaserProfessor
+    text: |-
+      "Ten. Not nine. I would rather not explain to the Lapidary why we wasted his time."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: denWizardLaser, type: side }
+          - name: questStageComplete
+            args: { id: denWizardLaser, stageId: askProfessor }
+          - name: questStageNotComplete
+            args: { id: denWizardLaser, stageId: cutRubies }
+          - name: inventoryLessThan
+            args: { item: ruby, count: 10 }
+
+  - topicId: questTurnIn:denWizardLaserProfessor
+    text: |-
+      The Professor disappears into the Quarter with the rubies. He is gone a long time.
+
+      When he returns, he sets a small cloth bundle on the desk and unwraps it. A rod of deep red stone, polished to a mirror at both ends.
+
+      "Nine cracked. As predicted." He seems quietly pleased about that. "This one did not."
+
+      "Tell your Carpenter I would very much like to know what he does with it."
+    acceptButtonText: "Hand over the rubies"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: denWizardLaser, type: side }
+          - name: questStageComplete
+            args: { id: denWizardLaser, stageId: askProfessor }
+          - name: questStageNotComplete
+            args: { id: denWizardLaser, stageId: cutRubies }
+          - name: inventoryAtLeast
+            args: { item: ruby, count: 10 }
+    effect:
+      - name: removeItems
+        args:
+          items:
+            - item: ruby
+              count: 10
+      - name: giveItem
+        args: { item: rubyCylinder, count: 1 }
+      - name: completeQuestStage
+        args:
+          id: denWizardLaser
+          stageId: cutRubies
+      - name: revealQuestStage
+        args:
+          id: denWizardLaser
+          stageId: bringCylinder
+      - name: closeDialogue

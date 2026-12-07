@@ -1,0 +1,15 @@
+id: paladinRegaliaMace_tier3
+name: Absolute Mace
+heartWeight: 64
+slot: weapon
+description: And unto their deaths we die together.
+allowedJobs:
+  - Paladin
+statBonus:
+  str: 1000
+setId: paladinRegalia
+grantsAbilities:
+  - absolve
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

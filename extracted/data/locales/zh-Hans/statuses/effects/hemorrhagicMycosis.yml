@@ -1,0 +1,14 @@
+id: hemorrhagicMycosis
+onCombatTurn:
+- then:
+  - null
+  - text: 你的孢子感染了敌人！
+onTick:
+- null
+- text: 真菌以你的血液为食。
+label: 溢血性真菌病
+description: '共生真菌寄居于你的伤口之中。
+
+  你持续溢血，但你的攻击会向敌人播撒食肉腐烂。
+
+  '

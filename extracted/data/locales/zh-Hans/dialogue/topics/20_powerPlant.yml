@@ -1,0 +1,9 @@
+topics:
+- id: questOffer:powerPlantBlueprint
+  label: 为镇子供电
+- id: quest:powerPlantBlueprint
+  label: 关于发电厂
+- id: questTurnIn:powerPlantBlueprint
+  label: 交付材料
+- id: powerPlant:reactorFuel
+  label: 关于反应堆燃料

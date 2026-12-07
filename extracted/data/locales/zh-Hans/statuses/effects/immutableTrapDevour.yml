@@ -1,0 +1,9 @@
+id: immutableTrapDevour
+label: 登记入库
+description: 你携带的一切都被编目并收存。你迟早会拿回来的。
+onApply:
+- text: ¿ 你携带的一切都被编目并收存。
+- null
+onExpire:
+- null
+- text: ¿ 你的装备被归还，保持原样。

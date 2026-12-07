@@ -1,0 +1,12 @@
+id: realStone
+name: Real Stone
+description: Hard stone from a real mine.  A REAL mine.  You feel weaker just holding it, somehow.
+category: consumable
+basePrice: 10000
+tags:
+  - real
+
+use:
+  - action: gainReality
+    amount: 1
+    message: "Reality seeps into you. (+1 Reality)"

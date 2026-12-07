@@ -1,0 +1,7 @@
+id: authenticUncomfortableTruth
+label: 令人不适的真相
+description: 每一秒从每项战斗属性中剥离 500,000 点，并逐步累积；所有削减在效果结束时恢复。有时我们必须与自己学到的东西共处。
+onExpire:
+- null
+onTick:
+- null

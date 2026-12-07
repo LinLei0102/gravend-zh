@@ -1,0 +1,21 @@
+id: assassinRegaliaMainGauche
+name: Assassin Regalia Main Gauche
+heartWeight: 18
+slot: shield
+description: Because you can't stab people with a shield.
+allowedJobs:
+  - Assassin
+statBonus:
+  def: 2000
+  str: 100
+setId: assassinRegalia
+critChance: 0.01
+critMultBonus: 20
+combatMods:
+  extraAttacks:
+    count: 2
+    damageMult: 0.35
+    label: Off-hand strike
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

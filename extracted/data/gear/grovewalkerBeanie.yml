@@ -1,0 +1,11 @@
+id: grovewalkerBeanie
+name: Reclaimed Wool Beanie
+heartWeight: 4
+slot: head
+description: |
+  The tag says that the nun who knitted this was named Sister Mona. +20 Tree Hugger Bonus.
+allowedJobs:
+  - Forester
+treeHuggerBonus: 20
+cosmicEffects:
+  - vaultBonuses

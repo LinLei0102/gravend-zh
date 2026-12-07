@@ -1,0 +1,9 @@
+id: waitingRoomArmor
+description: 每次通关等候室，防御提升 0.5%。
+onExpire:
+- null
+- text: 你感到等候室的压力解除了。
+label: 等候室之韧
+onApply:
+- null
+- text: 等候室在你肩上留下了它的重量。

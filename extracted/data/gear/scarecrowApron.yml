@@ -1,0 +1,11 @@
+id: scarecrowApron
+name: Maple Apron
+slot: body
+heartWeight: 1
+description: |
+  An old work apron, stiff with sap.
+  The pockets still smell like resin and rot.
+  +30 Woodcutting Bonus.
+woodcuttingBonus: 30
+cosmicEffects:
+  - vaultBonuses

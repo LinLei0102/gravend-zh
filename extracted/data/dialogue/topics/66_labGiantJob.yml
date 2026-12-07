@@ -1,0 +1,46 @@
+topics:
+  - id: questOffer:labGiantJob
+    label: "I'm still going to kill you."
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questCompleted
+            args: { id: giantFingerJob, type: side }
+          - name: questNotActive
+            args: { id: labGiantJob, type: side }
+          - name: questNotCompleted
+            args: { id: labGiantJob, type: side }
+
+  - id: quest:labGiantJob
+    label: "About the lab"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: labGiantJob, type: side }
+          - name: questNotCompleted
+            args: { id: labGiantJob, type: side }
+
+  - id: questTurnIn:labGiantJob
+    label: "Report on the lab"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: labGiantJob, type: side }
+          - name: deathQuestClearsAtLeast
+            args: { id: ecclesialLabDQD, clears: 50 }
+          - name: questStageNotComplete
+            args: { id: labGiantJob, stageId: returnToStranger }

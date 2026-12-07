@@ -1,0 +1,94 @@
+header:
+  title: "契约账簿"
+  subtitle: "各阶位契约的完成情况"
+  location: "叶隐巢穴"
+
+summary:
+  totalCompleted: "完成总数"
+  allTiers: "所有阶级"
+  wallet: "钱包"
+  gold: "金币"
+
+units:
+  contracts: "份契约"
+  goldShort: "金币"
+
+activeContract:
+  title: "当前契约"
+  tier: "第 {tier} 阶"
+  none: "无"
+
+  emptyTitle: "你当前没有契约。"
+  emptyBody: "当然，只要支付一点费用，你也可以自行指定目标。"
+
+  tierLabel: "阶"
+  namedTarget: "指定目标"
+  noEligibleEnemiesOption: "没有符合条件的敌人"
+
+  targetingFee: "指定费用"
+  targetEnemy: "指定敌人（{cost}）"
+  confirmTarget: "确认目标（{cost}）"
+
+  noEligibleEnemiesForTier: "此阶级没有符合条件的敌人。"
+  chooseEnemy: "选择一名敌人作为契约目标。"
+  insufficientGoldTarget: "你需要 {cost} 才能指定这个目标。"
+  targetConfirmation: "这将花费 {cost}，并为所选敌人签订一份契约。"
+  premiumService: "指定目标是契约账簿提供的高级服务。"
+
+  targetLabel: "目标"
+  targetProgress: "第 {tier} 阶 • 已击败 {kills}/{required}"
+
+  abandon: "放弃"
+  confirmAbandon: "确认放弃"
+  reroll: "重骰（{cost}）"
+  confirmReroll: "确认重骰（{cost}）"
+
+  progress: "进度"
+  abandonLabel: "放弃代价："
+  abandonPenalty: "失去 1 次第 {tier} 阶完成记录"
+  free: "免费"
+  rerollCostLabel: "重骰费用："
+  rerollCostForTier: "第 {tier} 阶需要 {cost}。"
+
+  abandonConfirmationWithLoss: "这将撕毁你当前的契约。你还会失去 1 次第 {tier} 阶的完成记录。"
+  abandonConfirmationFree: "这将撕毁你当前的契约。你没有第 {tier} 阶的完成记录可供扣除，因此无需支付代价。"
+  rerollConfirmation: "这将花费 {cost}，并将目标替换为同一阶的另一名敌人。当前进度会被重置。"
+  insufficientGoldReroll: "你需要 {cost} 才能重骰。"
+  rerollHint: "重骰只会排除当前的敌人一次，下次仍可能出现。"
+
+ledger:
+  title: "各阶完成记录"
+  showingTierSingular: "显示 {count} 阶"
+  showingTierPlural: "显示 {count} 阶"
+
+  emptyTitle: "暂无已完成的契约。"
+  emptyBody: "完成一份契约后，账簿便会开始记录。"
+
+  tierTitle: "第 {tier} 阶"
+  completedContracts: "已完成契约"
+  done: "已完成"
+  progress: "进度"
+  hiddenRewardHint: "墨迹尚未干透。"
+
+  claim: "领取"
+  confirmClaim: "确认：+{amount} {stat}"
+
+  ritePerformed: "已完成叶隐巢穴仪式：永久获得 +{amount} {stat}"
+  claimed: "已领取"
+
+  rewardUnlocked: "奖励已解锁：永久属性 +{amount}"
+  tierMilestone: "阶级里程碑"
+  choose: "选择："
+
+  permanentArmed: "此选择为永久。刻印之后将无法更改。"
+  permanentUnarmed: "选择的属性将永久生效。再次点击以确认。"
+  claimRequirement: "完成此阶级的 10 份契约后即可领取。"
+  carvingHint: "叶隐巢穴在每阶只提供一次刻印。"
+
+actions:
+  close: "关闭"
+
+accessibility:
+  contractTier: "契约阶级"
+  increaseContractTier: "提高契约阶级"
+  decreaseContractTier: "降低契约阶级"

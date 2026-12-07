@@ -1,0 +1,9 @@
+id: hemorrhageAmulet
+name: Hemorrhage Amulet
+heartWeight: 18
+slot: accessory
+description: >
+  An amulet pulsing with residual energy from the Hemorrhage Horse. Wearing it causes a constant hemorrhage, but your attacks spread a parasitic fungus that weakens foes over time.
+
+grantsStatuses:
+  - hemorrhagicMycosis

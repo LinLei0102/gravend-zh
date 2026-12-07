@@ -1,0 +1,9 @@
+id: memoryShard
+name: Memory Shard
+description: Restores 500 MP.
+category: consumable
+basePrice: 20000
+
+use:
+  - action: restoreMP
+    amount: 500

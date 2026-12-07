@@ -1,0 +1,12 @@
+id: vellShield
+name: Vell's Shield
+heartWeight: 38
+slot: shield
+description: A shield you bought with your own silence.
+statBonus:
+  sta: 5000
+  def: 1000000
+setId: vellRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

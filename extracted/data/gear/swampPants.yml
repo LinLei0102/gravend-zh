@@ -1,0 +1,9 @@
+id: swampPants
+name: Swamp Pants
+heartWeight: 12
+slot: legs
+description: Reinforced and sealed to withstand mud and crawling water.
+grantsImmunities:
+  - suckingMud
+cosmicEffects:
+  - vaultImmunities

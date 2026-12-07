@@ -1,0 +1,58 @@
+map:
+  mapAlt: A torn parchment map showing rough directions from the starting field
+  title: Victory or an Execution?
+  intro: The Slime collapses into itself. Its remains bubble and hiss into the grass, leaving behind a scrap of parchment caught in the residue.
+  mapDescription: It is a crude map, or what remains of one. Four directions marked in haste. One lost completely.
+  directions:
+    north:
+      label: North
+      description: A quiet town. The best chance of answers.
+    south:
+      label: South
+      description: A shimmering lake, still and reflective.
+    west:
+      label: West
+      description: Dense forest. Thick enough to swallow light.
+    east:
+      label: East
+      description: Torn away. Whatever was there is missing.
+  residue: The Slime’s core clings to your hand for a moment too long. Warm. Familiar.
+  warning: You should have ended like that. But you didn’t.
+  lookForWeapon: Look for a weapon
+
+look:
+  stickAlt: Splintered wooden stick
+  foundStick: You brush aside the grass and find a broken stick jammed deep in the soil.
+  familiar: It looks too familiar. Like you’ve held it before.
+  supposedToMelt: You were supposed to melt into the dirt. Like the others.
+  supposedToTwist: Or come back twisted and rotten, like the Slime.
+  stillHere: But you’re still here.
+  takeStick: Take the Stick and Begin Your Journey
+
+firstFight:
+  title: You Should Have Stayed Dead
+  slimeApproachesBeforeEmphasis: "A Slime shudders as it approaches. Not hungry. Just..."
+  slimeApproachesEmphasis: familiar
+  instinctsTemplate: You grip your {jobName} instincts. Old reflexes. Maybe they were always yours. Maybe the field gave them back.
+  appearsTemplate: A {enemyName} appears!
+  xpGainTemplate: "+{xp} XP"
+  defeated: You were defeated! Respawning at the field...
+  victoryButton: '"It left something behind. Maybe it remembered being you."'
+
+jobIntro:
+  title: Choose What Remains
+  bodyBeforeEmphasis: You don’t remember who you were.
+  bodyEmphasis: But the field does.
+  bodyAfterEmphasis: This Job shapes how your stats grow with each level and what you’re still capable of.
+  templeWarning: You can’t change it unless you reach a Temple. Do you remember where the Temples are?
+  templeDonation: You will be able to donate your Experiences to the Temple and learn again.
+
+jobChoice:
+  chosen: Chosen
+  remembered: Remembered
+  rememberedSelf: Remembered self
+  noJobSelected: No job selected
+  carryForward: Carry this Self forward
+  trait: Trait
+  memory: Memory
+  artworkAltTemplate: "{jobName} artwork"

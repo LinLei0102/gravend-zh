@@ -1,0 +1,13 @@
+id: burner
+name: Burner
+heartWeight: 8
+slot: weapon
+description: It might not fire, but you can still pistol whip with it.
+allowedJobs:
+  - Officer
+grantsAbilities:
+  - burnerBash
+statBonus:
+  str: 30
+cosmicEffects:
+  - vaultStats

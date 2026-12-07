@@ -1,0 +1,10 @@
+id: blizzard
+description: 你被困在肆虐的暴风雪中。每秒受到 2 点伤害。
+onExpire:
+- text: 空气稍稍回暖，风也停了。
+label: 暴风雪
+onApply:
+- text: 一阵刺骨的寒风降临——它从何而来？
+onTick:
+- null
+- text: ':blizzard: 寒冷侵蚀着你的皮肤。-2 生命值'

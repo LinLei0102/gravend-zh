@@ -1,0 +1,110 @@
+id: spore
+name: Spore
+description: |
+  A settlement extracting life from death.
+npcs:
+  - id: sporeMender
+    name: Red Capped Mushroom
+    dialogueStarter: healing
+    condition:
+      type: questNotComplete
+      params:
+        questId: thirdAssassination
+        stage: killMushroom
+
+  - id: sporeBotanist
+    name: Amber Morel
+    dialogueStarter: quest:fungalSanctum
+
+  - id: destroyingAngel
+    name: Destroying Angel
+    dialogueStarter: background
+
+  - id: blueBoy
+    name: Traitors
+    dialogueStarter: heldSpace:spore
+    condition:
+      type: and
+      params:
+        conditions:
+          - type: questActive
+            params: { questId: heldSpace, type: side }
+          - type: flagTrue
+            params: { id: heldSpace.escapedSlums }
+          - type: questNotComplete
+            params: { questId: heldSpace, stage: killTraitors }
+
+shops:
+  - id: sweetSapShop
+    name: Sweet Sap Exchange
+    type: item
+    inventory:
+      - honey
+      - mapleSeed
+      - scrollScrap
+      - crackedTempleSlip
+
+  - id: carapaceAtelier
+    name: Carapace Atelier
+    type: gear
+    inventory:
+      - chitinMask
+      - mandibleDirkThief
+      - venomStilettoAssassin
+      - chitinWrapsMonk
+      - antbladeWanderer
+      - chitinBulwarkPaladin
+      - chitinCuirassPaladin
+      - chitinCrownPaladin
+      - chitinTorchWitchHunter
+      - chitinGreathelmKnight
+      - chitinCuirassKnight
+      - chitinGreavesKnight
+      - chitinKiteShieldKnight
+      - chitinSignetKnight
+
+    prices:
+      chitinMask: 60000
+      mandibleDirkThief: 80000
+      venomStilettoAssassin: 90000
+      chitinWrapsMonk: 85000
+      antbladeWanderer: 75000
+      chitinBulwarkPaladin: 120000
+      chitinCuirassPaladin: 150000
+      chitinCrownPaladin: 70000
+      chitinTorchWitchHunter: 90000
+
+      chitinGreathelmKnight: 450000
+      chitinCuirassKnight: 750000
+      chitinGreavesKnight: 1000000
+      chitinKiteShieldKnight: 800000
+      chitinSignetKnight: 2000000
+
+exits:
+  - direction: North
+    lockedLabel: Gate to Dream Hill (locked)
+    unlockedLabel: Gate to Dream Hill
+    destinationCoord: "-3,-1"
+    condition:
+      type: exitUnlocked
+      params:
+        coord: "-3,-2"
+        direction: North
+  - direction: East
+    unlockedLabel: To the Mycelium Web
+    destinationCoord: "-2,-2"
+  - direction: South
+    unlockedLabel: To Fungal Sanctum
+    destinationCoord: "-3,-3"
+  - direction: West
+    unlockedLabel: To the Outer Barrier
+    destinationCoord: "-4,-2"
+
+propertiesForSale:
+  - id: woodchipStand
+    name: Mulch Stand
+    description: "Fresh woodchips for your decomposing needs."
+    cost: 250000
+    currency: gold
+    dividendPerTick: 70
+    maxOwned: 10

@@ -1,0 +1,546 @@
+[
+{
+"i": 0,
+"en": "This should not happen: Alias anchor was not resolved?"
+},
+{
+"i": 1,
+"en": "This should not happen, please report a bug."
+},
+{
+"i": 2,
+"en": "Invalid Reality cap boost amount."
+},
+{
+"i": 3,
+"en": "Invalid Reality cap boost duration."
+},
+{
+"i": 4,
+"en": "Invalid tile kill quantity."
+},
+{
+"i": 5,
+"en": "Invalid movement step count."
+},
+{
+"i": 6,
+"en": "Invalid chance percent."
+},
+{
+"i": 7,
+"en": "There is no current tile."
+},
+{
+"i": 8,
+"en": "Invalid Martyris death count."
+},
+{
+"i": 9,
+"en": "Invalid Martyris kill count."
+},
+{
+"i": 10,
+"en": "Invalid healing amount."
+},
+{
+"i": 11,
+"en": "Indisposed could not complete its respawn."
+},
+{
+"i": 12,
+"en": "Indisposed could not credit all tile kills."
+},
+{
+"i": 13,
+"en": "Invalid combo hit count."
+},
+{
+"i": 14,
+"en": "Invalid combo visible hit count."
+},
+{
+"i": 15,
+"en": "Invalid combo roll multiplier."
+},
+{
+"i": 16,
+"en": "Invalid combo minimum damage."
+},
+{
+"i": 17,
+"en": "Invalid combo chain configuration."
+},
+{
+"i": 18,
+"en": "Invalid Influence value."
+},
+{
+"i": 19,
+"en": "Invalid telemetry damage."
+},
+{
+"i": 20,
+"en": "Invalid MP cost."
+},
+{
+"i": 21,
+"en": "Invalid treasure quantity."
+},
+{
+"i": 22,
+"en": "Invalid steal quantity."
+},
+{
+"i": 23,
+"en": "But in some sicknesses, there can only be a remedy that comes from inside the mind."
+},
+{
+"i": 24,
+"en": "Bring him here, and we shall see what the mind can reveal."
+},
+{
+"i": 25,
+"en": "He does not know himself, and I did not..."
+},
+{
+"i": 26,
+"en": "No, I still don't really know myself either, but we're getting closer, and we're not the only ones that deserve to be saved."
+},
+{
+"i": 27,
+"en": "He is still there, and he will still be here when he is there and there when he is here."
+},
+{
+"i": 28,
+"en": "Bring this to him, and him to me."
+},
+{
+"i": 29,
+"en": "He is a rich man, bathing in silver, but don't let that stench of opulence fool you.  He is pious."
+},
+{
+"i": 30,
+"en": "Rynn, are you all right?"
+},
+{
+"i": 31,
+"en": "But there may have been a time I could have been?"
+},
+{
+"i": 32,
+"en": "Will you honor all the Vows of the past and all the Vows of the future, on my behalf?"
+},
+{
+"i": 33,
+"en": "I have asked so much of you, and yet and I continue to ask more."
+},
+{
+"i": 34,
+"en": "But I hope you won't."
+},
+{
+"i": 35,
+"en": "But I can't feel the Web within you.  I can't feel the source."
+},
+{
+"i": 36,
+"en": "I should be able to restore your will, I should be able to.  I know there was a time when I could."
+},
+{
+"i": 37,
+"en": "But I can't, and I don't know why."
+},
+{
+"i": 38,
+"en": "Seek an old acquaintance of mine, Joel.  He is in Mirage."
+},
+{
+"i": 39,
+"en": "Ask him if his holy malediction is bereft as well."
+},
+{
+"i": 40,
+"en": "Knowledge is a powerful thing, but it does not help me."
+},
+{
+"i": 41,
+"en": "If Dust falling between our fingers is all we are to be offered, then let it shield us."
+},
+{
+"i": 42,
+"en": "Dust is not a lie, but it can cover them.  But we will follow the traces it leaves behind."
+},
+{
+"i": 43,
+"en": "Oh, sinnerman, where you gonna run to?"
+},
+{
+"i": 44,
+"en": "Well got to run to the rock..."
+},
+{
+"i": 45,
+"en": "You ready to die, Sinnerman?"
+},
+{
+"i": 46,
+"en": "And I'm feeling good."
+},
+{
+"i": 47,
+"en": "Those slimes are getting bold."
+},
+{
+"i": 48,
+"en": "Bring me 10 slime balls, you'll be doing us all a favor."
+},
+{
+"i": 49,
+"en": "And I might have a reward for you to help with the wraiths."
+},
+{
+"i": 50,
+"en": "Still working on it?"
+},
+{
+"i": 51,
+"en": "Slimes won't run off on their own."
+},
+{
+"i": 52,
+"en": "Come with purpose to the forest, or wander there."
+},
+{
+"i": 53,
+"en": "I don't judge."
+},
+{
+"i": 54,
+"en": "Some people are a lot like ghosts, you know."
+},
+{
+"i": 55,
+"en": "Sometimes all I need to clear the ghosts is a good meal."
+},
+{
+"i": 56,
+"en": "I can't tell you much about the Corpse Flies."
+},
+{
+"i": 57,
+"en": "They make corpses, I've heard that the Mushrooms know how to ward them off."
+},
+{
+"i": 58,
+"en": "If I knew, I would have done it myself, but those fields to the north are crawling with them."
+},
+{
+"i": 59,
+"en": "Keep your charm close, things like that remember blood."
+},
+{
+"i": 60,
+"en": "Well I'll be. You wrestled one of those river limbs off the beast."
+},
+{
+"i": 61,
+"en": "Think you can bring me eight of them? I've got a trophy that belongs with someone who earns it."
+},
+{
+"i": 62,
+"en": "Eight slimy arms. Disgusting, and impressive."
+},
+{
+"i": 63,
+"en": "Things that are quite what they seem."
+},
+{
+"i": 64,
+"en": "It's beyond me and my abilities as a hunter, but maybe if you made it to the Silver City."
+},
+{
+"i": 65,
+"en": "Allegedly, there are people there who understand everything."
+},
+{
+"i": 66,
+"en": "Only one though, I couldn't stand to part with more than that for sentimental reasons."
+},
+{
+"i": 67,
+"en": "We already made that trade."
+},
+{
+"i": 68,
+"en": "And dead fish."
+},
+{
+"i": 69,
+"en": "Fishing is a lot different than hunting, but there are still big things in the water that need taking care of."
+},
+{
+"i": 70,
+"en": "Now, you could kill it any old way, but to respect the fish as though he were your brother, you'd kill it as an Angler."
+},
+{
+"i": 71,
+"en": "Then the Fish is too."
+},
+{
+"i": 72,
+"en": "Bigger fish are funny things."
+},
+{
+"i": 73,
+"en": "But I doubt it, lurkers are often hard to find, you need to draw them out by making them feel safe and secure."
+},
+{
+"i": 74,
+"en": "Then I think you'll know what to do.  Just south of here, it'd make the town a lot safer."
+},
+{
+"i": 75,
+"en": "Just south of here, there's something crawling beneath the surface.  You might have to kill ALL the slimes first to find it though."
+},
+{
+"i": 76,
+"en": "Keep fighting the good fights."
+},
+{
+"i": 77,
+"en": "But you already dealt with it."
+},
+{
+"i": 78,
+"en": "Seems like the sort of thing a Chef would've taken an interest in."
+},
+{
+"i": 79,
+"en": "Either way, remember the importance of good food. Take this blueprint."
+},
+{
+"i": 80,
+"en": "Not close enough that Maeve cares yet."
+},
+{
+"i": 81,
+"en": "These days, Maeve doesn't care about much."
+},
+{
+"i": 82,
+"en": "Not my business, but someone needs to care."
+},
+{
+"i": 83,
+"en": "Bring that ward I gave you. Some things don't respect ordinary violence as much as they ought."
+},
+{
+"i": 84,
+"en": "A thief knows what the dead forgot to put down."
+},
+{
+"i": 85,
+"en": "And a good cook can make a meal out of nearly anything."
+},
+{
+"i": 86,
+"en": "Still seeing ghosts?"
+},
+{
+"i": 87,
+"en": "Keep the ward close."
+},
+{
+"i": 88,
+"en": "And remember, sometimes the way you kill a thing matters more than killing it."
+},
+{
+"i": 89,
+"en": "Food is important, but having somewhere to share it is important too."
+},
+{
+"i": 90,
+"en": "Ghosts are easier to deal with once they're gone."
+},
+{
+"i": 91,
+"en": "Charity for a war veteran?"
+},
+{
+"i": 92,
+"en": "Do you have any idea what it's like?"
+},
+{
+"i": 93,
+"en": "Can't leave here, there's nowhere to go. Can't find work, can't find food. Just trying to get by."
+},
+{
+"i": 94,
+"en": "West of here, used to be a land of opportunity."
+},
+{
+"i": 95,
+"en": "Now it's just UnWolves.  East is nothing, I tried going that way, but I heard gunfire."
+},
+{
+"i": 96,
+"en": "North?  Nothing but beggars, and you can't beg from beggars.  Those saps are worse off than I am."
+},
+{
+"i": 97,
+"en": "Yeah, I guess you could call me a lurker.  I don't have anywhere to go friend, there's no work, no food, no hope."
+},
+{
+"i": 98,
+"en": "Hi! Karen Smith. Licensed, bonded, and aggressively available."
+},
+{
+"i": 99,
+"en": "But if you just murd..."
+},
+{
+"i": 100,
+"en": "Anyway, the price is dirt cheap! One trillion GOLD, if you can believe it, you should sign here!"
+},
+{
+"i": 101,
+"en": "Okay. So. Good news: the land exists."
+},
+{
+"i": 102,
+"en": "Bohemia! Yes! You're in the right place."
+},
+{
+"i": 103,
+"en": "Composure. Love it."
+},
+{
+"i": 104,
+"en": "Sign here, here and here."
+},
+{
+"i": 105,
+"en": "This almost counts as a sale."
+},
+{
+"i": 106,
+"en": "We've already done this."
+},
+{
+"i": 107,
+"en": "If you're trying to get a Death Warrant lifted, you'll have to talk to the Bishop."
+},
+{
+"i": 108,
+"en": "But you ain't going to make it out West unless you're Real."
+},
+{
+"i": 109,
+"en": "And I see no reason to help you."
+},
+{
+"i": 110,
+"en": "That son of a pony's uncle is calling in his chip for you?"
+},
+{
+"i": 111,
+"en": "What even are you?  Do you know?"
+},
+{
+"i": 112,
+"en": "Sometimes you do know, but you ain't getting out West like that, I thought you were dumb.  But now I think you might just be forgetful."
+},
+{
+"i": 113,
+"en": "She used to claim she was Real.  Real big shot she was, too."
+},
+{
+"i": 114,
+"en": "She lives out in the Mountains now.  A hermit."
+},
+{
+"i": 115,
+"en": "She's not going to help you unless you offer her something."
+},
+{
+"i": 116,
+"en": "And tell Maeve I don't owe him anything anymore.  A debt for a debt."
+},
+{
+"i": 117,
+"en": "Why do you even care, we're both of the same mind about power, aren't we?"
+},
+{
+"i": 118,
+"en": "Some orphan wretch snaps her fingers and expects the world to bend?"
+},
+{
+"i": 119,
+"en": "Whatever they used her for is built and crawling, means nothing to give you her Name back."
+},
+{
+"i": 120,
+"en": "But nothing comes from nothing, and we all have needs."
+},
+{
+"i": 121,
+"en": "If you want ink to move, it costs."
+},
+{
+"i": 122,
+"en": "But you're a worldly fool."
+},
+{
+"i": 123,
+"en": "Bring me Cruelty."
+},
+{
+"i": 124,
+"en": "Oh you were expecting something else?"
+},
+{
+"i": 125,
+"en": "I only want one thing from you."
+},
+{
+"i": 126,
+"en": "Look, I know you're on the run, or chasing something, or whatever. I don't care."
+},
+{
+"i": 127,
+"en": "But we have a rogue operator."
+},
+{
+"i": 128,
+"en": "Sure, I love killing people."
+},
+{
+"i": 129,
+"en": "Someone needs to die, might as well be you."
+},
+{
+"i": 130,
+"en": "It seems like no matter where we go, we end up in places best left forgotten."
+},
+{
+"i": 131,
+"en": "They say to the far Northeast, beyond the frozen deserts and scorching tundras, lies a Silver City."
+},
+{
+"i": 132,
+"en": "They're probably lying.  Like the City."
+},
+{
+"i": 133,
+"en": "Influence?  In the Collapsed Dreams?"
+},
+{
+"i": 134,
+"en": "I guess I could set you an impossible task, be impressed when you do it, and let you get in on some of my secrets."
+},
+{
+"i": 135,
+"en": "Just to buy a song?"
+}
+]

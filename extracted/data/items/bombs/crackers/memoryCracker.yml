@@ -1,0 +1,26 @@
+id: memoryCracker
+name: Memorycracker
+description: >
+  A firecracker packed with memories, you'll be able to inhale some. Deals 5 base damage. Each MAG adds 10 damage. Max damage 5M under normal circumstances. Increases MAG by 25% for 60 seconds. Chemists only.
+category: consumable
+basePrice: 500
+allowedJobs:
+  - Chemist
+tags:
+  - bomb
+use:
+  - action: addStatus
+    statusId: chemistMnemonicFumes
+    duration: 60
+    message: "Mnemonic fumes sharpen your thoughts."
+
+  - action: damageEnemy
+    amount: 5
+    ignoreDef: true
+    statScaling:
+      stat: mag
+      scalingPerStat: 2
+      onlyJobs:
+        - Chemist
+    message: "🧠🧨 The memory cracker pops for {damageCompact} damage."
+    killMessage: "🧠🧨 The memory cracker pops. The {enemyName}'s last thought comes apart. ({damageCompact} damage)"

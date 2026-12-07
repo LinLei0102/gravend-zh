@@ -1,0 +1,47 @@
+id: berserkerTattooCache
+name: Berserker Tattoo Cache
+description: >
+  A crate reeking of ink and dried blood.
+   [Loot Possible: Stone [50-200], Coal [25-500], Oak Wood [25-100],
+    Temporary Tattoos (~1/500 each)]
+
+category: loot
+basePrice: 0
+
+use:
+  - action: rollLoot
+    rolls: 1
+    dryProtection: true
+    maxRerollsPerPick: 20
+    banner: ":sparkles: The crate bursts open in a spray of ink and splinters!"
+    table:
+      - kind: item
+        id: stone
+        weight: 165
+        qty: { min: 50, max: 200 }
+
+      - kind: item
+        id: coal
+        weight: 165
+        qty: { min: 25, max: 500 }
+
+      - kind: item
+        id: oakWood
+        weight: 165
+        qty: { min: 25, max: 100 }
+
+      - kind: item
+        id: berserkerTotem2x
+        weight: 1
+
+      - kind: item
+        id: berserkerTotem4x
+        weight: 1
+
+      - kind: item
+        id: berserkerTotem10x
+        weight: 1
+
+      - kind: item
+        id: berserkerTotem20x
+        weight: 1

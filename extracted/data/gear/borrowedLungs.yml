@@ -1,0 +1,15 @@
+id: borrowedLungs
+name: Borrowed Lungs
+heartWeight: 5
+slot: head
+description: >-
+  A living mask stitched from a healthy set of lungs. It flexes faintly as you breathe. The right kind of person could probably breathe and even build things underwater with these.
+statBonus: {}
+grantsImmunities:
+  - drowning
+  - underWater
+cosmicEffects:
+  - vaultImmunities
+  - vaultSpecial
+grants:
+  - buildUnderwater

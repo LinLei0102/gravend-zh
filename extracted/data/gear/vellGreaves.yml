@@ -1,0 +1,12 @@
+id: vellGreaves
+name: Vell's Greaves
+heartWeight: 38
+slot: legs
+description: Greaves you bought with your own silence.
+statBonus:
+  sta: 5000
+  def: 1000000
+setId: vellRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

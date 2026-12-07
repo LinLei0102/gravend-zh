@@ -1,0 +1,478 @@
+[
+  {
+    "en": "Uses fists and spirit to fight.",
+    "zh": "用拳头与意志战斗。"
+  },
+  {
+    "en": "Vanity runs use a separate challenge slot and cannot be imported or exported. Pick one combat job and stay with it: other jobs cannot be unlocked during the run, and job switching is normally unavailable. Cashing out deletes the run and awards Vanity for the chosen job only. Vanity will eventually be used to buy cosmetics, but for now it's just for bragging rights!",
+    "zh": "名利场挑战使用独立的挑战槽位，无法导入或导出。选定一个战斗职业后便要坚持到底：挑战期间无法解锁其他职业，通常也不能切换职业。结算会删除本次挑战，并只为所选职业发放名利。名利最终将可用于购买外观，但目前只是炫耀的资本！"
+  },
+  {
+    "en": "Venom weakens the enemy, dealing 25% of its CURRENT HP per second.",
+    "zh": "毒素削弱敌人，每秒造成其当前 HP 的 25% 伤害。"
+  },
+  {
+    "en": "Very special leather...",
+    "zh": "非常特别的皮革……"
+  },
+  {
+    "en": "Very sturdy belt, made of Chitin.",
+    "zh": "非常结实的腰带，由甲壳素制成。"
+  },
+  {
+    "en": "Very sturdy cap, made of Chitin.",
+    "zh": "非常结实的帽子，由甲壳素制成。"
+  },
+  {
+    "en": "Very sturdy pants, made of Chitin.",
+    "zh": "非常结实的裤子，由甲壳素制成。"
+  },
+  {
+    "en": "Very sturdy shawl, made of Chitin.",
+    "zh": "非常结实的披肩，由甲壳素制成。"
+  },
+  {
+    "en": "Vigintuples your DEF. You cower before danger.",
+    "zh": "DEF 提升二十倍。你在危险面前畏缩不前。"
+  },
+  {
+    "en": "Wanderer golems provide twice their normal stat bonuses.",
+    "zh": "流浪者魔像提供双倍的常规属性加成。"
+  },
+  {
+    "en": "Wasn't very lucky for the rabbit.",
+    "zh": "那只兔子运气不太好。"
+  },
+  {
+    "en": "Waxed and layered to keep damp rot away from the skin.",
+    "zh": "涂蜡并层层叠制，使湿腐远离肌肤。"
+  },
+  {
+    "en": "Weapon actives and active ability hotbar shortcuts.",
+    "zh": "武器主动技能与主动能力快捷栏快捷键。"
+  },
+  {
+    "en": "What's the point in a transparent hood?  It definitely won't help you hide your sins.",
+    "zh": "透明的兜帽有什么意义？它绝对没法帮你遮掩罪孽。"
+  },
+  {
+    "en": "When this ends, the door lets you out at no more than your maximum HP. Anything over stays inside.",
+    "zh": "效果结束时，门会将你送出去，最多只能保留至你的最大 HP。超出的部分会留在里面。"
+  },
+  {
+    "en": "Whenever they catch you, they will kill you. But first, they must catch you.",
+    "zh": "只要他们抓住你，就会杀了你。但首先，他们得抓得住你。"
+  },
+  {
+    "en": "Who knew turning your life into a reality show could be so rewarding? Gain 10 Reality per second.",
+    "zh": "谁知道把自己的人生变成真人秀能这么赚？每秒获得 10 现实。"
+  },
+  {
+    "en": "Who needs courage when you have a gun?",
+    "zh": "有枪在手，谁还需要勇气？"
+  },
+  {
+    "en": "Whoever lost this bracelet must be very sad.  But you sure don't care about that, why would you? Your Desert Dividends look shinier.",
+    "zh": "丢了这只手镯的人一定很难过。可你根本不在乎，何必在乎呢？你的沙漠分红看起来更亮眼了。"
+  },
+  {
+    "en": "Witch Hunter golems provide twice their normal stat bonuses.",
+    "zh": "猎巫人魔像提供双倍的常规属性加成。"
+  },
+  {
+    "en": "With this you feel like you could build the power inside the Temples. The Power to Remember. The Power to Forget.",
+    "zh": "有了它，你觉得自己能构筑神殿中的力量。铭记之力。遗忘之力。"
+  },
+  {
+    "en": "Wizard golems provide twice their normal stat bonuses.",
+    "zh": "巫师魔像提供双倍的常规属性加成。"
+  },
+  {
+    "en": "Worn but functional.",
+    "zh": "磨损了，但还能用。"
+  },
+  {
+    "en": "Write magic scrolls.",
+    "zh": "书写魔法卷轴。"
+  },
+  {
+    "en": "Write scrolls, essential for Scribes.",
+    "zh": "书写卷轴，抄写员的必备之物。"
+  },
+  {
+    "en": "Ya know, if you had eight of these, the Hunter in Threshold might have something for you!",
+    "zh": "你知道吗，如果你有八个这玩意儿，界门的猎人说不定有东西给你！"
+  },
+  {
+    "en": "You are a Paper Tiger, your stats are deflated. Enemies take 15% of their CURRENT HP as damage per second from your reputation.",
+    "zh": "你成了纸老虎，属性被戳破了。敌人因你的威名每秒承受其当前 HP 的 15% 伤害。"
+  },
+  {
+    "en": "You are being shot at by unseen snipers. You take 20 million damage per second.",
+    "zh": "看不见的狙击手正在向你射击。你每秒受到 2000 万伤害。"
+  },
+  {
+    "en": "You are bleeding, losing all stats each second. Each second you lose one more than the last.",
+    "zh": "你在流血，每秒流失全部属性。每过一秒，流失的都比上一秒更多。"
+  },
+  {
+    "en": "You are caught in a swirling blizzard. You take 2 damage per second.",
+    "zh": "你陷入了旋转的暴风雪。你每秒受到 2 点伤害。"
+  },
+  {
+    "en": "You are cut off from the lattice. Your golems stay shut down.",
+    "zh": "你与晶格断开了连接。你的魔像保持停机。"
+  },
+  {
+    "en": "You are now one with the very fabric of the universe.  Non-Magic Attacks do not cost your manashield MP",
+    "zh": "你已与宇宙的经纬融为一体。非魔法攻击不再消耗你法力护盾的 MP"
+  },
+  {
+    "en": "You are put under.  You die.",
+    "zh": "你被麻醉了。你死了。"
+  },
+  {
+    "en": "You are so thirsty, which is odd as you've never felt thirst before. You take 200 damage per second until you leave the area.",
+    "zh": "你渴得要命，这很奇怪，因为你以前从没感到过口渴。在你离开该区域前，每秒受到 200 点伤害。"
+  },
+  {
+    "en": "You are submerged underwater and struggling to breathe. Takes 5% of max HP each second.",
+    "zh": "你被淹没在水中，呼吸困难。每秒损失最大 HP 的 5%。"
+  },
+  {
+    "en": "You ate a bad sandwich, but you probably had a good reason, right?",
+    "zh": "你吃了个坏三明治，但你大概有正当理由，对吧？"
+  },
+  {
+    "en": "You become invisible to enemies. +1500 evasion. Prevents random encounters while moving.",
+    "zh": "你对敌人隐形。+1500 闪避。移动时不会触发随机遭遇。"
+  },
+  {
+    "en": "You blur into motion, gaining +300 evasion. Prevents random encounters while moving.",
+    "zh": "你的身影化作一片模糊，获得 +300 闪避。移动时不会触发随机遭遇。"
+  },
+  {
+    "en": "You can call these slippers, but we know they're actually grippy socks.",
+    "zh": "你可以管这叫拖鞋，但我们知道它其实是防滑袜。"
+  },
+  {
+    "en": "You can decide now, or later. Closing won’t consume the offer.",
+    "zh": "你可以现在决定，也可以稍后决定。关闭不会消耗这次报价。"
+  },
+  {
+    "en": "You can see the light of your own hypocrisy.",
+    "zh": "你能看见自己虚伪的那道光。"
+  },
+  {
+    "en": "You can't help but brag about what color your belt is.  It's embarrassing.",
+    "zh": "你忍不住要炫耀自己腰带的颜色。真丢人。"
+  },
+  {
+    "en": "You can't open it, but even if you could, you wouldn't be able to read it.  Maybe you should be grateful for that.  Enemy passive abilities have a 50% chance to fail.",
+    "zh": "你打不开它，就算打开了，你也读不懂。也许你该为此庆幸。敌方被动能力有 50% 概率失效。"
+  },
+  {
+    "en": "You can't really join the Troll Club, but maybe you can hit people with it?  That seems like your style.",
+    "zh": "你没法真的加入巨魔俱乐部，但也许你可以拿它敲人？这倒挺合你的风格。"
+  },
+  {
+    "en": "You could be hiding anything under a coat like that.",
+    "zh": "穿着那样的大衣，你什么都能藏。"
+  },
+  {
+    "en": "You deal 10x damage with physical attacks.",
+    "zh": "你的物理攻击造成 10 倍伤害。"
+  },
+  {
+    "en": "You demand a tax from your enemies. In blood and gold.",
+    "zh": "你向敌人征税。用鲜血与黄金。"
+  },
+  {
+    "en": "You didn't ask how big the room was, did you?",
+    "zh": "你没问过这房间有多大吧？"
+  },
+  {
+    "en": "You do what you were always going to do. Most of your attacks turn against you.",
+    "zh": "你还是做了你注定要做的事。你的大部分攻击会反过来打向自己。"
+  },
+  {
+    "en": "You feel blissfully stuffed. (Heals 25% max HP per second.)",
+    "zh": "你觉得撑得幸福。(每秒回复 25% 最大 HP。)"
+  },
+  {
+    "en": "You feel comfortably full. (+90 HP per second.)",
+    "zh": "你觉得吃得刚好。(每秒 +90 HP。)"
+  },
+  {
+    "en": "You feel deliciously full. (+250k HP per second.)",
+    "zh": "你觉得撑得美妙。(每秒 +250k HP。)"
+  },
+  {
+    "en": "You feel fairly full. (+270 HP per second.)",
+    "zh": "你觉得还算饱。(每秒 +270 HP。)"
+  },
+  {
+    "en": "You feel safely tucked behind towering maple palisades. +10,000 DEF.",
+    "zh": "你觉得安稳地躲在巍峨的枫木栅墙之后。+10,000 DEF。"
+  },
+  {
+    "en": "You feel so full. (+50k HP per second.)",
+    "zh": "你觉得太饱了。(每秒 +50k HP。)"
+  },
+  {
+    "en": "You feel well fed. (+900 HP per second.)",
+    "zh": "你觉得吃饱了。(每秒 +900 HP。)"
+  },
+  {
+    "en": "You fold it just so and pretend nothing is urgent. Time Stop lasts 20 seconds. At least you have something to read.",
+    "zh": "你把它折得恰到好处，假装什么都不急。时间停止持续 20 秒。至少你有东西可读了。"
+  },
+  {
+    "en": "You have a feeling eating this might kill you.  It's a strong feeling.",
+    "zh": "你有种吃了它会死的感觉。这感觉很强烈。"
+  },
+  {
+    "en": "You have defined the Out Group.  As expected you wound up in the Out Group. You take 5% of your MAX HP as damage per second, enemies take 5% of their CURRENT HP as damage per second.",
+    "zh": "你界定了外群体。不出所料，你自己落进了外群体。你每秒受到最大 HP 5% 的伤害，敌人每秒受到其当前 HP 5% 的伤害。"
+  },
+  {
+    "en": "You just, crawled into a pumpkin, didn't you?",
+    "zh": "你就这么爬进了一个南瓜里，对吧？"
+  },
+  {
+    "en": "You know, drinking this won't make your life feel any better.  Restores 50% MP",
+    "zh": "你知道的，喝下这个不会让你的人生感觉更好。恢复 50% MP"
+  },
+  {
+    "en": "You know, you should probably be careful with this. Deals 10m damage, ignoring defense. 5% chance to kill you outright. Chemists only.",
+    "zh": "你知道的，你最好小心使用它。造成 10m 伤害，无视防御。5% 概率直接杀死你。仅限化学家。"
+  },
+  {
+    "en": "You quietly mumble something religious. It doesn't sound like much, but it's annyoing enough to hurt.",
+    "zh": "你低声念叨着什么宗教话语。听起来没什么，但足够烦人，烦到能造成伤害。"
+  },
+  {
+    "en": "You really have to squeeze into these greaves.",
+    "zh": "你得使劲才能挤进这双胫甲。"
+  },
+  {
+    "en": "You really have to squeeze into this chestplate.",
+    "zh": "你得使劲才能挤进这件胸甲。"
+  },
+  {
+    "en": "You really have to squeeze into this helmet.",
+    "zh": "你得使劲才能挤进这顶头盔。"
+  },
+  {
+    "en": "You really probably don't want to know what this is.  Don't worry about it, just feed it to the slime. Reduces Giant Slime cooldown by 30 minutes.",
+    "zh": "你大概真的不想知道这是什么。别在意，喂给史莱姆就行。使巨型史莱姆的冷却时间减少 30 分钟。"
+  },
+  {
+    "en": "You rise above the ground. Physical attacks struggle to reach you.",
+    "zh": "你升离地面。物理攻击很难够到你。"
+  },
+  {
+    "en": "You stay Real, even if you die.  You are the Cornerstone.  You are the stone that the builder refused.",
+    "zh": "即使死去，你也依然保持真实。你是基石。你是被建造者弃用的那块石头。"
+  },
+  {
+    "en": "You stop exactly where you mean to. While equipped, you take no actions in combat.",
+    "zh": "你会精确停在你想停的位置。装备期间，你在战斗中不采取任何行动。"
+  },
+  {
+    "en": "You summon a wall of roots, DEF is increased by 1M",
+    "zh": "你召出一道根系之墙，DEF 提升 1M"
+  },
+  {
+    "en": "You swing your weight around, gets the job done though.",
+    "zh": "你甩动全身的重量，不过倒也管用。"
+  },
+  {
+    "en": "You take your time and read the fine print. Avoids Corruption from using Plancks as long as you use only 1k at a time.",
+    "zh": "你慢慢来，仔细读了细则。只要每次只使用 1k，就能避免因使用普朗克而产生的腐化。"
+  },
+  {
+    "en": "You think this would work better wearing it on your back, but it's basically a bag of water that you're carrying like a purse.",
+    "zh": "你觉得把它背在背上会更好用，但它本质上就是个水袋，你却像拎手袋一样拎着它。"
+  },
+  {
+    "en": "You unleash all your stored hatred for magic.  And isn't it ironic, don't you think?",
+    "zh": "你释放出积存已久的对魔法的憎恨。这难道不讽刺吗，你不觉得吗？"
+  },
+  {
+    "en": "You will be made into a corpse. Takes 50% of max HP each second.",
+    "zh": "你将被变成一具尸体。每秒损失最大 HP 的 50%。"
+  },
+  {
+    "en": "You will die when the curse expires.  The curse was made in such a way to bypass protection, for it pretends to be a blessing.",
+    "zh": "诅咒到期时你会死去。这诅咒被造得能绕过保护，因为它伪装成一个祝福。"
+  },
+  {
+    "en": "You wouldn't think two large dogs could be useful to an assassin.  Or maybe you would.",
+    "zh": "你不会想到两条大狗对刺客有什么用。也许你会想到。"
+  },
+  {
+    "en": "You're getting really tired of people sending assassins and bounty hunters after you.  You'll kill them all just to send a message.  They can't stop you.",
+    "zh": "你真的受够了有人派刺客和赏金猎人来追你。你会把他们全杀了，只为传句话。他们拦不住你。"
+  },
+  {
+    "en": "You're never going to be able to retire, but at least you get free coffee.",
+    "zh": "你永远都退不了休，但至少能喝到免费咖啡。"
+  },
+  {
+    "en": "You've been reassigned. For a while, you're working a different job.",
+    "zh": "你被调职了。有一段时间，你会干另一份工作。"
+  },
+  {
+    "en": "Your AGI increases by 0.5% for every Waiting Room clear.",
+    "zh": "每通关一次等候室，你的 AGI 提升 0.5%。"
+  },
+  {
+    "en": "Your DEF increases by 0.5% for every Waiting Room clear.",
+    "zh": "每通关一次等候室，你的 DEF 提升 0.5%。"
+  },
+  {
+    "en": "Your Job is carved into your very soul.  You cannot change Jobs. You are Immutable.",
+    "zh": "你的职业被刻入灵魂深处。你无法更换职业。你是不可变的。"
+  },
+  {
+    "en": "Your MAG increases by 0.5% for every Waiting Room clear.",
+    "zh": "每通关一次等候室，你的 MAG 提升 0.5%。"
+  },
+  {
+    "en": "Your MDEF increases by 0.5% for every Waiting Room clear.",
+    "zh": "每通关一次等候室，你的 MDEF 提升 0.5%。"
+  },
+  {
+    "en": "Your STR and DEF are reduced by 30%.",
+    "zh": "你的 STR 与 DEF 降低 30%。"
+  },
+  {
+    "en": "Your STR increases by 0.5% for every Waiting Room clear.",
+    "zh": "每通关一次等候室，你的 STR 提升 0.5%。"
+  },
+  {
+    "en": "Your abilties have no cooldown.  What's cooler than being cool? Ice cold!",
+    "zh": "你的能力没有冷却。还有什么比酷更酷？冰酷！"
+  },
+  {
+    "en": "Your agility is reduced by 40%.",
+    "zh": "你的敏捷降低 40%。"
+  },
+  {
+    "en": "Your agility is reduced by 75%.",
+    "zh": "你的敏捷降低 75%。"
+  },
+  {
+    "en": "Your agility is reduced by 80%.",
+    "zh": "你的敏捷降低 80%。"
+  },
+  {
+    "en": "Your attacks coat foes in corrosive slime, causing them to lose 50% of their CURRENT HP each second. You must penetrate enemy defense.",
+    "zh": "你的攻击会让敌人沾上腐蚀性黏液，使其每秒损失当前 HP 的 50%。你必须穿透敌方防御。"
+  },
+  {
+    "en": "Your attacks have a 10% chance to stun the enemy with a violent fungal spasm.",
+    "zh": "你的攻击有 10% 概率以剧烈的真菌痉挛使敌人昏迷。"
+  },
+  {
+    "en": "Your benefits have been terminated, effective immediately. Your final payout is a world of roads.",
+    "zh": "你的福利已被终止，立即生效。你最后的补偿是一个由道路组成的世界。"
+  },
+  {
+    "en": "Your body is hemorrhaging. Each second strips more of your strength.",
+    "zh": "你的身体在大量出血。每过一秒都剥离你更多力量。"
+  },
+  {
+    "en": "Your body is withering away. Each second strips more of your strength.",
+    "zh": "你的身体正在枯萎。每过一秒都剥离你更多力量。"
+  },
+  {
+    "en": "Your changes are struck out. Every status is removed.",
+    "zh": "你的改动被划掉了。所有状态都被移除。"
+  },
+  {
+    "en": "Your equipped gear is devoured until the hunger ends.",
+    "zh": "你装备的装备被吞噬，直到饥饿结束。"
+  },
+  {
+    "en": "Your equipped gear is devoured… you’ll have to dig it out.",
+    "zh": "你装备的装备被吞噬了……你得把它挖出来。"
+  },
+  {
+    "en": "Your estates, rents, and kickbacks generate a steady, unearned income. Gain 100 gold every second, and all property income is increased by 10x.",
+    "zh": "你的地产、租金与回扣带来稳定而不劳而获的收入。每秒获得 100 金币，且所有资产收入提升 10 倍。"
+  },
+  {
+    "en": "Your evasion is reduced by 80%.",
+    "zh": "你的闪避降低 80%。"
+  },
+  {
+    "en": "Your evasion is reduced by 99.9%.",
+    "zh": "你的闪避降低 99.9%。"
+  },
+  {
+    "en": "Your form becomes ethereal, preventing direct enemy attacks from hitting you.  Counterattacks and damage-over-time effects still affect you.",
+    "zh": "你的形体变得虚幻，使敌人的直接攻击无法命中你。反击与持续伤害效果仍会影响你。"
+  },
+  {
+    "en": "Your gear catches on the doorframe and is pulled away. You'll have to work it loose.",
+    "zh": "你的装备卡在门框上被拽走了。你得想办法把它弄松脱。"
+  },
+  {
+    "en": "Your limbs stiffen in the cold. Your evasion is nearly gone.",
+    "zh": "你的四肢在寒冷中僵直。你的闪避几乎消失。"
+  },
+  {
+    "en": "Your lungs are full of living spores. You lose 5% of maximum HP each second.",
+    "zh": "你的肺里充满了活的孢子。你每秒损失最大 HP 的 5%。"
+  },
+  {
+    "en": "Your magic defense collapses to 10% while you lose 8% maximum HP per second.",
+    "zh": "你的魔法防御崩落到 10%，同时每秒损失最大 HP 的 8%。"
+  },
+  {
+    "en": "Your name isn't on the ledger here. None of your multipliers count.",
+    "zh": "这里的账簿上没有你的名字。你的任何倍率都不作数。"
+  },
+  {
+    "en": "Your self-righteous sermon is pain to listen to, except for you.",
+    "zh": "你自命清高的说教听起来很痛苦，除了你自己。"
+  },
+  {
+    "en": "Your shift is over. You can't cast spells.",
+    "zh": "你的班次结束了。你无法施放法术。"
+  },
+  {
+    "en": "Your stance hardens, increasing DEF by 100.",
+    "zh": "你的架势变得坚实，DEF 提升 100。"
+  },
+  {
+    "en": "Your stance quickens, increasing AGI by 100.",
+    "zh": "你的架势变得迅捷，AGI 提升 100。"
+  },
+  {
+    "en": "You’re drowning! Takes 5% of max HP each second.",
+    "zh": "你溺水了！每秒损失最大 HP 的 5%。"
+  },
+  {
+    "en": "You’re feverish, snarling, and barely in control. You sometimes lash out at yourself and slowly lose HP.",
+    "zh": "你发热、咆哮，几乎失控。你有时会攻击自己，缓慢流失 HP。"
+  },
+  {
+    "en": "You’re poisoned! Takes 5% of max HP each second.",
+    "zh": "你中毒了！每秒损失最大 HP 的 5%。"
+  },
+  {
+    "en": "You’re so disoriented each turn there’s a chance you’ll strike yourself!",
+    "zh": "你每回合都迷失方向，有可能会打到自己！"
+  },
+  {
+    "en": "¿ A note you found on the body of a crew sent to kill you. It is a crucial piece of evidence, the Elder in Threshold might know something if you have both pieces.",
+    "zh": "¿ 你在一个被派来杀你的队伍成员的尸体上找到的纸条。这是一份关键证据，如果你两半都有，界门的长老也许会知道些什么。"
+  },
+  {
+    "en": "“Blessed are the resourceful, for they shall glean from the overlooked and inherit the bounty of need.”",
+    "zh": "“机敏者有福了，因为他们将从被忽视之物中拾取，并继承匮乏中的丰饶。”"
+  }
+]

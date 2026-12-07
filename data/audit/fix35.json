@@ -1,0 +1,7 @@
+{
+ "You must be a {a} to use the kitchen. Change your {b} at a {c}.": "你必须是一名{a}才能使用厨房。到{c}更换你的{b}。",
+ "You must be a {a} to use the kitchen. Change your {b} at a {c}": "你必须是一名{a}才能使用厨房。到{c}更换你的{b}。",
+ "You must be a {a} to use the {d}. Change your {b} at a {c}.": "你必须是一名{a}才能使用{d}。到{c}更换你的{b}。",
+ "You must be a {a} to use the kitchen.": "你必须是一名{a}才能使用厨房。",
+ "Change your {b} at a {c}.": "到{c}更换你的{b}。"
+}

@@ -1,0 +1,15 @@
+id: bleed
+label: Bleeding
+description: >
+  You are bleeding, losing all stats each second. Each second you lose one more than the last.
+duration: 5
+isPositive: false
+icon: ":bleed:"
+
+onTick:
+  - action: bleedTick
+    statusId: bleed
+
+onExpire:
+  - action: restoreBleedStats
+    statusId: bleed

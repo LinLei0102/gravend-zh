@@ -1,0 +1,90 @@
+id: realityCache
+name: Reality Cache
+description: >
+  A crate that feels heavier than it should, like it contains proof. [Possible loot: 1000 of a random Real item • Rare: Troll Skin Hat (14/1400) • Ultra Rare: Troll Club (1/1400)]
+category: loot
+basePrice: 0
+use:
+  - action: rollLoot
+    rolls: 1
+    dryProtection: true
+    maxRerollsPerPick: 20
+    banner: ":sparkles: Reality clatters into place."
+    table:
+      - kind: item
+        id: bearSkin
+        weight: 99
+        qty: { min: 1000, max: 1000 }
+
+      - kind: item
+        id: elephantSkin
+        weight: 99
+        qty: { min: 1000, max: 1000 }
+
+      - kind: item
+        id: horseShoe
+        weight: 99
+        qty: { min: 1000, max: 1000 }
+
+      - kind: item
+        id: owlFeather
+        weight: 99
+        qty: { min: 1000, max: 1000 }
+
+      - kind: item
+        id: rabbitSkin
+        weight: 99
+        qty: { min: 1000, max: 1000 }
+
+      - kind: item
+        id: raccoonSkin
+        weight: 99
+        qty: { min: 1000, max: 1000 }
+
+      - kind: item
+        id: ratSkin
+        weight: 99
+        qty: { min: 1000, max: 1000 }
+
+      - kind: item
+        id: realHoneycomb
+        weight: 99
+        qty: { min: 1000, max: 1000 }
+
+      - kind: item
+        id: realRawFish
+        weight: 99
+        qty: { min: 1000, max: 1000 }
+
+      - kind: item
+        id: realStone
+        weight: 99
+        qty: { min: 1000, max: 1000 }
+
+      - kind: item
+        id: realWood
+        weight: 99
+        qty: { min: 1000, max: 1000 }
+
+      - kind: item
+        id: snakeSkin
+        weight: 99
+        qty: { min: 1000, max: 1000 }
+
+      - kind: item
+        id: weaselSkin
+        weight: 99
+        qty: { min: 1000, max: 1000 }
+
+      - kind: item
+        id: memoryShard
+        weight: 99
+        qty: { min: 10000, max: 10000 }
+
+      - kind: gear
+        id: trollSkinHat
+        weight: 14
+
+      - kind: gear
+        id: trollClub
+        weight: 1

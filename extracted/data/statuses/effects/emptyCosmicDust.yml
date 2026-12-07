@@ -1,0 +1,9 @@
+id: emptyCosmicDust
+label: Cosmic Dust
+description: Cosmic dust consumes 5% maximum HP every second.
+duration: 5
+isPositive: false
+icon: ':milky_way:'
+onTick:
+  - action: percentHpDamage
+    percent: 5

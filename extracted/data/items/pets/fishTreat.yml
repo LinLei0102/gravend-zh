@@ -1,0 +1,15 @@
+id: fishTreat
+name: Fish Treat
+tags:
+  - petTreat
+description: >
+  A luminous pellet rich with spores. Reduces Fungal Friend Fish cooldown by 30 minutes.
+category: consumable
+basePrice: 0
+use:
+  - action: petCooldown
+    petId: fish
+    mode: reduce
+    reduceByTicks: 18000
+    message: "A soft glow blooms. The water feels warmer."
+    failMessage: "They’re already ready."

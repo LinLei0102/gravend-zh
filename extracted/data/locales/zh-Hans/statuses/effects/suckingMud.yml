@@ -1,0 +1,9 @@
+id: suckingMud
+onExpire:
+- null
+- text: 你挣脱了出来。
+description: 沼泽牢牢陷住了你。你的力量近乎瓦解。
+label: 吸陷泥沼
+onApply:
+- null
+- text: ':suckingMud: 泥沼拖拽着你。每一步都是一场挣扎。'

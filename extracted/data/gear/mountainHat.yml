@@ -1,0 +1,9 @@
+id: mountainHat
+name: Mountain Hat
+heartWeight: 12
+slot: head
+description: Durable and warm, perfect for high altitudes.
+grantsImmunities:
+  - snowBlindness
+cosmicEffects:
+  - vaultImmunities

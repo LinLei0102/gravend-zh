@@ -1,0 +1,36 @@
+header:
+  eyebrow: "Combat Advisory"
+  title: "Golem Frontline Warning"
+  tileLabel: "Tile:"
+
+scaled:
+  badge: "⚠️ Scaled"
+  enemyBadge: "⚠️ SCALED"
+  title: "Scaled enemies detected on this tile"
+  body: "This tile includes Tier {tier}+ enemies. They will be scaled far beyond their base stats (HP, DEF, and damage). Expect dramatically larger hits that can erase your golems quickly, possibly all of them."
+
+explanation:
+  frontline: "This tile is a golem-frontline zone. While you are here, every enemy hit will go to your combat golems before your HP."
+  damageRule: "For every 1% of your Max HP you would take as damage on this tile, you will lose one combat golem. Large hits or multiple encounters can wipe your frontline fast."
+
+risk:
+  title: "Risk note"
+  body: "On strong tiles, a few bad fights can wipe your entire combat golem lineup. Enter only if you are prepared to lose golems, possibly ALL of them."
+
+enemies:
+  title: "Likely enemies (most common first)"
+
+stats:
+  hp: "HP"
+  speed: "Speed"
+  secondsShort: "s"
+
+settings:
+  prefix: "You can turn this warning off in "
+  location: "Settings → Notifications & Popups"
+  suffix: "."
+
+actions:
+  close: "Close"
+  backAway: "Back Away Safely"
+  confirm: "Risk My Golems"

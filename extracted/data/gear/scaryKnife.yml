@@ -1,0 +1,14 @@
+id: scaryKnife
+name: Scary Knife
+heartWeight: 5
+slot: weapon
+description: >-
+  Something about this little knife just feels wrong. While wielding it, anything you kill, gets killed twice. Good thing you're not worried about the ethics of killing things, right? Or killing things twice.
+statBonus:
+  str: 2
+grantsAbilities:
+  - cutLoose
+cosmicEffects:
+  - vaultStats
+grants:
+  - doubleCleansingKills

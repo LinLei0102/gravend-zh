@@ -1,0 +1,522 @@
+[
+  {
+    "en": "Time is already stopped.",
+    "zh": "时间已经停止。"
+  },
+  {
+    "en": "Only a Flesh Merchant has the contacts for this kind of transaction.",
+    "zh": "只有血肉商人有门路做这种交易。"
+  },
+  {
+    "en": "A new Blank Golem has been delivered to your workshop.",
+    "zh": "一具新的空白魔像已送至你的工坊。"
+  },
+  {
+    "en": "Defeat at least one enemy on this tile before using Ten Thousand Steps.",
+    "zh": "在使用「万步」之前，须先在此格击败至少一名敌人。"
+  },
+  {
+    "en": "Some of You May Die cannot be used on Lurkers.",
+    "zh": "「你们中有些人会死」不可对潜伏者使用。"
+  },
+  {
+    "en": "Distilled 1 Giga Potion.",
+    "zh": "已蒸馏 1 瓶千兆药水。"
+  },
+  {
+    "en": "Bound 1 Metaphysical Tome.",
+    "zh": "已装订 1 部形而上典籍。"
+  },
+  {
+    "en": "Only a corrupted Temple can receive this rite.",
+    "zh": "唯有受腐化的神殿才能承受此仪。"
+  },
+  {
+    "en": "This temple is already cleansed.",
+    "zh": "这座神殿已被净化。"
+  },
+  {
+    "en": "This tile is already cleansed.",
+    "zh": "此格已被净化。"
+  },
+  {
+    "en": "Worship Self can only be used on Barrier tiles.",
+    "zh": "「崇拜自我」只能用于屏障格。"
+  },
+  {
+    "en": "This Barrier tile cannot be cleansed.",
+    "zh": "此屏障格不可净化。"
+  },
+  {
+    "en": "Cannot use Push On during combat.",
+    "zh": "战斗中不可使用「推进」。"
+  },
+  {
+    "en": "Choose a movement direction first.",
+    "zh": "请先选定一个移动方向。"
+  },
+  {
+    "en": "Push On can't be used right now (no steps remaining).",
+    "zh": "此刻不可使用「推进」（已无剩余步数）。"
+  },
+  {
+    "en": "ABILITY SUPPRESSED ! Temporal drift here prevents all active abilities.",
+    "zh": "能力被压制！此处的时序漂移阻断一切主动能力。"
+  },
+  {
+    "en": "ABILITY SUPPRESSED! Even depths of Empty silence all active abilities.",
+    "zh": "能力被压制！纵是「空」之深处，亦令一切主动能力沉寂。"
+  },
+  {
+    "en": "Active abilities are suppressed here.",
+    "zh": "此处主动能力受到压制。"
+  },
+  {
+    "en": "Reality stirs, but you remain unchanged.",
+    "zh": "现实微微动荡，而你依旧如初。"
+  },
+  {
+    "en": "Depth escrow was restored and the invalid run was ended.",
+    "zh": "深度寄存已恢复，无效的深度进程已终止。"
+  },
+  {
+    "en": "Malformed Depth run state was discarded because it contained no readable escrow.",
+    "zh": "畸形的深度进程状态已被丢弃，因其不含可读的寄存数据。"
+  },
+  {
+    "en": "Unsupported Depth run version was frozen with its raw escrow preserved.",
+    "zh": "不受支持的深度进程版本已被冻结，其原始寄存数据予以保留。"
+  },
+  {
+    "en": "Each turn: optionally Repress one card, Manifest or Invoke one card, and Set one free Trap.",
+    "zh": "每回合：可选择压制一张牌，显现或召唤一张牌，并免费布置一个陷阱。"
+  },
+  {
+    "en": "Night Owl pockets your gold and slides some silver your way.",
+    "zh": "夜枭收起你的金币，又推来几枚银币。"
+  },
+  {
+    "en": "Night Owl takes the silver and returns some gold to you with a nod.",
+    "zh": "夜枭接过银币，点头还你几枚金币。"
+  },
+  {
+    "en": "A bundle of reactor-ready fuel rods drops into your hands.",
+    "zh": "一束可直接入堆的燃料棒落入你手中。"
+  },
+  {
+    "en": "A pulse from the outer barrier bends the magic and throws you back to its edge.",
+    "zh": "外层屏障的脉冲折弯了法术，将你抛回其边缘。"
+  },
+  {
+    "en": "Popper's transportation arrangements appear to have fallen through.",
+    "zh": "波普的运输安排似乎告吹了。"
+  },
+  {
+    "en": "Please leave me to my work.",
+    "zh": "请让我专心做事。"
+  },
+  {
+    "en": "Hi, I'm Amie. Welcome to Kem!",
+    "zh": "你好，我是艾米。欢迎来到凯姆。"
+  },
+  {
+    "en": "And the River Queen won't trade with us.",
+    "zh": "而河之女王不肯与我们交易。"
+  },
+  {
+    "en": "If the Queen remembers steel… then maybe the war-towns can pretend they're towns again.",
+    "zh": "若女王还记得钢铁……或许那些战镇就能重新装作自己只是城镇。"
+  },
+  {
+    "en": "We still need power.",
+    "zh": "我们仍然需要能源。"
+  },
+  {
+    "en": "How familiar are you with zero-point energy derived from the residual interference patterns of an impenetrable metaphysical barrier?",
+    "zh": "你对零点能量了解多少——那取自不可穿透的形而上屏障所残留干涉图样的能量？"
+  },
+  {
+    "en": "When the Barrier went up, all that leftover potential got scraped off the world.",
+    "zh": "屏障升起之时，所有残余的势能都被从世界上刮走了。"
+  },
+  {
+    "en": "Pressure, motion, intent. All that force, nowhere to go.",
+    "zh": "压力、运动、意图。那一切力量，无处可去。"
+  },
+  {
+    "en": "And they kept sending us more orders for armor, always more advanced designs.",
+    "zh": "他们不断送来更多铠甲订单，设计一套比一套精进。"
+  },
+  {
+    "en": "Well we can't make power armor without power, can we?",
+    "zh": "可没有能源，就造不出动力甲，对吧？"
+  },
+  {
+    "en": "Regardless, two lifetimes ago the barrier goes down, and our power plants all just… quit.",
+    "zh": "无论如何，两辈子以前屏障倒下，我们的发电厂便全部……停了。"
+  },
+  {
+    "en": "But they send us more orders, and we can't feed the larvae without fulfilling them.",
+    "zh": "可他们还是送来更多订单，不完成这些订单，我们就养不活幼虫。"
+  },
+  {
+    "en": "But I've got an idea.  I just need someone to help me gather the materials.",
+    "zh": "但我有个想法。 我只需要有人帮我收集材料。"
+  },
+  {
+    "en": "We build a new power plant, one that can draw energy from the power of matter itself.",
+    "zh": "我们建一座新的发电厂，能从物质本身的力量中汲取能量。"
+  },
+  {
+    "en": "Most of this stuff is pretty basic, but Steel Plates and Coolant Cells might be tricky.",
+    "zh": "这些东西大多很基础，但钢板与冷却电池可能有些棘手。"
+  },
+  {
+    "en": "Especially because Steel is a lost memory here in Kem.  The Coolant Cells though, I've heard you can extract from Nuclear Trolls.",
+    "zh": "尤其因为钢铁在凯姆已成为失落的记忆。 至于冷却电池，我听说可以从核巨魔身上提取。"
+  },
+  {
+    "en": "A power plant is just a promise until it has weight.",
+    "zh": "发电厂在拥有重量之前，只是一个承诺。"
+  },
+  {
+    "en": "Bring me what I asked for. Then we talk diagrams.",
+    "zh": "把我所要的东西带来。然后我们再谈图纸。"
+  },
+  {
+    "en": "For something you can't even use yourself.",
+    "zh": "为了某样连你自己都用不上的东西。"
+  },
+  {
+    "en": "Sometimes you think there's a reason for something, a reason to do something.",
+    "zh": "有时你会以为某事有其缘由，做某事也有其缘由。"
+  },
+  {
+    "en": "A reason to stay somewhere.",
+    "zh": "一个留在某处的理由。"
+  },
+  {
+    "en": "But there isn't.",
+    "zh": "可并没有。"
+  },
+  {
+    "en": "I digress, for some reason I was thinking about the past, and the past should stay where it is.",
+    "zh": "我扯远了。不知为何我想起了过去，而过去该留在它该在的地方。"
+  },
+  {
+    "en": "What you need is refinement. Alignment. Containment.",
+    "zh": "你需要的是提纯。校准。收束。"
+  },
+  {
+    "en": "Arnie handles that, I miss him sometimes, I really do but it wasn't meant to be.",
+    "zh": "那是阿尼负责的。我有时会想他，真的很想，但终究不成。"
+  },
+  {
+    "en": "Kern still has the presses. Conversion furnaces. The tools for turning heavy stone into something polite.",
+    "zh": "克恩还有压机。转化炉。那套把沉重石头变成规规矩矩之物的工具。"
+  },
+  {
+    "en": "Or something incredibly impolite, when the orders come down.  But we all craft what we must.",
+    "zh": "或者，当订单下达时，变成极不规矩之物。 但各人只造各人该造的东西。"
+  },
+  {
+    "en": "Talk to him. Tell him I sent you.",
+    "zh": "去找他。就说是我让你去的。"
+  },
+  {
+    "en": "And tell him I miss him.  No, wait, no you don't need to mention me. Just ask for fuel rods.",
+    "zh": "再告诉他我想他。 不，等等，你不必提起我。只要开口要燃料棒。"
+  },
+  {
+    "en": "I know why he stole it, and I don't hate him.",
+    "zh": "我知道他为何偷走它，我并不恨他。"
+  },
+  {
+    "en": "I could never hate my first love.  But logic is the most important thing.",
+    "zh": "我永远恨不了我的初恋。 但逻辑才是最要紧的。"
+  },
+  {
+    "en": "But if you give it to me… I can use it to get OUR factories online.",
+    "zh": "但若你把它交给我……我就能用它让我们的工厂重新运转。"
+  },
+  {
+    "en": "And I will give you a shield such as you have never seen before.",
+    "zh": "而我会赠你一面你从未见过的盾。"
+  },
+  {
+    "en": "He was a traitor in the end, but she said it wasn't his fault, not really.  She defended him to her dying day.",
+    "zh": "他终究是个叛徒，可她说那不是他的错，其实不是。 她为他辩护，直到临终之日。"
+  },
+  {
+    "en": "She blamed that circle of rich snobs in Mirage, I guess they got what was coming to them?",
+    "zh": "她怪罪幻景城那圈富有的势利眼，我想他们是遭了报应吧？"
+  },
+  {
+    "en": "I do miss watching the sun setting behind the mountains.",
+    "zh": "我确实想念看太阳落进山后的那些日子。"
+  },
+  {
+    "en": "Mother was a good person, but she was a little… dramatic.  I don't know how much of anything is true, and I've learned to stop caring.",
+    "zh": "母亲是个好人，只是有点……戏剧化。 我不知有几分是真，而我已学会不再在意。"
+  },
+  {
+    "en": "I really didn't know what to say at her eulogy.",
+    "zh": "在她的悼词上，我真的不知道该说什么。"
+  },
+  {
+    "en": "I was still in my apprenticeship when he left the first time, and went West into the Mountains.",
+    "zh": "他第一次离开、西入群山时，我还在学徒期。"
+  },
+  {
+    "en": "He politely listened, stood up from the table, and said he needed to go for a walk.  He never came back.",
+    "zh": "他礼貌地听完，从桌边站起，说他要出去走走。 他再没有回来。"
+  },
+  {
+    "en": "If I can just...",
+    "zh": "只要我能……"
+  },
+  {
+    "en": "No, no, the housing is wrong.",
+    "zh": "不对，不对，外壳装错了。"
+  },
+  {
+    "en": "A first kiss is small, but it can be beautiful. A single flower, a single note, a single word.",
+    "zh": "初吻很小，却可以很美。一朵花，一个音符，一个词。"
+  },
+  {
+    "en": "I don't claim to know everything, it doesn't matter how much I've studied.",
+    "zh": "我不自称无所不知，无论我研习了多少。"
+  },
+  {
+    "en": "We had a portal once, a gateway through time and space.  It was not a small thing.",
+    "zh": "我们曾有过一道传送门，一扇穿越时空的门户。 那不是小事。"
+  },
+  {
+    "en": "To be honest, it wasn't beautiful either. It was a cruel, evil device used for military logistics.",
+    "zh": "老实说，它也谈不上美。那是一件残酷而邪恶的器械，用于军事后勤。"
+  },
+  {
+    "en": "But it let me see him.  It let me talk to him.  It let me show him what I was working on. It let me understand what he was going through.",
+    "zh": "但它让我看见他。 让我与他说话。 让我给他看我正在做的东西。让我明白他经历了什么。"
+  },
+  {
+    "en": "I want to build something like it, I have the skill, I have mother's notes.  Thanks to you I have the power now.",
+    "zh": "我想造出类似的东西，我有技艺，我有母亲的笔记。 多亏了你，我现在有了能源。"
+  },
+  {
+    "en": "I just need to know one thing.",
+    "zh": "我只需要确认一件事。"
+  },
+  {
+    "en": "Did you actually find it?",
+    "zh": "你真的找到了吗？"
+  },
+  {
+    "en": "That may be the single most valuable material in the world right now.",
+    "zh": "那或许是如今世上唯一最珍贵的材料。"
+  },
+  {
+    "en": "Place it on the dolly here.",
+    "zh": "把它放到这里的推车上。"
+  },
+  {
+    "en": "Not solve it, obviously, but isolate it.",
+    "zh": "当然不是解开它，只是把它隔离出来。"
+  },
+  {
+    "en": "If the lattice holds the shape, I can force the field to hold the opening.",
+    "zh": "若晶格能维持形态，我就能强令场域维系开口。"
+  },
+  {
+    "en": "Or I can prove, conclusively and forever, that I have built an extraordinarily expensive disappointment.",
+    "zh": "或者，我就能彻底而永久地证明，我造出了一件极其昂贵的失望。"
+  },
+  {
+    "en": "I can't do it, I can't risk it.  I need you to do it.",
+    "zh": "我下不了手，我担不起这风险。 我需要你来做。"
+  },
+  {
+    "en": "Say a prayer for me, and pull the lever when you're ready.",
+    "zh": "替我念一句祷词，准备好了就拉下操纵杆。"
+  },
+  {
+    "en": "Well, I guess that answers the question of whether or not I could build it.",
+    "zh": "看来，这回答了我究竟能否造出它的问题。"
+  },
+  {
+    "en": "But I was never suited to the navigation problem.",
+    "zh": "但我从来不适合处理导航问题。"
+  },
+  {
+    "en": "But transit needs a destination, I thought my math...",
+    "zh": "可传送需要一个目的地，我以为我的算式……"
+  },
+  {
+    "en": "To open a portal is only half mathematics. The other half is address resolution.",
+    "zh": "开启传送门只是一半的数学。另一半是地址解析。"
+  },
+  {
+    "en": "And I had what!?  I had the notes my mother left me, from a world that doesn't exist anymore, and a vague memory.",
+    "zh": "而我有什么！？ 我只有母亲留给我的笔记，出自一个已不复存在的世界，以及一段模糊的记忆。"
+  },
+  {
+    "en": "I could generate the pulse. I could force the opening. I could even hold the topology together for a fraction of a second.",
+    "zh": "我能生成脉冲。我能强开开口。我甚至能让拓扑维系住一瞬。"
+  },
+  {
+    "en": "But without a navigational solution, the system had nowhere true to go.",
+    "zh": "但没有导航解，系统便无处可去——无处为真。"
+  },
+  {
+    "en": "So the machine did the only sane thing.",
+    "zh": "于是机器做了唯一清醒的事。"
+  },
+  {
+    "en": "It refused transit and preserved the viable structure.",
+    "zh": "它拒绝传送，保全了可行的结构。"
+  },
+  {
+    "en": "Hi, I'm Arnie. Welcome to Kern!",
+    "zh": "你好，我是阿尼。欢迎来到克恩。"
+  },
+  {
+    "en": "We had an unlimited supply of steel and power before the barrier went down.",
+    "zh": "屏障倒下之前，我们的钢铁与能源取之不尽。"
+  },
+  {
+    "en": "Bring steel back into the world, and Kern will do the rest.",
+    "zh": "把钢铁带回这个世界，其余的交由克恩。"
+  },
+  {
+    "en": "Steel first. Then we talk about the rest of the world remembering how to breathe.",
+    "zh": "先谈钢铁。然后我们再谈世界如何重新学会呼吸。"
+  },
+  {
+    "en": "Steel is only half the throat.",
+    "zh": "钢铁只是喉咙的一半。"
+  },
+  {
+    "en": "But I can't seem to get it right. Could you help me find someone to write it for me?",
+    "zh": "可我总写不对。你能帮我找个替我写的人吗？"
+  },
+  {
+    "en": "I've drafted something, but it's... rough.",
+    "zh": "我起了个草稿，只是……粗糙。"
+  },
+  {
+    "en": "If you can get that letter written and delivered, I'll make you those fuel rods.",
+    "zh": "你若能让人写好那封信并送到，我就替你造那些燃料棒。"
+  },
+  {
+    "en": "Did she... understand?",
+    "zh": "她……懂了吗？"
+  },
+  {
+    "en": "Thank you, that's more than I could have hoped for.",
+    "zh": "谢谢你，这比我敢期望的还要多。"
+  },
+  {
+    "en": "While we're at it... maybe we can find a way to make the world a little less broken, yeah?",
+    "zh": "既然来了……或许我们能想办法让这世界少破一点，如何？"
+  },
+  {
+    "en": "We don't get any orders for muskets anymore, if you have an army that needs equipping... they're yours for the taking.",
+    "zh": "我们再也收不到火枪订单了。你若有支需要装备的军队……随你取用。"
+  },
+  {
+    "en": "Of course, only those with faith in better days can wield them properly.",
+    "zh": "当然，唯有笃信更好时日之人，才能将它们用得其所。"
+  },
+  {
+    "en": "Did she respond?",
+    "zh": "她回信了吗？"
+  },
+  {
+    "en": "Bring me uranium.",
+    "zh": "把铀带来给我。"
+  },
+  {
+    "en": "It fights being useful.",
+    "zh": "它抗拒变得有用。"
+  },
+  {
+    "en": "But I can make it behave.",
+    "zh": "但我能让它听话。"
+  },
+  {
+    "en": "One unit in.",
+    "zh": "一份进。"
+  },
+  {
+    "en": "One hundred rods out.",
+    "zh": "一百根棒出。"
+  },
+  {
+    "en": "Bring them over to my Press, and we can get to work.",
+    "zh": "把它们送到我的压机来，我们就能开工。"
+  },
+  {
+    "en": "Amie thinks armor solves everything.",
+    "zh": "艾米以为铠甲能解决一切。"
+  },
+  {
+    "en": "Weapons end arguments.",
+    "zh": "武器终结争辩。"
+  },
+  {
+    "en": "I've been helping you, offering to anyway, making fuel rods and all that.",
+    "zh": "我一直在帮你，至少是主动提出帮忙，造燃料棒之类的事。"
+  },
+  {
+    "en": "Charge this capacitor, and I'll make you a weapon that hums with power.",
+    "zh": "给这电容器充能，我就为你造一件低鸣着力量的武器。"
+  },
+  {
+    "en": "Just bring it straight back to me if you can manage to get it charged, don't tell Amie about it.",
+    "zh": "你若能给它充上能，就直接带回来给我，别跟艾米提起。"
+  },
+  {
+    "en": "Is it actually charged?",
+    "zh": "它当真充好能了吗？"
+  },
+  {
+    "en": "Just make sure to give it to me when it is ready. Please.",
+    "zh": "等它准备好了，务必交给我。拜托。"
+  },
+  {
+    "en": "But I tried, I said what I could, and I thought.",
+    "zh": "但我试过了，我说了我能说的，也想过。"
+  },
+  {
+    "en": "But she didn't want to protect what we had.",
+    "zh": "可她不想守护我们曾拥有的东西。"
+  },
+  {
+    "en": "That's all you need, that's all you ever need, if a thing has been done, then it can be done again.",
+    "zh": "你需要的仅此而已，从来仅此而已：一件事若曾做成，便可再做一次。"
+  },
+  {
+    "en": "Not boiling water, not splitting atoms, not bending light, but power.  Infinite power.  That's what I need to close the distance to her.",
+    "zh": "不是烧水，不是裂原子，不是折光，而是力量。 无限的力量。 那才是我缩短与她的距离所需之物。"
+  },
+  {
+    "en": "I heard there is an Onology Professor in the city, one of the last Scholars left honestly, but maybe my only shot at this.",
+    "zh": "我听说城里有一位存在学教授，算是仅存的正直学者之一，但那也许是我唯一的机会。"
+  },
+  {
+    "en": "I need an Impossible Material, something dense enough to survive the pulse.",
+    "zh": "我需要一种不可能之材，密度足以承受那道脉冲。"
+  },
+  {
+    "en": "It's not done, I mean maybe it is, just the last ten percent, but of course the last ten percent is the hardest part.",
+    "zh": "还没完成，我是说或许算完成了，只剩最后百分之十，可最后百分之十当然是最难的部分。"
+  },
+  {
+    "en": "If you want to watch, I could use the emotional support.",
+    "zh": "你若想看，我倒也需要些情感上的支撑。"
+  },
+  {
+    "en": "Please, just press the button for me.  If this fails, well nothing lost I suppose, nothing but potential futures.",
+    "zh": "拜托，替我按下按钮。 若失败了，我想也没什么损失，除了那些本可到来的未来。"
+  }
+]

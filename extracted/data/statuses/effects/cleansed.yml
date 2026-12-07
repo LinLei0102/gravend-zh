@@ -1,0 +1,9 @@
+id: cleansed
+label: Cleansed
+description: "All effects have been removed. Not so great when the cleansing is on the other side, huh?"
+icon: ":sterilize:"
+isPositive: true
+duration: 5
+onApply:
+  - action: clearAllStatuses
+    text: "You are cleansed. All effects have been removed.  How do you like it?"

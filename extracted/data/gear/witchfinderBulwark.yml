@@ -1,0 +1,12 @@
+id: witchfinderBulwark
+name: Witchfinder's Bulwark
+heartWeight: 12
+slot: shield
+description: A buckler engraved with binding runes.  Forged to turn sorcery aside.
+allowedJobs:
+  - WitchHunter
+statBonus:
+  str: 50
+  mdef: 500
+cosmicEffects:
+  - vaultStats

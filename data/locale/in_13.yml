@@ -1,0 +1,173 @@
+jobMemories:
+  Thief: "“What a pity that I am not an honest man!” \\n~ Maurice Leblanc, Arsène Lupin, Gentleman-Thief"
+  Monk: "“A man with outward courage dares to die; a man with inner courage dares to live.” \\n~ Lao Tzu, Tao Te Ching"
+  Angler: '"Every day is a new day. It is better to be lucky.
+
+    But I would rather be exact. Then when luck comes you are ready."
+
+    ~ Ernest Hemingway, The Old Man and the Sea'
+  Chef: "“Good food is very often, even most often, simple food.” \\n~ Anthony Bourdain, Kitchen Confidential: Adventures in the Culinary Underbelly"
+  Assassin: "“I have no spur to prick the sides of my intent, but only vaulting ambition.” \\n~ William Shakespeare, Macbeth"
+  Forester: '“Up in heaven they got harps on their knees,
+
+    They got clouds and wings but they got no trees.
+
+    I don''t think that''s much of a heaven at all.”
+
+    ~ Shel Silverstein, “Paul Bunyan”'
+  Wanderer: '“All that is gold does not glitter,
+
+    Not all those who wander are lost;
+
+    The old that is strong does not wither,
+
+    Deep roots are not reached by the frost.
+
+    ~ J.R.R. Tolkien, The Fellowship of the Ring'
+  Chemist: '“Nothing in life is to be feared, it is only to be understood.”
+
+    ~ Marie Curie'
+  Carpenter: '“For which of you, desiring to build a tower, does not first sit down and count the cost, whether you have enough to complete it?”
+
+    ~ Jesus, Luke 14:28'
+  Papermaker: '“Paper is to write things down that we need to remember. Our brains are used to think.”
+
+    ~ Albert Einstein'
+  Scribe: '“History will be kind to me for I intend to write it.”
+
+    ~ Winston Churchill'
+  Farmer: '“I seen too many guys with land in their head. They never get none under their hand.”
+
+    ~ Crooks, John Steinbeck, Of Mice and Men'
+  Scrounger: 'ARTHUR: “He says the birds are scrounging.”
+
+    BRIAN: “Oh, uhh, no, the point is the birds. They do all right. Don’t they?”
+
+    ~ Graham Chapman & John Cleese, Monty Python’s Life of Brian'
+  Mycologist: '"One side will make you grow taller, and the other side will make you grow shorter."
+
+    ~ Lewis Carroll, Alice’s Adventures in Wonderland'
+  Mason: '“The stone the builders rejected has become the cornerstone.”
+
+    ~ Psalm 118:22'
+  Fleshsmith: '“To create is to live twice.”
+
+    ~ Albert Camus'
+  WitchHunter: '“Have you no sense of decency, sir, at long last?”
+
+    ~ Joseph N. Welch, Army-McCarthy Hearings'
+  Miner: '"Sixteen tons and what do you get?
+
+    Another day older and deeper in debt.
+
+    Saint Peter don''t you call me ''cause I can''t go.
+
+    I owe my soul to the company store."
+
+    ~ Merle Travis, "Sixteen Tons"'
+  Blacksmith: '"Strike while the iron is hot."
+
+    ~ Proverb'
+  Paladin: '“The only thing necessary for the triumph of evil is for good men to do nothing.”
+
+    ~ Edmund Burke'
+  Berserker: '“I will never draw my sword for another man again, or be dangled by another man''s dream. From now on, I will fight my own battles.”
+
+    ~ Guts, Kentaro Miura, Berserk'
+  Engineer: '“Scientists dream about doing great things. Engineers do them.”
+
+    ~ James A. Michener'
+  Tailor: '“Woman must have a purse of her own, and how can this be, so long as the law denies to the wife all right to both the individual and the joint earnings.”
+
+    ~ Susan B. Anthony'
+  Wizard: '“A wizard is never late, nor is he early, he arrives precisely when he means to.”
+
+    ~ Gandalf, J.R.R. Tolkien, The Fellowship of the Ring'
+  Officer: '“You want the truth? You can’t handle the truth!”
+
+    ~ Colonel Jessup, A Few Good Men'
+  Accountant: '“Accounting numbers, of course, are the language of business and as such are of enormous help to anyone evaluating the worth of a business and tracking its progress.”
+
+    ~ Warren Buffett'
+  Diplomat: 'There cannot be a crisis next week. My schedule is already full.
+
+    ~ Henry Kissinger'
+  FleshMerchant: '“But you say that money is made by the strong at the expense of the weak?
+
+    What strength do you mean? It is not the strength of guns or muscles.
+
+    Wealth is the product of man’s capacity to think.”
+
+    ~ Ayn Rand, Atlas Shrugged'
+  Knight: '“Wealth consists not in having great possessions, but in having few wants.”
+
+    ~ Epictetus'
+  Philosopher: 'All our knowledge begins with the senses, proceeds then to the understanding, and ends with reason.
+
+    There is nothing in the intellect that was not first in the senses.
+
+    ~ Immanuel Kant'
+  Determinist: '“Der Mensch kann tun was er will; er kann aber nicht wollen was er will.”
+
+    ~ Arthur Schopenhauer'
+  Ontologist: '“Ex nihilo nihil fit.”
+
+    ~ Parmenides'
+  Bard: '"All the world''s a stage,
+
+    And all the men and women merely players.
+
+    ~ William Shakespeare, As You Like It'
+  Priest: '"Religion is the sigh of the oppressed creature, the heart of a heartless world, and the soul of soulless conditions."
+
+    ~ Karl Marx'
+jobTraits:
+  Monk: Monk's damage scales with their Max HP.
+  Thief: "Thief is the only job that can bypass the normal attack speed limit, with their attacks being able to reach 200ms.\\n Additionally, Thief builds up combo stacks with each basic attack, increasing damage multiplier up to 20x.\\n Combo stacks reset every fight. \\n Thieves also get double loot drop rates."
+  Assassin: "Assassin's critical hit chance scales with their Agility. \\n 1% per 10 Agility, up to a maximum of 100% critical hit chance."
+  Chemist: "Chemist ignores Status Immunity on all enemies. \\nChemists have two tiers of spells.\\n Chemist's get double healing from all sources."
+  Wanderer: "For every {wandererStepInterval} steps taken, gain +1 flat damage × character level (up to +{wandererMaxFlatBonus} × character level). \\nFlat STA gained from step bonus."
+  Paladin: "Paladin's leadership causes Golem combat bonuses to be doubled.\\n Paladin also gains +0.1% damage per Golem (including Blanks), up to a maximum of ×100 damage (10,000%)."
+  Berserker: "Does not use Magic.\\n Berserker's damage increases as their HP decreases, up to a maximum of ×{berserkerMultCap} damage when at 0 HP, with much stronger scaling in dungeons.\\n  However, the Berserker's trait is only active when no armor is equipped (only weapon and accessory slots may be occupied)."
+  Wizard: "Wizards have three tiers of spells.\\n Wizard spell damage scale with their current MP, × (1 + 0.0002 × current MP).\\n Wizard ignores enemy defense when dealing physical damage.\\n Damage is still calculated using Strength for physical attacks."
+  WitchHunter: "Witch Hunter uses MDEF instead of STR for basic attacks. \\n Gains additional damage based on STR (1 + STR × 0.001, up to a maximum of ×100 damage)."
+  Officer: "Officers can use incredibly rare gems to socket Traits from other jobs into themselves.\\n Gems are not consumed on use, and can be swapped out at any time, even mid-combat.\\n Officers can socket up to two Traits at once."
+  Accountant: Accountant automatically gains AP from every single item added to the Stash.
+  Knight: "Knight's damage scales with hoarded gold.\\n At modest wealth the bonus is small, but at absurd fortunes their strikes can reach up to ×{knightGoldMultCap} damage."
+  Bard: "While an instrument is equipped, Bard damage scales with practiced mastery.\\n Gain a damage bonus equal to one-twentieth of the sum of BASE AGI, STR, and MAG.\\n Only stats gained from levels are counted."
+  Tailor: 可消耗魔像掉落的皮革制作特殊的皮甲。也可将魔像拆解为皮革。
+jobWhyItMatters:
+  Thief: Can learn Treasure Nose to find treasure while walking. Thieves increase the odds of loot drops and excel at long fights, building up combos. They are also the fastest attacking job.
+  Monk: Scaling a damage multiplier off their STA, Monks are a powerful early-game job. They also have a spell that heals them. Most of their weapons have multiple hits per attack.
+  Angler: Can catch fish and also has a passive ability to prevent Bleed. Can catch gems in certain lakes, which might come in handy later on.
+  Chef: Can cook food, which provides healing every second, and also has a passive ability with a chance to inflict Burn every turn in combat.
+  Assassin: Can learn First Strike, which allows an immediate turn at the start of combat. Has a high critical hit chance, which scales with their AGI.
+  Forester: Can chop trees in forests for wood and other materials.
+  Wanderer: Can learn Push On and Burn the Path, allowing you to skip walking a certain number of steps but still potentially find Treasure.
+  Chemist: Double healing from all sources, can inflict status effects, and can bypass enemy status immunity.
+  Carpenter: Can build structures.
+  Papermaker: Can go through the arduous process of making paper, which is required for the Scribe job. It would be nice to offload their work onto copies of yourself.
+  Scribe: Can slowly write combat scrolls. It would be nice to offload their work onto copies of yourself.
+  Farmer: Can plant crops; any job can harvest those crops once they're grown to gain AP.
+  Scrounger: Can scrounge for items in certain gathering tiles.
+  Mycologist: Can gather Mycelium used to restore the soil in fields and can also learn the passive ability Spore Anchor, allowing you to choose where you respawn.
+  Mason: Can build structures.
+  Fleshsmith: Can create Blank Golems, the foundation of your economy and army.
+  WitchHunter: Can wield powerful Torches, scaling their damage with MDEF and STR together.
+  Miner: Can mine for ore and other resources in certain gathering tiles.
+  Blacksmith: Can convert ore into iron and various other materials using mostly buildings made by the Mason.
+  Paladin: Can create Paladin Golems without the need for Blank Golems; damage scales with the number of Golems you have.
+  Berserker: Can learn Rage, which can be used on any job to make you immune to damage for long durations. Can use other powerful buffing skills from various Axes.
+  Engineer: Can build structures.
+  Tailor: Can craft special Leather Armor out of Leather from Golems. Can scrap Golems into Leather.
+  Wizard: Insanely powerful scaling damage on spells, provided you can keep your MP high enough.
+  Officer: Can socket Gems using the Medals button at the top of the screen to acquire the traits from up to two other jobs at a time. Can also learn the Officer Command skill, used for clearing Barriers you can't enter.
+  Accountant: The backbone of your economy, gains AP as you gain items in the Golem stash from gatherers. This AP can be used to make Accountant Golems, which will then make AP in a pool that can be used to make more Gathering Golems.
+  Diplomat: Can use the Negotiate Terms topic to talk to certain town leaders to enable upkeep for influence rewards. Upkeep cannot be disabled and will always tick up until it reaches 100.
+  FleshMerchant: Can learn one ability to buy Blank Golems for obscene amounts of gold. FleshMerchant Golems themselves will also attempt to make that purchase instead of gathering items.
+  Knight: Damage scales with hoarded gold; everything about the Knight revolves around Gold.
+  Philosopher: Can gather small amounts of Philosophy from gathering tiles and can also learn an ability to toggle auto-consuming reality items. Philosopher Golems will increase Reality Cap as well as gather Reality.
+  Determinist: Determinist Golems will accumulate Plancks, which can be used to speed up time at the cost of Corruption. Plancks are also needed for various other things that won't cause Corruption, such as gathering Lengths.
+  Ontologist: Can build structures and can also enter a space no one else may enter.
+  Bard: Requiring an instrument weapon to be equipped, the Bard is a pinnacle of killing and combat prowess.
+  Priest: You've made it this far; I think you know why the Priest matters.

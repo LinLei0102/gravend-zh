@@ -1,0 +1,490 @@
+[
+{
+"i": 0,
+"en": "Date resolve error"
+},
+{
+"i": 1,
+"en": "TAG directive accepts exactly two arguments"
+},
+{
+"i": 2,
+"en": "Beyond All Doubt"
+},
+{
+"i": 3,
+"en": "In the Flesh"
+},
+{
+"i": 4,
+"en": "A hall of indisputable testimony"
+},
+{
+"i": 5,
+"en": "A chamber cut from incontrovertible stone"
+},
+{
+"i": 6,
+"en": "Beyond the Horizon"
+},
+{
+"i": 7,
+"en": "An observatory built for a starless sky"
+},
+{
+"i": 8,
+"en": "A hall built to measure the immeasurable"
+},
+{
+"i": 9,
+"en": "Depth -{depth}"
+},
+{
+"i": 10,
+"en": "Entrance Guardian"
+},
+{
+"i": 11,
+"en": "Deepest Depth:"
+},
+{
+"i": 12,
+"en": "Not yet entered"
+},
+{
+"i": 13,
+"en": "Severed Power: {count}"
+},
+{
+"i": 14,
+"en": "Enter the Basement"
+},
+{
+"i": 15,
+"en": "Basement Elevator"
+},
+{
+"i": 16,
+"en": "Riding to Depth -{depth} applies the same severing rolls as descending through all {count} floors. Skipped stairs grant no Challenge."
+},
+{
+"i": 17,
+"en": "Ride to Depth -{depth}"
+},
+{
+"i": 18,
+"en": "Possible Traps"
+},
+{
+"i": 19,
+"en": "Status effect:"
+},
+{
+"i": 20,
+"en": "Possible Enemy Passives"
+},
+{
+"i": 21,
+"en": "Encounter start"
+},
+{
+"i": 22,
+"en": "After the enemy acts"
+},
+{
+"i": 23,
+"en": "On death"
+},
+{
+"i": 24,
+"en": "Reclaim Power"
+},
+{
+"i": 25,
+"en": "Fight {bossName}"
+},
+{
+"i": 26,
+"en": "Hunting Room {room}"
+},
+{
+"i": 27,
+"en": "Progress: {completed}/{required}. The current fight continues after hunting is stopped."
+},
+{
+"i": 28,
+"en": "Resume Hunting"
+},
+{
+"i": 29,
+"en": "Room {room}"
+},
+{
+"i": 30,
+"en": "Stairwell {room}"
+},
+{
+"i": 31,
+"en": "Room Objective"
+},
+{
+"i": 32,
+"en": "Defeat {required} enemies. Progress: {completed}/{required}"
+},
+{
+"i": 33,
+"en": "Stairs Guardian"
+},
+{
+"i": 34,
+"en": "Challenge the Guardian"
+},
+{
+"i": 35,
+"en": "Descend Further"
+},
+{
+"i": 36,
+"en": "Descend to Depth -{depth}"
+},
+{
+"i": 37,
+"en": "Take {direction} Passage"
+},
+{
+"i": 38,
+"en": "Take the {direction} passage"
+},
+{
+"i": 39,
+"en": "Available Challenge:"
+},
+{
+"i": 40,
+"en": "Reclaimed {count} times this run."
+},
+{
+"i": 41,
+"en": "Reclaim for {cost} Challenge"
+},
+{
+"i": 42,
+"en": "Depth Rewards"
+},
+{
+"i": 43,
+"en": "Requires Depth -{depth}"
+},
+{
+"i": 44,
+"en": "Claim Reward"
+},
+{
+"i": 45,
+"en": "Already Owned"
+},
+{
+"i": 46,
+"en": "Temporarily Severed"
+},
+{
+"i": 47,
+"en": "Depth Save Recovery Required"
+},
+{
+"i": 48,
+"en": "Reclaimed {source} from the Depth for {cost} Challenge."
+},
+{
+"i": 49,
+"en": "Companion: Cat"
+},
+{
+"i": 50,
+"en": "Companion: Dog"
+},
+{
+"i": 51,
+"en": "Companion: Bird"
+},
+{
+"i": 52,
+"en": "Beneath the Cracks"
+},
+{
+"i": 53,
+"en": "A fire-blackened chapel"
+},
+{
+"i": 54,
+"en": "A fractured nave"
+},
+{
+"i": 55,
+"en": "An ash-filled crypt"
+},
+{
+"i": 56,
+"en": "Cleansing Fire"
+},
+{
+"i": 57,
+"en": "The Cracked Flask"
+},
+{
+"i": 58,
+"en": "Cracked Inferno Blueprint"
+},
+{
+"i": 59,
+"en": "Beneath the Glacier"
+},
+{
+"i": 60,
+"en": "What the Ice Kept"
+},
+{
+"i": 61,
+"en": "A frost-buried chapel"
+},
+{
+"i": 62,
+"en": "A blue-glass gallery"
+},
+{
+"i": 63,
+"en": "A frozen crypt"
+},
+{
+"i": 64,
+"en": "Beneath the Bells"
+},
+{
+"i": 65,
+"en": "The River Remembers"
+},
+{
+"i": 66,
+"en": "A drowned chapel"
+},
+{
+"i": 67,
+"en": "A silt-choked gallery"
+},
+{
+"i": 68,
+"en": "A flooded crypt"
+},
+{
+"i": 69,
+"en": "Sunken Baptism"
+},
+{
+"i": 70,
+"en": "Beneath the Mycelium"
+},
+{
+"i": 71,
+"en": "A chapel swallowed by fungus"
+},
+{
+"i": 72,
+"en": "A long gallery of living loam"
+},
+{
+"i": 73,
+"en": "A root-choked crypt"
+},
+{
+"i": 74,
+"en": "A reading room of identical lecterns"
+},
+{
+"i": 75,
+"en": "A vault lined with sealed drawers"
+},
+{
+"i": 76,
+"en": "A nave carved from a single block of stone"
+},
+{
+"i": 77,
+"en": "Without Appeal"
+},
+{
+"i": 78,
+"en": "As Written"
+},
+{
+"i": 79,
+"en": "Between Shifts"
+},
+{
+"i": 80,
+"en": "A waiting room with no appointment desk"
+},
+{
+"i": 81,
+"en": "A stairwell landing between two floors that don't exist"
+},
+{
+"i": 82,
+"en": "A corridor of identical doors"
+},
+{
+"i": 83,
+"en": "A document argument is required"
+},
+{
+"i": 84,
+"en": "This should not happen: Alias anchor was not resolved?"
+},
+{
+"i": 85,
+"en": "Excessive alias count indicates a resource exhaustion attack"
+},
+{
+"i": 86,
+"en": "This should not happen, please report a bug."
+},
+{
+"i": 87,
+"en": "Cannot stringify circular structure without alias nodes"
+},
+{
+"i": 88,
+"en": "With simple keys, key nodes cannot have comments"
+},
+{
+"i": 89,
+"en": "With simple keys, single line scalar must not span more than 1024 characters"
+},
+{
+"i": 90,
+"en": "Merge sources must be maps or map aliases"
+},
+{
+"i": 91,
+"en": "Each pair must have its own sequence indicator"
+},
+{
+"i": 92,
+"en": "Expected a sequence for this tag"
+},
+{
+"i": 93,
+"en": "Set items must all have null values"
+},
+{
+"i": 94,
+"en": "Tags and anchors must be separated from the next token by white space"
+},
+{
+"i": 95,
+"en": "Tabs are not allowed as indentation"
+},
+{
+"i": 96,
+"en": "Comments must be separated from other tokens by white space characters"
+},
+{
+"i": 97,
+"en": "A node can have at most one anchor"
+},
+{
+"i": 98,
+"en": "Anchor ending in : is ambiguous"
+},
+{
+"i": 99,
+"en": "A node can have at most one tag"
+},
+{
+"i": 100,
+"en": "Flow end indicator should be more indented than parent"
+},
+{
+"i": 101,
+"en": "All mapping items must start at the same column"
+},
+{
+"i": 102,
+"en": "A block sequence may not be used as an implicit map key"
+},
+{
+"i": 103,
+"en": "Implicit keys need to be on a single line"
+},
+{
+"i": 104,
+"en": "Map keys must be unique"
+},
+{
+"i": 105,
+"en": "Nested mappings are not allowed in compact mappings"
+},
+{
+"i": 106,
+"en": "The : indicator must be at most 1024 chars after the start of an implicit block mapping key"
+},
+{
+"i": 107,
+"en": "Implicit map keys need to be followed by map values"
+},
+{
+"i": 108,
+"en": "Map comment with trailing content"
+},
+{
+"i": 109,
+"en": "All sequence items must start at the same column"
+},
+{
+"i": 110,
+"en": "Sequence item without - indicator"
+},
+{
+"i": 111,
+"en": "Implicit keys of flow sequence pairs need to be on a single line"
+},
+{
+"i": 112,
+"en": "The : indicator must be at most 1024 chars after the start of an implicit flow sequence key"
+},
+{
+"i": 113,
+"en": "Missing newline after block sequence props"
+},
+{
+"i": 114,
+"en": "Block scalars with more-indented leading empty lines must use an explicit indentation indicator"
+},
+{
+"i": 115,
+"en": "Block scalar values in collections must be indented"
+},
+{
+"i": 116,
+"en": "Block scalar header not found"
+},
+{
+"i": 117,
+"en": "Missing closing 'quote"
+},
+{
+"i": 118,
+"en": "An alias node must not specify any properties"
+},
+{
+"i": 119,
+"en": "Anchor cannot be an empty string"
+},
+{
+"i": 120,
+"en": "With stringKeys, all keys must be strings"
+},
+{
+"i": 121,
+"en": "Alias cannot be an empty string"
+}
+]

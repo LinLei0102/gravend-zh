@@ -1,0 +1,8 @@
+npcId: rogerPetCat
+entries:
+- text: '猫正坐在你原本打算站的位置上。
+
+
+    它慢慢地朝你眨了一下眼，对你的存在毫不在意。'
+- text: 猫盯着你。
+  acceptButtonText: 瞪回去。

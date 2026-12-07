@@ -1,0 +1,7 @@
+id: martyrsWound
+onApply:
+- text: 你的血肉拒绝了仁慈。治疗变成了伤害。
+onExpire:
+- text: 伤口松开了。治疗再次感觉像是治疗。
+label: 殉道者之伤
+description: 你受到的所有治疗都被反转成伤害。

@@ -1,0 +1,74 @@
+id: tarnishedSlums
+name: Tarnished City, The Slums
+description: |
+  Sagging tenements and gutter fires. Everyone’s selling something, including lies.
+
+propertiesForSale:
+  - id: fruitStand
+    name: Rotten Fruit Stand
+    description: "Not a food desert anymore!"
+    cost: 1500
+    currency: silver
+    dividendPerTick: 1
+    maxOwned: 10
+
+  - id: slumTenement
+    name: Slum Tenement
+    description: "Leaky roof. Reliable rent."
+    cost: 25000
+    currency: silver
+    dividendPerTick: 3
+    maxOwned: 10
+
+npcs:
+  - id: gutterProphet
+    name: The Gutter Prophet
+    dialogueStarter: background
+    condition:
+      type: not
+      params:
+        condition:
+          type: or
+          params:
+            conditions:
+              - type: not
+                params:
+                  condition:
+                    type: rynnVowInactive
+              - type: questStageCompleteActive
+                params:
+                  questId: aNewLook
+                  stageId: talkToProphet
+              - type: questCompleted
+                params:
+                  questId: aNewLook
+                  type: side
+              - type: questCompleted
+                params:
+                  questId: tearsInHeaven
+                  type: side
+
+  - id: blueBoy
+    name: Traitors
+    dialogueStarter: heldSpace:slums
+    condition:
+      type: and
+      params:
+        conditions:
+          - type: questActive
+            params: { questId: heldSpace, type: side }
+          - type: flagTrue
+            params: { id: heldSpace.escapedBohemia }
+          - type: flagFalse
+            params: { id: heldSpace.escapedSlums }
+
+exits:
+  - direction: North
+    unlockedLabel: To Dockward
+    destinationCoord: "7,7"
+  - direction: East
+    unlockedLabel: To Old Market
+    destinationCoord: "7,7"
+  - direction: West
+    unlockedLabel: Back to the Streets
+    destinationCoord: "7,7"

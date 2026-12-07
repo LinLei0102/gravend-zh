@@ -1,0 +1,11 @@
+id: deathTea
+name: Death Tea
+description: >
+  A bitter, final brew. Once swallowed, the world stops pretending.
+category: consumable
+basePrice: 0
+
+use:
+  - action: enableRealMode
+    message: "The world hardens. If you die, you will stop being Real.  Try not to die."
+    alreadyMessage: "Reality has already taken hold."

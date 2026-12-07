@@ -1,0 +1,18 @@
+topics:
+  - id: popper:work
+    label: "Any work?"
+    unlockedByDefault: false
+    condition:
+      name: popperCanOfferJob
+
+  - id: popper:turnInLoot
+    label: "Fence."
+    unlockedByDefault: false
+    condition:
+      name: popperHasLoot
+
+  - id: popper:jobReminder
+    label: "Where was the job?"
+    unlockedByDefault: false
+    condition:
+      name: popperHasActiveJob

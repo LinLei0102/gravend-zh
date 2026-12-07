@@ -1,0 +1,20 @@
+id: chemistSteamVeil
+label: Steam Veil
+description: "A burst of steam obscures you, greatly increasing your chance to dodge enemy attacks. Chemist only."
+duration: 10
+isPositive: true
+icon: "🌫️"
+
+allowedJobs:
+  - Chemist
+
+tags:
+  - obscuresPlayer
+
+onApply:
+  - action: log
+    text: "A hissing veil of steam obscures you."
+
+onExpire:
+  - action: log
+    text: "The steam veil dissipates."

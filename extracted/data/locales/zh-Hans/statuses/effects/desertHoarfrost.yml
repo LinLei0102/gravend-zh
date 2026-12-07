@@ -1,0 +1,5 @@
+id: desertHoarfrost
+label: 白霜
+description: 不可能的霜沿着你的身体蔓延。每一秒，它索取你当前生命的 5%。
+onTick:
+- null

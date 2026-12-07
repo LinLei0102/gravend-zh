@@ -1,0 +1,14 @@
+id: wandererRegaliaTrousers
+name: Wanderer Regalia Trousers
+heartWeight: 18
+slot: legs
+description: These trousers are more patchwork than fabric.
+allowedJobs:
+  - Wanderer
+statBonus:
+  str: 100
+  def: 2000
+setId: wandererRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

@@ -1,0 +1,12 @@
+id: contractTier2
+name: "Contract, Tier 2"
+description: >
+  Seals a contract with a random Tier 2 foe. While the contract is active, you deal 10× damage to that target. You will receive a reward of 40 Assassin Tokens upon completion. You cannot accept another contract until this one is fulfilled.
+category: consumable
+tags:
+  - contract
+basePrice: 5000
+use:
+  - action: startContract
+    tier: 2
+    message: "You sign a Tier 2 contract. The ink crawls toward a distant name..."

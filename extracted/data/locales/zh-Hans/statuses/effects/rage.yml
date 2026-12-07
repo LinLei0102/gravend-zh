@@ -1,0 +1,7 @@
+id: rage
+label: 狂怒
+description: 免疫敌人的直接攻击。状态效果、持续伤害与反击仍会造成伤害。狂怒结束时你会死亡。狂怒期间无法施放法术。
+onExpire:
+- text: ':rage: 你的狂怒燃尽了……'
+onApply:
+- text: ':rage: 你陷入了狂战士的狂怒之中！'

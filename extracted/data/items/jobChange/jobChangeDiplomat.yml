@@ -1,0 +1,11 @@
+id: jobChangerDiplomat
+name: Memory of Open Hands
+description: A memory that reminds you of careful words and lying smiles. It feels like it could help you become a Diplomat, regardless of whether you've unlocked the job or not.
+category: consumable
+basePrice: 0
+use:
+  - action: switchJob
+    job: Diplomat
+    requireUnlocked: false
+    message: "You become a Diplomat."
+    lockedMessage: "You don't yet understand the sigil's meaning."

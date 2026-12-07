@@ -1,0 +1,9 @@
+id: berserkerRage4x
+onApply:
+- null
+- text: 你舔了舔纹身，把它贴了在身上。力量 ×4。
+onExpire:
+- null
+- text: 那股盛怒已经褪去。你的力量回到了正常水平。
+description: 力量提升四倍。
+label: 狂战士之力（4 倍）

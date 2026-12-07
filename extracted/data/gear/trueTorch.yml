@@ -1,0 +1,9 @@
+id: trueTorch
+name: Beacon of Truth
+heartWeight: 65
+slot: weapon
+description: >-
+  A torch that shines light on your own delusions.
+
+grantsAbilities:
+  - witchHunterShift

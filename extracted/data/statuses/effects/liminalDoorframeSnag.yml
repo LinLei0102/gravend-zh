@@ -1,0 +1,16 @@
+id: liminalDoorframeSnag
+label: Doorframe Snag
+description: "Your gear catches on the doorframe and is pulled away. You'll have to work it loose."
+duration: 15
+isPositive: true
+icon: "¿"
+
+onApply:
+  - action: log
+    text: "The doorframe takes everything you were wearing."
+  - action: devourAllGear
+
+onExpire:
+  - action: restoreDevouredGear
+  - action: log
+    text: "You work your gear free of the doorframe."

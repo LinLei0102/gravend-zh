@@ -1,0 +1,227 @@
+joyride:
+  back: "Back"
+  close: "Close"
+  last: "Done"
+  next: "Next"
+  skip: "Skip Tutorial"
+
+tutorials:
+  lurkerLevelCap:
+    steps:
+      defeated:
+        paragraphs:
+          - "Lurker defeated!"
+      levelCap:
+        paragraphs:
+          - "Each Lurker you slay permanently raises your level cap."
+      jobRewards:
+        paragraphs:
+          - "Some jobs also receive special rewards for defeating specific Lurkers. Check your logs, inventory, and gear screens."
+      retry:
+        paragraphs:
+          - "If you didn't get the reward, don't worry, you can fight the Lurker again once you have the appropriate tier of Arena constructed."
+      later:
+        paragraphs:
+          - "If that doesn't make sense now, it will later."
+
+  prestige:
+    steps:
+      cleared:
+        paragraphs:
+          - "Temple cleared!"
+      unlockPrestige:
+        paragraphs:
+          - "Temples unlock Prestige: you can reset your level for permanent growth."
+      statGrowth:
+        paragraphs:
+          - "Stat growth depends on your current job when you level, and those increases persist even if you change jobs later."
+      resetLevel:
+        paragraphs:
+          - "You can reset to level 1 at the Temples as well as changing your job."
+      trueMemories:
+        paragraphs:
+          - "You can also donate your fleeting experiences for True Memories, which provide permanent stat boosts."
+      sanctifyPassives:
+        paragraphs:
+          - "You can even use your donated experience to sanctify passive skills so they are permanently equipped."
+      templeDetails:
+        paragraphs:
+          - "Check the Temple for more details."
+
+  ability:
+    steps:
+      spendAp:
+        paragraphs:
+          - "You earned an AP! Spend it here to unlock job abilities."
+
+  gear:
+    steps:
+      intro:
+        paragraphs:
+          - "You desperately cling to the stick. Normally you’ll manage gear here. For now, try not to die."
+
+  equip:
+    steps:
+      intro:
+        paragraphs:
+          - "Unlocked abilities must be equipped here before they do anything."
+          - "Passives work when equipped. Actives must also be equipped to use from the widget or standalone bar."
+          - "You can equip 2 passives at a time. Learned abilities carry over between jobs."
+
+  status:
+    steps:
+      afflicted:
+        paragraphs:
+          - "You’ve been afflicted with a status effect! This panel tracks buffs and debuffs over time."
+
+  death:
+    steps:
+      vitalStats:
+        paragraphs:
+          - "Death is not the end. Your journey continues. This panel tracks your life and mana."
+      goNorth:
+        paragraphs:
+          - "The map said there was a town to the North.  Maybe you should head that way?"
+      continueAfterFights:
+        paragraphs:
+          - "Fights interrupt your walking."
+          - "Enable Continue after fights to automatically resume walking when combat ends."
+          - "The Wanderer ability Push On lets you travel faster and bypass fights along the way."
+
+  firstItem:
+    steps:
+      intro:
+        paragraphs:
+          - "You found your first item! Items are managed in your inventory. You can also equip two items at a time to quick slots."
+
+  chef:
+    steps:
+      recipes:
+        paragraphs:
+          - "This is where you unlock new recipes for cooking. Bon appétit!"
+
+  hunting:
+    steps:
+      startHunting:
+        paragraphs:
+          - "The Old Hunter taught you how to hunt.  Use this to trigger back to back encounters for an area."
+
+  pane:
+    steps:
+      leftPanel:
+        paragraphs:
+          - "This arrow collapses/expands the left panel."
+      rightPanel:
+        paragraphs:
+          - "This arrow collapses/expands the right panel."
+      panelIntro:
+        mobileParagraphs:
+          - "On Mobile, most of the controls are going to be in the Action Bar, that will appear at the bottom of the screen after the tutorial."
+        desktopParagraphs:
+          - "These side panels start mostly empty on purpose. As you play, you’ll unlock widgets and options to pin here."
+
+  goNorthHint:
+    steps:
+      firstStep:
+        paragraphs:
+          - "You have taken your first step.  Hopefully, towards the town North of here. But, you do you."
+
+  angler:
+    steps:
+      intro:
+        paragraphs:
+          - "As an Angler you can fish at Lakes.  There is an excellent fishing spot South of the Nevergrave."
+
+  forester:
+    steps:
+      intro:
+        paragraphs:
+          - "As a Forester you can chop down trees at any forested area.  There is a great spot West of the Nevergrave and East of the Dunes."
+
+  magic:
+    steps:
+      intro:
+        paragraphs:
+          - "You have remembered how magic works.  Magic is easy.  You just need to cut down trees and charcoal trees, make paper from scratch, write spells on the paper and that's it."
+
+  farming:
+    steps:
+      intro:
+        paragraphs:
+          - "You have remembered how Farming works.  As a Farmer, you can restore corrupted fields using Mycelium, plant seeds, and harvest crops. Crops also grow while offline. Tiles that can be farmed, like Midfield, have a dedicated Farming tab with more information."
+
+  reality:
+    steps:
+      leaking:
+        paragraphs:
+          - "Reality is leaking into this world."
+          - "That's not good."
+      priest:
+        paragraphs:
+          - "That Priest was a nasty piece of work."
+          - "Pulling a gun on you like that."
+      coming:
+        paragraphs:
+          - "They know you're coming."
+      wontMatter:
+        paragraphs:
+          - "But it won't matter."
+      silence:
+        paragraphs:
+          - "..."
+      remembered:
+        paragraphs:
+          - "You have Remembered some things."
+      newJobs:
+        paragraphs:
+          - "On the plus side, you have also unlocked two new jobs:"
+          - "Philosopher and Determinist."
+      wandererPaths:
+        paragraphs:
+          - "And you unlocked the Upgrade Paths for the Wanderer job."
+      permanentDecision:
+        paragraphs:
+          - "That's a permanent decision, so choose wisely."
+          - "Just become a Wanderer and go to the Character screen to upgrade."
+      realityGate:
+        paragraphs:
+          - "As far as Reality goes, you'll need it to grow these jobs."
+          - "The two new jobs (and the potentially stronger Wanderer) are Reality-gated."
+      realityCost:
+        paragraphs:
+          - "That means you won't be able to gain AP or XP"
+          - "unless you can spend the same amount of Reality."
+      dontWorry:
+        paragraphs:
+          - "If none of this makes sense now, don't worry."
+          - "It might not later either."
+
+  priestAlarm:
+    steps:
+      priestDies:
+        paragraphs:
+          - "The High Priest dies…"
+          - "and in that last breath, an alarm rings out through the world."
+      run:
+        paragraphs:
+          - "You can run."
+          - "You can sprint until your lungs shred."
+      noWay:
+        paragraphs:
+          - "But there is no way to reach the other High Priest before they escape."
+      wanted:
+        paragraphs:
+          - "Whatever you wanted from them…"
+          - "you will not take it this time."
+      happy:
+        paragraphs:
+          - "So."
+          - "Hopefully you are happy with the memories you regained."
+      jobUpgrades:
+        paragraphs:
+          - "Three jobs can be upgraded..."
+          - "Four if you know someone who can parse that Idea you found, and they're willing to help."
+      diamond:
+        paragraphs:
+          - "The High Priest also had a Diamond, clutched in their hand."
+          - "That should be useful..."

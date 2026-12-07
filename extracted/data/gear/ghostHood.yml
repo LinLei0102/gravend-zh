@@ -1,0 +1,11 @@
+id: ghostHood
+name: Ghost Hood
+heartWeight: 52
+slot: head
+description: What's the point in a transparent hood?  It definitely won't help you hide your sins.
+statBonus:
+  eva: 400000000
+setId: assassinRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

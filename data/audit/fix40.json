@@ -1,0 +1,10 @@
+{
+ "You have died.": "你已死亡。",
+ "died.": "已死亡。",
+ "You awaken at the {b}.": "你在{b}苏醒。",
+ "You keep all gear, memories ({c}), and abilities.": "你保留全部装备、记忆（{c}）与能力。",
+ "你有 died.You awaken at the {b}.You keep all gear, memories ({c}), and abilities.": "你已死亡。你在{b}苏醒。你保留全部装备、记忆（{c}）与能力。",
+ "你有 died. You awaken at the {b}. You keep all gear, memories ({c}), and abilities.": "你已死亡。你在{b}苏醒。你保留全部装备、记忆（{c}）与能力。",
+ "You have died. You awaken at the {b}. You keep all gear, memories ({c}), and abilities.": "你已死亡。你在{b}苏醒。你保留全部装备、记忆（{c}）与能力。",
+ "memories ({c})": "记忆（{c}）"
+}

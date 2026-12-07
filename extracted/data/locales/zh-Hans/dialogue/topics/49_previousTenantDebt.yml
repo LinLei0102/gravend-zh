@@ -1,0 +1,9 @@
+topics:
+- id: questOffer:previousTenantDebt
+  label: 讨债
+- id: quest:previousTenantDebt_collect
+  label: 询问关于债务的事
+- id: quest:previousTenantDebt_return
+  label: 归还金币
+- id: quest:previousTenantDebt_reminder
+  label: 关于那笔债……

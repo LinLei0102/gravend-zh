@@ -1,0 +1,16 @@
+id: mattock
+name: 鹤嘴锄
+heartWeight: 50
+slot: weapon
+description: 一侧是镐，用于开采有趣的矿物；另一侧是战斧，因为拥有那些矿藏土地的人有时实在不讲道理。+30 采掘加成。
+allowedJobs:
+- Miner
+- Blacksmith
+statBonus:
+  str: 400
+grantsAbilities:
+- gnu
+miningBonus: 30
+cosmicEffects:
+- vaultStats
+- vaultBonuses

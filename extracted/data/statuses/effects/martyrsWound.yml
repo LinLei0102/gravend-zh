@@ -1,0 +1,17 @@
+id: martyrsWound
+label: Martyr’s Wound
+description: "All healing you receive is inverted into damage."
+duration: 8
+isPositive: true
+icon: "¿"
+
+tags:
+  - invertHealing
+
+onApply:
+  - action: log
+    text: "Your flesh rejects mercy. Healing becomes harm."
+
+onExpire:
+  - action: log
+    text: "The wound loosens. Healing feels like healing again."

@@ -1,0 +1,7 @@
+id: compressedCoolantCell
+name: 压缩冷却细胞
+description: '来自核能巨魔的高度压缩的活细胞样本，用于精英级冷却系统。
+
+  使用后立即重置所有宠物的冷却时间。'
+use:
+- message: 一股舒缓的寒意扩散开来。每一只宠物都准备好了。

@@ -1,0 +1,546 @@
+[
+ {
+  "en": "Disabled in Settings.",
+  "zh": "已在设置中禁用。"
+ },
+ {
+  "en": "Real Mode: golem bonuses are suppressed.",
+  "zh": "真实模式：魔像加成被压制。"
+ },
+ {
+  "en": "Real Mode: status effects are not Real.",
+  "zh": "真实模式：状态效果不算真实。"
+ },
+ {
+  "en": "Restored persistent additive stats after tile hard-set.",
+  "zh": ""
+ },
+ {
+  "en": "Choose which golem stat bonuses are included.",
+  "zh": "选择计入哪些魔像属性加成。"
+ },
+ {
+  "en": "Toggle stat bonuses granted by each golem specialization.",
+  "zh": "逐项开关各魔像专精提供的属性加成。"
+ },
+ {
+  "en": "One side will make you grow taller, and the other side will make you grow shorter.",
+  "zh": "一边会让你长高，另一边会让你变矮。"
+ },
+ {
+  "en": "Force ticks uses existing catchUp batching. If time stop is active, ticks will no-op (by design).",
+  "zh": ""
+ },
+ {
+  "en": "Authentic even depth: all Aura penalties apply at full strength. Monuments and Welcome to Academia cannot mitigate or invert them.",
+  "zh": "真实偶数深度：所有光环惩罚全额生效。纪念碑与「欢迎入学」都无法削弱或逆转。"
+ },
+ {
+  "en": "Too enraged to cast.",
+  "zh": "怒意过盛，无法施法。"
+ },
+ {
+  "en": "Not enough MP. Auto-cast will trigger once you have enough.",
+  "zh": "魔力不足。魔力足够后会自动施法。"
+ },
+ {
+  "en": "Ready to auto-cast.",
+  "zh": "已就绪，可自动施法。"
+ },
+ {
+  "en": "No encounters spawn out here, you're lingering just outside the dungeon entrance.",
+  "zh": "此地不会生成遭遇。你只是在副本入口外徘徊。"
+ },
+ {
+  "en": "The monsters inside are probably laughing about how you backed away. Walk it off in shame, or come back when you're ready to knock again.",
+  "zh": "里面的怪物大概正笑你退了出去。带着羞耻走一走，或者等准备好了再来敲那扇门。"
+ },
+ {
+  "en": "This road can be improved. Better roads mean faster travel.",
+  "zh": "这条路还能修得更好。路越好，行得越快。"
+ },
+ {
+  "en": "This can happen when the game has been open for a long time. Refreshing the page fixes it.",
+  "zh": "游戏开启过久时会出现这种情况。刷新页面即可恢复。"
+ },
+ {
+  "en": "WebGL context was lost at creation.",
+  "zh": ""
+ },
+ {
+  "en": "Construction is already in progress here.",
+  "zh": "此处已在施工中。"
+ },
+ {
+  "en": "This tile must be cleansed before you can begin farming.",
+  "zh": "此地块需先净化，才能开始耕作。"
+ },
+ {
+  "en": "Restore the soil with mycelium to make it plowable.",
+  "zh": "用菌丝修复土壤，方可开垦。"
+ },
+ {
+  "en": "Something is already growing here.",
+  "zh": "此处已有东西在生长。"
+ },
+ {
+  "en": "This crop is ready to harvest.",
+  "zh": "作物已可收割。"
+ },
+ {
+  "en": "This tile already has a crop planted.",
+  "zh": "此地块已种有作物。"
+ },
+ {
+  "en": "Owner action failed: not enough legitimacy to charter travel to the Country Club.",
+  "zh": "所有者操作失败：合法性不足，无法包车前往乡间俱乐部。"
+ },
+ {
+  "en": "They can't breathe underwater, though, so no work crews for submerged tiles, unless you yourself want to play foreman.",
+  "zh": "可他们无法在水下呼吸，所以淹水的地块派不出工队——除非你亲自去当工头。"
+ },
+ {
+  "en": "Your deed is still yours, but all owner actions are locked by Temporal Circumstances.",
+  "zh": "地契仍在你手，但一切所有者操作都被「时序变故」锁住。"
+ },
+ {
+  "en": "This tile is already cleansed, but ownership still lets you extract resources, dispatch crews, and stage controlled fights.",
+  "zh": "此地块已净化，但拥有权仍允许你开采资源、派遣工队、安排受控战斗。"
+ },
+ {
+  "en": "Your golems can't possibly acquire this, you'll have to get it yourself. If you can even get it at all.",
+  "zh": "你的魔像绝无可能取得此物，只能由你亲自去拿——如果你真能拿到的话。"
+ },
+ {
+  "en": "Plan for 100, move the slider to see how demand and rewards scale with Influence.",
+  "zh": "按 100 规划，拖动滑杆查看需求与回报如何随影响力缩放。"
+ },
+ {
+  "en": "Requisition item-shop goods and exchange rewards with legitimacy at their base item value.",
+  "zh": "用合法性按物品基础价值征用物品商店货物、兑换奖励。"
+ },
+ {
+  "en": "MiniGameHostProvider is missing from the app tree.",
+  "zh": ""
+ },
+ {
+  "en": "A third guard came in through the front. You have lingered badly.",
+  "zh": "第三名守卫从正门进来了。你逗留得太久了。"
+ },
+ {
+  "en": "Cannot pick from an empty burglary collection.",
+  "zh": "盗窃收藏为空，无从挑选。"
+ },
+ {
+  "en": "Double-click or double-tap your current square to drop smoke and block guard vision.",
+  "zh": "双击你所在的格子，放出烟雾，遮住守卫的视线。"
+ },
+ {
+  "en": "Enter an affordable amount of Prestige.",
+  "zh": "请输入你付得起的威望数额。"
+ },
+ {
+  "en": "Enter at least 1 gold.",
+  "zh": "至少输入 1 金币。"
+ },
+ {
+  "en": "Could not convert gold to XP.",
+  "zh": "金币无法转换为经验。"
+ },
+ {
+  "en": "A sanctified relay that can seal one item beyond the boundary of the current run.",
+  "zh": "一座受圣化的中继，可将一件物品封存至本轮之外。"
+ },
+ {
+  "en": "This stored item remains bound to the temple. Withdrawal does not remove it, but you may only withdraw once per run from this temple.",
+  "zh": "此存放物仍系于神殿。取出不会移除它，但每轮你只能从这座神殿取出一次。"
+ },
+ {
+  "en": "Withdrawal does not remove the stored template, but only one copy may be taken per run from this temple.",
+  "zh": "取出不会移除存放的模板，但每轮只能从这座神殿带走一份。"
+ },
+ {
+  "en": "Applies Armor Break (6s).",
+  "zh": "施加破甲（6 秒）。"
+ },
+ {
+  "en": "Applies Toxic (2s).",
+  "zh": "施加中毒（2 秒）。"
+ },
+ {
+  "en": "Applies Armor Break (30s).",
+  "zh": "施加破甲（30 秒）。"
+ },
+ {
+  "en": "Grants Iron Guard (17s).",
+  "zh": "赋予铁壁（17 秒）。"
+ },
+ {
+  "en": "Applies Judged (8s).",
+  "zh": "施加审判（8 秒）。"
+ },
+ {
+  "en": "Applies Toxic (3s).",
+  "zh": "施加中毒（3 秒）。"
+ },
+ {
+  "en": "Includes Monk multiplier (variable).",
+  "zh": "已计入武僧倍率（可变）。"
+ },
+ {
+  "en": "That installed ability could not be found.",
+  "zh": "找不到那个已安装的能力。"
+ },
+ {
+  "en": "Install a weapon rack and chosen weapon imprint together. The weapon is not consumed, but the rack item is.",
+  "zh": "同时安装武器架与选定的武器印记。武器不会被消耗，武器架会被消耗。"
+ },
+ {
+  "en": "Emptying the armory removes the installed weapon imprint. It does not consume or return the source weapon.",
+  "zh": "清空军械库会移除已安装的武器印记。它不会消耗源武器，也不会归还源武器。"
+ },
+ {
+  "en": "This installs the rack and the selected weapon imprint together. The weapon itself is not consumed.",
+  "zh": "这将同时装上武器架与所选武器印记。武器本身不会被消耗。"
+ },
+ {
+  "en": "Installed in this temple armory.",
+  "zh": "已安装于本神殿军械库。"
+ },
+ {
+  "en": "The Undeniable waits. Even depths ignore all Aura mitigation; odd depths turn damaging statuses into healing for enemies.",
+  "zh": "「无可否认者」在等待。偶数深度无视一切光环减免；奇数深度会把伤害性状态变为敌人的治疗。"
+ },
+ {
+  "en": "They are safely held until you leave, die, or retreat. Challenge cannot buy them back.",
+  "zh": "在你离开、死去或撤退之前，他们都被安全扣押。「挑战」赎不回他们。"
+ },
+ {
+  "en": "The Middle Manager cleanses ordinary statuses at the start of every stair fight. Persistent effects are preserved.",
+  "zh": "「中层主管」会在每场阶梯战开始时清除普通状态。持久效果得以保留。"
+ },
+ {
+  "en": "Time your catch inside the zone.",
+  "zh": "在区域内把握时机接住。"
+ },
+ {
+  "en": "Spore Breakout: keep the spore orb contained!",
+  "zh": "孢子外溢：别让孢子球逸出！"
+ },
+ {
+  "en": "Spore Breakout: containment lost.",
+  "zh": "孢子外溢：封锁失效。"
+ },
+ {
+  "en": "Spore Breakout failed: spores dispersed.",
+  "zh": "孢子外溢失败：孢子已散逸。"
+ },
+ {
+  "en": "Guide the spore through the culture. Break every colony without letting containment fail.",
+  "zh": "引导孢子穿过培养区。击破每一个菌落，且不让封锁失效。"
+ },
+ {
+  "en": "Click the spots to reveal what you find.",
+  "zh": "点击斑点，看看会发现什么。"
+ },
+ {
+  "en": "Not enough words to anchor the thought.",
+  "zh": "词句不足，锚不住这个念头。"
+ },
+ {
+  "en": "Type what you see.",
+  "zh": "输入你看到的内容。"
+ },
+ {
+  "en": "Stability failed before the breach reached depth.",
+  "zh": "崩塌尚未触及深度，稳定先行失守。"
+ },
+ {
+  "en": "Open the artillery upgrade network.",
+  "zh": "打开炮术升级网络。"
+ },
+ {
+  "en": "Finish or abort the current breach before modifying the artillery.",
+  "zh": "修改炮术之前，先完成或中止当前的破界。"
+ },
+ {
+  "en": "It is faster.",
+  "zh": "它更快。"
+ },
+ {
+  "en": "The Resonance Ring is dormant. Awaken it to let aligned Memories trigger Remembrance.",
+  "zh": "共鸣之环沉寂着。唤醒它，同调的记忆才能触发追忆。"
+ },
+ {
+  "en": "Unknown hireling type.",
+  "zh": ""
+ },
+ {
+  "en": "The Silver Market is open for business.",
+  "zh": "白银市场开门做生意了。"
+ },
+ {
+  "en": "Brokers deal in contracts. Your silver changes hands elsewhere. The hirelings never see the coin.",
+  "zh": "经纪人在契约上成交。你的白银在别处易手。佣工永远见不到那枚硬币。"
+ },
+ {
+  "en": "Tip: Your selection and quantity are remembered.",
+  "zh": "提示：你的选择与数量会被记住。"
+ },
+ {
+  "en": "Pick exactly which parts the broker takes.",
+  "zh": "精确挑选经纪人取走的部位。"
+ },
+ {
+  "en": "Normal bouts grant no additional tile kills.",
+  "zh": "普通对局不额外提供地块击杀数。"
+ },
+ {
+  "en": "House math: payout includes stake return. Challenges use tiny stakes because the odds are brutal.",
+  "zh": "庄家算法：赔付包含本金返还。挑战场赌注极小，因为赔率残酷。"
+ },
+ {
+  "en": "A broker runs illegal bouts beneath the city.",
+  "zh": "一名经纪人在城下经营非法对局。"
+ },
+ {
+  "en": "So “11 on 10” means: they hand you back your 10, plus 1 profit.",
+  "zh": "所以「10 赔 11」的意思是：他们把你那 10 还回来，外加 1 的利。"
+ },
+ {
+  "en": "Start a gauntlet run.",
+  "zh": "开始一场车轮战。"
+ },
+ {
+  "en": "Not enough reality.",
+  "zh": "现实不足。"
+ },
+ {
+  "en": "Not enough silver.",
+  "zh": "白银不足。"
+ },
+ {
+  "en": "Not enough kills available.",
+  "zh": "可击杀数不足。"
+ },
+ {
+  "en": "Some idiot broke the barriers. The shadows got out.",
+  "zh": "有个蠢货打破了屏障。影子跑了出来。"
+ },
+ {
+  "en": "Bet must be at least 1.",
+  "zh": "下注不得少于 1。"
+ },
+ {
+  "en": "Place a Pass Line bet first.",
+  "zh": "先下「过线」注。"
+ },
+ {
+  "en": "Odds already placed for this round.",
+  "zh": "本轮已下过赔率注。"
+ },
+ {
+  "en": "Odds must be at least 1.",
+  "zh": "赔率注不得少于 1。"
+ },
+ {
+  "en": "Craps: The shiny pebble vibrates seven times.",
+  "zh": "双骰：那块亮石头震了七下。"
+ },
+ {
+  "en": "Set a Point first, then you can place Odds.",
+  "zh": "先定下「点」，才能下赔率注。"
+ },
+ {
+  "en": "Not enough silver for Odds.",
+  "zh": "白银不足，下不了赔率注。"
+ },
+ {
+  "en": "A roulette bet is already active.",
+  "zh": "已有轮盘赌注在进行。"
+ },
+ {
+  "en": "Straight bet number must be between 0 and 36.",
+  "zh": "单号下注须在 0 至 36 之间。"
+ },
+ {
+  "en": "Place a bet first.",
+  "zh": "先下注。"
+ },
+ {
+  "en": "Roulette: The wheel seems to listen.",
+  "zh": "轮盘：轮子仿佛在听。"
+ },
+ {
+  "en": "The Rising Sun glows like a promise.",
+  "zh": "「朝阳」亮得像一句许诺。"
+ },
+ {
+  "en": "Place a single bet, then spin the wheel. If the ball lands on your outcome, you get paid. If not, the house thanks you for your donation.",
+  "zh": "押一注，然后转轮。球落在你押的结果上，你就拿钱；不落，庄家便谢谢你慷慨解囊。"
+ },
+ {
+  "en": "The ground is stable. Water is nearby. Enough space to build.",
+  "zh": "地面稳固，近处有水，场地够建。"
+ },
+ {
+  "en": "The village is small, stubborn, and quietly profitable.",
+  "zh": "这村子小、固执，安静地赚着钱。"
+ },
+ {
+  "en": "You made your own opening.",
+  "zh": "你自己开出的一条路。"
+ },
+ {
+  "en": "Masons to raise a village.",
+  "zh": "要石匠，来建起一座村庄。"
+ },
+ {
+  "en": "Found the village first.",
+  "zh": "先找到了村子。"
+ },
+ {
+  "en": "The village keeps records now.",
+  "zh": "村子如今有账簿了。"
+ },
+ {
+  "en": "The village is ready to be shaped.",
+  "zh": "村子已可塑形。"
+ },
+ {
+  "en": "Quest started: Find a Real Estate Agent.",
+  "zh": "任务开始：找一名房产经纪。"
+ },
+ {
+  "en": "The Measure: destabilized.",
+  "zh": "「尺度」：已失衡。"
+ },
+ {
+  "en": "Are you seriously going to drink strange wine?",
+  "zh": "你真要喝下来路不明的酒？"
+ },
+ {
+  "en": "This will begin a new timeline.",
+  "zh": "这将开启一条新的时间线。"
+ },
+ {
+  "en": "Trade job tokens for prizes.",
+  "zh": "用职业代币兑换奖品。"
+ },
+ {
+  "en": "It's annoying how the really good prizes always cost so many tokens...",
+  "zh": "真恼人，好东西的价签永远是那么多代币……"
+ },
+ {
+  "en": "For mastery rewards, spend tokens to improve your stats while using that job.",
+  "zh": "精通奖励：消耗代币，提升你使用该职业时的属性。"
+ },
+ {
+  "en": "Choose at least 1 token to redeem.",
+  "zh": "至少选 1 枚代币兑换。"
+ },
+ {
+  "en": "Redeemed all available tokens for golems.",
+  "zh": "已为魔像兑换全部可用代币。"
+ },
+ {
+  "en": "Before you can speak to the attendant, she waves you over to what looks like a vending machine.",
+  "zh": "你还没开口，侍者已招手唤你过去——那东西看着像台自动贩卖机。"
+ },
+ {
+  "en": "Legal action has been initiated against the malfeasant Silver City Orphanage, the new Matron will be brought to count for her actions.",
+  "zh": "已对渎职的白银之城孤儿院提起诉讼，新任院长将被传唤，为其所作所为接受清算。"
+ },
+ {
+  "en": "The shopkeep eyes your gold coins with a faint sneer.",
+  "zh": "店主盯着你的金币，微微冷哼一声。"
+ },
+ {
+  "en": "The shopkeep glances at your purse and snorts.",
+  "zh": "店主瞥了眼你的钱袋，嗤了一声。"
+ },
+ {
+  "en": "I don't deal in gold here, only silver.",
+  "zh": "我这儿不收金币，只认白银。"
+ },
+ {
+  "en": "Unlock recipes with Chef AP. Story recipes still unlock through their normal conditions.",
+  "zh": "用厨师 AP 解锁食谱。剧情食谱仍按其正常条件解锁。"
+ },
+ {
+  "en": "Why is auto-consume locked?",
+  "zh": "自动消耗为何被锁？"
+ },
+ {
+  "en": "Search by gear name, slot, job, set, stats, description, grants, statuses, or immunities.",
+  "zh": "可按装备名、部位、职业、套装、属性、描述、赋予、状态或免疫检索。"
+ },
+ {
+  "en": "Already processing another manual task. This certainly seems like work better suited to copies of yourself.",
+  "zh": "已在处理另一项手动任务。这活儿显然更适合交给你自己的几个分身。"
+ },
+ {
+  "en": "Pick at least one target stat.",
+  "zh": "至少选一项目标属性。"
+ },
+ {
+  "en": "Not enough Special Leather.",
+  "zh": "特制皮革不足。"
+ },
+ {
+  "en": "Sometimes the only thing you want to wear is rust, and the Corruption agrees.",
+  "zh": "有时你唯一想穿的便是锈，而腐化正合此意。"
+ },
+ {
+  "en": "Sometimes the only thing you want to wear is yourself.",
+  "zh": "有时你唯一想穿的便是你自己。"
+ },
+ {
+  "en": "Twisted Arena chooses a random enemy for you. It continues chaining fights while your effective corruption is above 0.",
+  "zh": "扭曲竞技场会替你随机挑一个敌人。只要你的有效腐化高于 0，战斗便会一场接一场。"
+ },
+ {
+  "en": "Not enough gold!",
+  "zh": "金币不足！"
+ },
+ {
+  "en": "Accounting fee on the withdrawn amount. Claiming the entire pool has no fee.",
+  "zh": "对取出金额收取账务费。取空整个池子则不收费。"
+ },
+ {
+  "en": "They do not bring back items; instead, they attempt to add Reality directly to your Reality pool.",
+  "zh": "他们不带回物品，而是试图把现实直接注入你的现实池。"
+ },
+ {
+  "en": "They do not bring back items; instead, they attempt to add Plancks directly to your Planck pool.",
+  "zh": "他们不带回物品，而是试图把普朗克直接注入你的普朗克池。"
+ },
+ {
+  "en": "Check Arm to enable Imprint Max.",
+  "zh": "勾选「臂」以启用印记上限。"
+ },
+ {
+  "en": "Requires at least 1 Blank and enough AP.",
+  "zh": "至少需要 1 个空白体与足够的 AP。"
+ },
+ {
+  "en": "Send combat golems to clear scouted Death Quests and bring back loot.",
+  "zh": "派战斗魔像清扫已侦察的死亡任务，并带回战利品。"
+ },
+ {
+  "en": "You need a Blank Golem.",
+  "zh": "你需要一具空白魔像。"
+ },
+ {
+  "en": "Fleshsmith crafts blanks by draining HP (auto-chains until you stop or hit 1 HP). Switch jobs to imprint blanks into specialized golems.",
+  "zh": "血肉匠以抽取生命的方式铸造空白体（自动连做，直到你停下或降至 1 点生命）。切换职业，把空白体印成专精魔像。"
+ },
+ {
+  "en": "Build Heart Home (Mason) to unlock.",
+  "zh": "建造「心之家」（石匠）以解锁。"
+ },
+ {
+  "en": "Build all river dam segments to bring this generator online.",
+  "zh": "建成河坝的全部段落，此发电机即可上线。"
+ }
+]

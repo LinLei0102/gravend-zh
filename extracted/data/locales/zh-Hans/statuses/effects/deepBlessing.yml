@@ -1,0 +1,5 @@
+id: deepBlessing
+label: 深渊的祝福
+description: 深渊已经注意到你。每一秒，它索取你当前生命的 5%。
+onTick:
+- null

@@ -1,0 +1,15 @@
+name: 褪色之城，码头区
+description: 盐腐与嘎吱作响的木材。水是黑色的，交易也是。
+exits:
+  South:
+    unlockedLabel: 前往贫民窟
+  East:
+    unlockedLabel: 前往旧市场
+  West:
+    unlockedLabel: 返回街道
+propertiesForSale:
+- name: 走私者的藏匿处
+  description: 码头下方的一处暗腔。若潮水不取，守卫也不会取。
+npcs:
+- name: 汤米
+- name: 吉娜

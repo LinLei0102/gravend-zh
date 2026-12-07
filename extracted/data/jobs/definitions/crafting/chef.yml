@@ -1,0 +1,30 @@
+key: "Chef"
+name: "Chef"
+type: "crafting"
+description: |
+  Cooks meals from ingredients. Gains AP from cooking, not battle.
+abilities:
+  - id: "emergencyMeal"
+    type: "Passive"
+    cost: 100
+  - id: "greaseSplash"
+    type: "Passive"
+    cost: 5
+  - id: "defensiveMeal"
+    type: "Passive"
+    cost: 1000
+  - id: "batchCooking"
+    type: "Passive"
+    cost: 20
+  - id: "culinaryProdigy"
+    type: "Passive"
+    cost: 500
+statGrowth:
+  str: 0
+  mag: 0
+  sta: 0
+  agi: 0
+  def: 0
+  mdef: 0
+  eva: 0
+  meva: 0

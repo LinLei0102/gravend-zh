@@ -1,0 +1,5 @@
+id: copperWire
+name: Copper Wire
+description: Thin strands of conductive copper, useful for crafting contraptions.
+category: material
+basePrice: 2500

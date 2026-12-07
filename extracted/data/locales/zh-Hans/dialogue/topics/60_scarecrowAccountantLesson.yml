@@ -1,0 +1,7 @@
+topics:
+- id: questOffer:scarecrowLonelyWorkers
+  label: 你看起来有点孤独
+- id: quest:scarecrowLonelyWorkers
+  label: 关于那些额外的人手……
+- id: questTurnIn:scarecrowLonelyWorkers
+  label: 我给你找了一些伙伴

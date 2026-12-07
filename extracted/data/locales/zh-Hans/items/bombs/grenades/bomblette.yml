@@ -1,0 +1,12 @@
+id: bomblette
+name: 袖珍炸弹
+description: '一枚将普朗克蛋包裹其中的手雷。早餐取消了。
+
+  造成 10M 点基础伤害。每点魔法额外增加 100M 点伤害。
+
+  正常情况下的最大伤害为 1Q。
+
+  无视防御。仅限化学家使用。'
+use:
+- message: 你在 {enemyName} 身上磕开袖珍炸弹，造成 {damageCompact} 点伤害。
+  killMessage: 袖珍炸弹将 {enemyName} 折叠成了早餐。（{damageCompact} 伤害）

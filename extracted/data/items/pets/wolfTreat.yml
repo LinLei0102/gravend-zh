@@ -1,0 +1,15 @@
+id: wolfTreat
+name: Wolf Treat
+tags:
+  - petTreat
+description: >
+  Don't worry about your hounds getting fat, they run a lot.  These high protein treats help them recover faster between hunts.  The pack is always eager for more.  Reduces Wolf Pack cooldown by 1 hour.
+category: consumable
+basePrice: 0
+use:
+  - action: petCooldown
+    petId: wolf
+    mode: reduce
+    reduceByTicks: 36000
+    message: "The pack paces."
+    failMessage: "They’re already ready."

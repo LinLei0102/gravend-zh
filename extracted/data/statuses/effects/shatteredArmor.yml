@@ -1,0 +1,16 @@
+id: shatterArmor
+label: Shattered Armor
+description: "The enemy's armor is completely destroyed."
+icon: ":broken_shield:"
+duration: 5
+isPositive: false
+
+onApply:
+  - action: scaleEnemyDefense
+    factor: 0
+  - action: log
+    text: ":broken_shield: The enemy's armor is shattered!"
+
+onExpire:
+  - action: log
+    text: "The enemy regains its armor."

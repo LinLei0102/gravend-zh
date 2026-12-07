@@ -1,0 +1,22 @@
+id: berserkerRage4x
+label: Berserker’s Strength (4×)
+description: "STR is quadrupled."
+duration: 3600
+isPositive: true
+icon: ":berserker_rage4:"
+
+allowedJobs:
+  - Berserker
+
+onApply:
+  - action: scaleStats
+    stat: str
+    factor: 4
+  - action: log
+    text: "You lick the tattoo, and stick it on. STR x4."
+
+onExpire:
+  - action: restoreStats
+    stat: str
+  - action: log
+    text: "The greater rage fades. Your strength returns to normal."

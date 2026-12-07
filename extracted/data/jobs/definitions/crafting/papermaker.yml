@@ -1,0 +1,21 @@
+key: "Papermaker"
+name: "Papermaker"
+type: "crafting"
+description: |
+  Transforms fibers into paper.
+abilities:
+  - id: "bulkPapermaking"
+    type: "Passive"
+    cost: 150
+  - id: "paperTiger"
+    type: "Active"
+    cost: 5000000
+statGrowth:
+  str: 0
+  mag: 0
+  sta: 0
+  agi: 0
+  def: 0
+  mdef: 0
+  eva: 0
+  meva: 0

@@ -1,0 +1,29 @@
+id: emptyTrapSacredNapalmAnointing
+label: Stellar Flare
+description: An impossible flare grants 1,000,000 of each combat stat, but burns 8% of current and maximum HP each second.
+duration: 8
+isPositive: true
+icon: ':milky_way:'
+onApply:
+  - action: modifyStats
+    deltas:
+      str: 1000000
+      mag: 1000000
+      sta: 1000000
+      agi: 1000000
+      def: 1000000
+      mdef: 1000000
+      eva: 1000000
+      meva: 1000000
+  - action: log
+    text: ':milky_way: Stellar Flare bends reality around you.'
+onTick:
+  - action: percentCurrentHpDamage
+    percent: 8
+    icon: ':milky_way:'
+  - action: percentHpDamage
+    percent: 8
+    icon: ':milky_way:'
+onExpire:
+  - action: log
+    text: ':milky_way: Stellar Flare dissipates into the void.'

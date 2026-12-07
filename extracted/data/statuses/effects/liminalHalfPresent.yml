@@ -1,0 +1,39 @@
+id: liminalHalfPresent
+label: Half-Present
+description: "Only half of you made it through the door. All stats are halved."
+duration: 9999
+isPositive: true
+icon: "¿"
+
+onApply:
+  - action: scaleStats
+    stat: str
+    factor: 0.5
+  - action: scaleStats
+    stat: mag
+    factor: 0.5
+  - action: scaleStats
+    stat: sta
+    factor: 0.5
+  - action: scaleStats
+    stat: agi
+    factor: 0.5
+  - action: scaleStats
+    stat: def
+    factor: 0.5
+  - action: scaleStats
+    stat: mdef
+    factor: 0.5
+  - action: scaleStats
+    stat: eva
+    factor: 0.5
+  - action: scaleStats
+    stat: meva
+    factor: 0.5
+  - action: log
+    text: "You arrive... mostly."
+
+onExpire:
+  - action: restoreStats
+  - action: log
+    text: "The rest of you finally catches up."

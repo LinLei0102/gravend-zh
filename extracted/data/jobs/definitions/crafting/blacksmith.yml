@@ -1,0 +1,21 @@
+key: "Blacksmith"
+name: "Blacksmith"
+type: "crafting"
+description: |
+  Forges weapons and armor from metal.  Also makes building materials.
+abilities:
+  - id: "forgeSpell"
+    type: "Active"
+    cost: 250000
+  - id: "forgeSpellBulk"
+    type: "Active"
+    cost: 25000000
+statGrowth:
+  str: 0
+  mag: 0
+  sta: 0
+  agi: 0
+  def: 0
+  mdef: 0
+  eva: 0
+  meva: 0

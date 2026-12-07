@@ -1,0 +1,14 @@
+id: wizardRegaliaBook
+name: Wizard Regalia Grimoire
+heartWeight: 18
+slot: shield
+description: Carrying around a blank notebook isn't weird at all.
+allowedJobs:
+  - Wizard
+statBonus:
+  mag: 50
+  def: 2000
+setId: wizardRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

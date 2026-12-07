@@ -1,0 +1,23 @@
+id: fishcracker
+name: Fishcracker
+description: >
+  A firecracker-stuffed trout hurled with worrying confidence. Deals 50 base damage. Each AGI adds 25 damage. Max damage 50M under normal circumstances. Chemists only.
+category: consumable
+basePrice: 300
+allowedJobs:
+  - Chemist
+
+tags:
+  - bomb
+
+use:
+  - action: damageEnemy
+    amount: 50
+    ignoreDef: true
+    statScaling:
+      stat: agi
+      scalingPerStat: 0.5
+      onlyJobs:
+        - Chemist
+    message: "🐟🧨 The fishcracker slaps the {enemyName} for {damageCompact} damage."
+    killMessage: "🐟🧨 The fishcracker hits the {enemyName} with terminal velocity. ({damageCompact} damage)"

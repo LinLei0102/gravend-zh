@@ -1,0 +1,23 @@
+id: assassinRegaliaSpiderMainGauche
+name: Spider Venom Main Gauche
+heartWeight: 18
+slot: shield
+description: This dagger is imbued with venom, and yet the effect is that you drink your opponent's life.
+allowedJobs:
+  - Assassin
+statBonus:
+  def: 2000
+  str: 100
+setId: assassinRegalia
+critChance: 0.01
+critMultBonus: 2
+grantsStatuses:
+  - lifeSteal
+combatMods:
+  extraAttacks:
+    count: 3
+    damageMult: 0.35
+    label: Off-hand strike
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

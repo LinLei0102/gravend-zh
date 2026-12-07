@@ -1,0 +1,9 @@
+id: trueSword
+name: Honest Blade
+heartWeight: 65
+slot: weapon
+description: >-
+  A sword to know thine own self.
+
+grantsAbilities:
+  - knightShift

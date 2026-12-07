@@ -1,0 +1,26 @@
+name: 迷雾镇
+description: 河域矮人的小镇，他们在血砧上辛勤劳作，将金属变成现实。
+exits:
+  West:
+    unlockedLabel: 前往心灵之石
+  East:
+    unlockedLabel: 前往河流
+  North:
+    unlockedLabel: 前往地下城
+  South:
+    unlockedLabel: 前往外层屏障
+npcs:
+- name: 造体师
+- name: 堆尸人
+- name: 工头
+shops:
+- name: 思绪流
+- name: 公司商店
+- name: 河流补给
+- name: 工会商店
+  offers:
+  - name: 河藏
+    description: 公司只接受河券，而河券只对工会成员开放，你得交上高额贡礼才可能被考虑入会。
+propertiesForSale:
+- name: 工会会堂
+  description: 供河矮人聚会与交流想法的公共空间。以及交会费。

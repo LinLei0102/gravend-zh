@@ -1,0 +1,14 @@
+id: deathcapLancet
+name: Deathcap Lancet
+heartWeight: 7
+slot: weapon
+description: >-
+  A narrow white blade grown from the flesh of a Destroying Angel. Its edge carries no rust and sheds no blood of its own. When pressed into the earth, pale threads spread beneath the soil and remember the shape of the hand holding it.
+statBonus:
+  agi: 13
+  mag: 13
+  str: 13
+grantsAbilities:
+  - deathcapSporeAnchor
+cosmicEffects:
+  - vaultStats

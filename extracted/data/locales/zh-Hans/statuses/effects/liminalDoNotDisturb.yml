@@ -1,0 +1,5 @@
+id: liminalDoNotDisturb
+label: 请勿打扰
+description: 这个房间礼貌地请你不要打扰它。你无法使用主动能力或物品。
+onApply:
+- text: 一块小告示牌禁止你做任何事。

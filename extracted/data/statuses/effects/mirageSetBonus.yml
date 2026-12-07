@@ -1,0 +1,25 @@
+id: mirageSetBonus
+label: Mirage Winter Set Bonus
+description: "+100 DEF, +2 HP per step. You feel warm and fashionable."
+duration: 0
+isPositive: true
+icon: ":mirageSetBonus:"
+isPersistent: true
+
+onApply:
+  - action: modifyStats
+    deltas:
+      def: 100
+  - action: log
+    text: "You feel warm and fashionable."
+
+onStep:
+  - action: heal
+    amount: 2
+
+onExpire:
+  - action: modifyStats
+    deltas:
+      def: -100
+  - action: log
+    text: "Your warmth fades."

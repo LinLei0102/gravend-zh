@@ -1,0 +1,8 @@
+id: goldWatch
+name: "Gold Watch"
+heartWeight: 32
+slot: accessory
+description: >
+  A finely crafted gold watch that runs a little slower than normal.  Makes enemies attack more slowly.
+grants:
+  - slowEnemyAttacks

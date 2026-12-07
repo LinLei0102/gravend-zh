@@ -1,0 +1,7 @@
+id: mycelialSeizure
+description: 你的攻击有 10% 的概率以剧烈的真菌痉挛击晕敌人。
+onCombatTurn:
+- then:
+  - null
+  - text: 敌人陷入菌丝痉挛的抽搐中！
+label: 菌丝痉挛

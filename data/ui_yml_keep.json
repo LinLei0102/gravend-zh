@@ -1,0 +1,1387 @@
+[
+{
+"file": "abilityMechanics.yml",
+"path": "formatting.itemQuantityTemplate",
+"en": "{quantity}× {itemName}"
+},
+{
+"file": "abilityMechanics.yml",
+"path": "formatting.resourceQuantityTemplate",
+"en": "{quantity} {resourceName}"
+},
+{
+"file": "abilityMechanics.yml",
+"path": "formatting.countedNounTemplate",
+"en": "{quantity} {noun}"
+},
+{
+"file": "abilityMechanics.yml",
+"path": "formatting.statusDurationSeparator",
+"en": "· {duration}"
+},
+{
+"file": "abilityMechanics.yml",
+"path": "effects.cutPurseGoldRangeTemplate",
+"en": "{minGold}–{maxGold} {currency}"
+},
+{
+"file": "character.yml",
+"path": "info.levelUpStatGainTemplate",
+"en": "+{amount} {stat}"
+},
+{
+"file": "character.yml",
+"path": "jobUpgrade.previewTemplate",
+"en": "{fromJob} → {toJob}"
+},
+{
+"file": "controls.yml",
+"path": "tagKeyboardGamepad",
+"en": "Keyboard + Gamepad"
+},
+{
+"file": "controls.yml",
+"path": "tagChordCapable",
+"en": "Chord-capable"
+},
+{
+"file": "controls.yml",
+"path": "intro",
+"en": "Rebind any action to a single input or a multi-input chord. Gameplay hotkeys are disabled while this screen is open."
+},
+{
+"file": "controls.yml",
+"path": "controllerHint",
+"en": "If your controller is not detected, press any controller button once, then try changing a binding again."
+},
+{
+"file": "controls.yml",
+"path": "resetAll",
+"en": "Reset all"
+},
+{
+"file": "controls.yml",
+"path": "searchLabel",
+"en": "Search controls"
+},
+{
+"file": "controls.yml",
+"path": "searchPlaceholder",
+"en": "Search actions, keys, gamepad buttons, unassigned, disabled..."
+},
+{
+"file": "controls.yml",
+"path": "saveChord",
+"en": "Save chord"
+},
+{
+"file": "controls.yml",
+"path": "nothingYet",
+"en": "nothing yet"
+},
+{
+"file": "controls.yml",
+"path": "counts.bindings",
+"en": "{count} bindings"
+},
+{
+"file": "controls.yml",
+"path": "counts.chordOne",
+"en": "{count} chord"
+},
+{
+"file": "controls.yml",
+"path": "counts.chordMany",
+"en": "{count} chords"
+},
+{
+"file": "controls.yml",
+"path": "counts.custom",
+"en": "{count} custom"
+},
+{
+"file": "controls.yml",
+"path": "counts.unassigned",
+"en": "{count} unassigned"
+},
+{
+"file": "controls.yml",
+"path": "counts.disabled",
+"en": "{count} disabled"
+},
+{
+"file": "controls.yml",
+"path": "capture.capturingChord",
+"en": "Capturing chord…"
+},
+{
+"file": "controls.yml",
+"path": "capture.listeningForInput",
+"en": "Listening for input…"
+},
+{
+"file": "controls.yml",
+"path": "capture.chordHelp",
+"en": "Press each key or gamepad button for the chord, then save. Press Esc to cancel."
+},
+{
+"file": "controls.yml",
+"path": "capture.singleHelp",
+"en": "Press a key or gamepad button. Press Esc to cancel."
+},
+{
+"file": "controls.yml",
+"path": "capture.rowChordHelp",
+"en": "Press each input for the chord. Current capture:"
+},
+{
+"file": "controls.yml",
+"path": "row.defaultIs",
+"en": "Default: {label}"
+},
+{
+"file": "controls.yml",
+"path": "row.disabledNote",
+"en": "This binding is disabled. Change it or reset it to enable it again."
+},
+{
+"file": "controls.yml",
+"path": "row.sameInputAs",
+"en": "Same input as: {actions}"
+},
+{
+"file": "controls.yml",
+"path": "row.sharesInputWith",
+"en": "Shares input with: {actions}"
+},
+{
+"file": "controls.yml",
+"path": "row.assignSingle",
+"en": "Assign Single"
+},
+{
+"file": "controls.yml",
+"path": "row.assignChord",
+"en": "Assign Chord"
+},
+{
+"file": "controls.yml",
+"path": "searchWords.unassigned",
+"en": "unassigned unbound empty"
+},
+{
+"file": "controls.yml",
+"path": "searchWords.custom",
+"en": "overridden custom changed"
+},
+{
+"file": "controls.yml",
+"path": "actions.move",
+"en": "Move {direction}"
+},
+{
+"file": "controls.yml",
+"path": "actions.pauseMovement",
+"en": "Pause movement"
+},
+{
+"file": "controls.yml",
+"path": "actions.useQuickSlot",
+"en": "Use quick slot {slot}"
+},
+{
+"file": "controls.yml",
+"path": "actions.useMaxQuickSlot",
+"en": "Use max quick slot {slot}"
+},
+{
+"file": "controls.yml",
+"path": "actions.useWeaponActive",
+"en": "Use weapon active"
+},
+{
+"file": "controls.yml",
+"path": "actions.useWeaponActiveAndQuickSlot",
+"en": "Use weapon active + quick slot {slot}"
+},
+{
+"file": "controls.yml",
+"path": "actions.useActiveAbility",
+"en": "Use active ability {slot}"
+},
+{
+"file": "controls.yml",
+"path": "actions.back",
+"en": "Back / close"
+},
+{
+"file": "controls.yml",
+"path": "actions.loadActiveLoadout",
+"en": "Load active loadout {slot}"
+},
+{
+"file": "controls.yml",
+"path": "actions.loadPassiveLoadout",
+"en": "Load passive loadout {slot}"
+},
+{
+"file": "controls.yml",
+"path": "actions.clearToasts",
+"en": "Clear Toasts"
+},
+{
+"file": "controls.yml",
+"path": "actions.toggleTopStatusBar",
+"en": "Toggle Top Status Bar"
+},
+{
+"file": "controls.yml",
+"path": "actions.toggleLeftSidebar",
+"en": "Toggle Left Sidebar"
+},
+{
+"file": "controls.yml",
+"path": "actions.toggleRightSidebar",
+"en": "Toggle Right Sidebar"
+},
+{
+"file": "controls.yml",
+"path": "actions.cleanseOwnedTile",
+"en": "Cleanse Current Owned Tile"
+},
+{
+"file": "controls.yml",
+"path": "actions.toggleVaultedStats",
+"en": "Toggle Vaulted Gear Stats"
+},
+{
+"file": "controls.yml",
+"path": "actions.toggleXpGain",
+"en": "Toggle XP Gain"
+},
+{
+"file": "controls.yml",
+"path": "actions.toggleApGain",
+"en": "Toggle AP Gain"
+},
+{
+"file": "controls.yml",
+"path": "actions.toggleGolemStats",
+"en": "Toggle {golem} Golem Stats"
+},
+{
+"file": "controls.yml",
+"path": "actions.dispatchWorkCrew",
+"en": "Dispatch Work Crew: {project}"
+},
+{
+"file": "controls.yml",
+"path": "actions.toggleHunt",
+"en": "Toggle hunt mode"
+},
+{
+"file": "controls.yml",
+"path": "actions.confrontLurker",
+"en": "Confront Current Tile Lurker"
+},
+{
+"file": "controls.yml",
+"path": "actions.toggleFullMap",
+"en": "Toggle full map"
+},
+{
+"file": "controls.yml",
+"path": "actions.openTeleportMap",
+"en": "Open teleport map"
+},
+{
+"file": "controls.yml",
+"path": "actions.applyFavoriteGear",
+"en": "Apply favorite gear"
+},
+{
+"file": "controls.yml",
+"path": "actions.setFavoriteGear",
+"en": "Set favorite gear"
+},
+{
+"file": "controls.yml",
+"path": "actions.applyAuxFavoriteGear",
+"en": "Apply auxiliary favorite gear"
+},
+{
+"file": "controls.yml",
+"path": "actions.setAuxFavoriteGear",
+"en": "Set auxiliary favorite gear"
+},
+{
+"file": "controls.yml",
+"path": "actions.planckSkip",
+"en": "Skip {ticks} ticks with Plancks"
+},
+{
+"file": "controls.yml",
+"path": "actions.openScreen.map",
+"en": "Open Map Screen"
+},
+{
+"file": "controls.yml",
+"path": "actions.openScreen.character",
+"en": "Open Character"
+},
+{
+"file": "controls.yml",
+"path": "actions.openScreen.magic",
+"en": "Open Magic"
+},
+{
+"file": "controls.yml",
+"path": "actions.openScreen.unlockAbilities",
+"en": "Open Abilities"
+},
+{
+"file": "controls.yml",
+"path": "actions.openScreen.inventory",
+"en": "Open Inventory"
+},
+{
+"file": "controls.yml",
+"path": "actions.openScreen.gear",
+"en": "Open Gear"
+},
+{
+"file": "controls.yml",
+"path": "actions.openScreen.quest",
+"en": "Open Quests"
+},
+{
+"file": "controls.yml",
+"path": "actions.openScreen.settings",
+"en": "Open Settings"
+},
+{
+"file": "controls.yml",
+"path": "actions.openScreen.indexes",
+"en": "Open Indexes"
+},
+{
+"file": "controls.yml",
+"path": "actions.openScreen.golems",
+"en": "Open Golems"
+},
+{
+"file": "controls.yml",
+"path": "actions.openScreen.widgets",
+"en": "Open HUD Widgets"
+},
+{
+"file": "gameMenu.yml",
+"path": "saveAndQuit",
+"en": "Save & Quit to Title"
+},
+{
+"file": "gameMenu.yml",
+"path": "quitWithoutSaving",
+"en": "Quit without saving"
+},
+{
+"file": "gameMenu.yml",
+"path": "indexes",
+"en": "Information Indexes"
+},
+{
+"file": "gameMenu.yml",
+"path": "close",
+"en": "Close menu"
+},
+{
+"file": "gameMenu.yml",
+"path": "saveFailed",
+"en": "The save didn't go through. Your game is still running."
+},
+{
+"file": "gameMenu.yml",
+"path": "cantSave.loading",
+"en": "Can't save while the game is loading."
+},
+{
+"file": "gameMenu.yml",
+"path": "cantSave.catchingUp",
+"en": "Can't save while catching up."
+},
+{
+"file": "gameMenu.yml",
+"path": "cantSave.dungeon",
+"en": "Can't save inside a dungeon."
+},
+{
+"file": "gameMenu.yml",
+"path": "cantSave.combat",
+"en": "Can't save during combat. Turn on offline combat in Catch-up to allow it."
+},
+{
+"file": "gameMenu.yml",
+"path": "cantSave.officerMission",
+"en": "Can't save during an Officer Mission."
+},
+{
+"file": "gameMenu.yml",
+"path": "cantSave.noSlot",
+"en": "This game has no save slot."
+},
+{
+"file": "gameMenu.yml",
+"path": "quitConfirm.confirm",
+"en": "Quit without saving"
+},
+{
+"file": "gameMenu.yml",
+"path": "quitConfirm.cancel",
+"en": "Keep playing"
+},
+{
+"file": "gameMenu.yml",
+"path": "lastSave",
+"en": "Last save: {ago}"
+},
+{
+"file": "gameMenu.yml",
+"path": "noSaveYet",
+"en": "No save yet"
+},
+{
+"file": "gameMenu.yml",
+"path": "ago.justNow",
+"en": "just now"
+},
+{
+"file": "gameMenu.yml",
+"path": "ago.seconds",
+"en": "{count} seconds ago"
+},
+{
+"file": "gameMenu.yml",
+"path": "ago.minutes",
+"en": "{count} minutes ago"
+},
+{
+"file": "gameMenu.yml",
+"path": "ago.hours",
+"en": "{count} hours ago"
+},
+{
+"file": "gameMenu.yml",
+"path": "ago.days",
+"en": "{count} days ago"
+},
+{
+"file": "gearMechanics.yml",
+"path": "templates.sectionLine",
+"en": "{label}: {value}"
+},
+{
+"file": "gearMechanics.yml",
+"path": "templates.statBonus",
+"en": "{stat} {sign}{value}"
+},
+{
+"file": "gearMechanics.yml",
+"path": "templates.procLine",
+"en": "{chance}% {trigger}：{effect}"
+},
+{
+"file": "gearMechanics.yml",
+"path": "templates.procListMore",
+"en": "+{count} {more}"
+},
+{
+"file": "gearMechanics.yml",
+"path": "templates.scaledDamage",
+"en": "{label}（{mult}×{stat}{flat}{min}）"
+},
+{
+"file": "gearMechanics.yml",
+"path": "templates.stealDropEffect",
+"en": "{label} ×{qty}"
+},
+{
+"file": "gearMechanics.yml",
+"path": "templates.wandererFlatBonusDamage",
+"en": "{label}（{mult}× {wandererStepBonusDamage}{min}）"
+},
+{
+"file": "gearScreen.yml",
+"path": "tabs.weaponActive",
+"en": "Weapon Active"
+},
+{
+"file": "gearScreen.yml",
+"path": "search.placeholder",
+"en": "Search gear..."
+},
+{
+"file": "gearScreen.yml",
+"path": "filters.onlyEquippable",
+"en": "Show only gear you can equip"
+},
+{
+"file": "gearScreen.yml",
+"path": "visibility.hiddenCount",
+"en": "Hidden: {count}"
+},
+{
+"file": "gearScreen.yml",
+"path": "widget.open",
+"en": "Open Gear Widget"
+},
+{
+"file": "gearScreen.yml",
+"path": "widget.hide",
+"en": "Hide Gear Widget"
+},
+{
+"file": "gearScreen.yml",
+"path": "weaponActive.empty",
+"en": "No Weapon Active"
+},
+{
+"file": "gearScreen.yml",
+"path": "empty.noGear",
+"en": "You don’t own any gear."
+},
+{
+"file": "gearScreen.yml",
+"path": "empty.noMatches",
+"en": "No matching gear."
+},
+{
+"file": "gearScreen.yml",
+"path": "row.tagWithJobs",
+"en": "[{slot} | {jobs}]"
+},
+{
+"file": "gearScreen.yml",
+"path": "row.grantedBy",
+"en": "Granted by gear."
+},
+{
+"file": "gearScreen.yml",
+"path": "row.diamondOverride",
+"en": "💎 Diamond overrides job restrictions."
+},
+{
+"file": "gearScreen.yml",
+"path": "row.hideFromQuickEquip",
+"en": "Hide from quick equip panel"
+},
+{
+"file": "gearScreen.yml",
+"path": "layout.listHeading",
+"en": "{slot} · {count}"
+},
+{
+"file": "gearScreen.yml",
+"path": "layout.allHeading",
+"en": "All gear · {count}"
+},
+{
+"file": "gearScreen.yml",
+"path": "compare.nothingWorn",
+"en": "Nothing worn"
+},
+{
+"file": "gearScreen.yml",
+"path": "compare.versus",
+"en": "vs {name}"
+},
+{
+"file": "gearScreen.yml",
+"path": "compare.setLine",
+"en": "{now} of {slots} worn now · {after} of {slots} after"
+},
+{
+"file": "gearScreen.yml",
+"path": "compare.cantEquip",
+"en": "Your current job can't equip this."
+},
+{
+"file": "settings.yml",
+"path": "screen.noMatchesTitle",
+"en": "No matches"
+},
+{
+"file": "settings.yml",
+"path": "screen.noMatchesBody",
+"en": "No settings match {query}. Try a shorter keyword."
+},
+{
+"file": "settings.yml",
+"path": "screen.jumpTo",
+"en": "Jump to"
+},
+{
+"file": "settings.yml",
+"path": "screen.scopeGlobal",
+"en": "Shared by every save on this device once you change them."
+},
+{
+"file": "settings.yml",
+"path": "screen.scopeSavePref",
+"en": "Saved with this save only."
+},
+{
+"file": "settings.yml",
+"path": "screen.scopeMixed",
+"en": "Some of these are shared by every save, the rest are saved with this save."
+},
+{
+"file": "settings.yml",
+"path": "screen.sharedNoticeTitle",
+"en": "Some settings are now shared"
+},
+{
+"file": "settings.yml",
+"path": "screen.sharedNoticeBody",
+"en": "When you change a setting in Display, Interface, Notifications, Controls, System or Legacy UI, every save on this device uses it. Settings you haven't changed still come from each save. Your save files aren't changed."
+},
+{
+"file": "settings.yml",
+"path": "screen.sharedNoticeDismiss",
+"en": "Got it"
+},
+{
+"file": "settings.yml",
+"path": "categories.legacy",
+"en": "Legacy UI"
+},
+{
+"file": "settings.yml",
+"path": "settings.showWidgetsTab.keywords[2]",
+"en": "top bar"
+},
+{
+"file": "settings.yml",
+"path": "settings.showAutosaveStatus.keywords[2]",
+"en": "action bar"
+},
+{
+"file": "settings.yml",
+"path": "settings.showStandaloneAbilitiesBar.keywords[6]",
+"en": "action bar"
+},
+{
+"file": "settings.yml",
+"path": "settings.showStandaloneAbilitiesBar.keywords[7]",
+"en": "view tab bar"
+},
+{
+"file": "settings.yml",
+"path": "settings.useLegacyActionBarUi.keywords[0]",
+"en": "action bar"
+},
+{
+"file": "settings.yml",
+"path": "settings.useLegacyActionBarUi.keywords[2]",
+"en": "tab bar"
+},
+{
+"file": "settings.yml",
+"path": "settings.useLegacyActionBarUi.keywords[3]",
+"en": "view tabs"
+},
+{
+"file": "settings.yml",
+"path": "settings.preferDesktopEncounterOnMobile.keywords[4]",
+"en": "split-screen"
+},
+{
+"file": "settings.yml",
+"path": "settings.useInventoryGridUi.keywords[5]",
+"en": "item cards"
+},
+{
+"file": "settings.yml",
+"path": "settings.useNewCharacterUi.keywords[1]",
+"en": "single page"
+},
+{
+"file": "settings.yml",
+"path": "settings.widgetControls.keywords[3]",
+"en": "mini map"
+},
+{
+"file": "settings.yml",
+"path": "settings.widgetControls.keywords[4]",
+"en": "step log"
+},
+{
+"file": "settings.yml",
+"path": "settings.widgetControls.keywords[6]",
+"en": "quick slots"
+},
+{
+"file": "settings.yml",
+"path": "settings.widgetControls.keywords[9]",
+"en": "active quest"
+},
+{
+"file": "settings.yml",
+"path": "settings.widgetLayoutDefaults.saveAsDefault",
+"en": "Save as default"
+},
+{
+"file": "settings.yml",
+"path": "settings.widgetLayoutDefaults.applyDefault",
+"en": "Apply default"
+},
+{
+"file": "settings.yml",
+"path": "settings.widgetLayoutDefaults.clearDefault",
+"en": "Clear default"
+},
+{
+"file": "settings.yml",
+"path": "settings.widgetLayoutDefaults.exportImport",
+"en": "Export / Import…"
+},
+{
+"file": "settings.yml",
+"path": "settings.widgetLayoutDefaults.noSavedLayout",
+"en": "No saved widget layout found."
+},
+{
+"file": "settings.yml",
+"path": "settings.disableGearUnlockModal.keywords[5]",
+"en": "new gear"
+},
+{
+"file": "settings.yml",
+"path": "settings.autosaveIntervalMs.keywords[1]",
+"en": "auto save"
+},
+{
+"file": "settings.yml",
+"path": "settings.autosaveIntervalMs.defaultNote",
+"en": "Default is {interval}. Manual saves still happen immediately when allowed."
+},
+{
+"file": "settings.yml",
+"path": "settings.applySaveSettingsToAll.keywords[5]",
+"en": "all saves"
+},
+{
+"file": "settings.yml",
+"path": "settings.applySaveSettingsToAll.review",
+"en": "These will change in your saves:"
+},
+{
+"file": "settings.yml",
+"path": "settings.applySaveSettingsToAll.slot",
+"en": "Slot {slot}"
+},
+{
+"file": "settings.yml",
+"path": "settings.applySaveSettingsToAll.vanitySlot",
+"en": "Vanity slot"
+},
+{
+"file": "settings.yml",
+"path": "settings.applySaveSettingsToAll.confirm",
+"en": "Apply to all saves"
+},
+{
+"file": "settings.yml",
+"path": "settings.applySaveSettingsToAll.nothingToApply",
+"en": "Every save already uses these settings."
+},
+{
+"file": "settings.yml",
+"path": "settings.applySaveSettingsToAll.notLoaded",
+"en": "Load a save to copy its settings."
+},
+{
+"file": "settings.yml",
+"path": "settings.applySaveSettingsToAll.applied",
+"en": "Done. Every save on this device now uses these settings."
+},
+{
+"file": "settings.yml",
+"path": "settings.applySaveSettingsToAll.keybindsOne",
+"en": "{count} keybind"
+},
+{
+"file": "settings.yml",
+"path": "settings.applySaveSettingsToAll.keybindsMany",
+"en": "{count} keybinds"
+},
+{
+"file": "settings.yml",
+"path": "settings.useSlotSettings.keywords[5]",
+"en": "all saves"
+},
+{
+"file": "settings.yml",
+"path": "settings.useSlotSettings.slotButton",
+"en": "Use Slot {slot}'s settings"
+},
+{
+"file": "settings.yml",
+"path": "settings.useSlotSettings.vanityButton",
+"en": "Use the vanity slot's settings"
+},
+{
+"file": "settings.yml",
+"path": "settings.useSlotSettings.noSaves",
+"en": "No saves yet."
+},
+{
+"file": "settings.yml",
+"path": "settings.autoEquipGearGrantedActives.keywords[0]",
+"en": "auto equip"
+},
+{
+"file": "settings.yml",
+"path": "settings.golemImprintMaxAlwaysArmed.keywords[2]",
+"en": "imprint max"
+},
+{
+"file": "settings.yml",
+"path": "settings.golemImprintMaxAlwaysArmed.keywords[3]",
+"en": "imprint all"
+},
+{
+"file": "settings.yml",
+"path": "settings.allowPushOnNoOp.keywords[0]",
+"en": "push on"
+},
+{
+"file": "settings.yml",
+"path": "settings.skipNormalDungeonPendingEntry.keywords[2]",
+"en": "normal dungeon"
+},
+{
+"file": "settings.yml",
+"path": "settings.skipNormalDungeonPendingEntry.keywords[4]",
+"en": "auto enter"
+},
+{
+"file": "settings.yml",
+"path": "settings.skipNormalDungeonPendingEntry.keywords[8]",
+"en": "dungeon passes"
+},
+{
+"file": "settings.yml",
+"path": "settings.deathQuestAutoEnterEnabled.keywords[0]",
+"en": "death quest"
+},
+{
+"file": "settings.yml",
+"path": "settings.deathQuestAutoEnterEnabled.keywords[2]",
+"en": "auto enter"
+},
+{
+"file": "settings.yml",
+"path": "settings.showRealModeWarning.keywords[0]",
+"en": "real mode"
+},
+{
+"file": "settings.yml",
+"path": "settings.stepLogFilters.keywords[0]",
+"en": "step log"
+},
+{
+"file": "settings.yml",
+"path": "settings.stepLogFilters.enableAll",
+"en": "Enable all"
+},
+{
+"file": "settings.yml",
+"path": "settings.stepLogFilters.disableAll",
+"en": "Disable all"
+},
+{
+"file": "settings.yml",
+"path": "settings.allowOfflineCombat.warning",
+"en": "DOES NOT WORK WITH DUNGEONS. There is no saving in the middle of a dungeon."
+},
+{
+"file": "settings.yml",
+"path": "settings.enableCombatCatchupFastPath.keywords[3]",
+"en": "fast path"
+},
+{
+"file": "settings.yml",
+"path": "settings.enableCombatCatchupFastPath.keywords[7]",
+"en": "time skip"
+},
+{
+"file": "settings.yml",
+"path": "settings.enableCombatCatchupFastPath.keywords[9]",
+"en": "status effects"
+},
+{
+"file": "settings.yml",
+"path": "settings.enableCombatCatchupFastPath.keywords[13]",
+"en": "safe fights"
+},
+{
+"file": "settings.yml",
+"path": "scaleControl.heading",
+"en": "{label}: {percent}%"
+},
+{
+"file": "settings.yml",
+"path": "scaleControl.headingPending",
+"en": "{label}: {percent}% (not applied)"
+},
+{
+"file": "settings.yml",
+"path": "scaleControl.percentageLabel",
+"en": "{label} percentage"
+},
+{
+"file": "settingsTools.yml",
+"path": "importSave.importWithSettings",
+"en": "Import + use its settings"
+},
+{
+"file": "settingsTools.yml",
+"path": "exportSave.eyebrow",
+"en": "Save Management"
+},
+{
+"file": "settingsTools.yml",
+"path": "exportSave.slotSuffix",
+"en": ". Copy the code or download a file for backup / transfer."
+},
+{
+"file": "settingsTools.yml",
+"path": "exportSave.codeTitle",
+"en": "Export code"
+},
+{
+"file": "settingsTools.yml",
+"path": "exportSave.chars",
+"en": "{count} chars"
+},
+{
+"file": "settingsTools.yml",
+"path": "exportSave.pressSuffix",
+"en": "to copy."
+},
+{
+"file": "settingsTools.yml",
+"path": "exportSave.keepSafe",
+"en": "Store it somewhere safe, this is your save."
+},
+{
+"file": "settingsTools.yml",
+"path": "exportSave.download",
+"en": "Download Save File"
+},
+{
+"file": "settingsTools.yml",
+"path": "exportSave.emptyTitle",
+"en": "Nothing to export"
+},
+{
+"file": "settingsTools.yml",
+"path": "exportSave.emptyBody",
+"en": "No save data in this slot to export."
+},
+{
+"file": "settingsTools.yml",
+"path": "damageSandbox.openButton",
+"en": "Damage sandbox"
+},
+{
+"file": "settingsTools.yml",
+"path": "damageSandbox.introPrefix",
+"en": "Deterministic preview of your"
+},
+{
+"file": "settingsTools.yml",
+"path": "damageSandbox.introHighlight",
+"en": "basic attack"
+},
+{
+"file": "settingsTools.yml",
+"path": "damageSandbox.introSuffix",
+"en": ". Real combat also depends on hit chance, enemy traits, and spells."
+},
+{
+"file": "settingsTools.yml",
+"path": "damageSandbox.enemyDef",
+"en": "Enemy DEF (raw)"
+},
+{
+"file": "settingsTools.yml",
+"path": "damageSandbox.defUsed",
+"en": "Takes off DEF/10 → {def}"
+},
+{
+"file": "settingsTools.yml",
+"path": "damageSandbox.attackStat",
+"en": "{stat} (attack stat)"
+},
+{
+"file": "settingsTools.yml",
+"path": "damageSandbox.maxHp",
+"en": "Max HP {hp}"
+},
+{
+"file": "settingsTools.yml",
+"path": "damageSandbox.currentHp",
+"en": "Current HP"
+},
+{
+"file": "settingsTools.yml",
+"path": "damageSandbox.thiefCombo",
+"en": "Thief combo stacks"
+},
+{
+"file": "settingsTools.yml",
+"path": "damageSandbox.wandererSteps",
+"en": "Wanderer steps"
+},
+{
+"file": "settingsTools.yml",
+"path": "damageSandbox.contractTarget",
+"en": "Enemy is your contract target"
+},
+{
+"file": "settingsTools.yml",
+"path": "damageSandbox.baseHit",
+"en": "Base ({stat} × 1.5)"
+},
+{
+"file": "settingsTools.yml",
+"path": "damageSandbox.afterDef",
+"en": "After DEF"
+},
+{
+"file": "settingsTools.yml",
+"path": "damageSandbox.armorPierced",
+"en": "Armor pierced"
+},
+{
+"file": "settingsTools.yml",
+"path": "damageSandbox.wandererFlat",
+"en": "{job} steps"
+},
+{
+"file": "settingsTools.yml",
+"path": "damageSandbox.officerTrait",
+"en": "Officer: {job}"
+},
+{
+"file": "settingsTools.yml",
+"path": "damageSandbox.critDetail",
+"en": "{chance} chance"
+},
+{
+"file": "settingsTools.yml",
+"path": "damageSandbox.zeroAfterDef",
+"en": "Job bonuses apply after armor. If damage is 0 after DEF, bonuses don't matter."
+},
+{
+"file": "settingsTools.yml",
+"path": "damageSandbox.suppressed",
+"en": "{status}: no multipliers apply."
+},
+{
+"file": "settingsTools.yml",
+"path": "apCostSandbox.openButton",
+"en": "Cost calculator"
+},
+{
+"file": "settingsTools.yml",
+"path": "apCostSandbox.introPrefix",
+"en": "Preview imprint AP costs using the same tier-scaling rule:"
+},
+{
+"file": "settingsTools.yml",
+"path": "apCostSandbox.introRule",
+"en": "+10% per 10"
+},
+{
+"file": "settingsTools.yml",
+"path": "apCostSandbox.introSuffix",
+"en": "(per spec)."
+},
+{
+"file": "settingsTools.yml",
+"path": "apCostSandbox.spec",
+"en": "Specialization (spec)"
+},
+{
+"file": "settingsTools.yml",
+"path": "apCostSandbox.specNotePrefix",
+"en": "(Spec only affects"
+},
+{
+"file": "settingsTools.yml",
+"path": "apCostSandbox.specNoteSuffix",
+"en": "you enter — the math is per-spec.)"
+},
+{
+"file": "settingsTools.yml",
+"path": "apCostSandbox.baseCostPrefix",
+"en": "Base cost:"
+},
+{
+"file": "settingsTools.yml",
+"path": "apCostSandbox.owned",
+"en": "Owned of this spec"
+},
+{
+"file": "settingsTools.yml",
+"path": "apCostSandbox.nextTierPrefix",
+"en": "(next tier at"
+},
+{
+"file": "settingsTools.yml",
+"path": "apCostSandbox.addQuantity",
+"en": "Add quantity"
+},
+{
+"file": "settingsTools.yml",
+"path": "apCostSandbox.availableAp",
+"en": "Available AP (optional)"
+},
+{
+"file": "settingsTools.yml",
+"path": "apCostSandbox.blanks",
+"en": "Blank golems (optional)"
+},
+{
+"file": "settingsTools.yml",
+"path": "apCostSandbox.quick",
+"en": "Quick: +{amount}"
+},
+{
+"file": "settingsTools.yml",
+"path": "apCostSandbox.costThisTier",
+"en": "Cost per imprint (this tier)"
+},
+{
+"file": "settingsTools.yml",
+"path": "apCostSandbox.costNextTier",
+"en": "Cost per imprint (next tier)"
+},
+{
+"file": "settingsTools.yml",
+"path": "apCostSandbox.totalFor",
+"en": "Total AP cost for +{quantity}"
+},
+{
+"file": "settingsTools.yml",
+"path": "apCostSandbox.maxImprint",
+"en": "Max you can imprint (AP + blanks)"
+},
+{
+"file": "settingsTools.yml",
+"path": "apCostSandbox.costOf",
+"en": "(cost {cost})"
+},
+{
+"file": "settingsTools.yml",
+"path": "killScoreboard.empty",
+"en": "No kills recorded yet. Go bonk something and check back!"
+},
+{
+"file": "settingsTools.yml",
+"path": "killScoreboard.totalKills",
+"en": "Total kills"
+},
+{
+"file": "settingsTools.yml",
+"path": "killScoreboard.intro",
+"en": "Top tiles by lifetime enemy kills this save."
+},
+{
+"file": "settingsTools.yml",
+"path": "killScoreboard.youAreHere",
+"en": "You are here"
+},
+{
+"file": "settingsTools.yml",
+"path": "killScoreboard.openTitle",
+"en": "Open the Kill Scoreboard"
+},
+{
+"file": "shipping.yml",
+"path": "header.intro",
+"en": "Underwrite a fleet leaving Dockward. Each fleet shares one outcome, regardless of how many ships it contains. Time in the space where the Water used to be operates independently.  Temporal changes will not affect the fleets."
+},
+{
+"file": "shipping.yml",
+"path": "header.possibleReturns",
+"en": "Possible returns: {outcomes}"
+},
+{
+"file": "shipping.yml",
+"path": "header.availableSilver",
+"en": "Available silver: {silver}"
+},
+{
+"file": "shipping.yml",
+"path": "header.quantity",
+"en": "Ships per voyage"
+},
+{
+"file": "shipping.yml",
+"path": "header.quantityLimit",
+"en": "Max {max}"
+},
+{
+"file": "shipping.yml",
+"path": "table.route",
+"en": "Route / odds"
+},
+{
+"file": "shipping.yml",
+"path": "table.stake",
+"en": "Per ship"
+},
+{
+"file": "shipping.yml",
+"path": "table.investment",
+"en": "Fleet stake"
+},
+{
+"file": "shipping.yml",
+"path": "table.maximumPayout",
+"en": "Best return"
+},
+{
+"file": "shipping.yml",
+"path": "labels.outcomePreview",
+"en": "{name} {multiplier}×"
+},
+{
+"file": "shipping.yml",
+"path": "labels.chance",
+"en": "{name}: {percent}%"
+},
+{
+"file": "shipping.yml",
+"path": "labels.stake",
+"en": "{amount} silver"
+},
+{
+"file": "shipping.yml",
+"path": "labels.activeShips",
+"en": "{quantity} ships financed"
+},
+{
+"file": "shipping.yml",
+"path": "labels.pending",
+"en": "At sea · {time} remaining"
+},
+{
+"file": "shipping.yml",
+"path": "labels.ready",
+"en": "{outcome} · {description}"
+},
+{
+"file": "shipping.yml",
+"path": "labels.payment",
+"en": "Payment: {amount} silver"
+},
+{
+"file": "shipping.yml",
+"path": "labels.collection",
+"en": "{outcome}: {amount} silver collected ({profit} net)."
+},
+{
+"file": "shipping.yml",
+"path": "labels.insuredName",
+"en": "Insured Passage"
+},
+{
+"file": "shipping.yml",
+"path": "labels.insuredDescription",
+"en": "Original insured contract completed."
+},
+{
+"file": "shipping.yml",
+"path": "actions.underwrite",
+"en": "Underwrite Voyage"
+},
+{
+"file": "shipping.yml",
+"path": "actions.inProgress",
+"en": "Voyage in Progress"
+},
+{
+"file": "shipping.yml",
+"path": "actions.settle",
+"en": "Settle Voyage"
+},
+{
+"file": "shipping.yml",
+"path": "messages.fundedToast",
+"en": "Fleet funded: {quantity} {ship}."
+},
+{
+"file": "shipping.yml",
+"path": "messages.fundedLog",
+"en": "Shipping: financed {quantity} {ship} for {investment} silver."
+},
+{
+"file": "shipping.yml",
+"path": "messages.arrivalToast",
+"en": "Your {ship} fleet has returned to Dockward."
+},
+{
+"file": "shipping.yml",
+"path": "messages.arrivalLog",
+"en": "Shipping: {ship} fleet has returned. Collect its proceeds at Dockward."
+},
+{
+"file": "shipping.yml",
+"path": "messages.collectedToast",
+"en": "{outcome}: {payout} silver collected."
+},
+{
+"file": "shipping.yml",
+"path": "messages.collectedLog",
+"en": "Shipping: {ship} voyage settled ({outcome}); {payout} silver paid, {profit} net."
+},
+{
+"file": "shipping.yml",
+"path": "messages.fundFailedToast",
+"en": "Unable to finance that voyage. Check your silver and fleet size."
+},
+{
+"file": "shipping.yml",
+"path": "messages.collectFailedToast",
+"en": "That voyage is not ready to settle."
+},
+{
+"file": "shipping.yml",
+"path": "routes.coastal",
+"en": "Coastal Route"
+},
+{
+"file": "shipping.yml",
+"path": "routes.openSea",
+"en": "Open Sea"
+},
+{
+"file": "shipping.yml",
+"path": "routes.dangerous",
+"en": "Dangerous Waters"
+},
+{
+"file": "titleMenu.yml",
+"path": "slots.ngPlusSuffix",
+"en": " — NG+{runs}"
+},
+{
+"file": "modals/gearUnlock.yml",
+"path": "header.slotAndJobs",
+"en": "【{slot}｜{jobs}】"
+}
+]

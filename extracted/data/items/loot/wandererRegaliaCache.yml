@@ -1,0 +1,51 @@
+id: wandererRegaliaCache
+name: Wanderer Regalia Cache
+description: >
+  A battered wooden chest that’s seen more of the world than you have. [Loot Possible: Stone [50-200], Coal [25-500], Oak Wood [25-100], Ear Plugs orWanderer Regalia pieces (Odds ~1/100)]
+category: loot
+basePrice: 0
+use:
+  - action: rollLoot
+    rolls: 1
+    dryProtection: true
+    maxRerollsPerPick: 20
+    banner: ":sparkles: Dusty wind billows from the chest!"
+    table:
+      - kind: item
+        id: stone
+        weight: 165
+        qty: { min: 50, max: 200 }
+
+      - kind: item
+        id: coal
+        weight: 165
+        qty: { min: 25, max: 500 }
+
+      - kind: item
+        id: oakWood
+        weight: 165
+        qty: { min: 25, max: 100 }
+
+      - kind: gear
+        id: wandererRegaliaBoots
+        weight: 1
+
+      - kind: gear
+        id: wandererRegaliaBuckler
+        weight: 1
+
+      - kind: gear
+        id: wandererRegaliaCloak
+        weight: 1
+
+      - kind: gear
+        id: wandererRegaliaHat
+        weight: 1
+
+      - kind: gear
+        id: wandererRegaliaTrousers
+        weight: 1
+
+      - kind: gear
+        id: earPlugs
+        weight: 1

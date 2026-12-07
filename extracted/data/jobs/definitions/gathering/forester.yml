@@ -1,0 +1,27 @@
+key: "Forester"
+name: "Forester"
+type: "gathering"
+description: |
+  Harvests wood and maintains the forest. Gains AP from gathering, not battle.
+abilities:
+  - id: "woodcuttingProdigy"
+    type: "Passive"
+    cost: 5
+  - id: "treeHugger"
+    type: "Passive"
+    cost: 100
+  - id: "lifeForLife"
+    type: "Active"
+    cost: 1000
+  - id: "rootWall"
+    type: "Active"
+    cost: 50000
+statGrowth:
+  str: 0
+  mag: 0
+  sta: 0
+  agi: 0
+  def: 0
+  mdef: 0
+  eva: 0
+  meva: 0

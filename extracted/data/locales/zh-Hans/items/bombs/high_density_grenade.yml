@@ -1,0 +1,8 @@
+id: high_density_grenade
+name: 高密度手雷
+description: '一种特制手雷，将爆炸力压缩至更小的体积。
+
+  造成 10B 点伤害。压缩使其足够安全，任何人都可使用。'
+use:
+- message: 🧨 你部署了一枚高密度手雷！存储的爆炸力瞬间释放。
+  killMessage: 🧨 目标没能承受住压缩爆炸的冲击。

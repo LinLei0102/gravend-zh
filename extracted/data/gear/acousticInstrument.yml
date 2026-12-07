@@ -1,0 +1,17 @@
+id: acousticInstrument
+name: Acoustic Guitar
+heartWeight: 60
+slot: weapon
+isInstrument: true
+description: Some college kids think they can change the world with this thing.  It makes an awful racket.
+statBonus:
+  str: 2000
+combatMods:
+  extraAttacks:
+    count: 13
+    damageMult: 0.05
+    label: Strum Pattern
+grantsAbilities:
+  - singAlong
+cosmicEffects:
+  - vaultStats

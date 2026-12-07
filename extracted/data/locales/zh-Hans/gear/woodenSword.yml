@@ -1,0 +1,11 @@
+id: woodenSword
+name: 木剑
+heartWeight: 2
+slot: weapon
+description: 这算剑吗？至少是剑的形状。
+statBonus:
+  str: 4
+grantsAbilities:
+- woodenStance
+cosmicEffects:
+- vaultStats

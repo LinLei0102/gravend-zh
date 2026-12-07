@@ -1,0 +1,15 @@
+id: rifle
+name: Rifle
+heartWeight: 64
+slot: weapon
+description: This is my rifle, and this is my gun.
+allowedJobs:
+  - Officer
+statBonus:
+  agi: 16000
+grantsAbilities:
+  - randomFiledKill
+setId: riotGearSet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

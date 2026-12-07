@@ -1,0 +1,13 @@
+id: knightRegaliaSignet
+name: Knight Regalia Signet
+heartWeight: 18
+slot: accessory
+description: A jeweled ring bearing a suspicious crest. Merchants see this before they see you.
+allowedJobs:
+  - Knight
+statBonus:
+  def: 4000
+setId: knightRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

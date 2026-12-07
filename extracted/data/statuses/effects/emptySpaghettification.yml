@@ -1,0 +1,14 @@
+id: emptySpaghettification
+label: Spaghettification
+description: The void unravels your attributes, one second at a time.
+duration: 5
+isPositive: false
+icon: ':milky_way:'
+onTick:
+  - action: bleedTick
+    statusId: emptySpaghettification
+    args:
+      power: 5
+onExpire:
+  - action: restoreBleedStats
+    statusId: emptySpaghettification

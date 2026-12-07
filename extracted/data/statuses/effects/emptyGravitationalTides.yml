@@ -1,0 +1,21 @@
+id: emptyGravitationalTides
+label: Gravitational Tides
+description: Extreme gravity reduces Evasion by 95% and consumes 6% current HP every second.
+icon: ':milky_way:'
+duration: 5
+isPositive: false
+onApply:
+  - action: scaleStats
+    statusId: emptyGravitationalTides
+    stat: eva
+    factor: 0.05
+  - action: log
+    text: ':milky_way: Gravity crushes your ability to evade.'
+onExpire:
+  - action: restoreStats
+    statusId: emptyGravitationalTides
+    stat: eva
+onTick:
+  - action: percentCurrentHpDamage
+    percent: 6
+    icon: ':milky_way:'

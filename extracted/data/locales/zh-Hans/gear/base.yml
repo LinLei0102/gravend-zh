@@ -1,0 +1,7 @@
+id: base
+name: 本我
+heartWeight: 99
+slot: accessory
+description: 不必为你是谁而道歉，无论那会是谁。你的职业无法改变。
+grants:
+- lockJob

@@ -1,0 +1,35 @@
+title: 菜单
+resume: 继续游戏
+settings: 设置
+controls: 操作
+save: 保存
+saveAndQuit: 保存并退出到标题画面
+quitWithoutSaving: 不保存退出
+wiki: 百科
+indexes: 资料索引
+discord: Discord
+support: 支持
+back: 返回
+close: 关闭菜单
+saved: 已保存。
+saveFailed: 保存未成功。游戏仍在运行。
+cantSave:
+  loading: 游戏加载中时无法保存。
+  catchingUp: 追赶进度时无法保存。
+  dungeon: 地牢内无法保存。
+  combat: 战斗中无法保存。请在「追赶」中开启离线战斗以允许保存。
+  officerMission: 军官任务期间无法保存。
+  noSlot: 此局没有存档槽位。
+quitConfirm:
+  title: 不保存就退出？
+  body: 上次保存之后的进度将会丢失。
+  confirm: 不保存退出
+  cancel: 继续游戏
+lastSave: '上次保存：{ago}'
+noSaveYet: 尚无存档
+ago:
+  justNow: 刚刚
+  seconds: '{count} 秒前'
+  minutes: '{count} 分钟前'
+  hours: '{count} 小时前'
+  days: '{count} 天前'

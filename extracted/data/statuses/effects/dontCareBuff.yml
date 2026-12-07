@@ -1,0 +1,17 @@
+id: dontCareBuff
+label: Don’t Care
+description: "For a time, you refuse all affliction. You just don’t care."
+duration: 300
+isPositive: true
+icon: ":dontCareBuff:"
+
+tags:
+  - statusImmunity
+
+onApply:
+  - action: log
+    text: ":dontCareBuff: You don’t care."
+
+onExpire:
+  - action: log
+    text: "The badger in you fades."

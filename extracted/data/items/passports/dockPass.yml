@@ -1,0 +1,7 @@
+id: dockPass
+name: Dock Pass
+description: A permit allowing access to the Dockward zone.
+category: quest
+basePrice: 0
+tags:
+  - passport

@@ -1,0 +1,741 @@
+npcId: nightOwl
+entries:
+  - topicId: background
+    text: |
+      "You shouldn't be here, but then again, neither should I."
+
+      "It seems like no matter where we go, we end up in places best left forgotten."
+
+  - topicId: rumors
+    text: |
+      "They say to the far Northeast, beyond the frozen deserts and scorching tundras, lies a Silver City."
+
+      "They're probably lying.  Like the City."
+
+  - topicId: diplomacy:dreams
+    text: |
+      The Night Owl laughs.
+
+      "Influence?  In the Collapsed Dreams?"
+
+      He pantomimes looking around dramatically.
+
+      "You know it's just me and a few other weirdos here, right?  There's no one to influence."
+
+      "I guess I could set you an impossible task, be impressed when you do it, and let you get in on some of my secrets."
+
+    acceptButtonText: "Begin Negotiations"
+
+  - topicId: quest:songOfWitnesses
+    text: |
+      He eyes you, then the road behind you.
+
+      "Just to buy a song?"
+
+      "No ulterior motives, just business. Of course."
+
+      "You already did this, and it didn't work out last time, but this is what you're looking for, right?"
+
+      He slides you a Silver coin.
+
+      "It is what it is, let's pretend it's just a song.  No talk of favors and estranged sisters, right?"
+
+      "No, don't worry about it."
+    acceptButtonText: "Take the coin"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args:
+              id: songOfWitnesses
+              type: side
+          - name: questStageComplete
+            args:
+              id: songOfWitnesses
+              stageId: talkToElder
+          - name: questStageNotComplete
+            args:
+              id: songOfWitnesses
+              stageId: talkToNightOwl
+    effect:
+      - name: giveSilver
+        args: { amount: 30 }
+      - name: setFlag
+        args: { id: nightOwl.favorOwed, value: true }
+      - name: completeQuestStage
+        args:
+          id: songOfWitnesses
+          stageId: talkToNightOwl
+      - name: revealQuestStage
+        args:
+          id: songOfWitnesses
+          stageId: payRoger
+      - name: addStepLog
+        args:
+          msg: "Night Owl fronted you a pouch of silver. He definitely expects something in return."
+      - name: closeDialogue
+
+  - topicId: quest:songOfWitnesses
+    text: |
+      He eyes you, then the road behind you.
+
+      "Looking for a girl you already lost?"
+
+      You mention Rynn and her sister, and how you're following a song about a girl in circles and a sister who won’t let go.
+
+      "You already did this, and it didn't work out last time, but this is what you're looking for, right?"
+
+      He slides you a Silver coin.
+
+      "When you get done with this nonsense, come talk to me, and maybe I'll have something to say to you."
+
+    acceptButtonText: "Take the coin"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: songOfWitnesses
+              type: side
+          - name: questStageComplete
+            args:
+              id: songOfWitnesses
+              stageId: talkToElder
+          - name: questStageNotComplete
+            args:
+              id: songOfWitnesses
+              stageId: talkToNightOwl
+    effect:
+      - name: giveSilver
+        args: { amount: 30 }
+      - name: setFlag
+        args: { id: nightOwl.favorOwed, value: true }
+      - name: completeQuestStage
+        args:
+          id: songOfWitnesses
+          stageId: talkToNightOwl
+      - name: revealQuestStage
+        args:
+          id: songOfWitnesses
+          stageId: payRoger
+      - name: addStepLog
+        args:
+          msg: "Night Owl fronted you a pouch of silver. He definitely expects something in return."
+      - name: closeDialogue
+
+  - topicId: quest:songOfWitnesses
+    text: |
+      "You're walking a fine line between profit and peril."
+
+      He pops his collar.
+
+      "Look, we're associated, and association is what it is."
+
+      "I can't do everything for nothing, and nothing comes from nothing."
+
+      "You know where I am if you want more."
+    condition:
+      name: rynnRepairStepComplete
+      args: { stepId: paladinVowOpenHand }
+
+  - topicId: quest:songOfWitnesses
+    text: |
+      "If you want more, you'll need to pay, I run a quiet sort of exchange service."
+
+      He pops his collar.
+
+      "Look, we're associated, and association is what it is."
+
+      "I can't do everything for nothing, and nothing comes from nothing."
+
+  - topicId: economy:nightOwlExchange
+    text: |
+      The Night Owl drums his fingers on the edge of the dream, eyes flicking to the pouch at your belt.
+
+      "Still carrying quiet money," he says. "Good. The world runs on noise, but the real work gets done in whispers."
+
+      "Gold shouts. Silver listens."
+
+      "If you ever need to turn one into the other, we can make that happen. Quietly.  Slowly, ever so slowly.  In the Quiet Exchange.  In the Dark."
+  - topicId: detachmentRewards
+    text: |
+      The Night Owl tilts his head.
+
+      "I suppose I have to offer you a choice of three things."
+
+      He opens his coat.
+
+      "I have three watches, pick one."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: inventoryAtLeast
+            args: { item: detachment, count: 1 }
+          - name: flagFalse
+            args: { id: nightOwl.detachmentRewards.rewardClaimed }
+    choices:
+      - label: "Take the Gold Watch"
+        effect:
+          - name: removeItem
+            args: { item: detachment, count: 1 }
+          - name: giveGear
+            args: { gearId: goldWatch }
+          - name: setFlag
+            args: { id: nightOwl.detachmentRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You traded Detachment to the Night Owl for a gold watch." }
+          - name: closeDialogue
+
+      - label: "Take the Silver Watch"
+        effect:
+          - name: removeItem
+            args: { item: detachment, count: 1 }
+          - name: giveGear
+            args: { gearId: silverWatch }
+          - name: setFlag
+            args: { id: nightOwl.detachmentRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You traded Detachment to the Night Owl for a silver watch." }
+          - name: closeDialogue
+
+      - label: "Take the Plastic Watch"
+        effect:
+          - name: removeItem
+            args: { item: detachment, count: 1 }
+          - name: giveGear
+            args: { gearId: plasticWatch }
+          - name: setFlag
+            args: { id: nightOwl.detachmentRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You traded Detachment to the Night Owl for a plastic watch." }
+          - name: closeDialogue
+
+  - topicId: detachmentRewards
+    text: |
+      "We already made that trade."
+
+      He smiles without warmth.
+
+      "Go practice being alone somewhere else."
+    condition:
+      name: flagTrue
+      args: { id: nightOwl.detachmentRewards.rewardClaimed }
+
+  - topicId: quest:scarecrowKnife_nightOwl
+    text: |
+      "He wants his knife back?"
+
+      He shuffles the folds of his coat and produces a small, sharp blade.
+
+      "Tell him it worked, and I did the deed."
+
+      "There's no going back for either of us now."
+
+      "Tell him Entropy is a hungry thing, and it always gets paid."
+    acceptButtonText: "Take the knife."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: scarecrowKnife, type: main }
+          - name: questStageNotComplete
+            args: { id: scarecrowKnife, stageId: talkToNightOwl }
+    effect:
+      - name: giveGear
+        args: { gearId: scaryKnife }
+      - name: completeQuestStage
+        args: { id: scarecrowKnife, stageId: talkToNightOwl }
+      - name: revealQuestStage
+        args: { id: scarecrowKnife, stageId: reportBack }
+      - name: addStepLog
+        args:
+          msg: "Night Owl handed you the Scary Knife. The Scarecrow will want to hear about this."
+      - name: closeDialogue
+
+  - topicId: quest:scarecrowArmyIntro_nightOwl
+    text: |
+      "Yeah, I bet he does, that was the day everything changed."
+
+      "The day he changed, and the day I changed."
+
+      He fluffs his coat around him, like he's trying to make himself smaller.
+
+      "I guess I didn't actually change much, if I'm being honest, which I never am."
+
+      "If he told you to tell me that, he thinks you can finish what we started."
+
+      "You absolutely cannot."
+
+      "You're going to need an army, and you don't have one."
+
+      "A knife in the dark, even into the back of a God wasn't enough to win that fight."
+
+      "But I'm getting off topic, which is what I do when I'm uncomfortable.  And I'm always uncomfortable."
+
+      "I've thought this through, I've spoken with our leader, and the only way we're going to win this damn war is with overwhelming numbers."
+
+      "The time for subterfuge is over.  You need to go build an army, and then come back to me when you have one worth talking about."
+    acceptButtonText: "I'll come back stronger. (You need 1 million combat golems.)"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: scarecrowArmyIntro, type: main }
+          - name: questStageNotComplete
+            args: { id: scarecrowArmyIntro, stageId: talkToNightOwl }
+          - name: combatGolemsLessThan
+            args: { amount: 1000000 }
+    effect:
+      - name: closeDialogue
+
+  - topicId: quest:scarecrowArmyIntro_nightOwl
+    text: |
+      "That's impressive, over a million of yourself marching behind you."
+
+      "Through you."
+
+      "It's a thing of beauty, and a thing of terror."
+
+      "I don't know if it's going to be enough, but it's a good start."
+
+      "They won't be able to follow you everywhere, and I think you will need to hunt down a memory of command, or deployment, to get around that."
+
+      "The Church is impossibly strong.  They have centuries of experience, the Barriers they build are the pinnacle of their power."
+
+      "And they're learning from you, they're watching your every move."
+
+      He swears under his breath.
+
+      "They're adapting to you faster than you can imagine."
+
+      "They have Bounty Hunters, and mercenaries, and spies everywhere.  They have eyes everywhere."
+
+      "I'm just a wetwork guy, honestly, our leader said you needed an army, and I relayed that message."
+
+      "You might want to talk to Monica about what having an army means."
+
+      "It can't be that much different than running a corporation, and she used to be... well, it doesn't matter."
+
+      "And try to keep a low profile."
+
+      "The more you kill and plunder, the more damage you do, the more attention you draw."
+
+      "They are learning from your every move, and they are getting stronger every day.  You need to be quieter if you want to win this thing."
+
+      "I know that's a weird thing to say considering the size of your army, but it's a weird war, and it requires weird strategies."
+
+    acceptButtonText: "I'll talk to Monica."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: scarecrowArmyIntro, type: main }
+          - name: questStageNotComplete
+            args: { id: scarecrowArmyIntro, stageId: talkToNightOwl }
+          - name: combatGolemsAtLeast
+            args: { amount: 1000000 }
+    effect:
+      - name: completeQuestStage
+        args: { id: scarecrowArmyIntro, stageId: talkToNightOwl }
+      - name: revealQuestStage
+        args: { id: scarecrowArmyIntro, stageId: talkToMonica }
+      - name: addStepLog
+        args:
+          msg: "The Night Owl judged your army large enough to matter, and sent you to Monica."
+      - name: closeDialogue
+
+  - topicId: hollowPage5:nightOwl
+    text: |
+      The fifth Hollow page shifts.
+
+      A table at the ski lodge. From somewhere down the hallway, a man shouts.
+    acceptButtonText: "Eavesdrop through the page"
+    hollowConversationId: "hollow-ethan-ski-dinner"
+
+  - topicId: shareTrauma:nightOwl
+    condition:
+      name: hasActiveResonanceBattle
+    text: |
+      "Seems like you're already playing a game, and not just the one we're all always playing."
+
+  - topicId: shareTrauma:nightOwl
+    condition:
+      name: hasPlayableResonanceDeck
+    text: |
+      "I barely know how to shuffle, but I'll see if I can remember the rules."
+    acceptButtonText: "Share Trauma"
+    effect:
+      - name: startResonanceChallenge
+        args: { challengeId: nightOwl }
+
+  - topicId: shareTrauma:nightOwl
+    text: |
+      "You don't seem like you've been through enough."
+
+      (You need a complete Trauma Game deck to challenge the Night Owl.)
+
+  - topicId: quorum:nightOwl
+    sequence:
+      - id: quorum01
+        speaker: nightOwl
+        text: |-
+          "Anthony, you finally have a face to suit your personality. You always were a sad sack."
+      - id: quorum02
+        speaker: scarecrow
+        speakerName: Anthony
+        text: |-
+          "You finally have a name you can live up to."
+      - id: quorum03
+        speaker: nightOwl
+        text: |-
+          "It's more of a description."
+      - id: quorum04
+        speaker: scarecrow
+        speakerName: Anthony
+        text: |-
+          "Suits you as well as your coat."
+      - id: quorum05
+        speaker: nightOwl
+        text: |-
+          "What's wrong with my coat?"
+      - id: quorum06
+        speaker: snowBunny
+        speakerName: Monica
+        text: |-
+          Straw drifts from Anthony's sleeve. Nobody mentions it.
+
+          "Boys."
+
+          She says it out of habit. It doesn't land. She seems to notice, and lets it go.
+      - id: quorum07
+        speaker: elder
+        text: |-
+          "I'm sure there is a reason we were asked to be here."
+
+          He says it too loudly, the way you shout over a noise only you can hear. His shadow leans toward the Night Owl. Maeve grips the arms of his chair.
+      - id: quorum08
+        speaker: elder
+        text: |-
+          "I don't... I'm sorry. I don't know why I'm here. I know him, though only by deed and by rumor."
+
+          He nods at the Night Owl.
+      - id: quorum09
+        speaker: nightOwl
+        text: |-
+          "Everybody remembers what I did. Nobody remembers why I did it."
+      - id: quorum10
+        speaker: elder
+        text: |-
+          Maeve's shadow becomes a knife, and then a pool on the floor.
+      - id: quorum11
+        speaker: scarecrow
+        speakerName: Anthony
+        text: |-
+          "I remember why, and I still believe it was the right choice."
+      - id: quorum12
+        speaker: snowBunny
+        speakerName: Monica
+        text: |-
+          "I remember why. Because you're an idiot."
+      - id: quorum13
+        speaker: nightOwl
+        text: |-
+          "You know, we shared a womb. That's not a very nice thing to say about your first roommate."
+      - id: quorum14
+        speaker: elder
+        text: |-
+          "I don't think I know the what, or the why. Is anyone going to explain it to me..."
+
+          His voice trails off, and he cocks his head as if listening to something. His shadow rises from the floor and looms.
+      - id: quorum15
+        speaker: nightOwl
+        text: |-
+          "You know more than you're letting on, but you're only here as transportation."
+      - id: quorum16
+        speaker: scarecrow
+        speakerName: Anthony
+        text: |-
+          "Don't be Cruel."
+      - id: quorum17
+        speaker: nightOwl
+        text: |-
+          "Is honesty Cruel?"
+      - id: quorum18
+        speaker: snowBunny
+        speakerName: Monica
+        text: |-
+          "The way you deliver it is."
+      - id: quorum19
+        speaker: elder
+        text: |-
+          "I'd still like an explanation."
+
+          He turns to you.
+        buttonText: "I'd like an explanation as well."
+      - id: quorum20
+        speaker: scarecrow
+        speakerName: Anthony
+        text: |-
+          Anthony shakes his sack, and dust falls to the ground.
+
+          "There's nothing to explain. We saved the world."
+      - id: quorum21
+        speaker: snowBunny
+        speakerName: Monica
+        text: |-
+          "Did we?"
+      - id: quorum22
+        speaker: scarecrow
+        speakerName: Anthony
+        text: |-
+          "We did."
+      - id: quorum23
+        speaker: snowBunny
+        speakerName: Monica
+        text: |-
+          "Are you certain, Anthony!? Are you certain? You're always so certain!"
+
+          Her voice rises and falls in a strange rhythm before returning to a flat chirp.
+      - id: quorum24
+        speaker: snowBunny
+        speakerName: Monica
+        text: |-
+          "It's fine. It doesn't hurt. That's the problem."
+      - id: quorum25
+        speaker: nightOwl
+        text: |-
+          "Mon."
+      - id: quorum26
+        speaker: elder
+        text: |-
+          Maeve's shadow climbs the wall. It draws a ledger. Columns. Numbers that don't add up. A city lit too bright. Then the lights going out, one by one, from the edges in.
+      - id: quorum27
+        speaker: elder
+        text: |-
+          "Stop it."
+
+          The shadow draws a bed. A woman beneath a tangle of blankets.
+      - id: quorum28
+        speaker: elder
+        text: |-
+          "STOP it."
+
+          The shadow stops. Maeve is shaking. Monica puts a hand over his, carefully, like she's remembering how to offer comfort.
+      - id: quorum29
+        speaker: scarecrow
+        speakerName: Anthony
+        text: |-
+          "His wife."
+      - id: quorum30
+        speaker: nightOwl
+        text: |-
+          "I know."
+      - id: quorum31
+        speaker: scarecrow
+        speakerName: Anthony
+        text: |-
+          "You knew?"
+      - id: quorum32
+        speaker: nightOwl
+        text: |-
+          "I know where all the bodies are. I buried most of them, while you sat around writing poetry."
+      - id: quorum33
+        speaker: snowBunny
+        speakerName: Monica
+        text: |-
+          "Yes, you take pride in what you take from the world."
+      - id: quorum34
+        speaker: nightOwl
+        text: |-
+          "Sometimes the only way to build something is to break something."
+      - id: quorum35
+        speaker: scarecrow
+        speakerName: Anthony
+        text: |-
+          "Don't."
+      - id: quorum36
+        speaker: nightOwl
+        text: |-
+          "We all agreed. We stayed up night after night talking, while you two drank yourselves into believing the math he did. I didn't care either way."
+      - id: quorum37
+        speaker: elder
+        text: |-
+          Maeve's shadow pools on the ground again.
+      - id: quorum38
+        speaker: nightOwl
+        text: |-
+          "Contrition is such a waste. Why not just own your decisions?"
+      - id: quorum39
+        speaker: scarecrow
+        speakerName: Anthony
+        text: |-
+          "Please. We did what we had to do to save who we could."
+      - id: quorum40
+        speaker: snowBunny
+        speakerName: Monica
+        text: |-
+          "The math was right... I know that..."
+
+          She stops. Her voice seems to run out, like the last drops of wine in a broken bottle.
+      - id: quorum41
+        speaker: scarecrow
+        speakerName: Anthony
+        text: |-
+          "Monica."
+      - id: quorum42
+        speaker: snowBunny
+        speakerName: Monica
+        text: |-
+          "I know it. I don't feel it. I only feel..."
+
+          She looks at Anthony. Something crosses her, a flash. A fleeing rabbit dancing across unbroken snow, pursued by a pack of wolves.
+      - id: quorum43
+        speaker: snowBunny
+        speakerName: Monica
+        text: |-
+          "Anthony, I still..."
+      - id: quorum44
+        speaker: scarecrow
+        speakerName: Anthony
+        text: |-
+          "Don't. Please. It belonged to another man."
+      - id: quorum45
+        speaker: snowBunny
+        speakerName: Monica
+        text: |-
+          "It doesn't hurt. Except that. That's the only thing that does."
+      - id: quorum46
+        speaker: scarecrow
+        speakerName: Anthony
+        text: |-
+          Anthony's burlap creases. He is silent as he turns away from her, but he can only turn so far on the post.
+      - id: quorum47
+        speaker: nightOwl
+        text: |-
+          "So that's the quorum. A murderer, the shadow of an intellect turned traitor, a coat rack, and Monica."
+      - id: quorum48
+        speaker: snowBunny
+        speakerName: Monica
+        text: |-
+          "Rude."
+      - id: quorum49
+        speaker: nightOwl
+        text: |-
+          "What?"
+      - id: quorum50
+        speaker: scarecrow
+        speakerName: Anthony
+        text: |-
+          "You know, I missed you. I missed the barbs."
+      - id: quorum51
+        speaker: nightOwl
+        text: |-
+          "I... I missed you too, Anthony."
+      - id: quorum52
+        speaker: elder
+        text: |-
+          Maeve's shadow lifts from the floor. It points at you.
+
+          "It wants proof."
+      - id: quorum53
+        speaker: elder
+        text: |-
+          He looks at his shadow for a long moment.
+
+          "I... I don't want to hear his voice anymore, but he won't shut up."
+      - id: quorum54
+        speaker: nightOwl
+        text: |-
+          "Yeah. He never did."
+      - id: quorum55
+        speaker: snowBunny
+        speakerName: Monica
+        text: |-
+          "Proof?"
+      - id: quorum56
+        speaker: nightOwl
+        text: |-
+          "Proof is usually just a taste on the tip of a knife, out of the top of the bag."
+      - id: quorum57
+        speaker: scarecrow
+        speakerName: Anthony
+        text: |-
+          "There's no way to know! There's no way to know if what we did was right or wrong, if we saved more lives than we ruined."
+      - id: quorum58
+        speaker: elder
+        text: |-
+          "He... says there's a way."
+
+          Everyone turns to Maeve. He doesn't look up.
+      - id: quorum59
+        speaker: nightOwl
+        text: |-
+          "Of course he does."
+      - id: quorum60
+        speaker: scarecrow
+        speakerName: Anthony
+        text: |-
+          "What way?"
+      - id: quorum61
+        speaker: nightOwl
+        text: |-
+          The shadow stretches across the floor toward the Night Owl's feet, and stops there.
+
+          "...Oh. You son of a bitch."
+      - id: quorum62
+        speaker: snowBunny
+        speakerName: Monica
+        text: |-
+          "What?"
+      - id: quorum63
+        speaker: nightOwl
+        text: |-
+          "This is Dreams. Things that didn't happen wash up here all the time. Collapsed, broken, half-finished."
+      - id: quorum64
+        speaker: nightOwl
+        text: |-
+          "Somewhere down there is the one where I kept my hands in my pockets."
+      - id: quorum65
+        speaker: scarecrow
+        speakerName: Anthony
+        text: |-
+          "You can't."
+      - id: quorum66
+        speaker: nightOwl
+        text: |-
+          "I can't. Someone could."
+
+          He looks at you. They all do. Even the shadow.
+      - id: quorum67
+        speaker: snowBunny
+        speakerName: Monica
+        text: |-
+          "Is that what we decided?"
+      - id: quorum68
+        speaker: nightOwl
+        text: |-
+          "It's not our decision."
+      - id: quorum69
+        speaker: scarecrow
+        speakerName: Anthony
+        text: |-
+          "Even if it works, we'd never know."
+      - id: quorum70
+        speaker: snowBunny
+        speakerName: Monica
+        text: |-
+          "At least someone would."
+        buttonText: "Show me."
+    effect:
+      - name: completeQuestStage
+        args: { id: theQuorum, stageId: hearTheQuorum, suppressModal: true }
+      - name: completeQuest
+        args: { id: theQuorum }

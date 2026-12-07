@@ -1,0 +1,14 @@
+id: grilledTrout
+name: Grilled Trout
+description: Delicious Fish. Restores 50 HP and applies a light “fullness” buff.
+category: food
+basePrice: 60
+healAmount: 50
+nutritionValue: 1
+use:
+  - action: heal
+    amount: 50
+
+  - action: addStatus
+    statusId: sated1
+    message: "You eat the trout, you feel lightly sated!"

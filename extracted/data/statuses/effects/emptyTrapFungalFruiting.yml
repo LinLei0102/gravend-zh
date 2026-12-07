@@ -1,0 +1,16 @@
+id: emptyTrapFungalFruiting
+label: Singularity Bloom
+description: A living singularity claims 15% of current and maximum HP each second and prevents actions.
+duration: 5
+isPositive: true
+icon: ':milky_way:'
+onTick:
+  - action: percentHpDamage
+    percent: 15
+    icon: ':milky_way:'
+  - action: percentCurrentHpDamage
+    percent: 15
+    icon: ':milky_way:'
+onBeforeAction:
+  - action: cancelAction
+    log: ':milky_way: Singularity Bloom arrests your every action!'

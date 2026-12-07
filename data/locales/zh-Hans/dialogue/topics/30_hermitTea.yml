@@ -1,0 +1,5 @@
+topics:
+  - id: 'hermit:deathTea'
+    label: '酿造死亡之茶'
+  - id: 'hermit:lifeTea'
+    label: '酿造生命之茶'

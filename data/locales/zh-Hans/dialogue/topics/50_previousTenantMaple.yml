@@ -1,0 +1,9 @@
+topics:
+  - id: 'questOffer:previousTenantMaple'
+    label: '新哨桩'
+  - id: 'quest:previousTenantMaple_inProgress'
+    label: '关于那根木头……'
+  - id: 'quest:previousTenantMaple_install'
+    label: '立好哨桩'
+  - id: 'quest:previousTenantMaple_turnIn'
+    label: '搞定了'

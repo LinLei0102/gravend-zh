@@ -1,0 +1,546 @@
+[
+{
+"i": 0,
+"en": "This doesn't feel like the right place to use that."
+},
+{
+"i": 1,
+"en": "This place is still corrupted."
+},
+{
+"i": 2,
+"en": "A temple cannot be paved this way."
+},
+{
+"i": 3,
+"en": "There's already something built here."
+},
+{
+"i": 4,
+"en": "Not during combat."
+},
+{
+"i": 5,
+"en": "There is no Cosmic Mail in this life."
+},
+{
+"i": 6,
+"en": "Not while conducting an Officer mission."
+},
+{
+"i": 7,
+"en": "Time loosens. The wait shortens."
+},
+{
+"i": 8,
+"en": "A thread of fate rewinds. One death is undone."
+},
+{
+"i": 9,
+"en": "Deployed Officers cannot teleport. You have a mission to complete!"
+},
+{
+"i": 10,
+"en": "In a Death Quest, you can only use your chosen consumable."
+},
+{
+"i": 11,
+"en": "Finished opening all cache items."
+},
+{
+"i": 12,
+"en": "Not enough materials."
+},
+{
+"i": 13,
+"en": "That weapon is not sealed in the Cosmic Vault."
+},
+{
+"i": 14,
+"en": "That gear no longer exists."
+},
+{
+"i": 15,
+"en": "Favorite outfit saved for this job."
+},
+{
+"i": 16,
+"en": "Secondary favorite outfit saved for this job."
+},
+{
+"i": 17,
+"en": "There are no other uncleansed barrier tiles."
+},
+{
+"i": 18,
+"en": "Deployed Officers cannot teleport.  You have a mission to complete!"
+},
+{
+"i": 19,
+"en": "You are here to do a job."
+},
+{
+"i": 20,
+"en": "Reality snaps back into place. You don't have enough Reality to continue fighting."
+},
+{
+"i": 21,
+"en": "Hunt mode ended: this tile has already been cleansed."
+},
+{
+"i": 22,
+"en": "Hunt mode ended: you escaped."
+},
+{
+"i": 23,
+"en": "Hunt mode ended: you died."
+},
+{
+"i": 24,
+"en": "Underpit error: missing gauntlet enemy definition."
+},
+{
+"i": 25,
+"en": "Twisted Arena error: enemy pool is empty."
+},
+{
+"i": 26,
+"en": "Twisted Arena error: missing enemy definition."
+},
+{
+"i": 27,
+"en": "Arena misconfigured: no enemy selected (or enemy not found)."
+},
+{
+"i": 28,
+"en": "Not enough currency to start this fight."
+},
+{
+"i": 29,
+"en": "Arena error: fight failed to start. Entry fee refunded."
+},
+{
+"i": 30,
+"en": "Owned tile encounter error: missing enemy definition."
+},
+{
+"i": 31,
+"en": "Underpit error: gauntlet pool is empty."
+},
+{
+"i": 32,
+"en": "Hollow's Journal buckles inward. A page that was not there before slips free."
+},
+{
+"i": 33,
+"en": "A Hollow Page has been revealed."
+},
+{
+"i": 34,
+"en": "Final Fanfare resounds. You gain 100 Reality."
+},
+{
+"i": 35,
+"en": "Driver Picks the Music lays a Rail Road beneath your feet."
+},
+{
+"i": 36,
+"en": "Vanity run reward: you gain 1 Planck Paver."
+},
+{
+"i": 37,
+"en": "Hunt mode is not unlocked yet."
+},
+{
+"i": 38,
+"en": "You can only hunt on normal world tiles."
+},
+{
+"i": 39,
+"en": "You cannot hunt on dungeon tiles."
+},
+{
+"i": 40,
+"en": "This tile has no natural encounters."
+},
+{
+"i": 41,
+"en": "An emissary returned with a Real Treaty. The document has been placed in your Stash."
+},
+{
+"i": 42,
+"en": "Not enough Plancks."
+},
+{
+"i": 43,
+"en": "This tile must be cleansed before building."
+},
+{
+"i": 44,
+"en": "Switch to a Construction job to build here."
+},
+{
+"i": 45,
+"en": "Work crews can only improve normal owned tiles."
+},
+{
+"i": 46,
+"en": "A project is already underway here."
+},
+{
+"i": 47,
+"en": "This improvement is already present here."
+},
+{
+"i": 48,
+"en": "You cannot start construction while in Officer Mode."
+},
+{
+"i": 49,
+"en": "That improvement is already present here."
+},
+{
+"i": 50,
+"en": "Not enough legitimacy to hire that work crew."
+},
+{
+"i": 51,
+"en": "Steelworks established. Blacksmiths now produce Steel Ingots."
+},
+{
+"i": 52,
+"en": "Farmers begin gathering rare flowers."
+},
+{
+"i": 53,
+"en": "Not enough golems to found a village."
+},
+{
+"i": 54,
+"en": "Reality rejects the claim. No AP could be withdrawn from the Accountant pool."
+},
+{
+"i": 55,
+"en": "Reality rejects the withdrawal. No AP could be withdrawn from the Accountant pool."
+},
+{
+"i": 56,
+"en": "That withdrawal is too small to survive the Accounting fee."
+},
+{
+"i": 57,
+"en": "Become a Diplomat to imprint Diplomat Golems."
+},
+{
+"i": 58,
+"en": "Only a Tailor can dismantle golems."
+},
+{
+"i": 59,
+"en": "Not enough combat golems for that many runs."
+},
+{
+"i": 60,
+"en": "A new friend has joined your home."
+},
+{
+"i": 61,
+"en": "They need a little more time before more scritches."
+},
+{
+"i": 62,
+"en": "PLACEHOLDER: You found all three lake items. Return to Joel in Mirage."
+},
+{
+"i": 63,
+"en": "Not enough gold to target this contract."
+},
+{
+"i": 64,
+"en": "Not enough gold to reroll this contract."
+},
+{
+"i": 65,
+"en": "Some equipped gear was removed."
+},
+{
+"i": 66,
+"en": "Not a dungeon entrance."
+},
+{
+"i": 67,
+"en": "That exit is locked."
+},
+{
+"i": 68,
+"en": "That gate is locked."
+},
+{
+"i": 69,
+"en": "Already catching up."
+},
+{
+"i": 70,
+"en": "Reading Glasses protect you from minor corruption."
+},
+{
+"i": 71,
+"en": "Original insured contract completed."
+},
+{
+"i": 72,
+"en": "Unable to finance that voyage. Check your silver and fleet size."
+},
+{
+"i": 73,
+"en": "That voyage is not ready to settle."
+},
+{
+"i": 74,
+"en": "Filed. No payout."
+},
+{
+"i": 75,
+"en": "That gear is already sealed in the vault."
+},
+{
+"i": 76,
+"en": "That gear is too heavy for your heart."
+},
+{
+"i": 77,
+"en": "That item isn't in the vault."
+},
+{
+"i": 78,
+"en": "That gear is currently held in Depth escrow. Reclaim it before withdrawing the vault copy."
+},
+{
+"i": 79,
+"en": "That ultimate is already locked in."
+},
+{
+"i": 80,
+"en": "This temple's Cosmic Postbox already holds an item. Empty it first."
+},
+{
+"i": 81,
+"en": "Only a currently cleansed temple can receive a weapon rack."
+},
+{
+"i": 82,
+"en": "This temple already has an installed weapon imprint. Empty it first."
+},
+{
+"i": 83,
+"en": "That weapon could not be found."
+},
+{
+"i": 84,
+"en": "You do not own that weapon."
+},
+{
+"i": 85,
+"en": "That weapon must grant exactly one active weapon ability."
+},
+{
+"i": 86,
+"en": "Land deeds are only sold at the Country Club."
+},
+{
+"i": 87,
+"en": "That tile does not exist."
+},
+{
+"i": 88,
+"en": "Country Club deed purchase failed: that tile is already owned."
+},
+{
+"i": 89,
+"en": "Country Club deed purchase failed: not enough legitimacy."
+},
+{
+"i": 90,
+"en": "This property is not a casino."
+},
+{
+"i": 91,
+"en": "Hotkey binding overrides require at least one input."
+},
+{
+"i": 92,
+"en": "These memories cannot be reached until Rynn opens the way."
+},
+{
+"i": 93,
+"en": "Rynn must remember the path to these fragments first."
+},
+{
+"i": 94,
+"en": "Return to Rynn and speak with her about A Paladin's Vow."
+},
+{
+"i": 95,
+"en": "When she realizes something is missing, offer to find what she has forgotten."
+},
+{
+"i": 96,
+"en": "Rynn will open the way to Fragments of a Vow."
+},
+{
+"i": 97,
+"en": "Can't save during combat. Turn on offline combat in Catch-up to allow it."
+},
+{
+"i": 98,
+"en": "Can't save during an Officer Mission."
+},
+{
+"i": 99,
+"en": "This game has no save slot."
+},
+{
+"i": 100,
+"en": "Tailor Golems cannot be Imprinted."
+},
+{
+"i": 101,
+"en": "Unchecked, so not in your stats."
+},
+{
+"i": 102,
+"en": "You are Isolated, so golem bonuses are off."
+},
+{
+"i": 103,
+"en": "Golem bonuses are off in the Underpit."
+},
+{
+"i": 104,
+"en": "Golem bonuses are off in Real Mode."
+},
+{
+"i": 105,
+"en": "Flat stats, added before percentage boosts."
+},
+{
+"i": 106,
+"en": "No kills recorded yet. Go bonk something and check back!"
+},
+{
+"i": 107,
+"en": "Top tiles by lifetime enemy kills this save."
+},
+{
+"i": 108,
+"en": "Vanity points are stored outside normal save slots. Each combat job has its own separate Vanity balance."
+},
+{
+"i": 109,
+"en": "The totals above are cross-job summaries only. Spending should use the selected job's row below."
+},
+{
+"i": 110,
+"en": "No Vanity points yet. Start a Vanity run, cleanse tiles, defeat Lurkers, then cash out from the title screen."
+},
+{
+"i": 111,
+"en": "Cashing out awards Vanity points for this run's job, then permanently deletes the Vanity save slot."
+},
+{
+"i": 112,
+"en": "This run has no Vanity payout yet. You can still delete it from the save controls, but cashing out would award nothing."
+},
+{
+"i": 113,
+"en": "Buy cosmetic themes with job-specific Vanity points. Owned themes can be equipped across all saves."
+},
+{
+"i": 114,
+"en": "Theme colors affect the interface globally. They do not change combat stats, saves, maps, items, or progression."
+},
+{
+"i": 115,
+"en": "Container.mixin is deprecated, please use extensions.mixin instead."
+},
+{
+"i": 116,
+"en": "Setting both a pivot and origin on a Container is not recommended. This can lead to unexpected behavior if not handled carefully."
+},
+{
+"i": 117,
+"en": "Sprite.sourceBounds is deprecated, use visualBounds instead."
+},
+{
+"i": 118,
+"en": "Application constructor options are deprecated, please use Application.init() instead."
+},
+{
+"i": 119,
+"en": "Application.view is deprecated, please use Application.canvas instead."
+},
+{
+"i": 120,
+"en": "Polygon.lastX is deprecated, please use Polygon.lastX instead."
+},
+{
+"i": 121,
+"en": "Polygon.y is deprecated, please use Polygon.lastY instead."
+},
+{
+"i": 122,
+"en": "Cinematic thumbnails could not be decoded."
+},
+{
+"i": 123,
+"en": "Some cinematic thumbnails could not be loaded."
+},
+{
+"i": 124,
+"en": "Death Quest: only your chosen consumable is usable."
+},
+{
+"i": 125,
+"en": "Uncleansed. Some things require more than violence."
+},
+{
+"i": 126,
+"en": "Requires something Real. Real items are not consumed, unless they are an ingredient."
+},
+{
+"i": 127,
+"en": "Need more specialized golems."
+},
+{
+"i": 128,
+"en": "Missing special tagged materials."
+},
+{
+"i": 129,
+"en": "Replaces your current road immediately."
+},
+{
+"i": 130,
+"en": "Find seeds by exploring, trading, or completing jobs, then come back here to plant them."
+},
+{
+"i": 131,
+"en": "Build roads here with a Construction job to move even faster."
+},
+{
+"i": 132,
+"en": "This tile can support roads and other structures once you send a Construction job here."
+},
+{
+"i": 133,
+"en": "Use City Districts."
+},
+{
+"i": 134,
+"en": "Movement is disabled on dungeon tiles."
+},
+{
+"i": 135,
+"en": "No weapon-granted active ability."
+}
+]

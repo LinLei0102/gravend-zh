@@ -1,0 +1,1334 @@
+npcId: elder
+entries:
+  - topicId: quest:cleanseTemple
+    text: |
+      "The temple… the corruption is already gone?"
+
+      "Then you’ve done what we could not."
+    acceptButtonText: "Report Back"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: lurkerDefeated
+            args: { id: corruptedPriest }
+          - name: questNotCompleted
+            args:
+              id: cleanseTemple
+              type: main
+          - name: questNotActive
+            args:
+              id: cleanseTemple
+              type: main
+    effect:
+      - name: addQuest
+        args: { id: cleanseTemple, suppressModal: true }
+
+      - name: revealQuestStage
+        args: { id: cleanseTemple, stageId: reachTemple }
+      - name: completeQuestStage
+        args: { id: cleanseTemple, stageId: reachTemple }
+
+      - name: revealQuestStage
+        args: { id: cleanseTemple, stageId: defeatPriest }
+      - name: completeQuestStage
+        args: { id: cleanseTemple, stageId: defeatPriest }
+
+      - name: completeQuest
+        args: { id: cleanseTemple }
+
+      - name: addStepLog
+        args: { msg: "You retroactively accepted ‘Cleanse the Temple’ and reported back to the elder." }
+
+  - topicId: quest:cleanseTemple
+    text: |
+      "Our priest left to cleanse the temple, but it's been weeks." 
+
+      "We're worried..."
+    acceptButtonText: "Accept Quest"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questNotActive
+            args:
+              id: cleanseTemple
+              type: main
+          - name: questNotCompleted
+            args:
+              id: cleanseTemple
+              type: main
+    effect:
+      - name: addQuest
+        args:
+          id: cleanseTemple
+      - name: revealQuestStage
+        args:
+          id: cleanseTemple
+          stageId: reachTemple
+      - name: addStepLog
+        args:
+          msg: "You accepted the quest to find the missing priest."
+
+  - topicId: quest:cleanseTemple
+    text: "You found the temple? What happened to him?"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: cleanseTemple
+              type: main
+          - name: questStageComplete
+            args:
+              id: cleanseTemple
+              stageId: reachTemple
+          - name: questStageNotComplete
+            args:
+              id: cleanseTemple
+              stageId: defeatPriest
+
+  - topicId: quest:cleanseTemple
+    text: |
+      "It’s east of the Nevergrave, past the blighted ground."
+
+      "Be careful..."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: cleanseTemple
+              type: main
+          - name: questStageNotComplete
+            args:
+              id: cleanseTemple
+              stageId: reachTemple
+
+  - topicId: quest:cleanseTemple
+    text: |
+      "You defeated the corrupted priest?" 
+
+      "Then the temple may be safe again." 
+
+      "Thank you."
+    acceptButtonText: "Report Back"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questStageComplete
+            args:
+              id: cleanseTemple
+              stageId: defeatPriest
+          - name: questNotCompleted
+            args:
+              id: cleanseTemple
+              type: main
+    effect:
+      - name: completeQuest
+        args:
+          id: cleanseTemple
+      - name: addStepLog
+        args:
+          msg: "You told the elder what happened at the temple."
+
+  - topicId: quest:cleanseTemple
+    text: |
+      "We’ll remember what you did."
+
+      "The land to the West is apparently already yours." 
+
+      "I suppose the paperwork got there before I did."
+
+      "I've had such a time remembering things these days."
+
+      His shadow shakes its head.
+
+      "I suppose I should have been more careful with the land deeds."
+
+      "Further afield, the fields could be used for farming if you could find a way to cleanse the soil."
+
+      "The MycoFolk might have knowledge of such things.  Maybe you already know that?"
+
+      His shadow slouches sadly.
+
+      "But before you head West, you should seek the Desert Temple to the East, the Priest there may be able to help you further."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args:
+              id: cleanseTemple
+              type: main
+          - name: tileOwned
+            args: { coord: "-1,1" }
+
+  - topicId: quest:cleanseTemple
+    text: |
+      "We’ll remember what you did."
+
+      "The land to the West has grown fallow, if it is of any use to you, it is yours."
+
+      "Further afield, the fields could be used for farming if you could find a way to cleanse the soil."
+
+      "The MycoFolk might have knowledge of such things."
+
+      "But before you head West, you should seek the Desert Temple to the East, the Priest there may be able to help you further."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args:
+              id: cleanseTemple
+              type: main
+          - name: tileNotOwned
+            args: { coord: "-1,1" }
+
+  - topicId: questOffer:previousTenantTutorial
+    text: |
+      "Just uh, by the way, there’s someone else you should meet. The previous tenant of your land."
+
+      His shadow looks at him, and frowns deeply.
+
+      "Well, the CURRENT tenant, I guess. The one who’s been here before you."
+
+      His shadow nods.
+
+      "I don't think they will give you much trouble, but you should go and speak with them."
+    acceptButtonText: "I'll speak to it."
+    effect:
+      - name: addQuest
+        args: { id: previousTenantTutorial }
+
+      - name: revealQuestStage
+        args:
+          id: previousTenantTutorial
+          stageId: talkToScarecrow
+
+      - name: addStepLog
+        args:
+          msg: "The Elder suggested you speak to the Scarecrow on your land."
+
+      - name: closeDialogue
+
+  - topicId: corpseFlies
+    text: |
+      "The Corpse Flies are a menace."
+
+      "They spread disease and create corpses where there were none."
+
+      "The MycoFolk are said to know how to deal with them."
+
+  - topicId: quest:firstGolemWar
+    text: |
+      "You've seen them, then."
+
+      "Circles where there should be dust and ash."
+
+      "Hordes don't march like that on their own."
+
+      "Someone is driving them. Shaping them."
+
+      "I have my suspicions… a maker in the Mist, one who builds bodies that were never born."
+
+      "I don't yet know where they’re hiding, but I know this much:
+      break the pattern, and you'll weaken the hand that writes it."
+    acceptButtonText: "I'll break the pattern"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: questActive
+            args:
+              id: firstGolemWar
+              type: main
+          - name: questStageComplete
+            args:
+              id: firstGolemWar
+              stageId: secondHalfFirstFour
+          - name: questStageNotComplete
+            args:
+              id: firstGolemWar
+              stageId: reportToElder
+    effect:
+      - name: completeQuestStage
+        args:
+          id: firstGolemWar
+          stageId: reportToElder
+      - name: revealQuestStage
+        args:
+          id: firstGolemWar
+          stageId: breakThePattern
+      - name: addStepLog
+        args:
+          msg: "The Elder believes the marching circles are being written from elsewhere. Break the pattern at its source."
+
+  - topicId: shareTrauma:elderMaeve
+    condition:
+      name: hasActiveResonanceBattle
+    text: |
+      "You have a game underway already."
+
+      "Finish that one."
+
+  - topicId: shareTrauma:elderMaeve
+    condition:
+      name: hasPlayableResonanceDeck
+    text: |
+      Maeve studies you for a moment, his gaze weighing your resolve.
+
+      "It's been a long time."
+
+      His shadow shifts.
+    acceptButtonText: "Share Trauma"
+    effect:
+      - name: startResonanceChallenge
+        args: { challengeId: elderMaeve }
+
+  - topicId: shareTrauma:elderMaeve
+    text: |
+      "I have enough Trauma, but you do not."
+
+      (You need a complete Trauma Game deck to challenge Elder Maeve.)
+
+  - topicId: diplomacy:threshold
+    text: |
+      "You wish to speak of tribute and protection?"
+
+      "Very well. Show me what your word is worth."
+    acceptButtonText: "Begin Negotiations"
+  - topicId: quest:songOfWitnesses
+    text: |
+      "Silver, not gold?"
+
+      He folds his hands, thinking for a long moment.
+
+      His shadow darkens behind him.
+
+      Maeve stumbles, and catches himself on the edge of a table.
+
+      "Sorry, I can't seem to get a hold of myself."
+
+      He falls to the ground, the table rattling under the impact.
+
+      His shadow looms, and there are whispering patterns in the light dancing through the gloom.
+
+      Maeve says no more. The whites of his eyes are visible beneath his flickering lashes.
+    acceptButtonText: "You shake your head and leave for Dreams"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args:
+              id: songOfWitnesses
+              type: side
+          - name: questStageComplete
+            args:
+              id: songOfWitnesses
+              stageId: talkToRoger
+          - name: questStageNotComplete
+            args:
+              id: songOfWitnesses
+              stageId: talkToElder
+          - name: atPosition
+            args:
+              x: 0
+              y: 1
+    effect:
+      - name: completeQuestStage
+        args:
+          id: songOfWitnesses
+          stageId: talkToElder
+      - name: revealQuestStage
+        args:
+          id: songOfWitnesses
+          stageId: talkToNightOwl
+      - name: addStepLog
+        args:
+          msg: "The Elder told you to seek the Night Owl in Dreams."
+      - name: closeDialogue
+
+  - topicId: quest:songOfWitnesses
+    text: |
+      "Silver, not gold?"
+
+      He folds his hands, thinking for a long moment.
+
+      "You want something real this time.  There's only one reason why people want real things."
+
+      The shadow behind him darkens.  And dances.
+
+      "They disgust me, smell how greasy they are."
+
+      "Have you ever seen silver?  Surely you must have, at some point."
+
+      The shadow behind disappears.
+
+      "You're not going to leave this alone, are you?"
+
+      "Very well, tunnel into the Dreams, and seek the Night Owl. He still deals in silver."
+    acceptButtonText: "I'll find the Night Owl"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: songOfWitnesses
+              type: side
+          - name: questStageComplete
+            args:
+              id: songOfWitnesses
+              stageId: talkToRoger
+          - name: questStageNotComplete
+            args:
+              id: songOfWitnesses
+              stageId: talkToElder
+          - name: atPosition
+            args:
+              x: 0
+              y: 1
+    effect:
+      - name: completeQuestStage
+        args:
+          id: songOfWitnesses
+          stageId: talkToElder
+      - name: revealQuestStage
+        args:
+          id: songOfWitnesses
+          stageId: talkToNightOwl
+      - name: addStepLog
+        args:
+          msg: "The Elder told you to seek the Night Owl in Dreams."
+      - name: closeDialogue
+
+  - topicId: quest:songOfWitnesses
+    text: |
+      Maeve trembles.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args:
+              id: songOfWitnesses
+              type: side
+          - name: questStageComplete
+            args:
+              id: songOfWitnesses
+              stageId: talkToElder
+          - name: questStageNotComplete
+            args:
+              id: songOfWitnesses
+              stageId: talkToNightOwl
+
+  - topicId: quest:songOfWitnesses
+    text: |
+      "Dreams is a crack in the road more than a town."
+
+      "Find the Night Owl. He owes the City more than coin. He’ll listen if you speak of sisters and circles."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: songOfWitnesses
+              type: side
+          - name: questStageComplete
+            args:
+              id: songOfWitnesses
+              stageId: talkToElder
+          - name: questStageNotComplete
+            args:
+              id: songOfWitnesses
+              stageId: talkToNightOwl
+
+  - topicId: powerPlant:letterWriter_elder
+    text: |
+      "You need help writing a letter to Amie?"
+
+      The Elder nods slowly, considering.
+
+      "I can write it for you. But it won't be fancy."
+
+      He turns and looks at his shadow.
+
+      The shadow shrugs.
+
+      "If you want fancy, you'll have to find someone else."
+    acceptButtonText: "Ask him to write it"
+    effect:
+      - name: transmuteItem
+        args:
+          from: arnieLetter_draft
+          to: arnieLetter_plain
+          fromCount: 1
+          toCount: 1
+          okMsg: "The Elder writes a plain letter for Arnie."
+          failMsg: "You need a draft letter first."
+      - name: completeQuestStage
+        args: { id: powerPlantFuelRods, stageId: getLetterWritten }
+      - name: closeDialogue
+
+  - topicId: elder:breachIntro
+    text: |
+      "This is a Death Warrant, signed by the Church itself."
+
+      His shadow leans in.
+
+      "I wonder how much the price on your head is."
+
+      His shadow chuckles.
+
+      "I would never turn you in.  You helped the town."
+
+      The Elder sighs.
+
+      "But I'm sure that they would try and tempt me with silver."
+
+      The Elder spits. 
+
+      His shadow spits.
+
+      "Maybe you should go and talk to the High Priest about it."
+
+    acceptButtonText: "Where do I find them?"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: inventoryAtLeast
+            args: { item: photograph, count: 1 }
+          - name: inventoryAtLeast
+            args: { item: deathContract, count: 1 }
+          - name: flagFalse
+            args: { id: elder.breachIntroSeen }
+    effect:
+      - name: setFlag
+        args: { id: elder.breachIntroSeen, value: true }
+      - name: addStepLog
+        args:
+          msg: "The Elder seems like he knows about your past."
+
+  - topicId: elder:breachIntro
+    text: |
+      "The High Priests are in the Mountains and the Swamp."
+
+      His shadow points vaguely North and South.
+
+      "They may have placed wards and barriers to keep you out."
+
+      His shadow nods enthusiastically.
+
+      "Probably at the same time they put the Death Warrant on your head."
+
+      His shadow rubs its chin.
+
+      "There is no alternative to crawling into the mouth of the dragon if you want the warrant lifted."
+
+      His shadow grins.
+
+      "If you were to send a strike team, to breach the barriers, you might be able to get to them."
+
+      "Take a moment to consider your options, and let me know which barrier you wish to breach first."
+
+      His shadow shakes its head, slowly.
+
+      "I have a feeling that you won't be able to speak with BOTH of the High Priests."
+
+    acceptButtonText: "I'll think about it"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: flagTrue
+            args: { id: elder.breachIntroSeen }
+    effect:
+      - name: closeDialogue
+
+  - topicId: questOffer:swampBreach
+    text: |
+      "One of the High Priests is in the swamp," the Elder says.
+
+      His shadow points South.
+
+      "They've placed wards on the barrier down there, to keep you out.  You will need to send a strike team to breach it."
+
+      He scrubs his face with his hands.
+
+      "The memories in the swamp are trickery and full of lies, magic, and deceit."
+
+      He turns and looks to his shadow.  They confer for a long moment.
+
+      "You will NOT be able to speak with BOTH priests, only one. Choose wisely."
+
+    acceptButtonText: "Accept: Breach the Swamp"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: flagTrue
+            args: { id: elder.breachIntroSeen }
+          - name: questNotActive
+            args: { id: swampBreach, type: main }
+          - name: questNotCompleted
+            args: { id: swampBreach, type: main }
+    effect:
+      - name: setFlag
+        args: { id: elder.swampBreach.proprietyShortcut, value: false }
+      - name: addQuest
+        args: { id: swampBreach }
+      - name: addStepLog
+        args:
+          msg: "Accepted quest: Breach the Swamp."
+      - name: closeDialogue
+
+  - topicId: questOffer:mountainBreach
+    text: |
+      "One of the High Priests is in the mountains," the Elder says.
+
+      His shadow points North.
+
+      "They've placed wards on the barrier up there, to keep you out.  You will need to send a strike team to breach it."
+
+      He scrubs his face with his hands.
+
+      "The memories in the mountains are strong and devout, full of zealotry, faith, and fanaticism."
+
+      He turns and looks to his shadow.  They confer for a long moment.
+
+      "You will NOT be able to speak with BOTH priests, only one. Choose wisely."
+
+    acceptButtonText: "Accept: Breach the Mountain"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: flagTrue
+            args: { id: elder.breachIntroSeen }
+          - name: questNotActive
+            args: { id: mountainBreach, type: main }
+          - name: questNotCompleted
+            args: { id: mountainBreach, type: main }
+    effect:
+      - name: setFlag
+        args: { id: elder.mountainBreach.proprietyShortcut, value: false }
+      - name: addQuest
+        args: { id: mountainBreach }
+      - name: addStepLog
+        args:
+          msg: "Accepted quest: Breach the Mountain."
+      - name: closeDialogue
+
+  - topicId: quest:breachInProgress
+    text: |
+      His shadow regards you with suspicion.
+
+      "You seem remarkably unconcerned."
+
+      His shadow covers its ears.
+
+      "You've made other arrangements, haven't you? No. Don't tell me. I want no part of it."
+
+      His shadow points South.
+
+      "Whatever you've arranged, it will only get you INTO the barrier. You must still break it before you can reach the High Priest."
+    acceptButtonText: "I know a guy."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: hasTag
+            args: { id: breachWithoutOfficerCommand }
+          - name: questActive
+            args: { id: swampBreach, type: main }
+          - name: barrierNotCleared
+            args: { barrierId: swampRing }
+    effect:
+      - name: setFlag
+        args: { id: elder.swampBreach.proprietyShortcut, value: true }
+      - name: completeQuest
+        args: { id: swampBreach }
+      - name: addStepLog
+        args:
+          msg: "Maeve accepted your other arrangement. You can enter the swamp barrier yourself, but all five tiles remain to be cleansed."
+      - name: closeDialogue
+
+  - topicId: quest:breachInProgress
+    text: |
+      His shadow regards you with suspicion.
+
+      "You seem remarkably unconcerned."
+
+      His shadow covers its ears.
+
+      "You've made other arrangements, haven't you? No. Don't tell me. I want no part of it."
+
+      His shadow points North.
+
+      "Whatever you've arranged, it will only get you INTO the barrier. You must still break it before you can reach the High Priest."
+    acceptButtonText: "I know a guy."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: hasTag
+            args: { id: breachWithoutOfficerCommand }
+          - name: questActive
+            args: { id: mountainBreach, type: main }
+          - name: barrierNotCleared
+            args: { barrierId: mountainRing }
+    effect:
+      - name: setFlag
+        args: { id: elder.mountainBreach.proprietyShortcut, value: true }
+      - name: completeQuest
+        args: { id: mountainBreach }
+      - name: addStepLog
+        args:
+          msg: "Maeve accepted your other arrangement. You can enter the mountain barrier yourself, but all five tiles remain to be cleansed."
+      - name: closeDialogue
+
+  - topicId: quest:breachInProgress
+    text: |
+      "I don't have any advice beyond what I've already told you, come back when you've breached the swamp."
+    condition:
+      name: questActive
+      args: { id: swampBreach, type: main }
+
+  - topicId: quest:breachInProgress
+    text: |
+      "I don't have any advice beyond what I've already told you, come back when you've breached the mountain."
+    condition:
+      name: questActive
+      args: { id: mountainBreach, type: main }
+
+  - topicId: questTurnIn:swampBreach
+    text: |
+      "So you've done it, the swamp barrier is down."
+
+      The Elder lets out a long breath.
+
+      "Before you go murdering the Priest, and I know you will, remember this: the other Priest is waiting for you in the mountain."
+
+      His shadow nods solemnly.
+
+      "But the other High Priest will escape."
+
+      His shadow looks away.
+
+      "The High Priests have Memories that will be of use to you.  You must choose which to pursue."
+
+      His shadow sighs.
+
+      "It's a heavy choice, but I know you will make it."
+    acceptButtonText: "Report the Breach"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: swampBreach, type: main }
+          - name: barrierCleared
+            args: { barrierId: swampRing }
+    effect:
+      - name: completeQuest
+        args: { id: swampBreach }
+      - name: addStepLog
+        args:
+          msg: "You reported the swamp breach to the Elder."
+      - name: closeDialogue
+
+  - topicId: questTurnIn:mountainBreach
+    text: |
+      "So you've done it, the mountain barrier is down."
+
+      The Elder lets out a long breath.
+
+      "Before you go murdering the Priest, and I know you will, remember this: the other Priest is waiting for you in the swamp."
+
+      His shadow nods solemnly.
+
+      "But the other High Priest will escape."
+
+      His shadow looks away.
+
+      "The High Priests have Memories that will be of use to you.  You must choose which to pursue."
+
+      His shadow sighs.
+
+      "It's a heavy choice, but I know you will make it."
+    acceptButtonText: "Report the Breach"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: mountainBreach, type: main }
+          - name: barrierCleared
+            args: { barrierId: mountainRing }
+    effect:
+      - name: completeQuest
+        args: { id: mountainBreach }
+      - name: addStepLog
+        args:
+          msg: "You reported the mountain breach to the Elder."
+      - name: closeDialogue
+
+  - topicId: aDeeperDeath_start
+    text: |
+      "Conversation with the High Priest went poorly I take it?"
+
+      His shadow draws a finger across its throat.
+
+      "I should have expected as much, but I have an alternative idea."
+
+      His shadow perks up.
+
+      "In the Silver City," he makes an incredibly rude gesture, "there is a Low Priest who owes me a favor."
+
+      He digs around in his robes and pulls out a silver pass.
+
+      "This pass will get you into the Temple District. Tell the Low Priest that Maeve is calling in the favor."
+    acceptButtonText: "Take the pass"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: questNotActive
+            args: { id: aDeeperDeath, type: main }
+          - name: questNotCompleted
+            args: { id: aDeeperDeath, type: main }
+    effect:
+      - name: addQuest
+        args: { id: "aDeeperDeath" }
+      - name: giveItem
+        args: { item: "silverTemplePass", count: 1 }
+      - name: revealQuestStage
+        args: { id: "aDeeperDeath", stageId: "speakToLowPriest" }
+      - name: addStepLog
+        args:
+          msg: "The Elder gave you a Silver Temple Pass to speak with the Low Priest in the Silver City."
+      - name: closeDialogue
+
+  - topicId: elderRewards
+    text: |
+      Maeve isn't around to talk this time.
+
+      But his shadow greets you warmly.
+
+      His shadow stretches out a hand, and reaches for your Perspective.
+
+      It pulls back, and produces three items.
+
+      It gestures that you can only take one in trade.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: inventoryAtLeast
+            args: { item: perspective, count: 1 }
+          - name: flagFalse
+            args: { id: elder.elderRewards.rewardClaimed }
+    choices:
+      - label: "Take the Telescope"
+        effect:
+          - name: removeItem
+            args: { item: perspective, count: 1 }
+          - name: giveGear
+            args: { gearId: telescope }
+          - name: setFlag
+            args: { id: elder.elderRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You traded Perspective to Maeve's Shadow for a telescope." }
+          - name: closeDialogue
+
+      - label: "Take the Plumb Line"
+        effect:
+          - name: removeItem
+            args: { item: perspective, count: 1 }
+          - name: giveGear
+            args: { gearId: plumbLine }
+          - name: setFlag
+            args: { id: elder.elderRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You traded Perspective to Maeve's Shadow for a plumb line." }
+          - name: closeDialogue
+
+      - label: "Take the Memory Journal"
+        effect:
+          - name: removeItem
+            args: { item: perspective, count: 1 }
+          - name: giveGear
+            args: { gearId: memoryJournal }
+          - name: setFlag
+            args: { id: elder.elderRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You traded Perspective to Maeve's Shadow for a memory journal." }
+          - name: closeDialogue
+
+  - topicId: elderRewards
+    text: |
+      The shadow nods.
+    condition:
+      name: flagTrue
+      args: { id: elder.elderRewards.rewardClaimed }
+
+  - topicId: elder:cosmicMail
+    text: |
+      Maeve does not speak.
+
+      His shadow leans over and offers you a letter.
+
+      The envelope is heavy. Far heavier than it should be.
+    acceptButtonText: "Take the Cosmic Envelope"
+    effect:
+      - name: giveItem
+        args: { item: cosmicEnvelope, count: 1 }
+      - name: addStepLog
+        args: { msg: "You received 1 × Cosmic Envelope." }
+      - name: closeDialogue
+
+  - topicId: elder:highCorruption
+    text: |
+      Maeve’s shadow shakes his head.
+
+      The shadow dances across the walls, and paints a Twisted Hunt.
+
+      The shadow splits, and you see your own silhouette dancing.
+
+      The needle tears into your skin, and pieces of your silhouette start to fall away.
+
+      They are sewn into cloth, and the cloth is shaped a fine garment.  Tailored of you, to fit you.
+
+      You know what you'll need to wear. 
+
+      Or your Hunts will be Twisted.
+
+  - topicId: quest:atrophicDiplomacyIntro_elder
+    text: |
+      His shadow perks up, forms a flag on the wall and salutes it.
+
+      “You’ve been surviving,” Maeve says. “And you’ve been… effective.”
+
+      “But if you’re going to move through towns without burning them down,
+      you need to learn what leaders learn.”
+
+      He gestures at the homes behind him.
+
+      “I have constituents. People who cannot fight like you fight.  People who you'd never bother to speak to."
+
+      “We all have our responsibilities.”
+
+      He pauses.
+
+      “It's time to learn about some of yours”
+
+      “Unfortunately, some of the memories were used to build an Office for the Church."
+
+      His shadow scowls.
+
+      “Go to that Office, and see if you can recover what was lost, so that you can learn about the burden of leadership.”
+
+      "I want you to want to help us, but I also want you to understand why we need help."
+    acceptButtonText: "I’ll go."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: atrophicDiplomacyIntro, type: main }
+          - name: questStageNotComplete
+            args: { id: atrophicDiplomacyIntro, stageId: talkToElder }
+          - name: lurkerNotDefeated
+            args: { id: atrophicPriest }
+    effect:
+      - name: completeQuestStage
+        args: { id: atrophicDiplomacyIntro, stageId: talkToElder }
+      - name: revealQuestStage
+        args: { id: atrophicDiplomacyIntro, stageId: recoverDiplomacy }
+      - name: addStepLog
+        args:
+          msg: "The Elder sent you to the Atrophic Sanctum (5,-3)."
+      - name: closeDialogue
+
+  - topicId: quest:atrophicDiplomacyIntro_elder
+    text: |
+      Maeve’s eyes narrow slightly.
+
+      “You have already claimed the memories of Administration.”
+
+      His shadow grins, delighted.
+
+      “Then we can talk about something else now.”
+
+      “Diplomacy.”
+
+      “Good.”
+
+      “What you need now is not more power, it’s understanding what power costs once a town starts depending on you.”
+
+      “I’ll show you how to use it.”
+    acceptButtonText: "What about Diplomacy?"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: atrophicDiplomacyIntro, type: main }
+          - name: questStageNotComplete
+            args: { id: atrophicDiplomacyIntro, stageId: talkToElder }
+          - name: lurkerDefeated
+            args: { id: atrophicPriest }
+    effect:
+      - name: completeQuestStage
+        args: { id: atrophicDiplomacyIntro, stageId: talkToElder, suppressModal: true }
+
+      - name: revealQuestStage
+        args: { id: atrophicDiplomacyIntro, stageId: recoverDiplomacy }
+      - name: completeQuestStage
+        args: { id: atrophicDiplomacyIntro, stageId: recoverDiplomacy, suppressModal: true }
+
+      - name: revealQuestStage
+        args: { id: atrophicDiplomacyIntro, stageId: reportBack }
+
+      - name: addStepLog
+        args:
+          msg: "You’ve already cleared the Atrophic Sanctum. Return to the Elder to learn Diplomacy."
+      - name: closeDialogue
+
+  - topicId: quest:atrophicDiplomacyIntro_reminder
+    text: |
+      Maeve’s shadow draws a little map on the wall: a crooked line southeast, then a box.
+
+      “An Office,” Maeve says, tired.
+
+      “The Church didn’t just build temples with Memories. They built Desks. Ledgers. Rules.”
+
+      “The Office is in the South East.”
+
+      “If you find a Memory there, bring it back to me.”
+
+      His shadow looks at him, and raises an eyebrow.
+
+      “I want you to want to help us, but I also want you to understand what that means."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: atrophicDiplomacyIntro, type: main }
+          - name: questStageComplete
+            args: { id: atrophicDiplomacyIntro, stageId: talkToElder }
+          - name: questStageNotComplete
+            args: { id: atrophicDiplomacyIntro, stageId: reportBack }
+          - name: lurkerNotDefeated
+            args: { id: atrophicPriest }
+
+  - topicId: questTurnIn:atrophicDiplomacyIntro
+    text: |
+      "The people here, they just want food and wood to keep their hearths burning."
+
+      "But once you start giving them those things, they want more."
+
+      "They will come to rely on you, and in return your Influence over them will grow."
+
+      "This is not one sided, they will provide you with belief in you, and we both know how powerful belief can be."
+
+      "But if you miss a single payment, if you fail to meet their needs just once, they will turn on you. They will resent you. They will stop believing in you."
+
+      "And you'll be starting over from scratch, come talk to me again when you wear the face of a Diplomat and we can Negotiate Terms."
+
+      "I like you, I hope you know that, but I have to do what's right for the people."
+
+      "Most importantly, while the needs of the people in Threshold are simple, the needs of the people in other towns will be more complex."
+
+      "Make sure you are aware of what their demands will cost you, and what you will provide in return, before you enter into any agreements."
+    acceptButtonText: "Understood."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: questActive
+            args: { id: atrophicDiplomacyIntro, type: main }
+          - name: lurkerDefeated
+            args: { id: atrophicPriest }
+    effect:
+      - name: revealQuestStage
+        args: { id: atrophicDiplomacyIntro, stageId: recoverDiplomacy }
+      - name: completeQuestStage
+        args: { id: atrophicDiplomacyIntro, stageId: recoverDiplomacy, suppressModal: true }
+
+      - name: revealQuestStage
+        args: { id: atrophicDiplomacyIntro, stageId: reportBack }
+      - name: completeQuestStage
+        args: { id: atrophicDiplomacyIntro, stageId: reportBack, suppressModal: true }
+
+      - name: completeQuest
+        args: { id: atrophicDiplomacyIntro }
+
+      - name: addStepLog
+        args:
+          msg: "Maeve warned you: diplomacy earns Influence — and at high Influence, upkeep becomes permanent."
+      - name: closeDialogue
+
+  - topicId: questOffer:firstGolemWarElder
+    text: |
+      "Hordes have been marching in the desert, in circles."
+
+      His shadow draws a circle on the wall, and marches a little figure around it.
+
+      "I'm cracking down, there has also been a rash of assassinations, some thwarted, some successful."
+
+      His shadow draws a line through the circle, and a little figure lying on the ground.
+
+      "I don't know if it's related, but while you investigate the Desert, I'm going to lock the town down and remove any... unsavory elements that might be involved."
+
+      "Hopefully they don't have too strong a foothold yet, I can't imagine they could without outside assistance, but I want to be sure."
+    acceptButtonText: "I'll investigate."
+    effect:
+      - name: setFlag
+        args: { id: elder.crackdownAssassinations, value: true }
+
+      - name: addQuest
+        args: { id: firstGolemWar }
+
+      - name: revealQuestStage
+        args: { id: firstGolemWar, stageId: firstHalfFirstFour }
+
+      - name: addStepLog
+        args:
+          msg: "Maeve spoke of marching circles. Follow the riddle: the first half of the first four."
+      - name: closeDialogue
+
+  - topicId: questTurnIn:firstGolemWarElder
+    text: |
+      "I never trusted the Body Smith."
+
+      His shadow becomes a myriad of little figures, marching in circles, and then collapsing into a heap.
+
+      "I trust you, though.  I don't know what our next step is going to be, only someone keyed into the otherside would know."
+
+      His shadow winks at you.
+
+      "Tell me what you learned from the Maker you defeated, and I'll see if I can help you translate the Memory into something useful."
+    acceptButtonText: "Tell him about the Body Smith"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: flagTrue
+            args: { id: elder.crackdownAssassinations }
+          - name: questActive
+            args: { id: firstGolemWar, type: main }
+          - name: questStageComplete
+            args: { id: firstGolemWar, stageId: breakThePattern }
+          - name: questStageNotComplete
+            args: { id: firstGolemWar, stageId: reportToPatron }
+    effect:
+      - name: completeQuestStage
+        args: { id: firstGolemWar, stageId: reportToPatron }
+
+      - name: completeQuest
+        args: { id: firstGolemWar }
+
+      - name: addStepLog
+        args:
+          msg: "You reported the broken pattern back to Maeve."
+      - name: closeDialogue
+
+  - topicId: questTurnIn:shadyNoteIntro
+    text: |
+      "No, I didn't send for you."
+
+      Maeve goes rigid.  He falls to the floor convulsing.
+
+      You think he might bite his own tongue off.
+
+      Maeve's shadow looms on the wall, and all the light drowns.
+
+      The light is suffocating.
+
+      Is Maeve suffocating?
+
+      Are you?
+
+      Choking noises rise from Maeve, and then he goes still.
+
+      Tendrils of the shadow peel away, and snake through a desk drawer.
+
+      A note crawls through the air, and hovers in front of you.
+    acceptButtonText: "Take the note"
+    effect:
+      - name: completeQuestStage
+        args: { id: shadyNoteIntro, stageId: talkToElder }
+
+      - name: completeQuest
+        args: { id: shadyNoteIntro }
+
+      - name: addStepLog
+        args:
+          msg: "Maeve's shadow gave you a folded note."
+      - name: closeDialogue
+
+  - topicId: elder:fits
+    text: |
+      "Sometimes it happens like that."
+
+      Maeve forces a smile, but it doesn't reach his eyes.
+
+      "Some people have it a lot worse and I try not to complain, but I guess I just have a weak constitution."
+
+      His shadow shrugs.
+
+      "It's funny though, it didn't start happening until..."
+
+      "Hmm, when was that, exactly?"
+
+      His shadow looks at him, and then back at you.
+
+      "I remember it didn't happen when I was younger, but I can't remember when it started."
+
+      "Probably around the time my wife passed, but you know how it is with widowers."
+
+      "Still, the town needs me, so I just have to power through."
+
+      His shadow nods.
+
+      Maeve gives a weak smile.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: questCompleted
+            args: { id: shadyNoteIntro, type: main }
+
+  - topicId: hollowPage1:maeve
+    text: |
+      The first Hollow page shifts.
+
+      A woman lies beneath a tangle of blankets.
+
+      "Maeve..."
+
+      "My shadow."
+
+    acceptButtonText: "Eavesdrop through the page"
+    hollowConversationId: "hollow-maeve-rose-shadow"
+
+  - topicId: dev:multiSpeakerSmoke
+    sequence:
+      - id: maeveOpens
+        speaker: elder
+        text: |
+          Smoke test · Maeve is talking. Her portrait should be visible.
+        buttonText: "Let Rynn interrupt"
+      - id: rynnInterrupts
+        speaker: healer
+        text: |
+          Smoke test · Rynn interrupts. The portrait and name must change to Rynn.
+        buttonText: "Let Maeve respond"
+      - id: maeveReplies
+        speaker: elder
+        text: |
+          Smoke test · Maeve responds. Her portrait and name must return.
+        choices:
+          - label: "Ask Rynn for the last word"
+            nextStepId: rynnLastWord
+          - label: "Finish the smoke test"
+            nextStepId: end
+      - id: rynnLastWord
+        speaker: healer
+        text: |
+          Smoke test · Rynn gets the last word. Choose Done to close.
+        buttonText: "Done"
+
+  - topicId: quorum:dayDream_maeve
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: quorum.dayDream.anthony }
+          - name: flagTrue
+            args: { id: quorum.dayDream.monica }
+    text: |
+      "In Dreams? I can't possibly..."
+
+      His shadow fills the space. Fills the room.
+
+      Maeve's eyes flicker, and he chokes out the words.
+
+      "Yes, I'll be there."
+    acceptButtonText: "Give the Day Dream"
+    effect:
+      - name: removeItem
+        args: { item: dayDream, count: 1 }
+      - name: setFlag
+        args: { id: quorum.dayDream.maeve, value: true }
+      - name: addStepLog
+        args:
+          msg: "You gave Maeve a Day Dream."
+      - name: addQuest
+        args: { id: theQuorum }
+      - name: closeDialogue
+
+  - topicId: quorum:dayDream_maeve
+    condition:
+      name: or
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: quorum.dayDream.anthony }
+          - name: flagFalse
+            args: { id: quorum.dayDream.monica }
+    text: |
+      "In Dreams? I can't possibly..."
+
+      His shadow fills the space. Fills the room.
+
+      Maeve's eyes flicker, and he chokes out the words.
+
+      "Yes, I'll be there."
+    acceptButtonText: "Give the Day Dream"
+    effect:
+      - name: removeItem
+        args: { item: dayDream, count: 1 }
+      - name: setFlag
+        args: { id: quorum.dayDream.maeve, value: true }
+      - name: addStepLog
+        args:
+          msg: "You gave Maeve a Day Dream."
+      - name: closeDialogue
+
+  - topicId: quorum:waiting
+    text: |
+      "No. Not for years. Not since Rose..."

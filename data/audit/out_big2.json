@@ -1,0 +1,522 @@
+[
+  {
+    "en": "Two occupants must be checked out.",
+    "zh": "两名占用者必须核销。"
+  },
+  {
+    "en": "Three occupants must be checked out.",
+    "zh": "三名占用者必须核销。"
+  },
+  {
+    "en": "Five occupants must be checked out.",
+    "zh": "五名占用者必须核销。"
+  },
+  {
+    "en": "Dear brother, though you may think yourself secure in this life, in the past you are as vulnerable as I am.",
+    "zh": "亲爱的兄弟，你或以为自己此生安稳无虞，可在过去，你与我一样脆弱。"
+  },
+  {
+    "en": "This should not happen: Alias anchor was not resolved?",
+    "zh": ""
+  },
+  {
+    "en": "This should not happen, please report a bug.",
+    "zh": ""
+  },
+  {
+    "en": "My brother won't even flinch, seek your vengeance with the zealot in the Mountains.",
+    "zh": "我的兄弟连眼都不会眨一下。去群山之中，随那位狂信者一同寻你的复仇。"
+  },
+  {
+    "en": "Me or my sister, we are one and the same, the earth will be watered.",
+    "zh": "无论是我，还是我的姊妹，我们本为一体。大地终将被浇灌。"
+  },
+  {
+    "en": "But let it be watered with her blood, not mine.",
+    "zh": "但要浇灌它的，是她的血，而非我的。"
+  },
+  {
+    "en": "Only an Ontologist can remain coherent enough to enter.",
+    "zh": "唯有存在学家能维持足够的清明，踏入其中。"
+  },
+  {
+    "en": "Only Landed Gentry can harden their hearts enough to enter this place.  The weak fall to charity.",
+    "zh": "唯有有产乡绅能把心肠硬到足以进入此地。孱弱者则沦为慈善的施舍。"
+  },
+  {
+    "en": "Those that associate with riffraff need not apply. Only those that have chosen The True Viable Path may enter the Country Club.",
+    "zh": "与下流之徒往来者不必申请。唯有选择了「真正可行之路」者，方可进入乡间俱乐部。"
+  },
+  {
+    "en": "And I ask, and I ask, and I ask again!",
+    "zh": "我问，我问，我再问！"
+  },
+  {
+    "en": "And we answer, and we answer, and we answer again!",
+    "zh": "我们答，我们答，我们再三作答！"
+  },
+  {
+    "en": "And who do I ask, and who do I ask!?",
+    "zh": "可我该问谁，我该问谁！？"
+  },
+  {
+    "en": "And on this day we see a stranger!",
+    "zh": "而就在今日，我们见到了一个陌生人！"
+  },
+  {
+    "en": "Usually you probably shouldn't be in places you are, but I mean what can you do.  You can't just run around without a identification.",
+    "zh": "通常你本不该出现在你所在之处，可你又能如何。总不能没有身份证明就四处乱走。"
+  },
+  {
+    "en": "Priest: unlock right earned.",
+    "zh": "祭司：已获得解锁权限。"
+  },
+  {
+    "en": "An electric shock courses through you as you enter the dungeon.  Your nerves are severed.  Your AGI is reduced to 1.",
+    "zh": "电流贯穿全身，自你踏入地牢的那一刻。你的神经被切断。AGI 降至 1。"
+  },
+  {
+    "en": "A powerful force rips through you as you enter the dungeon.  Your skin is torn away.  Your DEF is reduced to 1.",
+    "zh": "一股蛮力撕开你的躯体，就在你踏入地牢之时。你的皮肉被剥离。DEF 降至 1。"
+  },
+  {
+    "en": "Something rips at your soul as you step into the First Pass. Your MEVA is reduced to 1.",
+    "zh": "你步入门隘之际，有什么撕扯着你的灵魂。MEVA 降至 1。"
+  },
+  {
+    "en": "Only a skilled Wizard can maintain flight at this altitude.",
+    "zh": "唯熟稔的巫师才能在此高度维持飞行。"
+  },
+  {
+    "en": "Rynn has not remembered the way here yet.",
+    "zh": "琳仍未想起通往此处的路。"
+  },
+  {
+    "en": "Where every smile costs extra.",
+    "zh": "这里的每一个笑容都要另收费。"
+  },
+  {
+    "en": "Where the women scrub their porches, to prove they have no valuables.",
+    "zh": "这里的女人们在门前台阶上反复擦洗，以证明自己并无值钱之物。"
+  },
+  {
+    "en": "Ever notice how wealth only ever moves in one direction?",
+    "zh": "你可曾留意，财富向来只朝一个方向流动？"
+  },
+  {
+    "en": "Faith is free everywhere else, so why not here?",
+    "zh": "别处的信仰皆不收费，此处又凭什么？"
+  },
+  {
+    "en": "A mute guard bars your way. He shakes his head. A sign around his neck makes you realize you won't be able to bribe him.",
+    "zh": "一名哑巴卫兵拦下你的去路。他摇了摇头。他颈上挂着的牌子让你明白，收买他无望。"
+  },
+  {
+    "en": "The voice in your head draws a thin red line to the enemy, and you follow it.",
+    "zh": "脑中的声音牵出一条细红线，直指敌人，你循着它而去。"
+  },
+  {
+    "en": "New jobs unlocked: Diplomat, Accountant, Flesh Merchant, Knight.",
+    "zh": "已解锁新职业：外交官、会计、血肉商人、骑士。"
+  },
+  {
+    "en": "Another Cosmic Postman arrives, as if your nonexistence required a signature.",
+    "zh": "又一名宇宙邮差到来，仿佛你的不存在也需要签收。"
+  },
+  {
+    "en": "A thunderous chant freezes you in place!",
+    "zh": "雷般的咏唱将你钉在原地！"
+  },
+  {
+    "en": "Terror grips your soul!",
+    "zh": "恐惧攫住了你的灵魂！"
+  },
+  {
+    "en": "Pure Anchor learned: Spore Anchor respawns no longer require Mycelium.",
+    "zh": "已习得纯净锚点：孢子锚点的重生不再需要菌丝。"
+  },
+  {
+    "en": "The Destroying Angel kills you.",
+    "zh": "毁灭天使将你杀死。"
+  },
+  {
+    "en": "Someone in the waiting room bites you. You have rabies.",
+    "zh": "等候室里有人咬了你。你染上了狂犬病。"
+  },
+  {
+    "en": "New jobs unlocked: Witch Hunter, Fleshsmith, Miner, Blacksmith.",
+    "zh": "已解锁新职业：猎巫人、血肉匠、矿工、铁匠。"
+  },
+  {
+    "en": "The Ecclesial Loyalist's attack scratches your soul. A burning fever takes hold, making you feel more and more feral.",
+    "zh": "教会的忠贞者一击划伤你的灵魂。灼热的高烧攫住你，令你愈发野性难驯。"
+  },
+  {
+    "en": "The Ecclesial Loyalist delivers the company's 'Early Retirement Plan.' It feels warm, but when the warmth fades, so do you.",
+    "zh": "教会的忠贞者送达了公司的「提前退休计划」。它带来一阵暖意，而暖意褪去时，你也随之消散。"
+  },
+  {
+    "en": "The Ecclesial Scientist sedates you with whatever they are keeping the Giants sedated with.  The dose might have been a little high.",
+    "zh": "教会的科学家用麻醉巨人的那味药让你昏睡。剂量或许略高了些。"
+  },
+  {
+    "en": "The Surgeon sedates you thoroughly.  Perhaps too thoroughly...",
+    "zh": "外科医生将你彻底麻醉。彻底得过了头……"
+  },
+  {
+    "en": "The Pontifical Practitioner sedates you thoroughly.  Perhaps too thoroughly...",
+    "zh": "教皇的医者将你彻底麻醉。彻底得过了头……"
+  },
+  {
+    "en": "One can always find a battlefield if one looks hard enough.",
+    "zh": "只要看得够仔细，战场总是找得到的。"
+  },
+  {
+    "en": "A shrill neigh echoes!  Your blood runs cold as fear takes hold!",
+    "zh": "一声尖利的嘶鸣回荡！恐惧攫身，你的血凉了下去！"
+  },
+  {
+    "en": "Northfield is calm once more.",
+    "zh": "北野复归平静。"
+  },
+  {
+    "en": "Stillness returns to the desolate field.",
+    "zh": "荒芜的田野重归寂然。"
+  },
+  {
+    "en": "Death's Shadow dissolves into a smear of darkness on the air.",
+    "zh": "死亡的暗影化开，成为空中一抹污浊的黑。"
+  },
+  {
+    "en": "Birdsong returns. Somewhere, a squirrel weeps with relief.",
+    "zh": "鸟鸣重归。某处，一只松鼠因释然而泣。"
+  },
+  {
+    "en": "A sharp report rings out, the bounty hunter DISARMS you! Your gear hits the dirt.",
+    "zh": "一声脆响炸开，赏金猎人卸下了你的武器！你的装备坠入尘土。"
+  },
+  {
+    "en": "A sharp report rings out, the strike team DISARMS you! Your gear hits the dirt.",
+    "zh": "一声脆响炸开，突击队卸下了你的武器！你的装备坠入尘土。"
+  },
+  {
+    "en": "That was a pretty serious situation.",
+    "zh": "那情形可算相当严峻。"
+  },
+  {
+    "en": "The Cruel Magi traces a sigil on your skin. You ignite from within.",
+    "zh": "残酷的术士在你皮肤上描下一道符印。你自内里燃起。"
+  },
+  {
+    "en": "Reality tilts. Your thoughts skid sideways into confusion.",
+    "zh": "现实倾仄。你的思绪横滑，坠入混乱。"
+  },
+  {
+    "en": "A crown of flies settles on you. Your body starts to feel… disposable.",
+    "zh": "一顶苍蝇的王冠落在你身上。你的身体开始觉得……可有可无。"
+  },
+  {
+    "en": "Cruel Magi smiles and grants you a “blessing.” It feels warm, but when the warmth fades, so do you.",
+    "zh": "残酷的术士微笑，赐你一份「祝福」。它带着暖意，而暖意褪去时，你也随之消散。"
+  },
+  {
+    "en": "She looks at you like an insect pinned to velvet. Your muscles lock up.",
+    "zh": "她看你如同一只钉在天鹅绒上的虫。你的肌肉僵死。"
+  },
+  {
+    "en": "Cruel Magi tugs an invisible red thread inside you. Something tears open.",
+    "zh": "残酷的术士扯动你体内一根无形的红线。有什么被撕开了。"
+  },
+  {
+    "en": "A hush around you. Your golems fall silent, cut off from you.",
+    "zh": "四周寂然。你的魔像哑了声，与你断了联系。"
+  },
+  {
+    "en": "She hums a green note. Your blood answers by turning against you.",
+    "zh": "她低哼出一个绿色的音。你的血应声而起，反噬于你。"
+  },
+  {
+    "en": "Foam gathers at the edge of your control. Rage and fever bloom.",
+    "zh": "在你克制的边缘泛起白沫。愤怒与高热一并绽开。"
+  },
+  {
+    "en": "Your sense of balance is edited.",
+    "zh": "你的平衡感被改写了。"
+  },
+  {
+    "en": "A song of serpents coils in your veins. Your body rebels against you.",
+    "zh": "蛇的歌谣盘绕于你的血管。你的身体开始反叛。"
+  },
+  {
+    "en": "Flowers die in your shadow. Your strength withers like a cut stem.",
+    "zh": "花在你的影子里枯死。你的力量如被割断的茎秆般萎落。"
+  },
+  {
+    "en": "Cruelty Embodied traces a sigil on your skin. You ignite from within.",
+    "zh": "残酷的化身在你皮肤上描下一道符印。你自内里燃起。"
+  },
+  {
+    "en": "Cruelty Embodied smiles and grants you a “blessing.” It feels warm, but when the warmth fades, so do you.",
+    "zh": "残酷的化身微笑，赐你一份「祝福」。它带着暖意，而暖意褪去时，你也随之消散。"
+  },
+  {
+    "en": "Cruelty Embodied tugs an invisible red thread inside you. Something tears open.",
+    "zh": "残酷的化身扯动你体内一根无形的红线。有什么被撕开了。"
+  },
+  {
+    "en": "But I need more than myself this time.",
+    "zh": "但这一次，我所需的多过我自己。"
+  },
+  {
+    "en": "You recall a recipe whispered by the Drowned Patriarch beneath the lake...",
+    "zh": "你想起湖底那位溺亡先祖低语过的方子……"
+  },
+  {
+    "en": "A suppressed crack, your hands go numb. The hitman CLEANLY DISARMS you. Your gear hits the dirt.",
+    "zh": "一声闷响，你的双手发麻。杀手干净利落地卸下你的武器。你的装备坠入尘土。"
+  },
+  {
+    "en": "A muffled crack, your grip fails. The cleanup crew SURGICALLY DISARMS you. Your gear sinks into the muck.",
+    "zh": "一声闷响，你的握持失了力。清场队以手术般的精准卸下你的武器。你的装备沉入泥沼。"
+  },
+  {
+    "en": "They withdraw without a word. The contract dissolves in the swamp water.",
+    "zh": "他们一言不发地退去。契约在沼泽的水里化开。"
+  },
+  {
+    "en": "Precision fails. Payment denied. The swamp keeps its dead.",
+    "zh": "精准失效。酬金作废。沼泽留下它的死者。"
+  },
+  {
+    "en": "A stamped writ tears through the air! NULL-SEAL! Your golems go silent.",
+    "zh": "一纸盖印的文书破空而来！NULL-SEAL！你的魔像哑然。"
+  },
+  {
+    "en": "And unto the legion we march with our legion, and unto their deaths we die together.",
+    "zh": "我们随军团开赴军团，与他们一同赴死。"
+  },
+  {
+    "en": "They keep forgetting who you are.  You'll have to remind them again and again.",
+    "zh": "他们总是忘记你是谁。你得一遍又一遍地提醒他们。"
+  },
+  {
+    "en": "Merciful Magi lays a glowing hand on you. The warmth seeps deep, burning away everything she deems unclean.",
+    "zh": "慈悲的术士将一只发光的手覆在你身上。暖意渗入深处，将她认为不洁的一切烧尽。"
+  },
+  {
+    "en": "She softly corrects your thinking. Too softly. Your thoughts lose their footing.",
+    "zh": "她轻声纠正你的想法。轻得过分。你的思绪失了立脚之处。"
+  },
+  {
+    "en": "Merciful Magi whispers prayers meant for the dying. Your body begins to believe them.",
+    "zh": "慈悲的术士低声念着给将死之人的祷词。你的身体开始相信它们。"
+  },
+  {
+    "en": "She urges you to confront every failing, all at once, so you can heal properly.",
+    "zh": "她催你直面每一处缺失，一次性地，如此方能真正痊愈。"
+  },
+  {
+    "en": "Your body fights the cure as she watches, taking notes.",
+    "zh": "她在一旁注视、记录，你的身体正与这疗愈相抗。"
+  },
+  {
+    "en": "The Embodiment of Mercy lays a glowing hand on you. The warmth seeps deep, burning away everything she deems unclean.",
+    "zh": "慈悲的化身将一只发光的手覆在你身上。暖意渗入深处，将她认为不洁的一切烧尽。"
+  },
+  {
+    "en": "The Embodiment of Mercy whispers prayers meant for the dying. Your body begins to believe them.",
+    "zh": "慈悲的化身低声念着给将死之人的祷词。你的身体开始相信它们。"
+  },
+  {
+    "en": "A black seal snaps onto you.  NO CONTACT. Your golems lose the signal.",
+    "zh": "一道黑色的封印扣在你身上。NO CONTACT。你的魔像失去了信号。"
+  },
+  {
+    "en": "They vanish in practiced silence. A torn contract flutters to the ground, canceled.",
+    "zh": "他们在熟练的沉默中消失。一张撕开的契约飘落在地，已然作废。"
+  },
+  {
+    "en": "They retreat in practiced silence. The warrant flutters to the ground, voided.",
+    "zh": "他们在熟练的沉默中退去。一纸令状飘落在地，已然失效。"
+  },
+  {
+    "en": "Something inside you refuses to collapse.",
+    "zh": "你体内有什么拒绝崩塌。"
+  },
+  {
+    "en": "You inhale without meaning to. Something starts working through your blood.",
+    "zh": "你不自觉地吸了一口气。有什么开始在血里起作用。"
+  },
+  {
+    "en": "A dark cap unfurls behind your eyes.",
+    "zh": "一顶暗色的菌盖在你眼后展开。"
+  },
+  {
+    "en": "You understand, briefly, how small you are in the dark soil.",
+    "zh": "有一瞬，你明白了自己在暗土之中何其渺小。"
+  },
+  {
+    "en": "It stops being not quite a thing and becomes a thing you survived.",
+    "zh": "它不再是一件说不清的东西，而成了你熬过的一桩事。"
+  },
+  {
+    "en": "Usable only out of combat.",
+    "zh": "仅可在战斗外使用。"
+  },
+  {
+    "en": "Invalid Reality cap boost amount.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid Reality cap boost duration.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid tile kill quantity.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid movement step count.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid chance percent.",
+    "zh": ""
+  },
+  {
+    "en": "There is no current tile.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid Martyris death count.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid Martyris kill count.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid healing amount.",
+    "zh": ""
+  },
+  {
+    "en": "Indisposed has already been used. No one sings like you anymore.",
+    "zh": "「失神」已使用。再无人如你那般歌唱。"
+  },
+  {
+    "en": "Indisposed could not complete its respawn.",
+    "zh": ""
+  },
+  {
+    "en": "Indisposed could not credit all tile kills.",
+    "zh": ""
+  },
+  {
+    "en": "Till you all just disappear.",
+    "zh": "直到你们尽数消失。"
+  },
+  {
+    "en": "Invalid combo hit count.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid combo visible hit count.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid combo roll multiplier.",
+    "zh": ""
+  },
+  {
+    "en": "Stats too low for combo damage!",
+    "zh": "属性过低，无法造成连击伤害！"
+  },
+  {
+    "en": "Invalid combo minimum damage.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid combo chain configuration.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid Influence value.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid telemetry damage.",
+    "zh": ""
+  },
+  {
+    "en": "Not enough XP.",
+    "zh": "经验不足。"
+  },
+  {
+    "en": "Not enough HP.",
+    "zh": "生命值不足。"
+  },
+  {
+    "en": "Missing required items.",
+    "zh": "缺少必需物品。"
+  },
+  {
+    "en": "Invalid MP cost.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid treasure quantity.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid steal quantity.",
+    "zh": ""
+  },
+  {
+    "en": "Not usable in dungeons.",
+    "zh": "地牢内不可使用。"
+  },
+  {
+    "en": "This ability cannot be used on Lurkers.",
+    "zh": "此能力不可对潜伏者使用。"
+  },
+  {
+    "en": "This tile is not cleansed.",
+    "zh": "此地块尚未净化。"
+  },
+  {
+    "en": "Not enough MP.",
+    "zh": "法力值不足。"
+  },
+  {
+    "en": "Not usable in Officer mode.",
+    "zh": "军官模式下不可使用。"
+  },
+  {
+    "en": "Cruelty refuses to share credit with golems.",
+    "zh": "残酷拒绝与魔像分功。"
+  },
+  {
+    "en": "Quiet Work cannot be used on Lurkers.",
+    "zh": "「无声之作」不可对潜伏者使用。"
+  },
+  {
+    "en": "Brewed 1 Mega Potion from lake water. Poisoned.",
+    "zh": "以湖水酿成 1 瓶巨型药水。已下毒。"
+  },
+  {
+    "en": "Brewed 1 Mega Potion.",
+    "zh": "酿成 1 瓶巨型药水。"
+  },
+  {
+    "en": "Brewed 1 Mega Potion. Poisoned.",
+    "zh": "酿成 1 瓶巨型药水。已下毒。"
+  },
+  {
+    "en": "Distilled 1 Memory Fragment.",
+    "zh": "提炼出 1 枚记忆碎片。"
+  },
+  {
+    "en": "Time is already flowing.",
+    "zh": "时间已在流动。"
+  }
+]

@@ -1,0 +1,22 @@
+id: berserkerRage10x
+label: Berserker’s Strength (10×)
+description: "STR is multiplied tenfold."
+duration: 3600
+isPositive: true
+icon: ":berserker_rage10:"
+
+allowedJobs:
+  - Berserker
+
+onApply:
+  - action: scaleStats
+    stat: str
+    factor: 10
+  - action: log
+    text: "You lick the tattoo, and stick it on. STR x10."
+
+onExpire:
+  - action: restoreStats
+    stat: str
+  - action: log
+    text: "The terrifying frenzy burns out. Your body protests the strain."

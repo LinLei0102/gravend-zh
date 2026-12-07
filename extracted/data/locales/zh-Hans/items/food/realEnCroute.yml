@@ -1,0 +1,9 @@
+id: realEnCroute
+name: 真·酥皮鱼
+description: 一条裹着玉米面酥壳、淋了蜂蜜的鱼。尝起来格外“真”。
+category: consumable
+basePrice: 0
+use:
+- action: addStatus
+  statusId: realEnCroute
+  message: 吃完真·酥皮鱼后，现实感稍稍丰盈了一些。

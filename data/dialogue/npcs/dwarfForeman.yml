@@ -1,0 +1,590 @@
+npcId: dwarfForeman
+entries:
+  - topicId: dwarfQueen:greeting
+    text: |
+      The River Queen does not look up.
+
+      Not at you. Not at anyone.
+
+      A dwarf eventually approaches.
+
+      "The Queen is grateful to you for restoring her throne."
+
+      He pauses, and rubs his leather gloved hand on his smooth chin.
+
+      "She cannot hear you, or even see you for that matter, for you carry no silver dust. But she can feel you, and she is grateful."
+
+      He proffers a small, oilcloth bundle.
+
+      "She wants you to have this, it is a lantern, and a symbol of her gratitude."
+
+      "Return with silver dust, and she may have more to offer you."
+    acceptButtonText: "Accept the lantern"
+    condition:
+      name: gearNotOwned
+      args: { gearId: miningLantern }
+    effect:
+      - name: giveGear
+        args: { gearId: miningLantern }
+      - name: addStepLog
+        args:
+          msg: "The River Queen's envoy gave you the Miner's Lantern."
+      - name: closeDialogue
+  - topicId: dwarfQueen:greeting
+    text: |
+      The River Queen does not look up.
+
+      Not at you. Not at anyone.
+
+      A long moment passes, and the hall seems to decide you are not worth its echo.
+
+      (A dwarf nearby whispers: "Bring silver dust if you want her to hear you.")
+    condition:
+      name: inventoryLessThan
+      args: { item: silverDust, count: 1 }
+
+  - topicId: dwarfQueen:greeting
+    text: |
+      "Speak."
+    condition:
+      name: inventoryAtLeast
+      args: { item: silverDust, count: 1 }
+
+  - topicId: dwarfQueen:audience
+    text: |
+      Her eyes flick to the silver dust.
+
+      "That is from outside the Barrier," she says, voice low and rough. "I'm not mad."
+
+      She stands, and the hall seems to grow still. "Everyone else is probably furious with you, for breaking the Barrier. But I understand."
+
+      "I understand Obsession. I understand Duty. I understand Sacrifice."
+
+      She stares at her hands. "I will help you to turn that dust into coin, if you will help me."
+
+      "But of course you have to be willing to spend money to make money. (You will need to invest 30 silver, the currency not Dust, to get started.)"
+    acceptButtonText: "Hear her out"
+    condition:
+      name: flagFalse
+      args: { id: dwarfQueen.heardOut }
+    effect:
+      - name: setFlag
+        args: { id: dwarfQueen.heardOut, value: true }
+
+  - topicId: dwarfQueen:audience
+    text: |
+      "Here is the simple version," she says.
+
+      "Bring me thirty silver coins. Not silver dust. Coins."
+
+      "I use the silver to move favors, names, transport, and records. The dust is the leverage. The coin is what makes leverage matter."
+
+      "When you are ready, ask me about investing."
+    acceptButtonText: "I understand"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: dwarfQueen.heardOut }
+          - name: flagFalse
+            args: { id: dwarfQueen.invested }
+    effect:
+      - name: addStepLog
+        args:
+          msg: "You secured an audience with the River Queen. She is willing to help you turn silver dust into coin, for a price."
+      - name: closeDialogue
+
+  - topicId: dwarfQueen:audience
+    text: |
+      "You heard me."
+
+      "We're going to turn that dust into coin, but you have to invest to get started."
+
+      "Thirty silver coins to me, and then we see what becomes real."
+
+      "Thirty silver. It's always thirty silver."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: dwarfQueen.heardOut }
+          - name: flagFalse
+            args: { id: dwarfQueen.invested }
+
+  - topicId: dwarfQueen:invest
+    text: |
+      She watches your purse with professional interest.
+
+      "Thirty. Up front. Then we see what becomes real."
+    acceptButtonText: "Invest 30 silver"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: dwarfQueen.heardOut }
+          - name: flagFalse
+            args: { id: dwarfQueen.invested }
+          - name: inventoryAtLeast
+            args: { item: silverDust, count: 1 }
+          - name: silverAtLeast
+            args: { amount: 30 }
+    effect:
+      - name: spendSilver
+        args:
+          amount: 30
+          failMsg: "You don't have enough silver."
+      - name: setFlag
+        args: { id: dwarfQueen.invested, value: true }
+
+  - topicId: dwarfQueen:invest
+    text: |
+      She nods once.
+
+      "Good. Now we're actually speaking the same language."
+
+      "I'll be taking my cut automatically, of course, but we will profit from the Scrip together."
+
+      "Build the Mint, and turn Dust into Scrip, and then use the Scrip for what you need, our agents will make sure we each get a fair share."
+
+      "The company share will come out automatically of course."
+    condition:
+      name: flagTrue
+      args: { id: dwarfQueen.invested }
+
+  - topicId: diplomacy:mist
+    text: |
+      A dwarf in ink-stained gloves steps into your path before you can reach the River Queen.
+
+      "Diplomacy?" he says, already flipping to a clean page.
+
+      He doesn’t look up.
+
+      "Titles. Terms. Expected losses. Expected gains."
+
+      He wets the quill with practiced impatience.
+
+      "If the Queen approves, your tribute becomes protection. If she doesn't… it becomes a donation."
+
+      "So. What exactly are you offering the Mist?"
+    acceptButtonText: "Begin Negotiations"
+
+  - topicId: steelWorks:queenIntro
+    text: |
+      The River Queen’s gaze settles on you.
+
+      For a moment, her attention moves elsewhere.
+
+      Somewhere long ago, a hammer is set down.
+
+      "The matter of steel has already been settled."
+
+      She lifts one hand.
+
+      Somewhere in you, a blueprint unfolds: heat, carbon, timing, quench.
+
+      Steel returns to the world.
+    acceptButtonText: "Remember steel"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: -3 }
+          - name: questActive
+            args: { id: steelWorks, type: side }
+          - name: questStageNotComplete
+            args: { id: steelWorks, stageId: speakToQueen }
+          - name: flagTrue
+            args: { id: dwarfQueen.hollowConversationHeard }
+          - name: flagFalse
+            args: { id: blacksmith.steel.unlocked }
+    effect:
+      - name: completeQuestStage
+        args: { id: steelWorks, stageId: speakToQueen }
+      - name: revealQuestStage
+        args: { id: steelWorks, stageId: payTribute }
+      - name: completeQuestStage
+        args: { id: steelWorks, stageId: payTribute }
+      - name: setFlag
+        args: { id: blacksmith.steel.unlocked, value: true }
+      - name: revealQuestStage
+        args: { id: steelWorks, stageId: returnToTowns }
+      - name: addStepLog
+        args:
+          msg: "The River Queen waived the tribute. Steel has been remembered."
+      - name: closeDialogue
+
+  - topicId: steelWorks:queenIntro
+    text: |
+      The River Queen’s gaze drifts to you like a tide turning.
+
+      "Steel," she says, as though tasting the word.
+
+      She lifts a hand.
+
+      "Steel is not ore. Steel is memory given shape."
+
+      Her eyes flick to the air beyond the hall.
+
+      "If you want the world to remember… you will pay what forgetting costs."
+    acceptButtonText: "What does it cost?"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: -3 }
+          - name: questActive
+            args: { id: steelWorks, type: side }
+          - name: questStageNotComplete
+            args: { id: steelWorks, stageId: speakToQueen }
+          - name: flagFalse
+            args: { id: dwarfQueen.hollowConversationHeard }
+          - name: flagFalse
+            args: { id: blacksmith.steel.unlocked }
+    effect:
+      - name: completeQuestStage
+        args: { id: steelWorks, stageId: speakToQueen }
+      - name: revealQuestStage
+        args: { id: steelWorks, stageId: payTribute }
+
+  - topicId: steelWorks:queenIntro
+    text: |
+      "Ten thousand Memory Shards," she says.
+
+      "Oh you might think it cruel to steal memories, but the Void Acolytes are cruel creatures."
+
+      "Creatures of emptiness, creatures of Electricity."
+
+      "They would only use the memories for torment."
+    acceptButtonText: "I'll bring the shards"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: steelWorks, type: side }
+          - name: questStageComplete
+            args: { id: steelWorks, stageId: speakToQueen }
+          - name: questStageNotComplete
+            args: { id: steelWorks, stageId: payTribute }
+          - name: flagFalse
+            args: { id: dwarfQueen.hollowConversationHeard }
+          - name: flagFalse
+            args: { id: blacksmith.steel.unlocked }
+    effect:
+      - name: closeDialogue
+
+  - topicId: steelWorks:queenNeedShards
+    text: |
+      The River Queen’s attention shifts before you can speak.
+
+      "No."
+
+      "That price no longer applies."
+
+      She lifts one hand.
+
+      Somewhere in you, a blueprint unfolds: heat, carbon, timing, quench.
+
+      Steel returns to the world.
+    acceptButtonText: "Remember steel"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: steelWorks, type: side }
+          - name: questStageComplete
+            args: { id: steelWorks, stageId: speakToQueen }
+          - name: questStageNotComplete
+            args: { id: steelWorks, stageId: payTribute }
+          - name: inventoryLessThan
+            args: { item: memoryShard, count: 10000 }
+          - name: flagTrue
+            args: { id: dwarfQueen.hollowConversationHeard }
+          - name: flagFalse
+            args: { id: blacksmith.steel.unlocked }
+    effect:
+      - name: completeQuestStage
+        args: { id: steelWorks, stageId: payTribute }
+      - name: setFlag
+        args: { id: blacksmith.steel.unlocked, value: true }
+      - name: revealQuestStage
+        args: { id: steelWorks, stageId: returnToTowns }
+      - name: addStepLog
+        args:
+          msg: "The River Queen waived the tribute. Steel has been remembered."
+      - name: closeDialogue
+
+  - topicId: steelWorks:queenNeedShards
+    text: |
+      The River Queen’s eyes drift to you, then away.
+
+      "Memory is currency," she says.
+
+      Her hand makes a small, dismissive motion.
+
+      "Bring me ten thousand shards, take them from the Void Acolytes, and then we can talk about steel."
+
+      "Then we decide what steel costs today."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: steelWorks, type: side }
+          - name: questStageComplete
+            args: { id: steelWorks, stageId: speakToQueen }
+          - name: questStageNotComplete
+            args: { id: steelWorks, stageId: payTribute }
+          - name: inventoryLessThan
+            args: { item: memoryShard, count: 10000 }
+          - name: flagFalse
+            args: { id: dwarfQueen.hollowConversationHeard }
+          - name: flagFalse
+            args: { id: blacksmith.steel.unlocked }
+
+  - topicId: steelWorks:queenTribute
+    text: |
+      The River Queen’s attention shifts before you can present the shards.
+
+      "No."
+
+      "That price no longer applies."
+
+      She lifts one hand.
+
+      Somewhere in you, a blueprint unfolds: heat, carbon, timing, quench.
+
+      Steel returns to the world.
+    acceptButtonText: "Remember steel"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: steelWorks, type: side }
+          - name: questStageComplete
+            args: { id: steelWorks, stageId: speakToQueen }
+          - name: questStageNotComplete
+            args: { id: steelWorks, stageId: payTribute }
+          - name: inventoryAtLeast
+            args: { item: memoryShard, count: 10000 }
+          - name: flagTrue
+            args: { id: dwarfQueen.hollowConversationHeard }
+          - name: flagFalse
+            args: { id: blacksmith.steel.unlocked }
+    effect:
+      - name: completeQuestStage
+        args: { id: steelWorks, stageId: payTribute }
+      - name: setFlag
+        args: { id: blacksmith.steel.unlocked, value: true }
+      - name: revealQuestStage
+        args: { id: steelWorks, stageId: returnToTowns }
+      - name: addStepLog
+        args:
+          msg: "The River Queen waived the tribute. Steel has been remembered."
+      - name: closeDialogue
+
+  - topicId: steelWorks:queenTribute
+    text: |
+      The River Queen does not reach for your shards.
+
+      She waits.
+
+      You place them down anyway.
+
+      The pile looks obscene. Ten thousand splinters of thought, of proof, of someone else’s past.
+
+      She closes her eyes.
+
+      "Yes," she whispers. "That is enough to cut through the forgetting."
+
+      The hall chills.
+
+      Somewhere in you, a blueprint unfolds, heat, carbon, timing, quench.
+
+      Steel returns to the world.
+    acceptButtonText: "Offer 10,000 Memory Shards"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: steelWorks, type: side }
+          - name: questStageComplete
+            args: { id: steelWorks, stageId: speakToQueen }
+          - name: questStageNotComplete
+            args: { id: steelWorks, stageId: payTribute }
+          - name: inventoryAtLeast
+            args: { item: memoryShard, count: 10000 }
+          - name: flagFalse
+            args: { id: dwarfQueen.hollowConversationHeard }
+          - name: flagFalse
+            args: { id: blacksmith.steel.unlocked }
+    effect:
+      - name: removeItem
+        args:
+          item: memoryShard
+          count: 10000
+          okMsg: "You paid 10,000 Memory Shards."
+          failMsg: "You don't have enough Memory Shards."
+      - name: setFlag
+        args: { id: blacksmith.steel.unlocked, value: true }
+      - name: completeQuestStage
+        args: { id: steelWorks, stageId: payTribute }
+      - name: revealQuestStage
+        args: { id: steelWorks, stageId: returnToTowns }
+      - name: addStepLog
+        args:
+          msg: "The River Queen remembered steel into your bones."
+
+  - topicId: steelWorks:queenTribute
+    text: |
+      She opens her eyes and looks through you.
+
+      "Go back to the Insects."
+
+      "The knowledge is in you now, but knowledge is not a forge."
+
+      "Tell them steel has been remembered. Let them decide whether they deserve it."
+
+      "You'll still need to build the Forge, but the blueprints are in your bones now."
+
+      "Bring Steel back to the Thought Stream if you have extra, and we'll do with it what we do with everything else. Turn it into might."
+    acceptButtonText: "Thank you, River Queen"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: steelWorks, type: side }
+          - name: flagTrue
+            args: { id: blacksmith.steel.unlocked }
+          - name: questStageComplete
+            args: { id: steelWorks, stageId: payTribute }
+    effect:
+      - name: closeDialogue
+
+  - topicId: steelWorks:queenAfter
+    text: |
+      The River Queen’s attention is already elsewhere.
+
+      "Go," she says.
+
+      "Tell your caterpillars their throat has half opened."
+
+      Her mouth twitches. Almost a smile.
+
+      "They will still choke on the other half."
+    condition:
+      name: questActive
+      args: { id: steelWorks, type: side }
+
+  - topicId: perseveranceRewards
+    text: |
+      The River Queen’s eyes settle on your hands.
+
+      "Perseverance," she says, like it’s a measurement.
+
+      She reaches out and takes it without hurry.
+
+      "Fine."
+
+      A dwarf steps forward with an oilcloth bundle and places it on the stone between you.
+
+      The Queen doesn’t look at it.
+
+      "That washed up from the river," she says. "If something comes to claim it, it won’t ask politely."
+
+      Her gaze shifts past you.
+
+      "That's a fine thing to take, but I have to offer you three choices. The other two are blueprints."
+
+      "Choose."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: inventoryAtLeast
+            args: { item: perseverance, count: 1 }
+          - name: flagFalse
+            args: { id: dwarfQueen.perseveranceRewards.claimed }
+    choices:
+      - label: "Take Eighty Arms"
+        effect:
+          - name: removeItem
+            args: { item: perseverance, count: 1 }
+          - name: giveGear
+            args: { gearId: eightyArms }
+          - name: setFlag
+            args: { id: dwarfQueen.perseveranceRewards.claimed, value: true }
+          - name: addStepLog
+            args:
+              msg: "You traded Perseverance to the River Queen for Eighty Arms."
+          - name: closeDialogue
+
+      - label: "Ask for the Steel Reminescence blueprint"
+        effect:
+          - name: removeItem
+            args: { item: perseverance, count: 1 }
+          - name: setFlag
+            args: { id: blacksmith.steel.bulk.unlocked, value: true }
+          - name: setFlag
+            args: { id: dwarfQueen.perseveranceRewards.claimed, value: true }
+          - name: addStepLog
+            args:
+              msg: "You traded Perseverance to the River Queen. She permitted a brutal shortcut to steel."
+          - name: closeDialogue
+
+      - label: "Ask for the Long Road blueprint"
+        effect:
+          - name: removeItem
+            args: { item: perseverance, count: 1 }
+          - name: setFlag
+            args: { id: blacksmith.length.fromSteel.unlocked, value: true }
+          - name: setFlag
+            args: { id: dwarfQueen.perseveranceRewards.claimed, value: true }
+          - name: addStepLog
+            args:
+              msg: "You traded Perseverance to the River Queen. She permitted steel to be rolled into Length."
+          - name: closeDialogue
+
+  - topicId: perseveranceRewards
+    text: |
+      "You already took what I allowed."
+
+      "Do not ask twice."
+    condition:
+      name: flagTrue
+      args: { id: dwarfQueen.perseveranceRewards.claimed }
+
+  - topicId: hollowJournal:mist
+    text: |
+      The River Queen does not look at the journal.
+
+      A dwarf in ink-stained gloves steps into your path.
+
+      "That's a cruel and wicked thing you're carrying," he ushers you away from the Queen.
+
+      "No one in this town wants to see that, or have anything to do with it."
+
+      "And the only person that would have wanted it, is dead, thanks to you and your efforts to restore the Queen to her throne."
+
+      "You should just get rid of it."
+
+  - topicId: hollowPage7:riverQueen
+    text: |
+      The seventh page shifts in your hand.
+
+      A dwarf in ink-stained gloves races towards you.
+
+      "She is listening to someone."
+
+      "You should not interrupt her."
+    acceptButtonText: "Eavesdrop through the page"
+    hollowConversationId: "hollow-river-queen-knife"

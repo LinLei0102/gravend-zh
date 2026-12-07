@@ -1,0 +1,19 @@
+id: knightDefenseUp
+label: Knight Cowardice
+description: "Vigintuples your DEF. You cower before danger."
+duration: 300
+isPositive: true
+icon: ":knightDefenseUp:"
+
+onApply:
+  - action: scaleStats
+    stat: def
+    factor: 20
+  - action: log
+    text: "You feel cowardly."
+
+onExpire:
+  - action: restoreStats
+    stat: def
+  - action: log
+    text: "You feel normal again."

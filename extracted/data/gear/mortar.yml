@@ -1,0 +1,16 @@
+id: mortar
+name: Mortar
+heartWeight: 24
+slot: weapon
+description: A sturdy mortar, you could use it to hit things.
+allowedJobs:
+  - Chemist
+statBonus:
+  str: 300
+  mag: 300
+grantsAbilities:
+  - mortarSmash
+setId: chemistRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

@@ -1,0 +1,22 @@
+id: berserkerRage2x
+label: Berserker’s Strength (2×)
+description: "STR is doubled."
+duration: 3600
+isPositive: true
+icon: ":berserker_rage2:"
+
+allowedJobs:
+  - Berserker
+
+onApply:
+  - action: scaleStats
+    stat: str
+    factor: 2
+  - action: log
+    text: "You lick the tattoo, and stick it on. STR x2."
+
+onExpire:
+  - action: restoreStats
+    stat: str
+  - action: log
+    text: "Your rage ebbs, leaving you merely strong."

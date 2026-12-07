@@ -1,0 +1,9 @@
+id: salesPitch
+description: 你的敏捷降低 75%。
+onExpire:
+- null
+- text: 你的速度恢复了。
+label: 推销话术
+onApply:
+- null
+- text: ':salesPitch: 你的动作变得迟缓。'

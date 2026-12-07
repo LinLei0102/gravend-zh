@@ -1,0 +1,26 @@
+id: bloodCracker
+name: Bloodcracker
+description: >
+  A bloodscale packed with firecrackers. Deals 25 base damage. Each STA adds 75 damage. Heals you for the actual damage dealt. Max damage 25M under normal circumstances. Chemists only.
+category: consumable
+basePrice: 250
+
+allowedJobs:
+  - Chemist
+
+tags:
+  - bomb
+
+use:
+  - action: damageEnemy
+    amount: 25
+    ignoreDef: true
+    healForDamagePct: 1
+    statScaling:
+      stat: sta
+      scalingPerStat: 3
+      onlyJobs:
+        - Chemist
+    message: "🩸🧨 The blood cracker bursts for {damageCompact} damage."
+    killMessage: "🩸🧨 The blood cracker bursts. The {enemyName} paints the floor. ({damageCompact} damage)"
+    healMessage: "🩸 The blood mist knits you back together for {healCompact} HP."

@@ -1,0 +1,25 @@
+id: steelcoreGrenade
+name: Steelcore Grenade
+description: >
+  A grenade reinforced with dense steel, turning the blast into a focused impact. Deals 10m base damage. Each MAG adds 1,000 damage. Max damage 1Q under normal circumstances. Ignores defense. Chemists only.
+category: consumable
+basePrice: 400000
+
+allowedJobs:
+  - Chemist
+
+tags:
+  - bomb
+
+use:
+  - action: damageEnemy
+    amount: 10000000
+    ignoreDef: true
+    maxDamage: 1000000000000000
+    statScaling:
+      stat: mag
+      scalingPerStat: 0.0001
+      onlyJobs:
+        - Chemist
+    message: "You hurl a steelcore grenade! The compressed blast hits for {damageCompact} damage."
+    killMessage: "The steelcore grenade punches the {enemyName} clean out of the argument. ({damageCompact} damage)"

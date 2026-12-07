@@ -1,0 +1,13 @@
+id: immutableTrapErosion
+label: Attrition
+description: "Each second takes 25% Max HP, then 25% Current HP."
+duration: 2
+isPositive: true
+icon: "¿"
+onTick:
+  - action: percentHpDamage
+    percent: 25
+    icon: "¿"
+  - action: percentCurrentHpDamage
+    percent: 25
+    icon: "¿"

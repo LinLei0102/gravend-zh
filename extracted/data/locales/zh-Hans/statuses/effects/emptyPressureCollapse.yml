@@ -1,0 +1,7 @@
+id: emptyPressureCollapse
+label: 压力坍缩
+description: 空间失向使你一半的行动转而针对自己，并每秒烧掉 12% 最大生命。
+onTick:
+- null
+onBeforeAction:
+- null

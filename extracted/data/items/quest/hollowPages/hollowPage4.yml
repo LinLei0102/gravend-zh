@@ -1,0 +1,24 @@
+id: hollowPage4
+name: Hollow Page IV
+description: A loose page with a single tear stain.
+category: quest
+basePrice: 0
+consumeOnUse: false
+use:
+  - action: openItemNote
+    message: "You unfold the page."
+    title: "Hollow Page IV"
+    note: |
+      I have solved the unbalanced equation.
+
+      The results are terrifying. Treasonous. I understand their motives, the demands on the people here are impossible. The quotas insurmountable without supplementation to the ledger.
+
+      It all points to a darker truth.
+
+      It has been two months since my arrival, and I am thinking of taking a weekend trip. A brief absence wouldn't seem out of the ordinary to anyone. I would hate to draw suspicion.
+
+      I will travel west. Under the guise of rest and relaxation, I will investigate the centers of power. Someone must know. If they know, they must be held responsible for how precarious it all is.
+
+      I have grown fond of the people here. I have seen other well-meaning civilians crushed under the Church's principals. The fact that their larceny exists to serve one arm of the machine does not invalidate that they draw from a poisoned well.
+
+      Mirage is a days drive away, and I enjoyed skiing in my youth.

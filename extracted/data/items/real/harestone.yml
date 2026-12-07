@@ -1,0 +1,11 @@
+id: harestone
+name: Mind of the Hare
+description: At least it's not the foot.
+category: consumable
+basePrice: 10000
+tags:
+  - real
+use:
+  - action: gainReality
+    amount: 10000000
+    message: "Reality has been thoroughly hare-pressed."

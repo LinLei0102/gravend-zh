@@ -1,0 +1,11 @@
+id: crackedInferno
+label: Cracked Inferno
+description: "Flames from the Cracked Inferno follow you. Deals 35% CURRENT HP to enemies per second."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: ":burn:"
+onTick:
+  - action: percentHpDamage
+    target: enemy
+    percent: 35

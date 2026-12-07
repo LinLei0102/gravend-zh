@@ -1,0 +1,12 @@
+id: contractTier6
+name: "Contract, Tier 6"
+description: >
+  Seals a contract with a random Tier 6 foe. While the contract is active, you deal 10× damage to that target. You will receive a reward of 360 Assassin Tokens upon completion. You cannot accept another contract until this one is fulfilled.
+category: consumable
+tags:
+  - contract
+basePrice: 100000
+use:
+  - action: startContract
+    tier: 6
+    message: "You sign a Tier 6 contract. The ink crawls toward a distant name..."

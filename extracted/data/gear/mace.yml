@@ -1,0 +1,13 @@
+id: mace
+name: Mace
+heartWeight: 1
+slot: weapon
+description: Only a self-righteous Paladin would wield such a blunt instrument.  No wonder it's so cheap.
+allowedJobs:
+  - Paladin
+statBonus:
+  str: 20
+grantsAbilities:
+  - judgmentBlow
+cosmicEffects:
+  - vaultStats

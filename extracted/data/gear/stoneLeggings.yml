@@ -1,0 +1,12 @@
+id: stoneLeggings
+name: Stone Leggings
+heartWeight: 32
+slot: legs
+description: >-
+  So, some people call these yoga pants, and some call them leggings.  You keep stopping to look at yourself in every mirror you pass.  Oh, and they're made of stone.
+statBonus:
+  def: 40000
+setId: stoneSkinSet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

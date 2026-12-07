@@ -1,0 +1,21 @@
+id: strangerMallBomb
+name: Mall Erasure
+description: >
+  A receipt for a purchase you never made. The total reads: EVERYTHING. This will destroy the Mall.
+category: quest
+basePrice: 0
+
+use:
+  - action: setTileVariant
+    coord: "-1,3"
+    variantId: mallRubble
+    requireStandingOnCoord: true
+    wrongPlaceMessage: >
+      The paper stays blank. Maybe this only works where the Mall is strongest.
+    message: >
+      The Mall exhales in silence and implodes…
+
+  - action: killPlayer
+    immediateRespawn: true
+    message: >
+      You know, he probably could have put a timer on that thing.

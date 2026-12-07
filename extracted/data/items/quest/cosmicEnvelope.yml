@@ -1,0 +1,10 @@
+id: cosmicEnvelope
+name: Cosmic Envelope
+description: >-
+  This envelope weighs far more than an envelope has any right to.
+category: quest
+basePrice: 0
+use:
+  - action: openCosmicMailModal
+    requireOutOfCombat: true
+    message: "The Vault opens before you."

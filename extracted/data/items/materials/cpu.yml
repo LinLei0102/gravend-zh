@@ -1,0 +1,5 @@
+id: cpu
+name: Central Processing Unit
+description: The primary processor of a computer, responsible for executing instructions and managing tasks.
+category: material
+basePrice: 0

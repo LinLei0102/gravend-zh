@@ -1,0 +1,17 @@
+header:
+  remembered: "Remembered"
+
+sections:
+  whyItMatters: "Why it matters"
+  trait: "Trait"
+
+actions:
+  unlockNow: "Unlock Now"
+  continue: "Continue"
+  close: "Close"
+
+accessibility:
+  jobArtAlt: "{jobName} job art"
+
+states:
+  memoryFallback: '"..."'

@@ -1,0 +1,11 @@
+id: crackedTempleSlip
+name: "Crack in Space"
+description: "Teleports you to the Cracked Temple. Does not work in Dungeons."
+category: consumable
+basePrice: 5000
+tags:
+  - teleport
+use:
+  - action: escapeEncounter
+  - action: teleportTo
+    coord: "2,0"

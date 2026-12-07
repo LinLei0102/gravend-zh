@@ -1,0 +1,14 @@
+id: berserkerTotem10x
+name: Temporary Tribal Tattoo
+description: "A stick on tattoo, this one is a small tribal design. Berserkers can slap it on to decuple their strength for an hour. These stack multiplicatively with other tattoos.  Wear a full sleeve!"
+category: consumable
+basePrice: 0
+tags:
+  - tattoo
+allowedJobs:
+  - Berserker
+
+use:
+  - action: addStatus
+    statusId: berserkerRage10x
+    duration: 3600

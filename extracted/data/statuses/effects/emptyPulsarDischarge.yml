@@ -1,0 +1,14 @@
+id: emptyPulsarDischarge
+label: Pulsar Discharge
+description: Pulses have a 45% chance to turn your attack on yourself, and burn 3% maximum HP per second.
+duration: 8
+isPositive: false
+isPersistent: false
+icon: ':milky_way:'
+onBeforeAction:
+  - action: confusionAction
+    percent: 45
+onTick:
+  - action: percentHpDamage
+    percent: 3
+    icon: ':milky_way:'

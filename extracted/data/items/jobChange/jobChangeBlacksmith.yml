@@ -1,0 +1,11 @@
+id: jobChangerBlacksmith
+name: Memory of the Forge
+description: A memory that reminds you of strength beaten into shape. It feels like it could help you become a Blacksmith, regardless of whether you've unlocked the job or not.
+category: consumable
+basePrice: 0
+use:
+  - action: switchJob
+    job: Blacksmith
+    requireUnlocked: false
+    message: "You become a Blacksmith."
+    lockedMessage: "You don't yet understand the sigil's meaning."

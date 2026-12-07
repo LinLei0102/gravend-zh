@@ -1,0 +1,9 @@
+id: dwarfPlatemail
+name: Monster Platemail
+heartWeight: 52
+slot: body
+description: This should help stack carcasses higher when you're trying to make a pile.
+statBonus:
+  def: 400000000
+cosmicEffects:
+  - vaultStats

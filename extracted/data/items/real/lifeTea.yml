@@ -1,0 +1,12 @@
+id: lifeTea
+name: Life Tea
+description: >
+  A warm, impossible brew. Once swallowed, you feel a little more alive.
+category: consumable
+basePrice: 0
+
+use:
+  - action: removeDeathsThisRun
+    amount: 1000
+    message: "The world exhales. A thousand endings unravel into might-have-beens."
+    failMessage: "Nothing happens. (You haven't died this run.)"

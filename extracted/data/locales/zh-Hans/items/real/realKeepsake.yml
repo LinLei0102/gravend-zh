@@ -1,0 +1,11 @@
+id: realKeepsake
+name: 真·纪念物
+description: 一件真实却极为简单的物件，由某人某处赠予一位使者。
+category: consumable
+basePrice: 0
+tags:
+- real
+use:
+- action: gainReality
+  amount: 100000
+  message: 这份礼物不可思议的意义化为了现实。（+100,000 现实）

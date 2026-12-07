@@ -1,0 +1,235 @@
+id: starterTown
+name: Threshold
+description: |
+  A small town, the faces of its people familiar.
+  You wonder how many tried to leave.
+npcs:
+  - id: elder
+    name: Elder Maeve
+    dialogueStarter: quest:cleanseTemple
+
+  - id: healer
+    name: Acolyte Rynn
+    dialogueStarter: healing
+    condition:
+      type: and
+      params:
+        conditions:
+          - type: rynnVowInactive
+          - type: not
+            params:
+              condition:
+                type: or
+                params:
+                  conditions:
+                    - type: questStageCompleteActive
+                      params:
+                        questId: firstAssassination
+                        stageId: killRynn
+                    - type: questOutcome
+                      params:
+                        questId: firstAssassination
+                        outcome: killedRynn
+
+  - id: hunter
+    name: Old Hunter
+    dialogueStarter: background
+
+  - id: stranger
+    name: The Stranger
+    dialogueStarter: intro:stranger
+    condition:
+      type: and
+      params:
+        conditions:
+          - type: flagFalse
+            params: { id: elder.crackdownAssassinations }
+          - type: questNotStarted
+            params:
+              questId: firstAssassination
+
+shops:
+  - id: generalStore
+    name: Curio & Supply
+    type: item
+    inventory:
+      - healingPotion
+      - antidote
+      - firecracker
+
+  - id: armory
+    name: Threshold Armory
+    type: gear
+    inventory:
+      - leatherCap
+      - ironSword
+      - mace
+      - pestle
+      - poisonGlove
+      - wandererBuckler
+      - tatteredPants
+      - dagger
+      - handWraps
+      - quiltedTunic
+      - bagOfPowder
+      - chefHat
+      - chefApron
+      - woodAxe
+    prices:
+      leatherCap: 120
+      ironSword: 200
+      mace: 250
+      pestle: 100
+      poisonGlove: 350
+      wandererBuckler: 160
+      tatteredPants: 400
+      dagger: 1550
+      handWraps: 2000
+      quiltedTunic: 1000
+      bagOfPowder: 3500
+      chefHat: 5000
+      chefApron: 6000
+      woodAxe: 500
+
+  - id: scavengedGoods
+    name: Scavenged Goods
+    type: item
+    inventory:
+      - dirtyWater
+      - firewood
+
+  - id: hunterTreatExchange
+    name: Hunter's Feed
+    type: exchange
+    offers:
+      - id: rabbitTreat
+        name: Rabbit Treat
+        description: "25 Rabbit Foot → 1 Rabbit Treat, reduces Rabbit Pet cooldown by around 10%."
+        costs:
+          - item: rabbitFoot
+            qty: 25
+        rewards:
+          - item: rabbitTreat
+            qty: 1
+        okMsg: "You bundle a fresh Rabbit Treat."
+        failMsg: "You need 25 Rabbit Foot."
+
+      - id: gryphonTreat
+        name: Gryphon Treat
+        description: "50 Feather + 50 Big Feather → 1 Gryphon Treat, reduces Gryphon Pet cooldown by around 10%."
+        costs:
+          - item: feather
+            qty: 50
+          - item: bigFeather
+            qty: 50
+        rewards:
+          - item: gryphonTreat
+            qty: 1
+        okMsg: "You wrap up a Gryphon Treat in old weather print."
+        failMsg: "You need 50 Feather and 50 Big Feather."
+
+      - id: fishTreat
+        name: Fish Treat
+        description: "50 Fungal Fish + 50 Mycelium → 1 Fish Treat, reduces Fish Pet cooldown by around 10%."
+        costs:
+          - item: fungalFish
+            qty: 50
+          - item: mycelium
+            qty: 50
+        rewards:
+          - item: fishTreat
+            qty: 1
+        okMsg: "You press a glowing Fish Treat together."
+        failMsg: "You need 50 Fungal Fish and 50 Mycelium."
+
+      - id: giantSlimeTreat
+        name: Slime Treat
+        description: "50 Slime Core → 1 Slime Treat, reduces Slime Pet cooldown by around 10%."
+        costs:
+          - item: slimeCore
+            qty: 50
+        rewards:
+          - item: giantSlimeTreat
+            qty: 1
+        okMsg: "The Slime Treat quivers in your hand."
+        failMsg: "You need 50 Slime Core."
+
+      - id: wraithTreat
+        name: Wraith Treat
+        description: "50 Wraith Core → 1 Wraith Treat, reduces Wraith Pet cooldown by around 10%."
+        costs:
+          - item: wraithCore
+            qty: 50
+        rewards:
+          - item: wraithTreat
+            qty: 1
+        okMsg: "The Wraith Treat feels colder than before."
+        failMsg: "You need 50 Wraith Core."
+
+      - id: wolfTreat
+        name: Wolf Treat
+        description: "50 Perfect Pelt → 1 Wolf Treat, reduces Wolf Pet cooldown by around 10%."
+        costs:
+          - item: perfectPelt
+            qty: 50
+        rewards:
+          - item: wolfTreat
+            qty: 1
+        okMsg: "You prepare a hearty Wolf Treat."
+        failMsg: "You need 50 Perfect Pelt."
+
+      - id: spiderTreat
+        name: Spider Treat
+        description: "50 Cobwebs → 1 Spider Treat, reduces Spider Pet cooldown by around 10%."
+        costs:
+          - item: cobwebs
+            qty: 50
+        rewards:
+          - item: spiderTreat
+            qty: 1
+        okMsg: "The Spider Treat sloshes in your hand."
+        failMsg: "You need 50 Cobwebs."
+
+exits:
+  - direction: North
+    lockedLabel: Gate to Highlands (locked)
+    unlockedLabel: Gate to Highlands
+    destinationCoord: "0,2"
+    condition:
+      type: exitUnlocked
+      params:
+        coord: "0,1"
+        direction: North
+
+  - direction: South
+    unlockedLabel: To the Nevergrave
+    destinationCoord: "0,0"
+
+  - direction: West
+    lockedLabel: Gate to Farmlands (locked)
+    unlockedLabel: Gate to Your Homestead
+    destinationCoord: "-1,1"
+    condition:
+      type: exitUnlocked
+      params:
+        coord: "0,1"
+        direction: West
+
+  - direction: East
+    lockedLabel: Gate to the Foothills (locked)
+    unlockedLabel: Gate to the Foothills
+    destinationCoord: "1,1"
+    condition:
+      type: exitUnlocked
+      params:
+        coord: "0,1"
+        direction: East
+
+propertiesForSale:
+  - id: cemetaryTools
+    name: Grave Digging Services
+    description: "Good work if you can get it"
+    cost: 3600
+    currency: gold
+    dividendPerTick: 1
+    maxOwned: 10

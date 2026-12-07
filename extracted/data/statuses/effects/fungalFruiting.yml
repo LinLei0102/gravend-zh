@@ -1,0 +1,18 @@
+id: fungalFruiting
+label: Fruiting
+description: "The colony fruits through you. Each second, it claims 15% of your maximum and current HP, and you cannot act."
+duration: 5
+isPositive: true
+icon: ":mushroom:"
+
+onTick:
+  - action: percentHpDamage
+    percent: 15
+    icon: ":mushroom:"
+  - action: percentCurrentHpDamage
+    percent: 15
+    icon: ":mushroom:"
+
+onBeforeAction:
+  - action: cancelAction
+    log: ":mushroom: Fruiting bodies seize your muscles! You cannot act!"

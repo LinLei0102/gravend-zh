@@ -1,0 +1,7 @@
+id: sated3
+onApply:
+- text: 你的饥饿感减轻了。
+onExpire:
+- text: 你不再感到饱餐的满足。
+description: 你感到腹中充实。（每秒 +100 生命值。）
+label: 饱餐

@@ -1,0 +1,12 @@
+id: fluteInstrument
+name: Flute
+slot: weapon
+heartWeight: 76
+isInstrument: true
+description: Do you know why they call it a woodwind.  Because it's wooden and it makes wind.
+statBonus:
+  str: 2000
+grantsAbilities:
+  - fluteCharm
+cosmicEffects:
+  - vaultStats

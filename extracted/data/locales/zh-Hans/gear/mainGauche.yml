@@ -1,0 +1,6 @@
+id: mainGauche
+name: 左手刃
+description: 隐约散发咖啡气味。虽非盾牌，却极适合从背后刺人。
+combatMods:
+  extraAttacks:
+    label: 副手打击

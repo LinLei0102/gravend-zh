@@ -1,0 +1,7 @@
+id: sated1
+onExpire:
+- text: 你的轻微饱意消散了。
+onApply:
+- text: 你的饥饿感减轻了。
+description: 你感到恰到好处的满足。（每秒 +10 生命值。）
+label: 略有饱意

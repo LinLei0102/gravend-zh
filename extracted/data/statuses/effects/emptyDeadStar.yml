@@ -1,0 +1,17 @@
+id: emptyDeadStar
+label: Dead Star
+description: The dying star erodes your attributes and consumes 3% of maximum HP each second.
+duration: 5
+isPositive: false
+icon: ':milky_way:'
+onTick:
+  - action: bleedTick
+    statusId: emptyDeadStar
+    args:
+      power: 2000
+  - action: percentHpDamage
+    percent: 3
+    icon: ':milky_way:'
+onExpire:
+  - action: restoreBleedStats
+    statusId: emptyDeadStar

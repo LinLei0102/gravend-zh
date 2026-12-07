@@ -1,0 +1,81 @@
+topics:
+  - id: questOffer:scarecrowKnife
+    label: "A Knife in a Dream"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questCompleted
+            args: { id: drownedSanctumIntro, type: main }
+          - name: questNotActive
+            args: { id: scarecrowKnife, type: main }
+          - name: questNotCompleted
+            args: { id: scarecrowKnife, type: main }
+
+          - name: notVisitedPosition
+            args: { x: -3, y: 0 }
+
+  - id: questOffer:scarecrowKnife_fast
+    label: "A Knife in a Dream"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questCompleted
+            args: { id: drownedSanctumIntro, type: main }
+          - name: questNotActive
+            args: { id: scarecrowKnife, type: main }
+          - name: questNotCompleted
+            args: { id: scarecrowKnife, type: main }
+          - name: visitedPosition
+            args: { x: -3, y: 0 }
+
+  - id: quest:scarecrowKnife
+    label: "About that knife…"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: scarecrowKnife, type: main }
+          - name: questStageNotComplete
+            args: { id: scarecrowKnife, stageId: talkToNightOwl }
+
+  - id: quest:scarecrowKnife_nightOwl
+    label: "About the knife"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -3, y: 0 }
+          - name: questActive
+            args: { id: scarecrowKnife, type: main }
+          - name: questStageNotComplete
+            args: { id: scarecrowKnife, stageId: talkToNightOwl }
+
+  - id: questTurnIn:scarecrowKnife
+    label: "Report Back"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: scarecrowKnife, type: main }
+          - name: questNotCompleted
+            args: { id: scarecrowKnife, type: main }
+          - name: questStageComplete
+            args: { id: scarecrowKnife, stageId: talkToNightOwl }

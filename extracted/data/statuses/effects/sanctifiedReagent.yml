@@ -1,0 +1,22 @@
+id: sanctifiedReagent
+label: Sanctified Reagent
+description: "A holy stabilizer floods your blood with ordered life. Heal 50% of your max HP every time you act in combat and every second. Chug, chug, chug."
+duration: 10
+isPositive: true
+icon: ":sanctifiedReagent:"
+
+onApply:
+  - action: log
+    text: "Warmth spreads through you—measured, merciless, immaculate."
+
+onCombatTurn:
+  - action: healPercent
+    percent: 50
+
+onTick:
+  - action: healPercent
+    percent: 50
+
+onExpire:
+  - action: log
+    text: "The reagent burns out. You are left with a lingering desire to drink more."

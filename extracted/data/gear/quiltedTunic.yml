@@ -1,0 +1,10 @@
+id: quiltedTunic
+name: Quilted Tunic
+heartWeight: 1
+slot: body
+description: A padded tunic stitched for both comfort and protection.
+statBonus:
+  def: 6
+  sta: 3
+cosmicEffects:
+  - vaultStats

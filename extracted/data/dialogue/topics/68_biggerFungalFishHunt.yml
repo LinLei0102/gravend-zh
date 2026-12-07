@@ -1,0 +1,58 @@
+topics:
+  - id: questOffer:biggerFungalFishHunt
+    label: "Fishing...?"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: jobUnlocked
+            args: { job: Angler }
+          - name: questNotActive
+            args: { id: biggerFungalFishHunt, type: side }
+          - name: questNotCompleted
+            args: { id: biggerFungalFishHunt, type: side }
+
+  - id: quest:biggerFungalFishHunt
+    label: "Bigger Fungal Fish"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: jobUnlocked
+            args: { job: Angler }
+          - name: questActive
+            args: { id: biggerFungalFishHunt, type: side }
+          - name: lurkerNotDefeated
+            args: { id: biggerFungalFishEnemy }
+
+  - id: questTurnIn:biggerFungalFishHunt
+    label: "Bigger Fungal Fish"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: questActive
+            args: { id: biggerFungalFishHunt, type: side }
+          - name: lurkerDefeated
+            args: { id: biggerFungalFishEnemy }
+
+  - id: questComplete:biggerFungalFishHunt
+    label: "Bigger Fungal Fish"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: questCompleted
+            args: { id: biggerFungalFishHunt, type: side }

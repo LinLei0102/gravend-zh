@@ -1,0 +1,14 @@
+id: chitinCrownPaladin
+name: Ant Skull
+heartWeight: 8
+slot: head
+allowedJobs:
+  - Paladin
+description: >-
+  I'd hate for anything to ruffle your pretty hair.   And we both know ants don't actually have skulls, but as a Paladin, you say what you want anyway.
+statBonus:
+  def: 100
+setId: mycelialSeizureSet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

@@ -1,0 +1,10 @@
+id: witchFireEnemy
+label: Witch Fire
+description: "Flames of Hypocrisy surround you. Deals 40% CURRENT HP to enemies per second and allows you to cast spells through Rage."
+duration: 5
+isPositive: true
+icon: ":burn:"
+onTick:
+  - action: percentHpDamage
+    target: enemy
+    percent: 40

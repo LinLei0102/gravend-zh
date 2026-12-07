@@ -1,0 +1,666 @@
+[
+  {
+    "en": "A Question of Healing",
+    "zh": "治愈之问"
+  },
+  {
+    "en": "Absolute Zero",
+    "zh": "绝对零度"
+  },
+  {
+    "en": "Accretion Disk",
+    "zh": "吸积盘"
+  },
+  {
+    "en": "Altitude Sickness",
+    "zh": "高原病"
+  },
+  {
+    "en": "Anesthetization",
+    "zh": "麻醉"
+  },
+  {
+    "en": "Angelic Interdiction",
+    "zh": "天使禁制"
+  },
+  {
+    "en": "Anointed Flesh",
+    "zh": "受膏之躯"
+  },
+  {
+    "en": "Another Contract",
+    "zh": "另一份契约"
+  },
+  {
+    "en": "Ant Dance Set Bonus",
+    "zh": "蚁舞套装加成"
+  },
+  {
+    "en": "Archmage",
+    "zh": "大法师"
+  },
+  {
+    "en": "Archwizard's Regalia",
+    "zh": "大法师华服"
+  },
+  {
+    "en": "Ascendant Null Blessing",
+    "zh": "登临虚无祝福"
+  },
+  {
+    "en": "Ascetic",
+    "zh": "苦修者"
+  },
+  {
+    "en": "Assassin Morale",
+    "zh": "刺客士气"
+  },
+  {
+    "en": "Attrition",
+    "zh": "消耗战"
+  },
+  {
+    "en": "Bard Morale",
+    "zh": "吟游诗人士气"
+  },
+  {
+    "en": "Bark Stripper",
+    "zh": "剥树皮器"
+  },
+  {
+    "en": "Basic Drying Rack",
+    "zh": "基础晾晒架"
+  },
+  {
+    "en": "Being Robbed",
+    "zh": "遭劫"
+  },
+  {
+    "en": "Being Robbed of Memories",
+    "zh": "记忆被夺"
+  },
+  {
+    "en": "Berserker Morale",
+    "zh": "狂战士士气"
+  },
+  {
+    "en": "Biting Insects",
+    "zh": "虫咬"
+  },
+  {
+    "en": "Black Hole Benediction",
+    "zh": "黑洞赐福"
+  },
+  {
+    "en": "Black Hole Hunger",
+    "zh": "黑洞饥渴"
+  },
+  {
+    "en": "Blackwater Benediction",
+    "zh": "黑水赐福"
+  },
+  {
+    "en": "Blasting Note",
+    "zh": "爆破音符"
+  },
+  {
+    "en": "Bleeding",
+    "zh": "流血"
+  },
+  {
+    "en": "Blessing of the Deep",
+    "zh": "深渊祝福"
+  },
+  {
+    "en": "Blindness",
+    "zh": "失明"
+  },
+  {
+    "en": "Blissfully Stuffed",
+    "zh": "饱食极乐"
+  },
+  {
+    "en": "Blizzard",
+    "zh": "暴风雪"
+  },
+  {
+    "en": "Blood Forge",
+    "zh": "鲜血锻炉"
+  },
+  {
+    "en": "Blowin' the Blues",
+    "zh": "吹奏蓝调"
+  },
+  {
+    "en": "Breath of the Deep",
+    "zh": "深渊之息"
+  },
+  {
+    "en": "Brutally Suppressed",
+    "zh": "残酷压制"
+  },
+  {
+    "en": "Bulwark of Faith",
+    "zh": "信仰壁垒"
+  },
+  {
+    "en": "Burden of Proof",
+    "zh": "举证责任"
+  },
+  {
+    "en": "Burning",
+    "zh": "灼烧"
+  },
+  {
+    "en": "Cat Burglar",
+    "zh": "飞贼"
+  },
+  {
+    "en": "Causal Anchor",
+    "zh": "因果锚"
+  },
+  {
+    "en": "Chemical Patch",
+    "zh": "化学补片"
+  },
+  {
+    "en": "Chemical Rot",
+    "zh": "化学腐朽"
+  },
+  {
+    "en": "Chemist Morale",
+    "zh": "化学家士气"
+  },
+  {
+    "en": "Cleansed",
+    "zh": "净化"
+  },
+  {
+    "en": "Close Shave",
+    "zh": "险死还生"
+  },
+  {
+    "en": "Coal-Burning Generator",
+    "zh": "燃煤发电机"
+  },
+  {
+    "en": "Cobble Road",
+    "zh": "碎石路"
+  },
+  {
+    "en": "Cold Company",
+    "zh": "寒中相伴"
+  },
+  {
+    "en": "Cold Exposure",
+    "zh": "寒冷侵袭"
+  },
+  {
+    "en": "Collective Bargaining",
+    "zh": "集体谈判"
+  },
+  {
+    "en": "Command Tower",
+    "zh": "指挥塔"
+  },
+  {
+    "en": "Computer",
+    "zh": "计算机"
+  },
+  {
+    "en": "Concrete Mixer",
+    "zh": "混凝土搅拌机"
+  },
+  {
+    "en": "Concussive Resonance",
+    "zh": "震荡共鸣"
+  },
+  {
+    "en": "Confused",
+    "zh": "混乱"
+  },
+  {
+    "en": "Cooking Fire",
+    "zh": "烹饪火堆"
+  },
+  {
+    "en": "Cordyceps Frenzy",
+    "zh": "虫草狂热"
+  },
+  {
+    "en": "Cornerstone",
+    "zh": "基石"
+  },
+  {
+    "en": "Coronal Ejection",
+    "zh": "日冕抛射"
+  },
+  {
+    "en": "Corpsed",
+    "zh": "尸化"
+  },
+  {
+    "en": "Corrosive Slime",
+    "zh": "腐蚀黏液"
+  },
+  {
+    "en": "Cosmic Dust",
+    "zh": "宇宙尘埃"
+  },
+  {
+    "en": "Cracked Fire",
+    "zh": "裂纹火焰"
+  },
+  {
+    "en": "Cracked Inferno",
+    "zh": "裂纹炼狱"
+  },
+  {
+    "en": "Crafting Table",
+    "zh": "工作台"
+  },
+  {
+    "en": "Cross-Examination",
+    "zh": "交叉质证"
+  },
+  {
+    "en": "Crude Cutting Stool",
+    "zh": "简陋切割凳"
+  },
+  {
+    "en": "Crusader",
+    "zh": "十字军"
+  },
+  {
+    "en": "Cryogenic Lock",
+    "zh": "低温锁"
+  },
+  {
+    "en": "Cutpurse",
+    "zh": "扒手"
+  },
+  {
+    "en": "Dagger's",
+    "zh": "匕首之"
+  },
+  {
+    "en": "Dark Filaments",
+    "zh": "暗色丝状体"
+  },
+  {
+    "en": "Dark Matter Filaments",
+    "zh": "暗物质丝状体"
+  },
+  {
+    "en": "Dazed",
+    "zh": "眩晕"
+  },
+  {
+    "en": "Dead Star",
+    "zh": "死星"
+  },
+  {
+    "en": "Deadeye",
+    "zh": "神射"
+  },
+  {
+    "en": "Death Curse",
+    "zh": "死亡诅咒"
+  },
+  {
+    "en": "Defeat the Walking Roots",
+    "zh": "击败行走之根"
+  },
+  {
+    "en": "Define the Out Group",
+    "zh": "界定外群"
+  },
+  {
+    "en": "Deliciously Full",
+    "zh": "美味饱腹"
+  },
+  {
+    "en": "Democratizing Thinking",
+    "zh": "思维民主化"
+  },
+  {
+    "en": "Desk of Trivial Miracles",
+    "zh": "微末奇迹之桌"
+  },
+  {
+    "en": "Desperation Armor",
+    "zh": "绝境护甲"
+  },
+  {
+    "en": "Dirty Coffee",
+    "zh": "浑浊咖啡"
+  },
+  {
+    "en": "Ditto Machine",
+    "zh": "复印机"
+  },
+  {
+    "en": "Divine Magma",
+    "zh": "神圣岩浆"
+  },
+  {
+    "en": "Do It Up Big",
+    "zh": "大干一场"
+  },
+  {
+    "en": "Do Not Disturb",
+    "zh": "请勿打扰"
+  },
+  {
+    "en": "Doctor",
+    "zh": "医生"
+  },
+  {
+    "en": "Doorframe Snag",
+    "zh": "门框钩挂"
+  },
+  {
+    "en": "Dragon's Burn",
+    "zh": "龙焰灼烧"
+  },
+  {
+    "en": "Drunken Enlightenment",
+    "zh": "醉中开悟"
+  },
+  {
+    "en": "East",
+    "zh": "东方"
+  },
+  {
+    "en": "Electric Arena",
+    "zh": "电击竞技场"
+  },
+  {
+    "en": "Electric Oven",
+    "zh": "电烤箱"
+  },
+  {
+    "en": "Errata",
+    "zh": "勘误"
+  },
+  {
+    "en": "Ethanol Distillery",
+    "zh": "乙醇蒸馏器"
+  },
+  {
+    "en": "Ethanol Generator",
+    "zh": "乙醇发电机"
+  },
+  {
+    "en": "Event Horizon Frost",
+    "zh": "事件视界霜冻"
+  },
+  {
+    "en": "Exile",
+    "zh": "流放"
+  },
+  {
+    "en": "Experimental Regeneration",
+    "zh": "实验性再生"
+  },
+  {
+    "en": "Extra Stab",
+    "zh": "额外捅刺"
+  },
+  {
+    "en": "Faithful",
+    "zh": "虔信"
+  },
+  {
+    "en": "Fan the Hammer",
+    "zh": "快枪连击"
+  },
+  {
+    "en": "Fang Necklace Venom",
+    "zh": "獠牙项链之毒"
+  },
+  {
+    "en": "Fear",
+    "zh": "恐惧"
+  },
+  {
+    "en": "Feather Bed",
+    "zh": "羽毛床"
+  },
+  {
+    "en": "Feel The Beat",
+    "zh": "感受节拍"
+  },
+  {
+    "en": "Feral",
+    "zh": "野化"
+  },
+  {
+    "en": "Feral Scars",
+    "zh": "野性伤痕"
+  },
+  {
+    "en": "Flying",
+    "zh": "飞行"
+  },
+  {
+    "en": "Food Poisoning",
+    "zh": "食物中毒"
+  },
+  {
+    "en": "Fort",
+    "zh": "堡垒"
+  },
+  {
+    "en": "Fruiting",
+    "zh": "结果"
+  },
+  {
+    "en": "Fungal Friend's Glow",
+    "zh": "菌友之光"
+  },
+  {
+    "en": "Fungal Rot",
+    "zh": "真菌腐朽"
+  },
+  {
+    "en": "Gear Devoured",
+    "zh": "装备被噬"
+  },
+  {
+    "en": "Ghost",
+    "zh": "幽灵"
+  },
+  {
+    "en": "Golem Ward",
+    "zh": "魔像守护"
+  },
+  {
+    "en": "Gravel Road",
+    "zh": "砾石路"
+  },
+  {
+    "en": "Gravitational Baptism",
+    "zh": "引力洗礼"
+  },
+  {
+    "en": "Gravitational Tides",
+    "zh": "引力潮汐"
+  },
+  {
+    "en": "Gravity Shear",
+    "zh": "重力剪切"
+  },
+  {
+    "en": "Gryphon Gull's Blessing",
+    "zh": "狮鹫鸥之祝福"
+  },
+  {
+    "en": "HUD",
+    "zh": "界面"
+  },
+  {
+    "en": "Half-Present",
+    "zh": "半现"
+  },
+  {
+    "en": "Heart Home",
+    "zh": "心灵家园"
+  },
+  {
+    "en": "Heat Death",
+    "zh": "热寂"
+  },
+  {
+    "en": "Heavily Suppressed",
+    "zh": "重度压制"
+  },
+  {
+    "en": "Hedgemage",
+    "zh": "篱笆法师"
+  },
+  {
+    "en": "Held Space",
+    "zh": "滞留空间"
+  },
+  {
+    "en": "Hemorrhage",
+    "zh": "大出血"
+  },
+  {
+    "en": "Hemorrhagic Mycosis",
+    "zh": "出血性真菌病"
+  },
+  {
+    "en": "Hoarfrost",
+    "zh": "白霜"
+  },
+  {
+    "en": "Holdout Shot",
+    "zh": "掩护射击"
+  },
+  {
+    "en": "Hollow Nursery",
+    "zh": "空洞育房"
+  },
+  {
+    "en": "Home Temple",
+    "zh": "家园神殿"
+  },
+  {
+    "en": "Horde Rot",
+    "zh": "兽群腐朽"
+  },
+  {
+    "en": "Hungry Void",
+    "zh": "饥饿虚空"
+  },
+  {
+    "en": "I have a job for you",
+    "zh": "我有个活儿给你"
+  },
+  {
+    "en": "Ignorance",
+    "zh": "无知"
+  },
+  {
+    "en": "Illuminated Writing Desk",
+    "zh": "照明书写桌"
+  },
+  {
+    "en": "Immutable Belief",
+    "zh": "不移信仰"
+  },
+  {
+    "en": "In the Shade",
+    "zh": "荫蔽之中"
+  },
+  {
+    "en": "Inquisitor",
+    "zh": "审判官"
+  },
+  {
+    "en": "Interstellar Chill",
+    "zh": "星际严寒"
+  },
+  {
+    "en": "Inventoried",
+    "zh": "已登记造册"
+  },
+  {
+    "en": "Inviolable Arena",
+    "zh": "不可侵犯竞技场"
+  },
+  {
+    "en": "Invisibility",
+    "zh": "隐形"
+  },
+  {
+    "en": "Iron Blood Arena",
+    "zh": "铁血竞技场"
+  },
+  {
+    "en": "Iron Guard",
+    "zh": "铁卫"
+  },
+  {
+    "en": "Iron Lungs",
+    "zh": "铁肺"
+  },
+  {
+    "en": "Irradiated Cloud",
+    "zh": "辐射云"
+  },
+  {
+    "en": "Irrefutable Evidence",
+    "zh": "确凿证据"
+  },
+  {
+    "en": "Isolated",
+    "zh": "孤立"
+  },
+  {
+    "en": "Isolated (Deep)",
+    "zh": "孤立（深处）"
+  },
+  {
+    "en": "Judged",
+    "zh": "受审"
+  },
+  {
+    "en": "Kick with both feet",
+    "zh": "双脚猛踹"
+  },
+  {
+    "en": "Knight Cowardice",
+    "zh": "骑士怯懦"
+  },
+  {
+    "en": "Knight Morale",
+    "zh": "骑士士气"
+  },
+  {
+    "en": "Landed Gentry",
+    "zh": "乡绅"
+  },
+  {
+    "en": "Left Jab",
+    "zh": "左直拳"
+  },
+  {
+    "en": "Life Roots Defense",
+    "zh": "生命根须防御"
+  },
+  {
+    "en": "Life Steal",
+    "zh": "生命窃取"
+  },
+  {
+    "en": "Life for Life",
+    "zh": "以命换命"
+  },
+  {
+    "en": "Lightly Sated",
+    "zh": "轻度饱足"
+  }
+]

@@ -1,0 +1,7 @@
+id: isolated
+label: Isolated
+description: "Something cuts you off. Your golems fall silent."
+duration: 10
+isPositive: false
+isPersistent: false
+icon: "🧍"

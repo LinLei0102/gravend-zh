@@ -1,0 +1,46 @@
+topics:
+  - id: aDeeperDeath_start
+    label: "A deeper death..."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: or
+            args:
+              conditions:
+                - name: lurkerDefeated
+                  args: { id: "liminalPriest" }
+                - name: lurkerDefeated
+                  args: { id: "immutablePriest" }
+          - name: questNotActive
+            args: { id: "aDeeperDeath", type: "main" }
+          - name: questNotCompleted
+            args: { id: "aDeeperDeath", type: "main" }
+
+  - id: aDeeperDeath_lowPriest
+    label: "The Bishop."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: "aDeeperDeath", type: "main" }
+          - name: questStageNotComplete
+            args: { id: "aDeeperDeath", stageId: "speakToLowPriest" }
+          - name: atPosition
+            args: { x: 7, y: 7 }
+          - name: inventoryAtLeast
+            args: { item: "silverTemplePass", count: 1 }
+
+  - id: aDeeperDeath_hermit
+    label: "Becoming Real."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: "aDeeperDeath", type: "main" }
+          - name: questStageNotComplete
+            args: { id: "aDeeperDeath", stageId: "speakToHermit" }
+          - name: atPosition
+            args: { x: 2, y: 7 }

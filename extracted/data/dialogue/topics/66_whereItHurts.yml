@@ -1,0 +1,34 @@
+topics:
+  - id: questOffer:whereItHurts
+    label: "Ask Rynn if she's all right"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: flagTrue
+            args: { id: prophetsLastCall.scrollRoute }
+          - name: questCompleted
+            args: { id: prophetsLastCall, type: side }
+          - name: questNotActive
+            args: { id: whereItHurts, type: side }
+          - name: questNotCompleted
+            args: { id: whereItHurts, type: side }
+
+  - id: questTurnIn:whereItHurts
+    label: "Rynn's final request"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: whereItHurts, type: side }
+          - name: questStageNotComplete
+            args: { id: whereItHurts, stageId: giveYourWord }

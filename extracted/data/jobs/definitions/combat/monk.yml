@@ -1,0 +1,86 @@
+key: "Monk"
+name: "Monk"
+type: "combat"
+description: |
+  Uses fists and spirit to fight.
+abilities:
+  - id: "counterStance"
+    type: "Passive"
+    cost: 75
+  - id: "cripplingStrikes"
+    type: "Passive"
+    cost: 500
+  - id: "unshakable"
+    type: "Passive"
+    cost: 100
+  - id: "monkCombo"
+    type: "Active"
+    cost: 50
+  - id: "monkKindleFist"
+    type: "Passive"
+    cost: 10
+  - id: "monkChiWave"
+    type: "Passive"
+    cost: 10
+  - id: "monkThousandHands"
+    type: "Passive"
+    cost: 250
+  - id: "monkMendingBreath"
+    type: "Passive"
+    cost: 1500
+  - id: "monkMeditate"
+    type: "Active"
+    cost: 10000
+  - id: "monkThirtySixChambers"
+    type: "Passive"
+    cost: 50000
+  - id: "pressurePoint"
+    type: "Active"
+    cost: 200000
+  - id: "monkTenThousandSteps"
+    type: "Passive"
+    cost: 5000000
+  - id: "monkStillMind"
+    type: "Passive"
+    cost: 9000000
+  - id: "clapBack"
+    type: "Passive"
+    cost: 10000000000
+statGrowth:
+  str: 3
+  mag: 0
+  sta: 4
+  agi: 2
+  def: 1
+  mdef: 0
+  eva: 1
+  meva: 0
+
+upgrades:
+  - to: Ascetic
+    label: Ascetic
+    statGrowthDelta:
+      sta: 19996
+    grantsAbility: "asceticUltimate"
+    realityGateOverride:
+      mode: "consume"
+      blocksXP: true
+      blocksCombatAP: false
+      blocksNoncombatAP: false
+      spendPerXP: 1
+      maxSpendPerAward: 2000
+      logKey: "monkAsceticGate"
+
+  - to: Master
+    label: Master
+    statGrowthDelta:
+      str: 19997
+    grantsAbility: "masterUltimate"
+    realityGateOverride:
+      mode: "consume"
+      blocksXP: true
+      blocksCombatAP: false
+      blocksNoncombatAP: false
+      spendPerXP: 1
+      maxSpendPerAward: 2000
+      logKey: "monkMasterGate"

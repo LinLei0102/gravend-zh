@@ -1,0 +1,14 @@
+id: witchHunterRegaliaCharm
+name: Witch Hunter Regalia Charm
+heartWeight: 18
+slot: accessory
+description: A charm etched with a dozen tiny prohibitions. You agree with all of them, loudly.
+allowedJobs:
+  - WitchHunter
+statBonus:
+  str: 50
+  def: 2000
+setId: witchHunterRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

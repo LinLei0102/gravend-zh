@@ -1,0 +1,11 @@
+id: jobChangerPhilosopher
+name: Memory of Questions
+description: A memory that reminds you to say nothing with the most words possible. It feels like it could help you become a Philosopher, regardless of whether you've unlocked the job or not.
+category: consumable
+basePrice: 0
+use:
+  - action: switchJob
+    job: Philosopher
+    requireUnlocked: false
+    message: "You become a Philosopher."
+    lockedMessage: "You don't yet understand the sigil's meaning."

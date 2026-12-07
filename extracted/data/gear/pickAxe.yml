@@ -1,0 +1,10 @@
+id: pickAxe
+name: Miner's Pickaxe
+heartWeight: 2
+slot: weapon
+description: A sturdy pickaxe for mining. +10 Mining Bonus.
+allowedJobs:
+  - Miner
+miningBonus: 10
+cosmicEffects:
+  - vaultBonuses

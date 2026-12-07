@@ -1,0 +1,6 @@
+id: ampouleOfVows
+name: 誓约安瓿
+description: 一枚密封的安瓿，一侧刻着誓言，另一侧刻着配方。它恳求你的追随者为你献出生命。暴击时，它在你的血管中碎裂，迫使你的身体坚持下去。
+combatMods:
+  procs:
+  - label: 誓约触媒

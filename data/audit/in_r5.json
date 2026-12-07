@@ -1,0 +1,490 @@
+[
+{
+"i": 0,
+"en": "Watchtower Coverage"
+},
+{
+"i": 1,
+"en": "Fort Defenses"
+},
+{
+"i": 2,
+"en": "Pillbox Support"
+},
+{
+"i": 3,
+"en": "Causal Anchor Field"
+},
+{
+"i": 4,
+"en": "Rising Sun Casino"
+},
+{
+"i": 5,
+"en": "A Coward's Way Out"
+},
+{
+"i": 6,
+"en": "The Only Way Out"
+},
+{
+"i": 7,
+"en": "Special / mixed"
+},
+{
+"i": 8,
+"en": "Overlay: Steps"
+},
+{
+"i": 9,
+"en": "Current road:"
+},
+{
+"i": 10,
+"en": "Build structures on this tile"
+},
+{
+"i": 11,
+"en": "Construction in progress"
+},
+{
+"i": 12,
+"en": "Hunt this tile continuously"
+},
+{
+"i": 13,
+"en": "Redefine reality"
+},
+{
+"i": 14,
+"en": "Restored persistent additive stats after tile hard-set."
+},
+{
+"i": 15,
+"en": "Contract Rewards"
+},
+{
+"i": 16,
+"en": "The screen is black for the eye test."
+},
+{
+"i": 17,
+"en": "Element already at target scroll position"
+},
+{
+"i": 18,
+"en": "Scroll cancelled"
+},
+{
+"i": 19,
+"en": "Expected an object"
+},
+{
+"i": 20,
+"en": "Open the dialog"
+},
+{
+"i": 21,
+"en": "Temporal drift: active abilities are suppressed in this zone"
+},
+{
+"i": 22,
+"en": "Unknown target"
+},
+{
+"i": 23,
+"en": "Use or edit your hotbar abilities"
+},
+{
+"i": 24,
+"en": "Inventory, gear, quests, recipes"
+},
+{
+"i": 25,
+"en": "Dock action bar to bottom"
+},
+{
+"i": 26,
+"en": "Dock action bar to top"
+},
+{
+"i": 27,
+"en": "Manage Abilities"
+},
+{
+"i": 28,
+"en": "Distance layers"
+},
+{
+"i": 29,
+"en": "Out to lunch"
+},
+{
+"i": 30,
+"en": "Fuel count"
+},
+{
+"i": 31,
+"en": "Hoard Integrity"
+},
+{
+"i": 32,
+"en": "Combat overview"
+},
+{
+"i": 33,
+"en": "Steal (Loot Only Stolen If YOU Are In The West)"
+},
+{
+"i": 34,
+"en": "Bound to "
+},
+{
+"i": 35,
+"en": "Start Hunt"
+},
+{
+"i": 36,
+"en": "Encounter Chance: "
+},
+{
+"i": 37,
+"en": "Cleanse Tile"
+},
+{
+"i": 38,
+"en": "Select an Enemy"
+},
+{
+"i": 39,
+"en": "Chain Lurker"
+},
+{
+"i": 40,
+"en": "Fight Lurker"
+},
+{
+"i": 41,
+"en": "Golems could handle this, but only if you"
+},
+{
+"i": 42,
+"en": "UPKEEP ENABLED"
+},
+{
+"i": 43,
+"en": "ENABLE UPKEEP"
+},
+{
+"i": 44,
+"en": "This shop still has gear you do not own"
+},
+{
+"i": 45,
+"en": "Deed already purchased"
+},
+{
+"i": 46,
+"en": "Deed available"
+},
+{
+"i": 47,
+"en": "Exit burglary fullscreen"
+},
+{
+"i": 48,
+"en": "BREAK IN"
+},
+{
+"i": 49,
+"en": "Not enough loot."
+},
+{
+"i": 50,
+"en": "You already own that gear."
+},
+{
+"i": 51,
+"en": "You already own that perk."
+},
+{
+"i": 52,
+"en": "You already own that service."
+},
+{
+"i": 53,
+"en": "Loot to exchange for gold"
+},
+{
+"i": 54,
+"en": "Turn Off"
+},
+{
+"i": 55,
+"en": "Full Prestige refund for the queued rank decrease"
+},
+{
+"i": 56,
+"en": "Cost of adding one more rank after your queued edits"
+},
+{
+"i": 57,
+"en": "Close True Memory Recall"
+},
+{
+"i": 58,
+"en": "Convert character XP to Prestige"
+},
+{
+"i": 59,
+"en": "Allocate permanent stat ranks"
+},
+{
+"i": 60,
+"en": "Prestige allocation actions"
+},
+{
+"i": 61,
+"en": "Not enough materials"
+},
+{
+"i": 62,
+"en": "Perform the ritual again to refresh its duration"
+},
+{
+"i": 63,
+"en": "Perform the ritual"
+},
+{
+"i": 64,
+"en": "Cleansed and listening"
+},
+{
+"i": 65,
+"en": "Dormant until re-cleansed"
+},
+{
+"i": 66,
+"en": "Empty Cosmic Postbox"
+},
+{
+"i": 67,
+"en": "Seal Item into Cosmic Post"
+},
+{
+"i": 68,
+"en": "Need 1 Weapon Rack"
+},
+{
+"i": 69,
+"en": "Click Again to Install Rack and Weapon"
+},
+{
+"i": 70,
+"en": "Install Rack and Weapon"
+},
+{
+"i": 71,
+"en": "Cleansed and ready"
+},
+{
+"i": 72,
+"en": "Empty Temple Armory"
+},
+{
+"i": 73,
+"en": "ODD DEPTH: EMPTY STATUSES"
+},
+{
+"i": 74,
+"en": "ODD DEPTH: DAMAGING STATUSES HEAL ENEMIES"
+},
+{
+"i": 75,
+"en": "Start Fishing"
+},
+{
+"i": 76,
+"en": "Auto Active"
+},
+{
+"i": 77,
+"en": "Auto Ready"
+},
+{
+"i": 78,
+"en": "Start Chopping"
+},
+{
+"i": 79,
+"en": "B / Circle"
+},
+{
+"i": 80,
+"en": "X / Square"
+},
+{
+"i": 81,
+"en": "Y / Triangle"
+},
+{
+"i": 82,
+"en": "Left Bumper"
+},
+{
+"i": 83,
+"en": "Right Bumper"
+},
+{
+"i": 84,
+"en": "Left Trigger"
+},
+{
+"i": 85,
+"en": "Right Trigger"
+},
+{
+"i": 86,
+"en": "Back / Select"
+},
+{
+"i": 87,
+"en": "Start / Menu"
+},
+{
+"i": 88,
+"en": "Left Stick"
+},
+{
+"i": 89,
+"en": "Right Stick"
+},
+{
+"i": 90,
+"en": "Home / Guide"
+},
+{
+"i": 91,
+"en": "WEB STABILIZED"
+},
+{
+"i": 92,
+"en": "CONTAINMENT LOST"
+},
+{
+"i": 93,
+"en": "East / West or drag to guide containment"
+},
+{
+"i": 94,
+"en": "Drag to guide containment"
+},
+{
+"i": 95,
+"en": "Exit minigame fullscreen"
+},
+{
+"i": 96,
+"en": "Drag to guide the containment membrane"
+},
+{
+"i": 97,
+"en": "Tap to reveal"
+},
+{
+"i": 98,
+"en": "Hidden pebble"
+},
+{
+"i": 99,
+"en": "Reset Scrounging"
+},
+{
+"i": 100,
+"en": "Toggle automatic swings/restarts"
+},
+{
+"i": 101,
+"en": "Requires Auto Mining passive"
+},
+{
+"i": 102,
+"en": "Type here… (Enter for newline, Enter on empty line to submit)"
+},
+{
+"i": 103,
+"en": "Locked in"
+},
+{
+"i": 104,
+"en": "Keep steady"
+},
+{
+"i": 105,
+"en": "Signal pierced."
+},
+{
+"i": 106,
+"en": "Signal abandoned."
+},
+{
+"i": 107,
+"en": "Signal collapsed."
+},
+{
+"i": 108,
+"en": "Signal ended."
+},
+{
+"i": 109,
+"en": "Start depth for the next breach"
+},
+{
+"i": 110,
+"en": "Depth goal reached"
+},
+{
+"i": 111,
+"en": "Run abandoned"
+},
+{
+"i": 112,
+"en": "Stability collapsed"
+},
+{
+"i": 113,
+"en": "Run ended"
+},
+{
+"i": 114,
+"en": "L 0 0 L "
+},
+{
+"i": 115,
+"en": "Mouse.create: element was undefined, defaulting to document.body"
+},
+{
+"i": 116,
+"en": "Matter.Engine.update: delta argument is recommended to be less than or equal to"
+},
+{
+"i": 117,
+"en": "Matter.Runner: runner reached runner.maxUpdates, see docs."
+},
+{
+"i": 118,
+"en": "Matter.Runner: runner reached runner.maxFrameTime, see docs."
+},
+{
+"i": 119,
+"en": "Svg.pathToVertices: SVGPathSeg not defined, a polyfill is required."
+},
+{
+"i": 120,
+"en": "Rynn's Recollection memory board"
+},
+{
+"i": 121,
+"en": "Requirements not met"
+}
+]

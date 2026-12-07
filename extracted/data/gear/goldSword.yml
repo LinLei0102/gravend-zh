@@ -1,0 +1,14 @@
+id: goldSword
+name: Gold Sword
+heartWeight: 6
+slot: weapon
+description: >-
+  An incredibly ostentatious and gaudy testament to having more money than sense.  Why would a ski shop even sell this?
+allowedJobs:
+  - Knight
+statBonus:
+  str: 75
+grantsAbilities:
+  - gildedExecution
+cosmicEffects:
+  - vaultStats

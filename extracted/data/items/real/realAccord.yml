@@ -1,0 +1,11 @@
+id: realAccord
+name: Real Accord
+description: "A Real acknowledgement of something important to someone, somewhere."
+category: consumable
+basePrice: 0
+tags:
+  - real
+use:
+  - action: gainReality
+    amount: 100000000
+    message: "The gift's impossible significance becomes Reality. (+100,000,000 Reality)"

@@ -1,0 +1,25 @@
+id: emptyTrapSacredOilAnointing
+label: Solar Irradiation
+description: The stars lend you 100,000 of each combat stat, but the radiation consumes 8% of current HP each second.
+duration: 8
+isPositive: true
+icon: ':milky_way:'
+onApply:
+  - action: modifyStats
+    deltas:
+      str: 100000
+      mag: 100000
+      sta: 100000
+      agi: 100000
+      def: 100000
+      mdef: 100000
+      eva: 100000
+      meva: 100000
+  - action: log
+    text: ':milky_way: Solar Irradiation bends reality around you.'
+onTick:
+  - action: percentCurrentHpDamage
+    percent: 8
+onExpire:
+  - action: log
+    text: ':milky_way: Solar Irradiation dissipates into the void.'

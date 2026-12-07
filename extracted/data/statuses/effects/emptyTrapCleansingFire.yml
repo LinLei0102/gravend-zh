@@ -1,0 +1,9 @@
+id: emptyTrapCleansingFire
+label: Sterile Vacuum
+description: A vacuum strips away every existing status effect immediately.
+icon: ':milky_way:'
+isPositive: true
+duration: 5
+onApply:
+  - action: clearAllStatuses
+    text: ':milky_way: Sterile Vacuum erases every status without a trace.'

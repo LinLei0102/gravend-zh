@@ -1,0 +1,5 @@
+id: badSandwich
+name: 坏三明治
+description: 你有一种感觉——吃了这东西可能会死。一种强烈的感觉。
+use:
+- message: 吃了坏三明治后，你感到恶心。

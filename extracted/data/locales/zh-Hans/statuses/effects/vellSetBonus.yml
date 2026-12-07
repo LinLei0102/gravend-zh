@@ -1,0 +1,9 @@
+id: vellSetBonus
+onApply:
+- null
+- text: 你的防御力在沉默中暴涨。
+onExpire:
+- null
+- text: 你的防御力恢复了正常，意志也有所松懈。
+label: 维尔套装加成
+description: 防御力提升 10 倍——以你的沉默为代价。

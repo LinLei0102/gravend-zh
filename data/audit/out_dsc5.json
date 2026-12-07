@@ -1,0 +1,478 @@
+[
+  {
+    "en": "Prince with a Thousand Enemies. +1500 evasion. Prevents random encounters while moving.",
+    "zh": "千敌之王子。+1500 闪避。移动时阻止随机遭遇。"
+  },
+  {
+    "en": "Provides shelter and light storage.",
+    "zh": "提供栖身之所与轻量储物。"
+  },
+  {
+    "en": "Pulses have a 45% chance to turn your attack on yourself, and burn 3% maximum HP per second.",
+    "zh": "脉冲有 45% 概率让你的攻击转向自己，并每秒燃烧 3% 最大 HP。"
+  },
+  {
+    "en": "Purify dirty water into something safe and useful.",
+    "zh": "将脏水净化为安全而有用的东西。"
+  },
+  {
+    "en": "Quick and cunning, can steal from enemies.",
+    "zh": "迅捷而狡猾，能从敌人身上偷窃。"
+  },
+  {
+    "en": "Radiation erases every status you carry.",
+    "zh": "辐射会抹除你身上的所有状态。"
+  },
+  {
+    "en": "Raw fish, ya know, nothing weird about this fish. Just a regular fish from a real lake.  Nothing weird here.",
+    "zh": "生鱼，你知道的，这鱼没什么奇怪的。就是一条来自真正湖里的普通鱼。  这里没什么奇怪的。"
+  },
+  {
+    "en": "Reading a book you wrote on yourself, of yourself, and about yourself is a navel-gazing exercise of the highest order.   You're really starting to feel like a Philosopher now. Increases your Reality Cap by 2500 for a short time. Using additional books extends the duration.",
+    "zh": "读一本你自己写的、关于你自己、写给你自己的书，是最高级别的顾影自怜。  你现在真的开始觉得自己像个哲学家了。短时间内使你的现实上限提高 2500。使用更多书籍可延长持续时间。"
+  },
+  {
+    "en": "Recover HP equal to 20% of the damage from your last successful strike.",
+    "zh": "恢复等同于你上一次成功打击所造成伤害 20% 的 HP。"
+  },
+  {
+    "en": "Recovers faster and trades health for movement. Built to survive and press forward.",
+    "zh": "恢复更快，并以生命换取机动。为生存与突进而生。"
+  },
+  {
+    "en": "Refined uranium sealed into a reactor-ready fuel rod.",
+    "zh": "精炼铀，密封在可直接装入反应堆的燃料棒中。"
+  },
+  {
+    "en": "Reinforced and sealed to withstand mud and crawling water.",
+    "zh": "经加固与密封，可抵御泥沼与漫流之水。"
+  },
+  {
+    "en": "Restore the Altar of the temple to its former glory with skilled masonry.",
+    "zh": "以精湛的石工技艺将神殿的祭坛恢复昔日荣光。"
+  },
+  {
+    "en": "Restores 100 HP.",
+    "zh": "恢复 100 HP。"
+  },
+  {
+    "en": "Restores 10000 HP.",
+    "zh": "恢复 10000 HP。"
+  },
+  {
+    "en": "Restores 100k HP.",
+    "zh": "恢复 100k HP。"
+  },
+  {
+    "en": "Restores 10M HP.",
+    "zh": "恢复 10M HP。"
+  },
+  {
+    "en": "Restores 30 HP.",
+    "zh": "恢复 30 HP。"
+  },
+  {
+    "en": "Restores 30 MP.",
+    "zh": "恢复 30 MP。"
+  },
+  {
+    "en": "Restores 5% MP.  This is a fabricated memory of a purchase of power.",
+    "zh": "恢复 5% MP。  这是关于一次力量交易的虚构记忆。"
+  },
+  {
+    "en": "Restores 5% MP. Only usable by Wizards.  This is an intact piece of the brain of a powerful wizard, radiating magical energy.  Only another Wizard would eat such a thing.",
+    "zh": "恢复 5% MP。仅巫师可用。  这是一块完整保存的、强大巫师的大脑碎片，正散发着魔法能量。  也只有另一个巫师才会吃这种东西。"
+  },
+  {
+    "en": "Restores 500 MP.",
+    "zh": "恢复 500 MP。"
+  },
+  {
+    "en": "Restores 6% MP. Only usable by Wizards.  This is a piece of something, that looks like something a Wizard would eat.  Don't think about it, at least it was refrigerated.",
+    "zh": "恢复 6% MP。仅巫师可用。  这是某样东西的一块碎片，看起来像是巫师会吃的东西。  别多想，至少它一直被冷藏保存。"
+  },
+  {
+    "en": "Restores 6% of your max HP per second while wearing the full Chemist Regalia.",
+    "zh": "穿戴完整的化学家礼袍时，每秒恢复你最大 HP 的 6%。"
+  },
+  {
+    "en": "Reverses the damage you take from certain status effects into healing.",
+    "zh": "将你受到的某些状态效果伤害转化为治疗。"
+  },
+  {
+    "en": "Review your actives or use any abilities before entering.",
+    "zh": "进入前请检查你的主动技能，或先行使用任何能力。"
+  },
+  {
+    "en": "Rotten awnings and loud whispers. If it has a price, it has a story—usually false.",
+    "zh": "腐烂的遮阳篷与喧闹的低语。凡有价者皆有故事——通常是假的。"
+  },
+  {
+    "en": "STA is multiplied twentyfold. You feel unstoppable.",
+    "zh": "STA 提升至二十倍。你感觉自己无可阻挡。"
+  },
+  {
+    "en": "STR is doubled, and you ignore negative status effects.",
+    "zh": "STR 翻倍，且你无视负面状态效果。"
+  },
+  {
+    "en": "STR is doubled.",
+    "zh": "STR 翻倍。"
+  },
+  {
+    "en": "STR is multiplied tenfold.",
+    "zh": "STR 提升至十倍。"
+  },
+  {
+    "en": "STR is multiplied twentyfold.",
+    "zh": "STR 提升至二十倍。"
+  },
+  {
+    "en": "STR is quadrupled.",
+    "zh": "STR 提升至四倍。"
+  },
+  {
+    "en": "Sacred napalm anoints your body with power. Gain 1,000,000 to every combat stat, but lose 8% of your current and maximum HP each second.",
+    "zh": "神圣凝固汽油以力量膏抹你的身体。每一项战斗属性提高 1,000,000，但每秒失去当前与最大 HP 的 8%。"
+  },
+  {
+    "en": "Sacred oil anoints your body with power. Gain 100,000 to every combat stat, but lose 8% of your current HP each second.",
+    "zh": "圣油以力量膏抹你的身体。每一项战斗属性提高 100,000，但每秒失去当前 HP 的 8%。"
+  },
+  {
+    "en": "Safe for drinking or cooking.",
+    "zh": "可安全饮用或用于烹饪。"
+  },
+  {
+    "en": "Sagging tenements and gutter fires. Everyone’s selling something, including lies.",
+    "zh": "歪斜的廉租公寓与阴沟里的火堆。每个人都在卖点什么，包括谎言。"
+  },
+  {
+    "en": "Salt rot and creaking timber. The water is black, and so are the deals.",
+    "zh": "盐蚀的朽烂与吱嘎作响的木料。水是黑的，交易也一样。"
+  },
+  {
+    "en": "Save your current HUD/widget layout as the default for this device.",
+    "zh": "将你当前的 HUD/控件布局保存为此设备的默认布局。"
+  },
+  {
+    "en": "Says nothing with the most words posssible.",
+    "zh": "用尽可能多的字数什么也没说。"
+  },
+  {
+    "en": "Scales HP/MP, stats, tabs and top-docked action bars without changing the HUD's full-width alignment with the sidebars.",
+    "zh": "缩放 HP/MP、属性、标签页与顶部停靠的动作条，同时不改变 HUD 与侧边栏之间的全宽对齐。"
+  },
+  {
+    "en": "Scales both docked sidebars, widgets, and their controls. Drag or type a percentage, then Apply to resize the docks once. Larger docks reserve more width for themselves.",
+    "zh": "缩放两侧停靠的侧边栏、控件及其控制项。拖动或输入一个百分比，然后点应用一次性调整停靠栏大小。停靠栏越大，为自己预留的宽度越多。"
+  },
+  {
+    "en": "Scales the five desktop gameplay screens, including their compass and controls. HUD, sidebars, backgrounds and mobile layouts stay unchanged.",
+    "zh": "缩放五个桌面端游戏界面，包括其中的指南针与控制项。HUD、侧边栏、背景与移动端布局保持不变。"
+  },
+  {
+    "en": "Scaly skin from a real snake. A REAL snake. You feel weaker just holding it, somehow.",
+    "zh": "真正蛇身上的鳞皮。真正的蛇。不知怎么的，光是拿着它你就觉得更虚弱了。"
+  },
+  {
+    "en": "Seals a contract with a random Tier 1 foe. While the contract is active, you deal 10× damage to that target.  You will receive a reward of 10 Assassin Tokens upon completion. You cannot accept another contract until this one is fulfilled.",
+    "zh": "与随机一名 1 阶敌人签订契约。契约生效期间，你对该目标造成 10× 伤害。  完成后你将获得 10 枚刺客代币作为报酬。在此契约完成之前，你不能再接受其他契约。"
+  },
+  {
+    "en": "Seals a contract with a random Tier 2 foe. While the contract is active, you deal 10× damage to that target. You will receive a reward of 40 Assassin Tokens upon completion. You cannot accept another contract until this one is fulfilled.",
+    "zh": "与随机一名 2 阶敌人签订契约。契约生效期间，你对该目标造成 10× 伤害。  完成后你将获得 40 枚刺客代币作为报酬。在此契约完成之前，你不能再接受其他契约。"
+  },
+  {
+    "en": "Seals a contract with a random Tier 3 foe. While the contract is active, you deal 10× damage to that target. You will receive a reward of 90 Assassin Tokens upon completion. You cannot accept another contract until this one is fulfilled.",
+    "zh": "与随机一名 3 阶敌人签订契约。契约生效期间，你对该目标造成 10× 伤害。  完成后你将获得 90 枚刺客代币作为报酬。在此契约完成之前，你不能再接受其他契约。"
+  },
+  {
+    "en": "Seals a contract with a random Tier 4 foe. While the contract is active, you deal 10× damage to that target. You will receive a reward of 160 Assassin Tokens upon completion. You cannot accept another contract until this one is fulfilled.",
+    "zh": "与随机一名 4 阶敌人签订契约。契约生效期间，你对该目标造成 10× 伤害。  完成后你将获得 160 枚刺客代币作为报酬。在此契约完成之前，你不能再接受其他契约。"
+  },
+  {
+    "en": "Seals a contract with a random Tier 5 foe. While the contract is active, you deal 10× damage to that target. You will receive a reward of 250 Assassin Tokens upon completion. You cannot accept another contract until this one is fulfilled.",
+    "zh": "与随机一名 5 阶敌人签订契约。契约生效期间，你对该目标造成 10× 伤害。  完成后你将获得 250 枚刺客代币作为报酬。在此契约完成之前，你不能再接受其他契约。"
+  },
+  {
+    "en": "Seals a contract with a random Tier 6 foe. While the contract is active, you deal 10× damage to that target. You will receive a reward of 360 Assassin Tokens upon completion. You cannot accept another contract until this one is fulfilled.",
+    "zh": "与随机一名 6 阶敌人签订契约。契约生效期间，你对该目标造成 10× 伤害。  完成后你将获得 360 枚刺客代币作为报酬。在此契约完成之前，你不能再接受其他契约。"
+  },
+  {
+    "en": "Seals a contract with a random Tier 7 foe. While the contract is active, you deal 10× damage to that target. You will receive a reward of 490 Assassin Tokens upon completion. You cannot accept another contract until this one is fulfilled.",
+    "zh": "与随机一名 7 阶敌人签订契约。契约生效期间，你对该目标造成 10× 伤害。  完成后你将获得 490 枚刺客代币作为报酬。在此契约完成之前，你不能再接受其他契约。"
+  },
+  {
+    "en": "Seals a contract with a random Tier 8 foe. While the contract is active, you deal 10× damage to that target. You will receive a reward of 640 Assassin Tokens upon completion. You cannot accept another contract until this one is fulfilled.",
+    "zh": "与随机一名 8 阶敌人签订契约。契约生效期间，你对该目标造成 10× 伤害。  完成后你将获得 640 枚刺客代币作为报酬。在此契约完成之前，你不能再接受其他契约。"
+  },
+  {
+    "en": "Seals a contract with a random Tier 9 foe. While the contract is active, you deal 10× damage to that target. You will receive a reward of 810 Assassin Tokens upon completion. You cannot accept another contract until this one is fulfilled.",
+    "zh": "与随机一名 9 阶敌人签订契约。契约生效期间，你对该目标造成 10× 伤害。  完成后你将获得 810 枚刺客代币作为报酬。在此契约完成之前，你不能再接受其他契约。"
+  },
+  {
+    "en": "Seed for planting buttercups.",
+    "zh": "用于种植金凤花的种子。"
+  },
+  {
+    "en": "Seed for planting corn.",
+    "zh": "用于种植玉米的种子。"
+  },
+  {
+    "en": "Seed for planting foxglove.",
+    "zh": "用于种植毛地黄的种子。"
+  },
+  {
+    "en": "Seed for planting magnolia trees.",
+    "zh": "用于种植玉兰树的种子。"
+  },
+  {
+    "en": "Seed for planting maple trees.  Seeds can be planted in Restored Farmlands, there are some West of your house, who knows if those are the only ones.",
+    "zh": "用于种植枫树的种子。  种子可以种在已复原的农田中，你家西边就有一些，谁知道那是不是仅有的几片。"
+  },
+  {
+    "en": "Seed for planting nightshade.",
+    "zh": "用于种植颠茄的种子。"
+  },
+  {
+    "en": "Seed for planting poppies.",
+    "zh": "用于种植罂粟的种子。"
+  },
+  {
+    "en": "Seed for planting potatoes.",
+    "zh": "用于种植土豆的种子。"
+  },
+  {
+    "en": "Sets enemy minimum attack speed to 1 second in orthognally adjacent tiles.  Plus one second per additional adjacent Causal Anchor, orthognally.  Does not change enemy speed if they are already slower than the new minimum. In rare cases, the enemy minimum attack speed limit may already be higher than the newly set limit. Cannot be removed once built, but can coexist with other types of fortifications.",
+    "zh": "将正交相邻格内敌人的最小攻击速度设为 1 秒。  每多一个正交相邻的因果锚，再增加一秒。  若敌人已经比新的最小值更慢，则其速度不变。在少数情况下，敌人最小攻击速度上限可能已高于新设定的上限。建成后无法移除，但可与其他类型的防御工事共存。"
+  },
+  {
+    "en": "Shaken, not stirred.",
+    "zh": "摇匀，不要搅拌。"
+  },
+  {
+    "en": "She said that it washed up from the river.  Hopefully nothing is coming to claim it soon.",
+    "zh": "她说这是从河里冲上岸的。  但愿不会有什么东西很快来认领它。"
+  },
+  {
+    "en": "Shining white and flashing like a star.",
+    "zh": "洁白闪耀，如星辰般闪烁。"
+  },
+  {
+    "en": "Ships and cargo are seized; only a portion of the stake is recovered.",
+    "zh": "船只与货物被扣押；只能收回一部分本金。"
+  },
+  {
+    "en": "Simple wraps that let you strike fast.",
+    "zh": "简单的缠手布，让你出拳迅捷。"
+  },
+  {
+    "en": "Skilled in negotiation and cultural understanding, Diplomats unlock special interactions with Town Leaders.",
+    "zh": "外交官擅长谈判与文化理解，可解锁与镇长之间的特殊互动。"
+  },
+  {
+    "en": "Skips the compact, tabbed encounter layout on phones and narrow split-screen windows. Other mobile layouts are unchanged.",
+    "zh": "在手机与窄分屏窗口上跳过紧凑的标签式遭遇布局。其他移动端布局保持不变。"
+  },
+  {
+    "en": "Smells vaguely of coffee.  Not a shield, but it sure helps stabbing people in the back.",
+    "zh": "隐约有咖啡味。  不是盾牌，但背刺别人时确实好使。"
+  },
+  {
+    "en": "Soak fiber into primitive pulp.",
+    "zh": "将纤维浸泡成原始纸浆。"
+  },
+  {
+    "en": "Soft fur from a real rabbit.  A REAL rabbit.  You feel weaker just holding it, somehow.  The Hunter in Threshold might know why.",
+    "zh": "真正兔子身上的柔软毛皮。  真正的兔子。  不知怎么的，光是拿着它你就觉得更虚弱了。  门槛处的猎人也许知道原因。"
+  },
+  {
+    "en": "Soft fur from a real raccoon.  A REAL raccoon.  You feel weaker just holding it, somehow.",
+    "zh": "真正浣熊身上的柔软毛皮。  真正的浣熊。  不知怎么的，光是拿着它你就觉得更虚弱了。"
+  },
+  {
+    "en": "Soft fur from a real rat.  A REAL rat.  You feel weaker just holding it, somehow.",
+    "zh": "真正老鼠身上的柔软毛皮。  真正的老鼠。  不知怎么的，光是拿着它你就觉得更虚弱了。"
+  },
+  {
+    "en": "Soft, worn sweats for endless pacing. AGI increases by 0.5% per Waiting Room clear.",
+    "zh": "柔软、磨旧的卫衣，适合无休止地踱步。每通关一次等候室，AGI 提高 0.5%。"
+  },
+  {
+    "en": "Some cannons are made of glass.  Some launch devastating spells.",
+    "zh": "有些炮是用玻璃做的。  有些则发射毁灭性的法术。"
+  },
+  {
+    "en": "Some college kids think they can change the world with this thing.  It makes an awful racket.",
+    "zh": "有些大学生以为能用这东西改变世界。  它吵得要命。"
+  },
+  {
+    "en": "Some of the people wearing these look like they know what they're doing.  Some of them.",
+    "zh": "戴这些的人里，有些看起来挺懂行。  有些而已。"
+  },
+  {
+    "en": "Some power their forges with fire... You prefer a more... visceral approach.",
+    "zh": "有些人用火来驱动熔炉……你更喜欢一种更……血肉的方式。"
+  },
+  {
+    "en": "Someone’s picking your brain! (losing 10% of your banked XP each second)",
+    "zh": "有人在挖你的脑子！（每秒失去 10% 已存经验）"
+  },
+  {
+    "en": "Someone’s picking your pockets! (Losing 50 gold each second)",
+    "zh": "有人在摸你的口袋！（每秒失去 50 金币）"
+  },
+  {
+    "en": "Something cuts you off. Your golems fall silent.",
+    "zh": "有什么东西切断了你。你的魔像归于沉寂。"
+  },
+  {
+    "en": "Something eats through your ranks. Lose 2% of your combat golems each second.",
+    "zh": "有什么东西正吞噬你的阵列。每秒失去 2% 的战斗魔像。"
+  },
+  {
+    "en": "Something else is tugging at your muscles. You sometimes lash out at yourself and slowly lose HP.",
+    "zh": "有别的东西在牵扯你的肌肉。你有时会攻击自己，并缓慢失去 HP。"
+  },
+  {
+    "en": "Spatial disorientation turns half your actions against you and burns 12% maximum HP each second.",
+    "zh": "空间错乱让你一半的行动反过来作用于自己，并每秒燃烧 12% 最大 HP。"
+  },
+  {
+    "en": "Speeds up repeated safe Normal Arena and owned-tile victories by skipping full combat simulation. Disable this to process spell casts, MP costs, combat procs, and status effects normally during those fights. This may make catch-up slower.",
+    "zh": "通过跳过完整战斗模拟来加速重复的、安全的普通竞技场与自有地块胜利。关闭此项后，这些战斗中的法术施放、MP 消耗、战斗触发与状态效果将正常结算。这可能会让追进度变得更慢。"
+  },
+  {
+    "en": "Spells cost no MP.",
+    "zh": "法术不消耗 MP。"
+  },
+  {
+    "en": "Spicy pumpkin-themed pants.  Wait, no, they're actually made of pumpkin.",
+    "zh": "辛辣的南瓜主题裤子。  等等，不对，它们其实是用南瓜做的。"
+  },
+  {
+    "en": "Spores root in your lungs. Each second, they consume 5% of your current HP.",
+    "zh": "孢子在你肺中扎根。每秒它们吞噬你当前 HP 的 5%。"
+  },
+  {
+    "en": "Stats are only gained when leveling up. You can reset your character level by donating XP at temples.",
+    "zh": "属性只在升级时获得。你可以在神殿捐献经验来重置角色等级。"
+  },
+  {
+    "en": "Steel compressed past reliability. It only sometimes counts as matter.",
+    "zh": "被压缩到超出可靠程度的钢。它只是有时才算得上物质。"
+  },
+  {
+    "en": "Sticky strands of webbing left behind by spiders. Not very useful on its own, but perhaps in quantity...",
+    "zh": "蜘蛛留下的黏性丝线。单独没什么用，但数量多了也许……"
+  },
+  {
+    "en": "Stone hand wraps.  You heard me.",
+    "zh": "石头缠手布。  你没听错。"
+  },
+  {
+    "en": "Stone that the builder refused.",
+    "zh": "被建造者弃用的石头。"
+  },
+  {
+    "en": "Stops bleeding.",
+    "zh": "止血。"
+  },
+  {
+    "en": "Strip bark from oak logs to create wood fiber.",
+    "zh": "从橡木原木上剥下树皮，制成木质纤维。"
+  },
+  {
+    "en": "Strips of bark, peeled from oak logs and ready for pulping.",
+    "zh": "从橡木原木上剥下的树皮条，可用于制浆。"
+  },
+  {
+    "en": "Sturdy boots, they even fit.",
+    "zh": "结实的靴子，居然还挺合脚。"
+  },
+  {
+    "en": "Such a tiny egg, smaller things are always cuter, right?",
+    "zh": "这么小的一颗蛋，越小的东西总是越可爱，对吧？"
+  },
+  {
+    "en": "Surprised your head can fit in this helmet.",
+    "zh": "真惊讶你的头居然能塞进这顶头盔。"
+  },
+  {
+    "en": "Sweet and viscous liquid produced by bees. Restores 20 HP and applies a light “fullness” buff.",
+    "zh": "蜜蜂产出的甜美黏稠液体。恢复 20 HP，并施加一个轻微的“饱腹”增益。"
+  },
+  {
+    "en": "Sweet honeycomb from a real bee hive.  A REAL bee hive.  You feel weaker just holding it, somehow.",
+    "zh": "真正蜂巢里的甜美蜂巢蜜。  真正的蜂巢。  不知怎么的，光是拿着它你就觉得更虚弱了。"
+  },
+  {
+    "en": "Tailor makes special Head, Body, and Leg gear.  Out of very Special Leather.",
+    "zh": "裁缝会制作特殊的头部、身体与腿部装备。  用非常特殊的皮革。"
+  },
+  {
+    "en": "Takes 10% of your max HP each second.",
+    "zh": "每秒承受你最大 HP 的 10%。"
+  },
+  {
+    "en": "Takes 15% of max HP each second. Far deadlier than ordinary poison.",
+    "zh": "每秒承受最大 HP 的 15%。远比普通中毒致命。"
+  },
+  {
+    "en": "Takes 25% of max HP each second. Far, far deadlier than ordinary poison.",
+    "zh": "每秒承受最大 HP 的 25%。远比普通中毒致命得多。"
+  },
+  {
+    "en": "Takes 75% of your max HP each second.",
+    "zh": "每秒承受你最大 HP 的 75%。"
+  },
+  {
+    "en": "Tattered remains of a used scroll. Maybe you can still squeeze a little magic out of it.",
+    "zh": "用过卷轴的残破遗骸。也许你还能从中榨出一点魔法。"
+  },
+  {
+    "en": "Teleports you to the Cracked Temple. Does not work in Dungeons.",
+    "zh": "将你传送至破裂神殿。在地下城中无效。"
+  },
+  {
+    "en": "Teleports you to the Death of Dreams. Does not work in Dungeons.",
+    "zh": "将你传送至梦境之死。在地下城中无效。"
+  },
+  {
+    "en": "Teleports you to the Den of Leaves. Does not work in Dungeons.",
+    "zh": "将你传送至落叶之巢。在地下城中无效。"
+  },
+  {
+    "en": "Teleports you to the Hole in Reality.  Does not work in Dungeons.",
+    "zh": "将你传送至现实之洞。  在地下城中无效。"
+  },
+  {
+    "en": "Teleports you to the town of Dream.  Does not work in Dungeons.",
+    "zh": "将你传送至梦之城。  在地下城中无效。"
+  },
+  {
+    "en": "Teleports you to the town of Mist.  Does not work in Dungeons.",
+    "zh": "将你传送至雾之城。  在地下城中无效。"
+  },
+  {
+    "en": "The Deep fills your lungs and holds you perfectly still. Each second, it claims 15% of your maximum and current HP, and you cannot act.",
+    "zh": "深渊灌满你的肺，将你完全定住。每秒它夺走你最大 HP 与当前 HP 的 15%，且你无法行动。"
+  },
+  {
+    "en": "The Deep has taken notice of you. Each second, it claims 5% of your current HP.",
+    "zh": "深渊已经注意到你。每秒它夺走你当前 HP 的 5%。"
+  },
+  {
+    "en": "The Destroying Angel denies your attempts to use active abilities or items.",
+    "zh": "毁灭天使否决你使用主动技能或物品的尝试。"
+  },
+  {
+    "en": "The Harpy Queen will not be ignored, no enemy immunities apply and your attacks bypass enemy DEF.",
+    "zh": "鹰身女妖女王不容忽视，敌人的任何免疫都不生效，且你的攻击无视敌人 DEF。"
+  },
+  {
+    "en": "The Stranger said he wanted to see you in this.  At least it's comfortable.",
+    "zh": "陌生人说他很想看你穿这个。  至少它挺舒服的。"
+  }
+]

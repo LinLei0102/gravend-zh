@@ -1,0 +1,11 @@
+id: waitingRoomRobe
+name: Waiting Room Robe
+heartWeight: 24
+slot: body
+description: A comfy robe for sitting around in while you wait. DEF increases by 0.5% per Waiting Room clear.
+statBonus:
+  def: 2000
+grantsStatuses:
+  - waitingRoomArmor
+cosmicEffects:
+  - vaultStats

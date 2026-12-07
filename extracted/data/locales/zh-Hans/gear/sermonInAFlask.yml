@@ -1,0 +1,6 @@
+id: sermonInAFlask
+name: 瓶装之训
+description: 一只廉价瓶子，装着一堂昂贵的课。暴击时，它会将你的心智撕开，持续 200 秒。
+combatMods:
+  procs:
+  - label: '瓶中之训 '

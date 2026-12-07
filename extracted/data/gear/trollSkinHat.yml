@@ -1,0 +1,9 @@
+id: trollSkinHat
+name: Troll Skin Hat
+heartWeight: 40
+slot: head
+description: >
+  A hat made from the skin of a troll. It smells faintly of a hat made from the skin of a troll.
+
+grantsStatuses:
+  - trollRealityShow

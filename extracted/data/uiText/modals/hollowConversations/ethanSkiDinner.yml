@@ -1,0 +1,447 @@
+title: "A Conversation Still Happening"
+eyebrow: "The Fifth Page"
+
+speakers:
+  hollow: "Hollow"
+  monica: "Monica"
+  ethan: "Ethan"
+
+actions:
+  previous: "Previous fragment"
+  next: "Listen"
+  skipToEnd: "Skip to end"
+  replay: "Listen again"
+  close: "Close"
+
+progress:
+  fragment: "Fragment {current} of {total}"
+
+scene:
+  id: "hollow-ethan-ski-dinner"
+
+  completion:
+    flag: "perk.authorityOnPropriety"
+    effects:
+
+      - name: triggerScreenShatter
+        args:
+          variant: "explosive"
+          intensity: 3
+          durationMs: 1300
+      - name: addStepLog
+        args:
+          msg: "Perk unlocked: An Authority on Propriety. An alternative to Officer Command is available for the Northern or Southern breach."
+      - name: grantPerk
+        args: { id: authorityOnPropriety }
+
+  beats:
+    - id: "ethan-dinner-01"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        IT'S A SKI RESORT! THOUGHT YOU PEOPLE LIKED SNOW!
+    - id: "ethan-dinner-02"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Was that someone in the hallway?
+    - id: "ethan-dinner-03"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        Evidently.
+    - id: "ethan-dinner-04"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        You don't seem particularly concerned.
+    - id: "ethan-dinner-05"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        Thirty-two years building a reservoir of apathy.
+    - id: "ethan-dinner-06"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        I would not have guessed more than twenty-five.
+    - id: "ethan-dinner-07"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        Flattery is a tool unbecoming a man of your—
+    - id: "ethan-dinner-08"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        IT WAS A TIP!
+    - id: "ethan-dinner-09"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Should you call someone?
+    - id: "ethan-dinner-10"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        Yes.
+    - id: "ethan-dinner-11"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Will you?
+    - id: "ethan-dinner-12"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        I never have before.
+    - id: "ethan-dinner-13"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        You know the man, then? A soldier?
+    - id: "ethan-dinner-14"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        My brother.
+    - id: "ethan-dinner-15"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        THEN GIVE IT BACK!
+    - id: "ethan-dinner-16"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        He sounds closer.
+    - id: "ethan-dinner-17"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        Yes, I invited my twin to join us.
+    - id: "ethan-dinner-18"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        I thought we were waiting on your young suitor?
+    - id: "ethan-dinner-19"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        Him too, but I doubt he'll make it.
+    - id: "ethan-dinner-20"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        MONICA! I KNOW YOU'RE IN HERE! SOMEONE TOLD ME YOU WERE HAVING DINNER WITH AN OLD MAN!
+    - id: "ethan-dinner-21"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Old?
+    - id: "ethan-dinner-22"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        I wouldn't take it personally.
+    - id: "ethan-dinner-23"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        HE CAN'T BE RICHER THAN WE ARE, SO WHAT ARE YOU DOING?
+    - id: "ethan-dinner-24"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Charming.
+    - id: "ethan-dinner-25"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        He can be.
+    - id: "ethan-dinner-26"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        THERE YOU ARE! Answered God! This place is a maze.
+    - id: "ethan-dinner-27"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        Not to the sober.
+    - id: "ethan-dinner-28"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        Professor Hollow?
+    - id: "ethan-dinner-29"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        I see Monica offered you more courtesy than she offered me regarding information and introductions.
+    - id: "ethan-dinner-30"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        What? What? Who talks like that?
+    - id: "ethan-dinner-31"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        Ethan, sit down.
+    - id: "ethan-dinner-32"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Were you a student? The faces begin to blur over the years. I apologize, I can't recall—
+    - id: "ethan-dinner-33"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        Your name is on The List, and your picture has a number beneath it that's not nearly large enough.
+    - id: "ethan-dinner-34"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        Ethan. Sit. Down.
+    - id: "ethan-dinner-35"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        Yes, Mom.
+    - id: "ethan-dinner-36"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        What?
+    - id: "ethan-dinner-37"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        Yes, Mon. Sitting. See? Chair and everything.
+    - id: "ethan-dinner-38"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        I gather you've had a disagreement with the staff.
+    - id: "ethan-dinner-39"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        No disagreement. We understand each other perfectly. They think I'm an asshole, and I think they're underpaid.
+    - id: "ethan-dinner-40"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        Then why were you shouting?
+    - id: "ethan-dinner-41"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        Because I didn't have any coin on me, and I offered them some—
+    - id: "ethan-dinner-42"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        Ethan!
+    - id: "ethan-dinner-43"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        Value is value, and what they do off the clock is none of your business.
+    - id: "ethan-dinner-44"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        Everything that happens on this mountain is my... No, never mind. Is Anthony coming?
+    - id: "ethan-dinner-45"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        How the hell should I know?
+    - id: "ethan-dinner-46"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        He's your best friend.
+    - id: "ethan-dinner-47"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        He's your boyfriend, and you don't know where he is.
+    - id: "ethan-dinner-48"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        You told me you were meeting him today.
+    - id: "ethan-dinner-49"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        Today isn't over.
+    - id: "ethan-dinner-50"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        It will be in two hours.
+    - id: "ethan-dinner-51"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        A lot can happen in two hours.
+    - id: "ethan-dinner-52"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Perhaps one of those things could be our appetizers arriving.
+    - id: "ethan-dinner-53"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        We only ordered a short while ago.
+    - id: "ethan-dinner-54"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        It has been rather longer than that. Garçon! GARÇON!
+    - id: "ethan-dinner-55"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        If you do that again, you'll lose that hand.
+    - id: "ethan-dinner-56"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        I beg your pardon?
+    - id: "ethan-dinner-57"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        Professor, please don't snap your fingers at the staff.
+    - id: "ethan-dinner-58"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        I was merely attempting to attract his attention.
+    - id: "ethan-dinner-59"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        Well, you've certainly attracted mine.
+    - id: "ethan-dinner-60"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Is there a problem?
+    - id: "ethan-dinner-61"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        He's carrying six plates, you pompous ass. What do you want him to do, grow another arm?
+    - id: "ethan-dinner-62"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        Ethan!
+    - id: "ethan-dinner-63"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        What? He's calling the poor bastard like a dog.
+    - id: "ethan-dinner-64"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        I hardly think a request for service constitutes an offense.
+    - id: "ethan-dinner-65"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        It was rather discourteous, Professor.
+    - id: "ethan-dinner-66"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Surely you aren't suggesting your brother is an authority on propriety?
+    - id: "ethan-dinner-67"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        No. I'm a sleep-deprived creep.
+    - id: "ethan-dinner-68"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        For once, we agree.
+    - id: "ethan-dinner-69"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        But I don't go around snapping at people who can't tell me to sod off.
+    - id: "ethan-dinner-70"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        You were just shouting at the staff in the hallway.
+    - id: "ethan-dinner-71"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        I shouted at them, not down at them.
+    - id: "ethan-dinner-72"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        And yet you presume to lecture me on manners?
+    - id: "ethan-dinner-73"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        Not manners, Professor.  Personal safety. I only raise my voice to people I consider equals. My hands are a different matter.
+    - id: "ethan-dinner-74"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        He's right.
+    - id: "ethan-dinner-75"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        You agree with him?
+    - id: "ethan-dinner-76"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        When he's correct.
+    - id: "ethan-dinner-77"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        Some people have to earn assent rather than gain it through their station.
+    - id: "ethan-dinner-78"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        You don't think your wealth and status grant you societal lenience others cannot afford?
+    - id: "ethan-dinner-79"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        Who the hell talks like that!?
+    - id: "ethan-dinner-80"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        ...
+    - id: "ethan-dinner-81"
+      speaker: "ethan"
+      ink: "rust"
+      text: |
+        Of course I know what money buys, down to the ounce.
+    - id: "ethan-dinner-82"
+      speaker: "monica"
+      ink: "silver"
+      text: |
+        Or the gram.

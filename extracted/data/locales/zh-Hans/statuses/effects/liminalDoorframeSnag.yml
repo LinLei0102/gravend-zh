@@ -1,0 +1,9 @@
+id: liminalDoorframeSnag
+label: 门框钩挂
+description: 你的装备挂在门框上被扯走了。你得想办法把它弄松。
+onApply:
+- text: 门框带走了你身上所有穿戴。
+- null
+onExpire:
+- null
+- text: 你把装备从门框上弄了下来。

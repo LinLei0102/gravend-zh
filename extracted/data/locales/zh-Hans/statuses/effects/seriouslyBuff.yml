@@ -1,0 +1,7 @@
+id: seriouslyBuff
+onApply:
+- text: 🦅 认真起来。
+description: 鹰身女妖女王不容被无视。此状态下，敌人的免疫无效，你的攻击无视敌方防御。
+onExpire:
+- text: 鹰身女妖女王停止了尖叫（暂时）。
+label: 认真起来

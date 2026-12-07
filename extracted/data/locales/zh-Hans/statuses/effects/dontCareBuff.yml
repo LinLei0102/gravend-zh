@@ -1,0 +1,7 @@
+id: dontCareBuff
+onExpire:
+- text: 你心中的獾褪去了。
+description: 有那么一段时间，你拒绝一切异常状态。你就是不在乎。
+label: 不在乎
+onApply:
+- text: ':dontCareBuff: 你不在乎。'

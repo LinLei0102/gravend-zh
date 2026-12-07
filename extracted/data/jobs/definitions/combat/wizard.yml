@@ -1,0 +1,72 @@
+key: "Wizard"
+name: "Wizard"
+type: "combat"
+description: |
+  Some cannons are made of glass.  Some launch devastating spells.
+
+abilities:
+  - id: "cantrip"
+    type: "Active"
+    cost: 1
+
+  - id: "whatBurden"
+    type: "Passive"
+    cost: 500
+
+  - id: "manaShield"
+    type: "Passive"
+    cost: 500000
+
+  - id: "scribeSpellBook"
+    type: "Active"
+    cost: 2000
+
+  - id: "wizardFlight"
+    type: "Active"
+    cost: 150000
+
+  - id: "summonFamiliar"
+    type: "Active"
+    cost: 1500000
+
+statGrowth:
+  str: -20
+  mag: 30
+  sta: 2
+  agi: -5
+  def: -10
+  mdef: 15
+  eva: 3
+  meva: 15
+
+upgrades:
+  - to: Archmage
+    label: Archmage
+    statGrowthDelta:
+      mag: 39970
+      agi: -95
+      str: -280
+    grantsAbility: "archMageUltimate"
+    realityGateOverride:
+      mode: "consume"
+      blocksXP: true
+      blocksCombatAP: false
+      blocksNoncombatAP: false
+      spendPerXP: 1
+      maxSpendPerAward: 2000
+      logKey: "wizardArchmageGate"
+
+  - to: Hedgemage
+    label: Hedgemage
+    statGrowthDelta:
+      mag: 9970
+      str: 20
+    grantsAbility: "hedgeMageUltimate"
+    realityGateOverride:
+      mode: "consume"
+      blocksXP: true
+      blocksCombatAP: false
+      blocksNoncombatAP: false
+      spendPerXP: 1
+      maxSpendPerAward: 2000
+      logKey: "wizardHedgemageGate"

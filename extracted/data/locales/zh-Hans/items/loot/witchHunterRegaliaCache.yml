@@ -1,0 +1,7 @@
+id: witchHunterRegaliaCache
+name: 猎巫者盛装宝箱
+description: '一个布满裂纹的铁箍箱，因残余圣火而微微发热。
+
+  [可能掉落：石头[50-200]、煤炭[25-500]、橡木[25-100]、耳塞、猎巫者盛装部件（概率约 1/100）]'
+use:
+- banner: ':sparkles: 灰烬从宝箱中飘散而出！'

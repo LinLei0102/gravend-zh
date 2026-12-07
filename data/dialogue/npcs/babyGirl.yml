@@ -1,0 +1,607 @@
+npcId: babyGirl
+entries:
+  - topicId: background
+    text: |-
+      Baby Girl appears to be asleep on the bed.
+
+      Or perhaps dead.
+    condition:
+      name: or
+      args:
+        conditions:
+          - name: questActive
+            args: { id: doItUpBig, type: side }
+          - name: questCompleted
+            args: { id: doItUpBig, type: side }
+
+  - topicId: background
+    text: |
+      Baby Girl watches you before Blue Boy seems to notice you're there.
+
+      You are certain she was not here before.
+
+      You are less certain she has not seen you before.
+
+      "We're taking some space from each other," she says, her hand still wrapped around his wrist.
+
+      Blue Boy nods too quickly.
+
+      "It's been really healthy."
+
+      "We're focusing on healing."
+
+      "And accountability."
+
+      "His accountability," she says.
+
+      He laughs.
+
+      She doesn't.
+
+      Neither of them lets go.
+
+  - topicId: denCouple:fundraiser
+    text: |
+      "We don't like talking about money," Baby Girl says.
+
+      Blue Boy nods.
+
+      "It changes the energy."
+
+      "But people keep asking how they can support us."
+
+      She looks at you.
+
+      "We only need another two million gold."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: goldLessThan
+            args: { amount: 2000000 }
+          - name: flagFalse
+            args: { id: perk.everyLittleBitHelps }
+
+  - topicId: denCouple:fundraiser
+    text: |
+      Baby Girl smiles.
+
+      "You want to contribute?"
+
+      Blue Boy leans forward, "Just 2,000,000 gold."
+
+      She shoots him a look.  It is not a pleased one.
+
+      "That's the starter tier, of course."
+
+      "Right," Blue Boy tugs at his collar, adjusting his posture as if to emphasize his seriousness.
+
+      "But every little bit helps."
+
+      She reaches out her hand, palm up, inviting you to place the gold there.
+
+      "We knew you'd understand," Baby Girl says.
+
+      Blue Boy sighs.
+
+      "Not everyone recognizes the value of what we're building."
+
+      "What we're surviving," she corrects.
+
+      He nods.
+
+      Baby Girl curls her fingers slightly, maintaining her inviting gesture as if to emphasize the importance of every contribution.
+    acceptButtonText: "Contribute 2,000,000 gold"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: goldAtLeast
+            args: { amount: 2000000 }
+          - name: flagFalse
+            args: { id: perk.everyLittleBitHelps }
+    effect:
+      - name: spendGold
+        args: { amount: 2000000 }
+
+      - name: setFlag
+        args:
+          id: perk.everyLittleBitHelps
+          value: true
+
+      - name: addStepLog
+        args:
+          msg: "Unlocked: Every Little Bit Helps. Contract damage increased from 10x to 20x."
+
+      - name: closeDialogue
+      - name: grantPerk
+        args: { id: everyLittleBitHelps }
+
+  - topicId: questOffer:featherBed
+    text: |-
+      Baby Girl looks toward the Stranger.
+
+      “He’s been carrying a lot lately.”
+
+      Blue Boy nods.
+
+      “The whole Den, really.”
+
+      “Without enough support.”
+
+      “Or softness.”
+
+      She looks back at you.
+
+      “We thought it would be meaningful to make him a feather bed.”
+
+      Blue Boy smiles.
+
+      “Well, someone will make it.”
+
+      Baby Girl looks at him.
+
+      “We’ll handle the emotional and creative aspects.”
+
+      “And the design,” he says.
+
+      “And the intention.”
+
+      She lets the silence sit for a moment.
+
+      “We just need the materials.”
+
+      “How many?”
+
+      “One thousand feathers should be enough.”
+
+      Blue Boy’s smile falters.
+
+      “Big feathers,” she adds.
+
+      He starts to speak.
+
+      Her hand closes around his wrist.
+
+      “It’s the least we can do for him.”
+    acceptButtonText: I'll get you some big feathers
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args:
+              id: secondAssassination
+              type: side
+          - name: questNotActive
+            args:
+              id: featherBed
+              type: side
+          - name: questNotCompleted
+            args:
+              id: featherBed
+              type: side
+          - name: flagTrue
+            args:
+              id: perk.everyLittleBitHelps
+    effect:
+      - name: addQuest
+        args:
+          id: featherBed
+      - name: revealQuestStage
+        args:
+          id: featherBed
+          stageId: gatherBigFeathers
+      - name: closeDialogue
+  - topicId: quest:featherBed
+    text: |-
+      Baby Girl glances at your hands.
+
+      “You don’t have the feathers.”
+
+      Blue Boy leans toward her.
+
+      “Maybe they’re under a lot of pressure.”
+
+      “We’re all under pressure.”
+
+      “Right.”
+
+      She looks back at you.
+
+      “We’ve already done the difficult part.”
+
+      “The intention,” Blue Boy says.
+
+      “The planning.”
+
+      “The emotional labor.”
+
+      He nods.
+
+      “You just need to find one thousand big feathers.”
+
+      A Trash Gull cries somewhere in the distance.
+
+      Baby Girl smiles.
+
+      “That sounds like progress.”
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: featherBed
+              type: side
+          - name: inventoryLessThan
+            args:
+              item: bigFeather
+              count: 1000
+  - topicId: questTurnIn:featherBed
+    text: |-
+      Baby Girl stares at the mountain of feathers.
+
+      “You actually found all of them.”
+
+      Blue Boy picks one up.
+
+      “That is a lot of birds.”
+
+      “They gave what they could,” she says.
+
+      She pulls the soft feathering away from the shaft and passes it to him.
+
+      He begins stuffing it into a large sack.
+
+      At their feet, a pile of bare quills slowly grows.
+
+      Baby Girl looks down at it.
+
+      “We don't want your contribution to create unnecessary waste.”
+
+      Blue Boy reaches behind him and produces a pair of pants bristling with rigid quills.
+
+      “You can wear these.”
+
+      Baby Girl looks at Blue Boy.
+
+      “They’re very you.”
+    acceptButtonText: Take the pants
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: featherBed
+              type: side
+          - name: questNotCompleted
+            args:
+              id: featherBed
+              type: side
+          - name: inventoryAllAtLeast
+            args:
+              items:
+                - item: bigFeather
+                  count: 1000
+    effect:
+      - name: removeItems
+        args:
+          items:
+            - item: bigFeather
+              count: 1000
+      - name: completeQuestStage
+        args:
+          id: featherBed
+          stageId: gatherBigFeathers
+      - name: revealQuestStage
+        args:
+          id: featherBed
+          stageId: returnToBabyGirl
+      - name: completeQuestStage
+        args:
+          id: featherBed
+          stageId: returnToBabyGirl
+      - name: completeQuest
+        args:
+          id: featherBed
+      - name: closeDialogue
+  - topicId: questComplete:featherBed
+    text: |-
+      Baby Girl is stretched out across the new feather bed.
+
+      Blue Boy sits beside her, testing one of the pillows.
+
+      You look at the Stranger. 
+
+      “We’re making sure it’s safe.”
+
+      Blue Boy shifts deeper into the feathers.
+
+      “Quality assurance.”
+
+      Baby Girl closes her eyes.
+
+      “It’s important not to rush this kind of work.”
+    condition:
+      name: questCompleted
+      args:
+        id: featherBed
+        type: side
+
+  - topicId: questOffer:collectiveBargaining
+    text: |-
+      Baby Girl is pooled across the feather bed.  Her eyelids are half-closed, giving her a languid, almost regal appearance.
+
+      Blue Boy stands nearby, tapping a single Assassin Token against the headboard.
+
+      "We've been looking into the Prize Counter."
+
+      Her voice is low, and carries a slight slur.
+
+      Blue Boy nods gravely.
+
+      “Structurally.”
+
+      “Our Tokens are being undervalued.”
+
+      “Deeply undervalued,” he says.
+
+      Baby Girl folds her arms.
+
+      “We think the exchange rate should be doubled.”
+
+      You wait.
+
+      “We can negotiate on your behalf.”
+
+      “We have experience asking people for more,” Blue Boy says.
+
+      She looks at him.
+
+      “For the negotiation, we’ll need one hundred of every kind of Token.”
+
+      “Leverage,” he says.
+
+      “A representative sample.”
+
+      “And leverage.”
+    acceptButtonText: Give them a chance
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args:
+              id: featherBed
+              type: side
+          - name: questNotActive
+            args:
+              id: collectiveBargaining
+              type: side
+          - name: questNotCompleted
+            args:
+              id: collectiveBargaining
+              type: side
+          - name: flagFalse
+            args:
+              id: perk.collectiveBargaining
+    effect:
+      - name: addQuest
+        args:
+          id: collectiveBargaining
+      - name: revealQuestStage
+        args:
+          id: collectiveBargaining
+          stageId: gatherJobTokens
+      - name: closeDialogue
+
+  - topicId: quest:collectiveBargaining
+    text: |-
+      “Negotiations are ongoing,” Baby Girl says.
+
+      Blue Boy nods.
+
+      “Very sensitive.”
+
+      “We can’t move forward until we have the full sample.”
+
+      She taps a handwritten list.
+
+      “One hundred of every Token.”
+
+      “Every single kind,” Blue Boy adds.
+
+      “That’s what ‘every’ means.”
+    condition:
+      name: questActive
+      args:
+        id: collectiveBargaining
+        type: side
+
+  - topicId: questTurnIn:collectiveBargaining
+    text: |-
+      Baby Girl looks over the ten stacks of tokens.
+
+      “Good.”
+
+      Blue Boy reaches for them.
+
+      “This gives us a very strong negotiating position.”
+
+      “It gives us a position,” she says.
+
+      He slides the tokens out of sight.
+
+      Baby Girl produces a small laminated card from nowhere.
+
+      “The Prize Counter has agreed to recognize the actual value of our labor.”
+
+      Blue Boy smiles.
+
+      “Two hundred Combat Golems per token.”
+
+      “Starting now.”
+    acceptButtonText: Take the deal
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: collectiveBargaining
+              type: side
+          - name: questNotCompleted
+            args:
+              id: collectiveBargaining
+              type: side
+          - name: inventoryAllAtLeast
+            args:
+              items:
+                - item: assassinToken
+                  count: 100
+                - item: berserkerToken
+                  count: 100
+                - item: chemistToken
+                  count: 100
+                - item: knightToken
+                  count: 100
+                - item: monkToken
+                  count: 100
+                - item: paladinToken
+                  count: 100
+                - item: thiefToken
+                  count: 100
+                - item: wandererToken
+                  count: 100
+                - item: witchHunterToken
+                  count: 100
+                - item: wizardToken
+                  count: 100
+    effect:
+      - name: removeItems
+        args:
+          items:
+            - item: assassinToken
+              count: 100
+            - item: berserkerToken
+              count: 100
+            - item: chemistToken
+              count: 100
+            - item: knightToken
+              count: 100
+            - item: monkToken
+              count: 100
+            - item: paladinToken
+              count: 100
+            - item: thiefToken
+              count: 100
+            - item: wandererToken
+              count: 100
+            - item: witchHunterToken
+              count: 100
+            - item: wizardToken
+              count: 100
+      - name: completeQuestStage
+        args:
+          id: collectiveBargaining
+          stageId: gatherJobTokens
+      - name: revealQuestStage
+        args:
+          id: collectiveBargaining
+          stageId: returnToBabyGirl
+      - name: completeQuestStage
+        args:
+          id: collectiveBargaining
+          stageId: returnToBabyGirl
+      - name: setFlag
+        args:
+          id: perk.collectiveBargaining
+          value: true
+      - name: completeQuest
+        args:
+          id: collectiveBargaining
+      - name: closeDialogue
+      - name: grantPerk
+        args: { id: collectiveBargaining }
+
+  - topicId: questComplete:collectiveBargaining
+    text: |-
+      “The new rate is holding,” Baby Girl says.
+
+      Blue Boy looks pleased with himself.
+
+      “Turns out the system works when you know how to advocate for yourself.”
+
+      Baby Girl looks at him.
+
+      “We advocated for them.”
+
+      “Right.”
+
+      He nods.
+
+      “That’s why it worked.”
+    condition:
+      name: questCompleted
+      args:
+        id: collectiveBargaining
+        type: side
+
+  - topicId: heldSpace:leaving
+    text: |-
+      Baby Girl is awake.
+
+      Her eyes are clear. She is quietly lowering glass bottles into a carpet bag, one at a time.
+
+      "We no longer consider our current living arrangement to be adequately providing us with the safety and security we deserve."
+
+      "The safety and security everyone deserves," Blue Boy adds, like an unwelcome dessert.
+
+      She doesn't look at him.
+
+      "We've been doing a lot of work on ourselves. And part of that work is recognizing when an environment has stopped serving us."
+
+      "It's not serving us," Blue Boy says.
+
+      "Alternative living arrangements are oftentimes the best decision for those who find themselves unable to pursue their ambitions at their leisure."
+
+      A bottle clinks. She pulls a fistful of feathers out of the mattress and packs them around it.
+
+      "We're relocating our energy," Blue Boy says.
+
+      "We're choosing ourselves."
+
+      "We're choosing ourselves," he agrees.
+
+      Across the Den, the Stranger is lighting a cigarette.
+
+      Blue Boy watches him do it. He does not stop watching.
+
+      "Boundaries," he whispers. "Healthy boundaries."
+
+      Baby Girl cinches the bag shut.
+
+      "Closure is something you give yourself. Nobody is owed an explanation."
+
+      She looks at you for a long moment.
+
+      "Not even him."
+
+      "Especially not him," Blue Boy says, a little too loud.
+
+      She lifts the bag. It doesn't clink.
+
+      "Thank you for holding space for us."
+    acceptButtonText: Love that for you
+    condition:
+      name: flagFalse
+      args: { id: heldSpace.left }
+    effect:
+      - name: setFlag
+        args: { id: heldSpace.left, value: true }
+      - name: addStepLog
+        args:
+          msg: "Blue Boy and Baby Girl have left the Den."
+      - name: closeDialogue

@@ -1,0 +1,10 @@
+id: emptyTrapSacredOilAnointing
+label: 日光辐照
+description: 群星借给你每项战斗属性 100,000 点，但辐射每秒消耗 8% 当前生命。
+onApply:
+- null
+- text: ':milky_way: 日光辐照扭曲了你周围的现实。'
+onExpire:
+- text: ':milky_way: 日光辐照消散于虚空。'
+onTick:
+- null

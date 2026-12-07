@@ -1,0 +1,19 @@
+id: fungalFriendGlow
+label: Fungal Friend's Glow
+description: "Centuples your magic defense."
+duration: 1800
+isPositive: true
+icon: ":fungalFriendGlow:"
+
+onApply:
+  - action: scaleStats
+    stat: mdef
+    factor: 100
+  - action: log
+    text: "A friendly fungal glow surrounds you. Your magic defense rises."
+
+onExpire:
+  - action: restoreStats
+    stat: mdef
+  - action: log
+    text: "The fungal glow fades away."

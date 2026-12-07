@@ -1,0 +1,14 @@
+id: liminalRevolvingDoor
+label: Revolving Door
+description: "When this ends, the door lets you out at no more than your maximum HP. Anything over stays inside."
+duration: 30
+isPositive: true
+icon: "¿"
+
+onApply:
+  - action: log
+    text: "A revolving door starts turning around you."
+
+onExpire:
+  - action: clampHpToMax
+    text: "The revolving door lets you out. Your extra HP stays behind."

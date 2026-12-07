@@ -1,0 +1,14 @@
+id: witchHunterRegaliaBulwark
+name: Witch Hunter Regalia Bulwark
+heartWeight: 18
+slot: shield
+description: A blackened shield that turns aside spells and nuance alike.
+allowedJobs:
+  - WitchHunter
+statBonus:
+  str: 50
+  def: 2000
+setId: witchHunterRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

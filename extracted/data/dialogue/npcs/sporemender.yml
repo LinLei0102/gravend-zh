@@ -1,0 +1,127 @@
+npcId: sporeMender
+entries:
+  - topicId: background
+    text: |
+      The healer blinks slowly, a soft glow pulsing beneath their cap.
+
+      “I was once a spore adrift. Now I mend. Roots remember what flesh forgets.”
+
+      Their voice is damp and earthy, like moss soaked in rain.
+
+  - topicId: healing
+    text: '"You are wounded," they say, extending a hand covered in bioluminescent threads. "Let the web take root in you."'
+    acceptButtonText: "Accept the Sporebind"
+    condition:
+      name: hpBelowMax
+    effect:
+      - name: healToFull
+      - name: addStepLog
+        args:
+          msg: "You feel a cool, creeping sensation as the spores knit your wounds shut. The forest whispers approval."
+
+  - topicId: healing
+    text: |
+      "You are whole enough."  
+
+      "The spores will sleep."
+  - topicId: quest:thirdAssassination
+    text: |
+      The Red-Capped bows, threads of light trailing.
+
+      “Peace,” they murmur. “All things return to the web.”
+    acceptButtonText: "..."
+    condition:
+      name: questActive
+      args: { id: thirdAssassination, type: side }
+    choices:
+      - label: "Kill the Red-Capped Mushroom"
+        effect:
+          - name: completeQuestStage
+            args: { id: thirdAssassination, stageId: killMushroom }
+          - name: addStepLog
+            args: { msg: "The Red-Capped in Spore is dead. No witnesses." }
+          - name: closeDialogue
+
+  - topicId: quest:healerTour
+    text: >-
+      The Red-Capped Mushroom listens without moving.
+
+
+      The glow beneath their cap brightens, then fades.
+
+
+      “Joel sent you.”
+
+
+      It does not sound like a question.
+
+
+      “You ask why the healer cannot feel the Web within you.”
+
+
+      They extend one hand. Fine white threads drift from their fingers, reaching toward you before curling away.
+
+
+      “There is no Web within you.”
+
+
+      “You carry wounds. You carry broken memories. You carry the shape of life.”
+
+
+      Their head tilts.
+
+
+      “But roots reach for you and find no soil.”
+
+
+      “The one you call Rynn can still close the flesh. She remembers how.”
+
+
+      A long silence follows.
+
+
+      “Remembering is not the same as belonging.”
+
+
+      The threads withdraw beneath their cap.
+
+
+      “Tell her the magic is not broken.”
+
+
+      “Tell her it is searching for something that is no longer there.”
+    acceptButtonText: Thanks, I guess?
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: healerTour
+              type: side
+          - name: questStageComplete
+            args:
+              id: healerTour
+              stageId: talkToJoel
+          - name: questStageNotComplete
+            args:
+              id: healerTour
+              stageId: talkToRedCap
+    effect:
+      - name: revealQuestStage
+        args:
+          id: healerTour
+          stageId: talkToRedCap
+      - name: completeQuestStage
+        args:
+          id: healerTour
+          stageId: talkToRedCap
+      - name: addStepLog
+        args:
+          msg: >-
+            The Red-Capped Mushroom said Rynn's healing magic is not broken.  It is searching for something within you that is no longer there.
+      - name: revealQuestStage
+        args:
+          id: healerTour
+          stageId: returnToRynn
+      - name: closeDialogue

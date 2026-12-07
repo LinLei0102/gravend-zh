@@ -1,0 +1,5 @@
+id: emptyToxicNebula
+label: 毒星云
+description: 毒星云每秒烧掉 25% 最大生命。
+onTick:
+- null

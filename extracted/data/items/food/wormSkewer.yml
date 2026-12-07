@@ -1,0 +1,15 @@
+id: wormSkewer
+name: Worm Skewer
+description: >
+  Try not to think about what it is while eating. Restores 100 HP and applies a medium “fullness” buff.
+category: food
+basePrice: 200
+healAmount: 100
+nutritionValue: 2
+use:
+  - action: heal
+    amount: 100
+
+  - action: addStatus
+    statusId: sated2
+    message: "You eat the skewer, you feel fairly sated!"

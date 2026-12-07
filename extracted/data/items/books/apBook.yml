@@ -1,0 +1,27 @@
+id: apBook
+name: Combat AP Manual
+description: |
+  A leatherbound volume of advanced combat doctrine.
+  Reading it grants 200,000 AP to your current combat job.
+  Can only be used by Combat Jobs the Officer outranks, Wanderer, Chemist, Thief, Monk, Assassin, Witch Hunter, Paladin, Berserker, Wizard, Officer, and Knight.
+
+category: consumable
+basePrice: 0
+
+allowedJobs:
+  - Wanderer
+  - Chemist
+  - Thief
+  - Monk
+  - Assassin
+  - WitchHunter
+  - Paladin
+  - Berserker
+  - Wizard
+  - Officer
+  - Knight
+
+use:
+  - action: gainAP
+    amount: 200000
+    message: You drill advanced techniques until they become instinct.

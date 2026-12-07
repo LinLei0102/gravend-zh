@@ -1,0 +1,28 @@
+id: hollowPage5
+name: Hollow Page V
+description: A loose page, reeking of stale cognac.
+category: quest
+basePrice: 0
+consumeOnUse: false
+use:
+  - action: openItemNote
+    message: "You unfold the page."
+    title: "Hollow Page V"
+    note: |
+      I may stay longer than a weekend. It is a sea of debauchery. Or perhaps a mountain of hedonism would be more apt considering the setting.
+
+      Sitting in the lodge, sipping cognac and mineral water, I write with a steady hand. Monica is a delight.
+
+      She is the logistical officer for Saint Phillip's brigade. Called to the frontlines. Today's obligation involves in large part skiing and drinking, but no amount of translucent liquor dims her razor sharp wit. She is a marvel. Hers is a world of operations since before the war began. I seek to ingratiate myself with her and her ilk.
+
+      The ilk is a brother by the name of Ethan. Doglike, he has followed her tracks here. I have evidence that their trust funds were such that either could recklessly pursue frivolity to any corner of the world. To my dismay, he appears attached to his sister at the hip.
+
+      They are twins. The question of Nature versus Nurture stands before us answered, to my mind, by young Ethan and his sister Monica. For their origin was the same, yet their character could not stand in more stark contrast.
+
+      Their company is rounded out by a man called Anthony. He is a poisonous hanger-on and apparent contrarian. He claims he was a student of mine at the University.
+
+      These three idle away their days while the soldiers fight in the trenches below.
+
+      These lodgers seem untouched by the ravages of the war. Supply lines must be intact, for the wine stocks are not yet depleted.
+
+      Let the wine flow freely before me. Let it loosen Monica's tongue. I want to see the contents of those receipts she signs daily.

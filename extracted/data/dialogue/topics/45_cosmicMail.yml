@@ -1,0 +1,26 @@
+topics:
+  - id: elder:cosmicMail
+    label: "Cosmic Mail"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: numberAtLeast
+            args: { key: ngPlusRunsCompleted, value: 1 }
+          - name: inventoryLessThan
+            args: { item: cosmicEnvelope, count: 1 }
+
+  - id: elder:highCorruption
+    label: "A Dark Conversation"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: effectiveCorruptionAtLeast
+            args: { value: 1 }

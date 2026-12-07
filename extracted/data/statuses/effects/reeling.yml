@@ -1,0 +1,21 @@
+id: reeling
+label: Reeling
+description: "Your evasion is reduced by 99.9%."
+icon: ":slow:"
+duration: 8
+isPositive: false
+
+onApply:
+  - action: scaleStats
+    statusId: reeling
+    stat: eva
+    factor: 0.001
+  - action: log
+    text: ":slow: You are reeling.  Your evasion is greatly reduced."
+
+onExpire:
+  - action: restoreStats
+    statusId: reeling
+    stat: eva
+  - action: log
+    text: "You regain your speed."

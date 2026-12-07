@@ -1,0 +1,19 @@
+id: quillPants
+name: 羽管裤
+slot: legs
+description: 用剥下的羽毛弃管做成的裤子。
+heartWeight: 10
+statBonus:
+  str: 75
+allowedJobs:
+- Assassin
+- Thief
+- Chemist
+- Wizard
+combatMods:
+  extraAttacks:
+    count: 1
+    damageMult: 0.5
+    label: 不舒服的踢击
+cosmicEffects:
+- vaultStats

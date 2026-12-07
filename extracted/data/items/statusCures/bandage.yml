@@ -1,0 +1,12 @@
+id: bandage
+name: Bandage
+description: Stops bleeding.
+category: consumable
+basePrice: 100
+
+use:
+  - action: removeStatus
+    statusId: bleed
+    message: "You stop the bleeding."
+  - action: log
+    message: "You're not bleeding."

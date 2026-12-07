@@ -1,0 +1,9 @@
+topics:
+  - id: 'questOffer:atrophicDiplomacyIntro'
+    label: '生存的条件'
+  - id: 'quest:atrophicDiplomacyIntro_elder'
+    label: '重要的负担'
+  - id: 'quest:atrophicDiplomacyIntro_reminder'
+    label: '它又在哪儿来着？'
+  - id: 'questTurnIn:atrophicDiplomacyIntro'
+    label: '回来报告'

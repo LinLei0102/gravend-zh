@@ -1,0 +1,36 @@
+labels:
+  stats: 属性
+  grants: 赋予
+  statuses: 状态
+  immunities: 免疫
+  mods: 特效
+  procs: 触发
+  jobs: 职业
+  set: 套装
+  anyJob: 任意职业
+  bonusDamage: 额外伤害
+  stealDrop: 偷取掉落
+  extraHit: 额外攻击
+  more: 更多
+  instrument: 乐器
+  ignoreTileAttackSpeedLimits: 无视地块攻击速度限制
+  wandererStepBonusDamage: 旅者步数加成伤害
+triggers:
+  onCrit: 暴击时
+  onHit: 命中时
+  onGlance: 擦伤时
+templates:
+  sectionLine: "{label}: {value}"
+  statBonus: "{stat} {sign}{value}"
+  critChance: 暴击 {percent}%
+  critMultiplierBonus: 暴击× +{value}
+  procLine: "{chance}% {trigger}：{effect}"
+  procListMore: +{count} {more}
+  durationSeconds: ，{seconds}秒
+  scaledDamage: "{label}（{mult}×{stat}{flat}{min}）"
+  flatBonus: +{value}
+  minimum: （最低 {value}）
+  stealDropEffect: "{label} ×{qty}"
+  wandererFlatBonusDamage: "{label}（{mult}× {wandererStepBonusDamage}{min}）"
+  extraAttack: "{label} ×{count}（{percent}%伤害{crit}）"
+  extraAttackCrit: ，暴击×{value}

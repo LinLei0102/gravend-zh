@@ -1,0 +1,15 @@
+id: giantSlimeTreat
+name: Slime Treat
+tags:
+  - petTreat
+description: >
+  You really probably don't want to know what this is.  Don't worry about it, just feed it to the slime. Reduces Giant Slime cooldown by 30 minutes.
+category: consumable
+basePrice: 0
+use:
+  - action: petCooldown
+    petId: giantSlime
+    mode: reduce
+    reduceByTicks: 18000
+    message: "The slime settles into a steadier rhythm."
+    failMessage: "They’re already ready."

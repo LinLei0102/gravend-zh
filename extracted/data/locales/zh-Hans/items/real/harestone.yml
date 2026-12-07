@@ -1,0 +1,11 @@
+id: harestone
+name: 野兔之心
+description: 至少不是脚。
+category: consumable
+basePrice: 10000
+tags:
+- real
+use:
+- action: gainReality
+  amount: 10000000
+  message: 现实已被彻底压成兔形。

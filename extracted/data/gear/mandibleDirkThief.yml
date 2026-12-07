@@ -1,0 +1,17 @@
+id: mandibleDirkThief
+name: Mandible Dirk
+heartWeight: 8
+slot: weapon
+description: A razor-edged dirk carved from titan ant mandibles.
+allowedJobs:
+  - Thief
+statBonus:
+  str: 18
+  agi: 12
+  eva: 28
+grantsAbilities:
+  - mandibleToxicJab
+setId: mycelialSeizureSet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

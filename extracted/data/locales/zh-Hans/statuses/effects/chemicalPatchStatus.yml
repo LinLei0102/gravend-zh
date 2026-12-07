@@ -1,0 +1,9 @@
+id: chemicalPatchStatus
+onExpire:
+- null
+- text: 你恢复了正常。
+onApply:
+- null
+- text: 你感到如怪物般强大。
+description: 力量翻倍。
+label: 化学贴片

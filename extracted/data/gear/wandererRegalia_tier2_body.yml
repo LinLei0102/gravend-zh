@@ -1,0 +1,17 @@
+id: wandererRegalia_tier2_body
+name: Wolf Rib Vest
+heartWeight: 18
+slot: body
+description: A vest stitched from the rib bones of a Real Wolf. Wearing it makes you feel terrifyingly alive.
+allowedJobs:
+  - Wanderer
+statBonus:
+  sta: 500
+  str: 400
+  def: 4000
+setId: wandererRegalia
+grantsStatuses:
+  - wolfRibVestBuff
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

@@ -1,0 +1,15 @@
+id: monkRegaliaHeadband
+name: Monk Regalia Headband
+heartWeight: 18
+slot: head
+description: >-
+  You'd think rolling up a bandana and wearing it on your head would make you look tough, you'd be wrong.
+allowedJobs:
+  - Monk
+statBonus:
+  sta: 10
+  def: 2000
+setId: monkRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

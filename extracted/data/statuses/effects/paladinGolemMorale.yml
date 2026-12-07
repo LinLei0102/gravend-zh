@@ -1,0 +1,8 @@
+id: paladinGolemMorale
+label: Paladin Morale
+description: Paladin golems provide twice their normal stat bonuses.
+duration: 600
+isPositive: true
+icon: ":sated1:"
+tags:
+  - boostPaladinGolemBonus

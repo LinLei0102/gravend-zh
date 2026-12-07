@@ -1,0 +1,11 @@
+id: slimeEggHelmet
+name: Slime Egg Helmet
+heartWeight: 12
+slot: head
+description: |
+  The egg used to make this helmet was wet.  It's still wet.
+grantsImmunities:
+  - dazed
+  - reeling
+cosmicEffects:
+  - vaultImmunities

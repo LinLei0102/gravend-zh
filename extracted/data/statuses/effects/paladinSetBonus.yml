@@ -1,0 +1,20 @@
+id: paladinSetBonus
+label: Bulwark of Faith
+description: "Double DEF while wearing the full Paladin Regalia."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: ":paladinSetBonus:"
+
+onApply:
+  - action: scaleStats
+    stat: def
+    factor: 2.0
+  - action: log
+    text: "Your faith hardens your resolve."
+
+onExpire:
+  - action: restoreStats
+    stat: def
+  - action: log
+    text: "Your divine protection fades."

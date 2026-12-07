@@ -1,0 +1,13 @@
+id: deathcapLancet
+name: 毒伞柳叶刀
+heartWeight: 7
+slot: weapon
+description: 一柄窄长的白色刀刃，由毁灭天使的血肉长成。刃口不锈，也不流自己的血。将它按入大地时，苍白的丝线会在土下铺展，并记住握持那只手的形状。
+statBonus:
+  agi: 13
+  mag: 13
+  str: 13
+grantsAbilities:
+- deathcapSporeAnchor
+cosmicEffects:
+- vaultStats

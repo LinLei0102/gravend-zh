@@ -1,0 +1,11 @@
+id: dragonBurn
+label: Dragon's Burn
+description: "Takes 75% of your max HP each second."
+duration: 6
+isPositive: false
+icon: ":burn:"
+
+onTick:
+  - action: percentHpDamage
+    percent: 75
+    target: player

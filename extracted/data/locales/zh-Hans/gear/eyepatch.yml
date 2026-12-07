@@ -1,0 +1,8 @@
+id: eyepatch
+name: 眼罩
+description: 你早已习惯对一些事情视而不见。这只眼罩能帮你聚焦视线、锐化反应。
+combatMods:
+  procs:
+  - label: 眼罩反射
+    effect:
+      label: 反射打击

@@ -1,0 +1,13 @@
+id: emptyVacuumExposure
+label: Vacuum Exposure
+description: Exposure consumes 5% maximum and 5% current HP every second.
+duration: 5
+isPositive: false
+icon: ':milky_way:'
+onTick:
+  - action: percentHpDamage
+    percent: 5
+    icon: ':milky_way:'
+  - action: percentCurrentHpDamage
+    percent: 5
+    icon: ':milky_way:'

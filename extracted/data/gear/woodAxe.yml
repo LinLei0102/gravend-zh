@@ -1,0 +1,10 @@
+id: woodAxe
+name: Woodcutter's Axe
+heartWeight: 2
+slot: weapon
+description: A sturdy axe for chopping wood. +10 Woodcutting Bonus.
+allowedJobs:
+  - Forester
+woodcuttingBonus: 10
+cosmicEffects:
+  - vaultBonuses

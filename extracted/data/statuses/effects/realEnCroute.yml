@@ -1,0 +1,12 @@
+id: realEnCroute
+label: Real en Croûte
+description: "A taste of something undeniably real. Gain 25 Reality per second."
+duration: 300
+isPositive: true
+isPersistent: false
+icon: "🐟"
+
+onTick:
+  - action: gainReality
+    amount: 25
+    silent: false

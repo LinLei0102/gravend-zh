@@ -1,0 +1,9 @@
+id: swampRot
+onApply:
+- null
+- text: 🫧 湿气渗入。你感觉皮肤底下有什么不对劲。
+onExpire:
+- null
+- text: 你身体变干了。瘙痒感也消退了。
+label: 沼泽腐蚀
+description: 潮湿腐朽的气息钻进了你的衣缝。你的魔法防御近乎瓦解。

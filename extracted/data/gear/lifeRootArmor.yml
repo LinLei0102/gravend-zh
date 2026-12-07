@@ -1,0 +1,11 @@
+id: lifeRootArmor
+name: Life Root Armor
+heartWeight: 48
+slot: body
+description: Living roots entwine your body.
+statBonus:
+  def: 1000000
+grantsStatuses:
+  - lifeRootsDefense
+cosmicEffects:
+  - vaultStats

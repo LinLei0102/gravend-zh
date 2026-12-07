@@ -1,0 +1,13 @@
+id: riotShield
+name: Riot Shield
+heartWeight: 42
+slot: shield
+description: Heavy. Uncomfortable. It works.
+allowedJobs:
+  - Officer
+statBonus:
+  def: 1000000
+setId: riotGearSet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

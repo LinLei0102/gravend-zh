@@ -1,0 +1,7 @@
+id: deadeye
+label: Deadeye
+description: "Physical attacks are based on AGI instead of STR."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: "🎯"

@@ -1,0 +1,14 @@
+id: witchHunterRegaliaHat
+name: Witch Hunter Regalia Hat
+heartWeight: 18
+slot: head
+description: A tall, severe hat that blocks the sun and most reasonable opinions.
+allowedJobs:
+  - WitchHunter
+statBonus:
+  str: 50
+  def: 2000
+setId: witchHunterRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

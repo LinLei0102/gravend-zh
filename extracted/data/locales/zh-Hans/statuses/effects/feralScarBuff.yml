@@ -1,0 +1,9 @@
+id: feralScarBuff
+onExpire:
+- null
+- text: 你的狂怒消退了，只留下强健的体魄。
+onApply:
+- null
+- text: 你舔了舔纹身，把它贴了在身上。力量 ×2。
+description: 力量翻倍，并且你无视负面状态效果。
+label: 归野之痕

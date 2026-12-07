@@ -1,0 +1,6 @@
+id: slimeCoreToxic
+onTick:
+- null
+- text: 腐蚀粘液猛烈灼烧！
+description: 腐蚀粘液侵蚀着身体，每秒造成当前生命值 50% 的伤害。
+label: 腐蚀粘液

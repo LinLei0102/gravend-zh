@@ -1,0 +1,9 @@
+id: chemistMnemonicFumes
+onExpire:
+- null
+- text: 记忆之雾消散了。
+onApply:
+- null
+- text: 记忆之雾锐化了你的思绪。魔法 ×1.25。
+label: 记忆之雾
+description: 魔法攻击提升 25%。仅限化学家。

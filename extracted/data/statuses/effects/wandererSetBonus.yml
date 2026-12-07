@@ -1,0 +1,25 @@
+id: wandererSetBonus
+label: Weight of the Road
+description: "Double Strength and Stamina while wearing the full Wanderer Regalia."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: "🥾"
+
+onApply:
+  - action: scaleStats
+    stat: str
+    factor: 2.0
+  - action: scaleStats
+    stat: sta
+    factor: 2.0
+  - action: log
+    text: "Every mile you've walked settles into your muscles."
+
+onExpire:
+  - action: restoreStats
+    stat: str
+  - action: restoreStats
+    stat: sta
+  - action: log
+    text: "The road's strength slips from your shoulders."

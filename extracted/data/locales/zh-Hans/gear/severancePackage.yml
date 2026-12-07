@@ -1,0 +1,7 @@
+id: severancePackage
+name: 遣散补偿
+heartWeight: 99
+slot: weapon
+description: 你的福利已终止，立即生效。你最后的补偿是一整个世界那么长的道路。
+grantsAbilities:
+- finalSettlement

@@ -1,0 +1,9 @@
+id: ethanol
+name: Ethanol
+description: A distilled biofuel made from fermented corn. Can be burned in generators.
+category: material
+basePrice: 12
+tags:
+  - fuel
+  - liquid
+  - biofuel

@@ -1,0 +1,6 @@
+id: jobChangerScrounger
+name: 残片记忆
+description: 一段让你回忆起珍视他人遗弃之物的记忆。它似乎能帮助你成为拾荒者，无论你是否已解锁该职业。
+use:
+- message: 你成为了拾荒者。
+  lockedMessage: 你还无法理解那道符印的含义。

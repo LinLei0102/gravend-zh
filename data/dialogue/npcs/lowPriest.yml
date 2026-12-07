@@ -1,0 +1,400 @@
+npcId: lowPriest
+entries:
+  - topicId: background
+    text: |
+      The Low Priest looks up from his paperwork as you enter.
+
+      "Yes?" He says, voice neutral.
+
+      The armed guards at either side of his desk look like they crawled out of a Back Alley.
+
+      "We won't draw your blood if you don't reach for ours," he adds, eyes flicking to them briefly.
+
+      He waves the guards down as you approach.
+
+      "I don't care what Death Warrants have been issued, around here we only deal in Silver and Favors."
+
+  - topicId: aDeeperDeath_lowPriest
+    text: |
+      You mention the Death Warrants, the mercenaries, and the High Priests' "lack of help".
+
+      "Man, I don't care about any of that," he says, eyes on you.
+
+      "If you're trying to get a Death Warrant lifted, you'll have to talk to the Bishop."
+
+      "But you ain't going to make it out West unless you're Real."
+
+      The guards laugh softly.
+
+      "And I see no reason to help you."
+    acceptButtonText: "Mention Maeve"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 7, y: 7 }
+          - name: questActive
+            args: { id: "aDeeperDeath", type: "main" }
+          - name: questStageNotComplete
+            args: { id: "aDeeperDeath", stageId: "speakToLowPriest" }
+          - name: flagFalse
+            args: { id: lowPriest.deeperDeathIntroSeen }
+    effect:
+      - name: setFlag
+        args: { id: lowPriest.deeperDeathIntroSeen, value: true }
+  - topicId: aDeeperDeath_lowPriest
+    text: |
+      "That son of a pony's uncle is calling in his chip for you?"
+
+      The Low Priest's eyes narrow.
+
+      "What even are you?  Do you know?"
+
+      He leans back in his chair, fingers steepled.
+
+      "Sometimes you do know, but you ain't getting out West like that, I thought you were dumb.  But now I think you might just be forgetful."
+    acceptButtonText: "Ask how to become Real"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 7, y: 7 }
+          - name: questActive
+            args: { id: "aDeeperDeath", type: "main" }
+          - name: questStageNotComplete
+            args: { id: "aDeeperDeath", stageId: "speakToLowPriest" }
+          - name: flagTrue
+            args: { id: lowPriest.deeperDeathIntroSeen }
+          - name: flagFalse
+            args: { id: lowPriest.deeperDeathOfferSeen }
+    effect:
+      - name: setFlag
+        args: { id: lowPriest.deeperDeathOfferSeen, value: true }
+  - topicId: aDeeperDeath_lowPriest
+    text: |
+      He sighs, and starts cutting the end off a cigar.
+
+      "There was a Priest.  She went crazy."
+
+      He sniffs at his cigar deeply.
+
+      "She used to claim she was Real.  Real big shot she was, too."
+
+      He lights the cigar, takes a long drag, and exhales slowly.
+
+      "She lives out in the Mountains now.  A hermit."
+
+      Before the ash falls off the cigar, a guard steps forward with a silver tray and catches it.
+
+      "She's not going to help you unless you offer her something."
+
+      "Tell her I sent you, and that we'll cross out her debt if she helps you become Real."
+
+      "And tell Maeve I don't owe him anything anymore.  A debt for a debt."
+    acceptButtonText: "See you around"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 7, y: 7 }
+          - name: questActive
+            args: { id: "aDeeperDeath", type: "main" }
+          - name: questStageNotComplete
+            args: { id: "aDeeperDeath", stageId: "speakToLowPriest" }
+          - name: flagTrue
+            args: { id: lowPriest.deeperDeathOfferSeen }
+    effect:
+      - name: completeQuestStage
+        args: { id: "aDeeperDeath", stageId: "speakToLowPriest" }
+      - name: revealQuestStage
+        args: { id: "aDeeperDeath", stageId: "speakToHermit" }
+      - name: addStepLog
+        args:
+          msg: "The Low Priest says you'll never reach the Bishop in the West unless you're Real."
+      - name: closeDialogue
+
+  - topicId: lowPriest:templeLedger
+    text: |
+      You mention Rynn’s name.
+
+      The Low Priest doesn’t react at first.
+
+      Then his pen stops.
+
+      "...That’s not a person," he says carefully.
+
+      "Why do you even care, we're both of the same mind about power, aren't we?"
+
+      "Some orphan wretch snaps her fingers and expects the world to bend?"
+
+      He sets the pen down and folds his hands.
+
+      "I don't care one way or the other."
+
+      "Whatever they used her for is built and crawling, means nothing to give you her Name back."
+
+      "But nothing comes from nothing, and we all have needs."
+    acceptButtonText: "Are you not Cruel enough?"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args: { id: rynnTempleLedger, type: side }
+          - name: questStageNotComplete
+            args: { id: rynnTempleLedger, stageId: speakToLowPriest }
+    effect:
+      - name: completeQuestStage
+        args: { id: rynnTempleLedger, stageId: speakToLowPriest }
+      - name: revealQuestStage
+        args: { id: rynnTempleLedger, stageId: bringCruelty }
+      - name: addStepLog
+        args:
+          msg: "The Low Priest will only deal in payment. He wants Cruelty."
+  - topicId: lowPriest:templeLedger
+    text: |
+      You mention Rynn’s name.
+
+      The Low Priest doesn’t react at first.
+
+      Then his pen stops.
+
+      "...That’s not a person," he says carefully.
+
+      "Why do you even care, we're both of the same mind about power, aren't we?"
+
+      He sets the pen down and folds his hands.
+
+      "If you want ink to move, it costs."
+    acceptButtonText: "Ask what it costs"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: rynnTempleLedger, type: side }
+          - name: questStageNotComplete
+            args: { id: rynnTempleLedger, stageId: speakToLowPriest }
+    effect:
+      - name: completeQuestStage
+        args: { id: rynnTempleLedger, stageId: speakToLowPriest }
+      - name: revealQuestStage
+        args: { id: rynnTempleLedger, stageId: bringCruelty }
+      - name: addStepLog
+        args:
+          msg: "The Low Priest will only deal in payment. He wants Cruelty."
+  - topicId: lowPriest:templeLedger
+    text: |
+      He laughs like a tree falling through a window.
+
+      Falling into a cradle.
+
+      "You don't even know what that word means, let alone the price it demands."
+
+      "But you're a worldly fool."
+
+      "I don't need to explain myself to you."
+
+      "Bring me Cruelty."
+
+      "I'll give you the scrap of the foundling, whatever good it will do you."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args: { id: rynnTempleLedger, type: side }
+          - name: questStageComplete
+            args: { id: rynnTempleLedger, stageId: speakToLowPriest }
+          - name: questStageNotComplete
+            args: { id: rynnTempleLedger, stageId: bringCruelty }
+          - name: inventoryLessThan
+            args: { item: cruelty, count: 1 }
+
+  - topicId: lowPriest:templeLedger
+    text: |
+      "Cruelty," he says.
+
+      Like he’s ordering a drink.
+
+      "Not guilt. Not regret. Not a story."
+
+      He gestures at the guards.
+
+      "Bring me Cruelty, and I’ll show you where her name got nailed down."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: rynnTempleLedger, type: side }
+          - name: questStageComplete
+            args: { id: rynnTempleLedger, stageId: speakToLowPriest }
+          - name: questStageNotComplete
+            args: { id: rynnTempleLedger, stageId: bringCruelty }
+          - name: inventoryLessThan
+            args: { item: cruelty, count: 1 }
+
+  - topicId: lowPriest:templeLedger
+    text: |
+      The Low Priest’s eyes flick to what you’re carrying.
+
+      "Ah."
+
+      He holds out his hand.
+
+      "That will do."
+
+      He opens a ledger, finds the page without searching, and drags a finger down a column.
+
+      "There."
+
+      He smiles without warmth.
+
+      "Give me what you're too cowardly to keep for yourself, and I'll draw a line through her name."
+
+      "Oh you were expecting something else?"
+
+      "Information perhaps?"
+
+      "I only want one thing from you."
+
+      "The fact that you want something else from me is irrelevant."
+    acceptButtonText: "Pay him (give Cruelty)"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args: { id: rynnTempleLedger, type: side }
+          - name: questStageComplete
+            args: { id: rynnTempleLedger, stageId: speakToLowPriest }
+          - name: questStageNotComplete
+            args: { id: rynnTempleLedger, stageId: bringCruelty }
+          - name: inventoryAtLeast
+            args: { item: cruelty, count: 1 }
+    effect:
+      - name: removeItem
+        args: { item: cruelty, count: 1 }
+
+      - name: completeQuestStage
+        args: { id: rynnTempleLedger, stageId: bringCruelty }
+
+      - name: revealQuestStage
+        args: { id: rynnTempleLedger, stageId: returnToRynn }
+
+      - name: addStepLog
+        args:
+          msg: "You paid the Low Priest. He may be honest, but he is unfortunately rather discreet. Return to Rynn."
+
+      - name: closeDialogue
+
+  - topicId: lowPriest:templeLedger
+    text: |
+      The Low Priest’s eyes flick to what you’re carrying.
+
+      "Ah."
+
+      He holds out his hand.
+
+      "That will do."
+
+      He opens a ledger, finds the page without searching, and drags a finger down a column.
+
+      "There."
+
+      He smiles without warmth.
+
+      "Give me what you're too cowardly to keep for yourself, and I'll draw a line through her name."
+    acceptButtonText: "Pay him (give Cruelty)"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: rynnTempleLedger, type: side }
+          - name: questStageComplete
+            args: { id: rynnTempleLedger, stageId: speakToLowPriest }
+          - name: questStageNotComplete
+            args: { id: rynnTempleLedger, stageId: bringCruelty }
+          - name: inventoryAtLeast
+            args: { item: cruelty, count: 1 }
+    effect:
+      - name: removeItem
+        args: { item: cruelty, count: 1 }
+
+      - name: completeQuestStage
+        args: { id: rynnTempleLedger, stageId: bringCruelty }
+
+      - name: revealQuestStage
+        args: { id: rynnTempleLedger, stageId: returnToRynn }
+
+      - name: addStepLog
+        args:
+          msg: "You paid the Low Priest. Return to Rynn."
+
+      - name: closeDialogue
+
+  - topicId: questOffer:lowPriestKillStranger
+    text: |
+      "Look, I know you're on the run, or chasing something, or whatever. I don't care."
+
+      He huffs a laugh.
+
+      "But we have a rogue operator."
+
+      He glances at his guards, who look at you with a mixture of boredom and contempt.
+
+      "I need him dead.  You look open to making that happen."
+
+      He fumbles with a piece of paper on his desk, and slides it over to you.
+
+      "The thing is, he's in good with the Church, so I can't just put out a Death Warrant on him."
+
+      He chews on his pen for a moment.
+
+      "You kill him, I'll make it worth your while.  I hear he's holed up in his Den, North of Threshold.  Maybe you've been there."
+    acceptButtonText: "Sure, I love killing people."
+    effect:
+      - name: addQuest
+        args: { id: lowPriestKillStranger }
+      - name: addStepLog
+        args:
+          msg: "Accepted: A Loud Request. Kill the Stranger at (0,2)."
+      - name: closeDialogue
+
+  - topicId: questAction:killLowPriest
+    text: |
+      "I guess you didn't kill him after all," the Low Priest says, voice flat.
+
+      "I uh, suppose you're here to kill me?"
+    acceptButtonText: "Someone needs to die, might as well be you."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 7, y: 7 }
+          - name: questActive
+            args: { id: lowPriestKillStranger, type: side }
+          - name: questStageNotComplete
+            args: { id: lowPriestKillStranger, stageId: killLowPriest }
+    effect:
+      - name: setFlag
+        args: { id: lowPriest.dead, value: true }
+      - name: completeQuestStage
+        args: { id: lowPriestKillStranger, stageId: killLowPriest }
+      - name: revealQuestStage
+        args: { id: lowPriestKillStranger, stageId: reportBack }
+      - name: addStepLog
+        args: { msg: "The Low Priest is dead." }
+      - name: closeDialogue

@@ -1,0 +1,9 @@
+id: fear
+label: Fear
+description: ":fear: You freeze in terror!"
+duration: 2
+isPositive: false
+icon: ":fear:"
+onBeforeAction:
+  - action: cancelAction
+    log: ":fear: Fear takes hold! You freeze in place!"

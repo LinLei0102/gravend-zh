@@ -1,0 +1,9 @@
+id: trollClub
+name: Troll Club
+heartWeight: 50
+slot: weapon
+description: >
+  You can't really join the Troll Club, but maybe you can hit people with it?  That seems like your style.
+
+grantsAbilities:
+  - payTheTrollToll

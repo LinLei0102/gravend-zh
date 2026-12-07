@@ -1,0 +1,11 @@
+id: jobChangerFleshsmith
+name: Memory of Borrowed Flesh
+description: A memory of pain shaped into purpose and sacrifice given obedient form. It feels like it could help you become a Fleshsmith, regardless of whether you've unlocked the job or not.
+category: consumable
+basePrice: 0
+use:
+  - action: switchJob
+    job: Fleshsmith
+    requireUnlocked: false
+    message: "You become a Fleshsmith."
+    lockedMessage: "You don't yet understand the sigil's meaning."

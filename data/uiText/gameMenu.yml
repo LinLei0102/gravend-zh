@@ -1,0 +1,40 @@
+title: "Menu"
+resume: "Resume"
+settings: "Settings"
+controls: "Controls"
+save: "Save"
+saveAndQuit: "Save & Quit to Title"
+quitWithoutSaving: "Quit without saving"
+wiki: "Wiki"
+indexes: "Information Indexes"
+discord: "Discord"
+support: "Support"
+back: "Back"
+close: "Close menu"
+
+saved: "Saved."
+saveFailed: "The save didn't go through. Your game is still running."
+
+cantSave:
+  loading: "Can't save while the game is loading."
+  catchingUp: "Can't save while catching up."
+  dungeon: "Can't save inside a dungeon."
+  combat: "Can't save during combat. Turn on offline combat in Catch-up to allow it."
+  officerMission: "Can't save during an Officer Mission."
+  noSlot: "This game has no save slot."
+
+quitConfirm:
+  title: "Quit without saving?"
+  body: "Progress since your last save will be lost."
+  confirm: "Quit without saving"
+  cancel: "Keep playing"
+
+lastSave: "Last save: {ago}"
+noSaveYet: "No save yet"
+
+ago:
+  justNow: "just now"
+  seconds: "{count} seconds ago"
+  minutes: "{count} minutes ago"
+  hours: "{count} hours ago"
+  days: "{count} days ago"

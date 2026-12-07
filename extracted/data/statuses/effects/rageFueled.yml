@@ -1,0 +1,54 @@
+id: rageFueled
+label: Rage Fueled
+description: "Every fiber of your being surges with rage. All stats are multiplied twofold."
+duration: 60
+isPositive: true
+icon: ":rage:"
+
+onApply:
+  - action: scaleStats
+    stat: str
+    factor: 2
+  - action: scaleStats
+    stat: mag
+    factor: 2
+  - action: scaleStats
+    stat: sta
+    factor: 2
+  - action: scaleStats
+    stat: agi
+    factor: 2
+  - action: scaleStats
+    stat: def
+    factor: 2
+  - action: scaleStats
+    stat: mdef
+    factor: 2
+  - action: scaleStats
+    stat: eva
+    factor: 2
+  - action: scaleStats
+    stat: meva
+    factor: 2
+  - action: log
+    text: "You are unbelievably angry, all stats x2!"
+
+onExpire:
+  - action: restoreStats
+    stat: str
+  - action: restoreStats
+    stat: mag
+  - action: restoreStats
+    stat: sta
+  - action: restoreStats
+    stat: agi
+  - action: restoreStats
+    stat: def
+  - action: restoreStats
+    stat: mdef
+  - action: restoreStats
+    stat: eva
+  - action: restoreStats
+    stat: meva
+  - action: log
+    text: "The rage subsides. Your body slumps back to mortal limits."

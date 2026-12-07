@@ -1,0 +1,20 @@
+id: seriouslyBuff
+label: Seriously
+description: "The Harpy Queen will not be ignored, no enemy immunities apply and your attacks bypass enemy DEF."
+duration: 300
+isPositive: true
+icon: "🦅"
+
+tags:
+  - pierceEnemyArmor
+  - bypassEnemyPhysicalImmunity
+  - bypassEnemySpellImmunity
+  - bypassEnemyStatusImmunity
+
+onApply:
+  - action: log
+    text: "🦅 SERIOUSLY."
+
+onExpire:
+  - action: log
+    text: "The Harpy Queen stops screaming (for now)."

@@ -1,0 +1,10 @@
+id: sporePendant
+name: Spore Pendant
+heartWeight: 12
+slot: accessory
+description: |
+  A glowing pendant of purified fungal spores.
+grantsImmunities:
+  - corpsed
+cosmicEffects:
+  - vaultImmunities

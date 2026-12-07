@@ -1,0 +1,5 @@
+id: firewood
+name: Firewood
+description: Burns well. Required for cooking recipes.
+category: material
+basePrice: 1

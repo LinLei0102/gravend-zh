@@ -1,0 +1,490 @@
+[
+  {
+    "en": "You need 100 Healing Potions, 10 Mega Potions, and 1 Slime Essence.",
+    "zh": "你需要 100 瓶治疗药水、10 瓶强效药水，以及 1 份史莱姆精华。"
+  },
+  {
+    "en": "You need 1M Blank Scrolls.",
+    "zh": "你需要 100 万张空白卷轴。"
+  },
+  {
+    "en": "Only a Philosopher can inflict this book upon the world.",
+    "zh": "唯有哲学家才能把这本书强加于这个世界。"
+  },
+  {
+    "en": "You cannot steal during combat.",
+    "zh": "战斗中不可行窃。"
+  },
+  {
+    "en": "There's no one to steal from here.",
+    "zh": "这里没有人可供行窃。"
+  },
+  {
+    "en": "Someone shouts! You've been caught stealing!",
+    "zh": "有人喊了起来！你偷东西被抓住了！"
+  },
+  {
+    "en": "You steal a forbidden manual and vanish into the crowd.",
+    "zh": "你偷走一本禁书，转身隐入人群。"
+  },
+  {
+    "en": "You lift a stolen curriculum pamphlet. It's… something.",
+    "zh": "你顺走一本课程小册子。还……算个东西。"
+  },
+  {
+    "en": "You slip a single silver coin free and disappear into the crowd.",
+    "zh": "你摸出一枚银币，随即没入人群。"
+  },
+  {
+    "en": "You lift a coin pouch with {gold} gold.",
+    "zh": "你摸走一只钱袋，内有 {gold} 枚金币。"
+  },
+  {
+    "en": "Only a Wanderer knows how to disappear between the trees.",
+    "zh": "唯有流浪者懂得如何在林间消失无踪。"
+  },
+  {
+    "en": "Total: {totalDamage}.",
+    "zh": "合计：{totalDamage}。"
+  },
+  {
+    "en": "Only a Wanderer can improvise this cleanly.",
+    "zh": "唯有流浪者能把即兴发挥得如此干净。"
+  },
+  {
+    "en": "Only a Wanderer knows where to look.",
+    "zh": "唯有流浪者知道该往哪里看。"
+  },
+  {
+    "en": "Only a Wanderer knows which rocks are worth arguing with.",
+    "zh": "唯有流浪者知道哪块石头值得争一争。"
+  },
+  {
+    "en": "Only a Wanderer knows how to fight with the shoreline.",
+    "zh": "唯有流浪者懂得如何借海岸线作战。"
+  },
+  {
+    "en": "You persecute yourself and die.",
+    "zh": "你迫害自己，而后死去。"
+  },
+  {
+    "en": "You need 1000 Combat Scrolls and 10 Special Leather to scribe a Spellbook.",
+    "zh": "抄录法术书需要 1000 张战斗卷轴与 10 份特殊皮革。"
+  },
+  {
+    "en": "A strange force rewrites your path",
+    "zh": "一股奇异的力量改写了你的路径"
+  },
+  {
+    "en": "Your Null Mandate negates the spell entirely.",
+    "zh": "你的废止令将这道法术彻底抵消。"
+  },
+  {
+    "en": "Missing Depth room was regenerated from the saved run seed.",
+    "zh": "缺失的深度房间已依存档的进程种子重新生成。"
+  },
+  {
+    "en": "Depth room recipe could not be repaired safely.",
+    "zh": "深度房间的配方未能安全修复。"
+  },
+  {
+    "en": "The Threshold",
+    "zh": "门槛镇"
+  },
+  {
+    "en": "Signature Location must appear exactly once in the NPC deck",
+    "zh": "标志性地点在 NPC 牌组中必须恰好出现一次"
+  },
+  {
+    "en": "A Resonance",
+    "zh": "一处共鸣"
+  },
+  {
+    "en": "A Location deck requires exactly nine Resonances",
+    "zh": "地点牌组需要恰好九处共鸣"
+  },
+  {
+    "en": "A guaranteed opening Location requires an opponent Location",
+    "zh": "保底的开局地点必须配有一处对手地点"
+  },
+  {
+    "en": "It was here,",
+    "zh": "它曾在这里，"
+  },
+  {
+    "en": "It hardly matters now,",
+    "zh": "如今已无关紧要，"
+  },
+  {
+    "en": "What we used to make,",
+    "zh": "我们过去造的东西，"
+  },
+  {
+    "en": "Steel is above my pay grade,",
+    "zh": "钢铁不是我这一级能碰的，"
+  },
+  {
+    "en": "So here's the plan,",
+    "zh": "所以计划是这样，"
+  },
+  {
+    "en": "Excellent work,",
+    "zh": "干得漂亮，"
+  },
+  {
+    "en": "He wrote me a letter himself,",
+    "zh": "他亲笔给我写了封信，"
+  },
+  {
+    "en": "Of course he did it like this,",
+    "zh": "他当然会这么做，"
+  },
+  {
+    "en": "This is… so cruel,",
+    "zh": "这……太残忍了，"
+  },
+  {
+    "en": "This is… honest,",
+    "zh": "这……很诚实，"
+  },
+  {
+    "en": "My mother said he was the most brilliant mind of his generation,",
+    "zh": "我母亲说，他是那一代人里最杰出的头脑，"
+  },
+  {
+    "en": "He couldn't have meant that,",
+    "zh": "他不会是那个意思，"
+  },
+  {
+    "en": "And the useful part survived.",
+    "zh": "而有用的那部分活了下来。"
+  },
+  {
+    "en": "I don't want this thing here, it's a reminder of what is and isn't possible, but I can't throw it away.  Take it. It's yours.  You earned it.",
+    "zh": "我不想让这东西留在我这儿，它让人想起什么可能、什么不可能，可我也扔不掉它。拿着吧。它是你的了。你配得上。"
+  },
+  {
+    "en": "Eavesdrop through the page",
+    "zh": "借书页窃听"
+  },
+  {
+    "en": "Weapons are what we make here in Kern,",
+    "zh": "克恩这边，造的就是武器，"
+  },
+  {
+    "en": "Fuel rods?",
+    "zh": "燃料棒？"
+  },
+  {
+    "en": "I've been working on a letter to Amie in Kem.  I want her to understand why I can't always be... present.",
+    "zh": "我一直在给凯姆的艾米写信。我想让她明白，我为什么没法总是……在场。"
+  },
+  {
+    "en": "She still believes in vows,",
+    "zh": "她仍然相信誓言，"
+  },
+  {
+    "en": "Uranium is heavy,",
+    "zh": "铀很沉，"
+  },
+  {
+    "en": "Please, while you are here,",
+    "zh": "拜托了，趁你还在这里，"
+  },
+  {
+    "en": "This is an uncharged capacitor,",
+    "zh": "这是一只没充电的电容器，"
+  },
+  {
+    "en": "If you need to more time to try and get it charged that's fine,",
+    "zh": "如果你需要更多时间把它充上电，也没关系，"
+  },
+  {
+    "en": "She always wanted to protect people,",
+    "zh": "她一直想保护别人，"
+  },
+  {
+    "en": "Damn it,",
+    "zh": "该死，"
+  },
+  {
+    "en": "Infinite power.",
+    "zh": "无穷的力量。"
+  },
+  {
+    "en": "Well. That answered a few questions.",
+    "zh": "好吧。这一下解答了几个问题。"
+  },
+  {
+    "en": "Field held longer than it had any right to. Housing didn't crack. Lattice stayed coherent. Pulse didn't blow the chamber apart.",
+    "zh": "场域维持得比它本该维持的更久。外壳没有开裂。晶格保持相干。脉冲没有把腔体炸开。"
+  },
+  {
+    "en": "So I was right about the heart.",
+    "zh": "这么说，关于心脏，我是对的。"
+  },
+  {
+    "en": "And wrong about the rest.",
+    "zh": "其余的都错了。"
+  },
+  {
+    "en": "Could make the force. Could make the opening. Couldn't make it lead anywhere.",
+    "zh": "能造出力。能造出开口。却没能让它通向任何地方。"
+  },
+  {
+    "en": "That's the trouble with miracles. They need aim.",
+    "zh": "奇迹的麻烦就在这里。它们需要准头。"
+  },
+  {
+    "en": "Couldn't make the impossible behave,",
+    "zh": "没能让不可能之物听话，"
+  },
+  {
+    "en": "No one else in the world could hold this for long without it tearing them apart, but I think you can do it.  I think you and I both know why.",
+    "zh": "这世上再没有别人能长久握住它而不被撕碎，但我觉得你能做到。我想你我都清楚原因。"
+  },
+  {
+    "en": "We're taking some space from each other,",
+    "zh": "我们正在给彼此留出空间，"
+  },
+  {
+    "en": "And accountability.",
+    "zh": "还有问责。"
+  },
+  {
+    "en": "His accountability,",
+    "zh": "他的问责，"
+  },
+  {
+    "en": "We don't like talking about money,",
+    "zh": "我们不喜欢谈钱，"
+  },
+  {
+    "en": "Contribute 2,000,000 gold",
+    "zh": "捐出 2,000,000 金币"
+  },
+  {
+    "en": "It's not serving us,",
+    "zh": "这对我们没有益处，"
+  },
+  {
+    "en": "Alternative living arrangements are oftentimes the best decision for those who find themselves unable to pursue their ambitions at their leisure.",
+    "zh": "对于那些发现自己没法从容追求抱负的人，另寻居所往往是最好的决定。"
+  },
+  {
+    "en": "We're relocating our energy,",
+    "zh": "我们在把能量挪到别处，"
+  },
+  {
+    "en": "We're choosing ourselves.",
+    "zh": "我们选择自己。"
+  },
+  {
+    "en": "We're choosing ourselves,",
+    "zh": "我们选择自己，"
+  },
+  {
+    "en": "Healthy boundaries.",
+    "zh": "健康的边界。"
+  },
+  {
+    "en": "Closure is something you give yourself. Nobody is owed an explanation.",
+    "zh": "了结是你给自己的东西。没有人欠你一个解释。"
+  },
+  {
+    "en": "Not even him.",
+    "zh": "他也不例外。"
+  },
+  {
+    "en": "Especially not him,",
+    "zh": "尤其不是他，"
+  },
+  {
+    "en": "Nothing takes the chill off like a scalding cup of coffee,",
+    "zh": "没有什么比一杯滚烫的咖啡更能驱散寒意，"
+  },
+  {
+    "en": "Another cup?",
+    "zh": "再来一杯？"
+  },
+  {
+    "en": "Feel better?",
+    "zh": "好些了吗？"
+  },
+  {
+    "en": "We're artists,",
+    "zh": "我们是艺术家，"
+  },
+  {
+    "en": "What! What?",
+    "zh": "什么！什么？"
+  },
+  {
+    "en": "Just, surprised?",
+    "zh": "只是，有点意外？"
+  },
+  {
+    "en": "We're so glad you found us,",
+    "zh": "真高兴你找到了我们，"
+  },
+  {
+    "en": "Sometimes surviving looks like running,",
+    "zh": "有时候，活下来看起来像是逃跑，"
+  },
+  {
+    "en": "Sometimes surviving is running,",
+    "zh": "有时候，活下来就是逃跑，"
+  },
+  {
+    "en": "We were told someone here could help us,",
+    "zh": "有人告诉我们，这里有人能帮我们，"
+  },
+  {
+    "en": "A healer.",
+    "zh": "一个治疗者。"
+  },
+  {
+    "en": "Somewhere we can heal,",
+    "zh": "一个能让我们痊愈的地方，"
+  },
+  {
+    "en": "We have a lot to offer,",
+    "zh": "我们能给出很多东西，"
+  },
+  {
+    "en": "Holding space,",
+    "zh": "为彼此留出空间，"
+  },
+  {
+    "en": "Not here.",
+    "zh": "不是这里。"
+  },
+  {
+    "en": "Please, they said even the Church can't reach inside Spore.",
+    "zh": "求你，他们说连教会都伸不进孢子镇。"
+  },
+  {
+    "en": "Claim Slime Egg Helmet",
+    "zh": "领取史莱姆蛋头盔"
+  },
+  {
+    "en": "Claim Miner's Helmet",
+    "zh": "领取矿工头盔"
+  },
+  {
+    "en": "Claim Waiting Room Robe",
+    "zh": "领取候诊室长袍"
+  },
+  {
+    "en": "Claim Waiting Room Sweatpants",
+    "zh": "领取候诊室运动裤"
+  },
+  {
+    "en": "Claim Waiting Room Magazine",
+    "zh": "领取候诊室杂志"
+  },
+  {
+    "en": "Claim Waiting Room Headphones",
+    "zh": "领取候诊室耳机"
+  },
+  {
+    "en": "Claim Potato Seed",
+    "zh": "领取土豆种子"
+  },
+  {
+    "en": "Claim Ant Cap",
+    "zh": "领取蚁帽"
+  },
+  {
+    "en": "Claim Ant Strap",
+    "zh": "领取蚁带"
+  },
+  {
+    "en": "Claim Ant Wrap",
+    "zh": "领取蚁裹衣"
+  },
+  {
+    "en": "Claim Stone Beret",
+    "zh": "领取石贝雷帽"
+  },
+  {
+    "en": "Claim Stone Leggings",
+    "zh": "领取石护腿"
+  },
+  {
+    "en": "Claim Stone Shirt",
+    "zh": "领取石衬衫"
+  },
+  {
+    "en": "Claim Riot Shield",
+    "zh": "领取防暴盾"
+  },
+  {
+    "en": "Claim Service Revolver",
+    "zh": "领取制式左轮"
+  },
+  {
+    "en": "Claim Holdout",
+    "zh": "领取藏枪"
+  },
+  {
+    "en": "Claim Vaccinations Perk",
+    "zh": "领取疫苗特长"
+  },
+  {
+    "en": "Claim Cosmic Stamp",
+    "zh": "领取宇宙印章"
+  },
+  {
+    "en": "Claim License",
+    "zh": "领取执照"
+  },
+  {
+    "en": "Claim Surgical Authorization",
+    "zh": "领取手术授权"
+  },
+  {
+    "en": "Claim Master Surgical Authorization",
+    "zh": "领取高级手术授权"
+  },
+  {
+    "en": "Claim Weapon Rack",
+    "zh": "领取武器架"
+  },
+  {
+    "en": "Still here?",
+    "zh": "还在这儿？"
+  },
+  {
+    "en": "Look, whatever Rynn bought, I didn't sell it.",
+    "zh": "听着，不管琳恩买了什么，都不是我卖的。"
+  },
+  {
+    "en": "That's important.",
+    "zh": "这很重要。"
+  },
+  {
+    "en": "Very important.",
+    "zh": "非常重要。"
+  },
+  {
+    "en": "A new name?",
+    "zh": "一个新名字？"
+  },
+  {
+    "en": "Compute?  What?",
+    "zh": "计算？什么？"
+  },
+  {
+    "en": "Spare parts?",
+    "zh": "备用零件？"
+  },
+  {
+    "en": "That is from outside the Barrier,",
+    "zh": "那是从屏障外面来的，"
+  },
+  {
+    "en": "But of course you have to be willing to spend money to make money. (You will need to invest 30 silver, the currency not Dust, to get started.)",
+    "zh": "不过当然，想赚钱就得舍得花钱。（起步需要投入 30 银币——是银币，不是尘埃。）"
+  }
+]

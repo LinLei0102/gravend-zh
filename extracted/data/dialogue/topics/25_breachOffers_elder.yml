@@ -1,0 +1,120 @@
+topics:
+  - id: elder:breachIntro
+    label: "Show the evidence"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+
+          - name: questCompleted
+            args: { id: cleanseTemple, type: main }
+          - name: inventoryAtLeast
+            args: { item: photograph, count: 1 }
+          - name: inventoryAtLeast
+            args: { item: deathContract, count: 1 }
+
+          - name: flagFalse
+            args: { id: elder.breachIntroSeen }
+
+  - id: questOffer:mountainBreach
+    label: "Breach the Mountain"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+
+          - name: flagTrue
+            args: { id: elder.breachIntroSeen }
+
+          - name: questNotActive
+            args: { id: swampBreach, type: main }
+          - name: questNotActive
+            args: { id: mountainBreach, type: main }
+          - name: questNotCompleted
+            args: { id: mountainBreach, type: main }
+  - id: questOffer:swampBreach
+    label: "Breach the Swamp"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+
+          - name: flagTrue
+            args: { id: elder.breachIntroSeen }
+          - name: questNotActive
+            args: { id: mountainBreach, type: main }
+
+          - name: questNotActive
+            args: { id: swampBreach, type: main }
+          - name: questNotCompleted
+            args: { id: swampBreach, type: main }
+
+  - id: quest:breachInProgress
+    label: "About the Breach"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+
+          - name: or
+            args:
+              conditions:
+                - name: and
+                  args:
+                    conditions:
+                      - name: questActive
+                        args: { id: swampBreach, type: main }
+                      - name: barrierNotCleared
+                        args: { barrierId: "swampRing" }
+
+                - name: and
+                  args:
+                    conditions:
+                      - name: questActive
+                        args: { id: mountainBreach, type: main }
+                      - name: barrierNotCleared
+                        args: { barrierId: "mountainRing" }
+
+  - id: questTurnIn:swampBreach
+    label: "Swamp Breach (Report)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+
+          - name: questActive
+            args: { id: swampBreach, type: main }
+
+          - name: barrierCleared
+            args: { barrierId: "swampRing" }
+
+  - id: questTurnIn:mountainBreach
+    label: "Mountain Breach (Report)"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+
+          - name: questActive
+            args: { id: mountainBreach, type: main }
+
+          - name: barrierCleared
+            args: { barrierId: "mountainRing" }

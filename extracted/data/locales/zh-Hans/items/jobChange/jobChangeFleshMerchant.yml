@@ -1,0 +1,6 @@
+id: jobChangerFleshMerchant
+name: 静默采购记忆
+description: 一段关于密封板条箱、软性契约和不宜多言之物的记忆。它似乎能帮助你成为血肉商贩，无论你是否已解锁该职业。
+use:
+- message: 你成为了血肉商贩。
+  lockedMessage: 你还无法理解那道符印的含义。

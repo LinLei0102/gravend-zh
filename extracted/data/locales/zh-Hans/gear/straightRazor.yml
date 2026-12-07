@@ -1,0 +1,6 @@
+id: straightRazor
+name: 直刃剃刀
+description: 这是我的朋友们，看它们多么闪亮。
+combatMods:
+  extraAttacks:
+    label: 剃刀修面

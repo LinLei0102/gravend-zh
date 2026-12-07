@@ -1,0 +1,8 @@
+id: lowHpDefense
+onApply:
+- text: 你的护甲在你流血时变得更重。
+onExpire:
+- null
+- text: 你的伤口愈合时，护甲也随之变轻。
+label: 绝境护甲
+description: 每损失 10% 生命值，防御提升 10 点。

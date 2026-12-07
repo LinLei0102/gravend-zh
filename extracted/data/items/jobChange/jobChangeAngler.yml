@@ -1,0 +1,11 @@
+id: jobChangerAngler
+name: Memory of Still Water
+description: A memory that reminds you of the calm beneath the surface. It feels like it could help you become an Angler, regardless of whether you've unlocked the job or not.
+category: consumable
+basePrice: 0
+use:
+  - action: switchJob
+    job: Angler
+    requireUnlocked: false
+    message: "You become an Angler."
+    lockedMessage: "You don't yet understand the sigil's meaning."

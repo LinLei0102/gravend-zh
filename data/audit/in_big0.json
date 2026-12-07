@@ -1,0 +1,522 @@
+[
+{
+"i": 0,
+"en": "Beneath this sanctum lies the testimony of things that cannot be denied."
+},
+{
+"i": 1,
+"en": "Every witness has sworn the same oath. The chamber ahead demands proof."
+},
+{
+"i": 2,
+"en": "A crowd of genuine witnesses fills the corridor with a single, deafening verdict."
+},
+{
+"i": 3,
+"en": "Nothing here believes in exceptions."
+},
+{
+"i": 4,
+"en": "A multitude of witnesses speaks in perfect, undeniable unison."
+},
+{
+"i": 5,
+"en": "One witness stands beneath a lamp that cannot be extinguished."
+},
+{
+"i": 6,
+"en": "A hundred sworn statements describe your arrival in perfect detail."
+},
+{
+"i": 7,
+"en": "Every seat is occupied, and every eye follows your approach."
+},
+{
+"i": 8,
+"en": "A sealed transcript rests at the witness stand, awaiting your name."
+},
+{
+"i": 9,
+"en": "A corridor of polished, tangible stone stretches ahead."
+},
+{
+"i": 10,
+"en": "A passage is lined with mirrors that refuse to distort."
+},
+{
+"i": 11,
+"en": "Something undeniably stirs."
+},
+{
+"i": 12,
+"en": "A chorus of witnesses grows louder."
+},
+{
+"i": 13,
+"en": "Every shadow seems unusually substantial."
+},
+{
+"i": 14,
+"en": "A genuinely hostile creature awaits."
+},
+{
+"i": 15,
+"en": "Stacks of sworn affidavits bend the stone beneath their impossible weight."
+},
+{
+"i": 16,
+"en": "Two opposing witness stands face each other. Neither testimony agrees with the other."
+},
+{
+"i": 17,
+"en": "An ancient ledger lists your every strength. Each entry has been violently crossed out."
+},
+{
+"i": 18,
+"en": "A spotless chamber lies ahead. Every lingering enchantment fades as it approaches the threshold."
+},
+{
+"i": 19,
+"en": "One witness must be silenced."
+},
+{
+"i": 20,
+"en": "Two witnesses must be silenced."
+},
+{
+"i": 21,
+"en": "Three witnesses must be silenced."
+},
+{
+"i": 22,
+"en": "Five witnesses must be silenced."
+},
+{
+"i": 23,
+"en": "Eight witnesses must be silenced."
+},
+{
+"i": 24,
+"en": "A crushing obligation drains current and maximum HP with every second."
+},
+{
+"i": 25,
+"en": "An irrefutable line of questions inflicts a form of confusion unaffected by ordinary Confusion immunity."
+},
+{
+"i": 26,
+"en": "Progressively strips 500,000 more from every stat on each tick until it expires."
+},
+{
+"i": 27,
+"en": "All statuses are removed by an incontrovertible revelation."
+},
+{
+"i": 28,
+"en": "A warped field inflicts the worst heat-death shock."
+},
+{
+"i": 29,
+"en": "All lingering advantages are torn clean away."
+},
+{
+"i": 30,
+"en": "A lightless thing waits where distance ends."
+},
+{
+"i": 31,
+"en": "Below this temple, distance has forgotten what it means to end."
+},
+{
+"i": 32,
+"en": "Nil posse creari de nihilo."
+},
+{
+"i": 33,
+"en": "Quid est ergo tempus?"
+},
+{
+"i": 34,
+"en": "Omnia mutantur, nihil interit."
+},
+{
+"i": 35,
+"en": "A hundred clocks hang motionless, each showing a different hour."
+},
+{
+"i": 36,
+"en": "A passage bends around a dead star."
+},
+{
+"i": 37,
+"en": "A corridor opens at an angle no wall should permit."
+},
+{
+"i": 38,
+"en": "A distant pulse shimmers."
+},
+{
+"i": 39,
+"en": "Light bends sharply ahead."
+},
+{
+"i": 40,
+"en": "Something moves through the dark."
+},
+{
+"i": 41,
+"en": "Something far away is already approaching."
+},
+{
+"i": 42,
+"en": "A rupture distorts space beyond the threshold."
+},
+{
+"i": 43,
+"en": "Ex nihilo nihil fit. Yet something waits upon the stairs."
+},
+{
+"i": 44,
+"en": "One cosmic intruder must fall."
+},
+{
+"i": 45,
+"en": "Two cosmic intruders must fall."
+},
+{
+"i": 46,
+"en": "Three cosmic intruders must fall."
+},
+{
+"i": 47,
+"en": "Five cosmic intruders must fall."
+},
+{
+"i": 48,
+"en": "Only your golems remain to answer the call. Even they are expendable."
+},
+{
+"i": 49,
+"en": "A weapon that authorizes mass Planck paving on every eligible cleansed tile."
+},
+{
+"i": 50,
+"en": "A graveyard of broken golems waits ahead."
+},
+{
+"i": 51,
+"en": "Something scrapes against the ledgers."
+},
+{
+"i": 52,
+"en": "Empty uniforms sway from rusted hooks."
+},
+{
+"i": 53,
+"en": "Another hallway. You are certain you've been here before."
+},
+{
+"i": 54,
+"en": "Faint movement echoes ahead."
+},
+{
+"i": 55,
+"en": "Golem pieces litter the floor."
+},
+{
+"i": 56,
+"en": "A hoard stirs beyond the threshold."
+},
+{
+"i": 57,
+"en": "A middle manager guards the descent."
+},
+{
+"i": 58,
+"en": "One foe must be defeated."
+},
+{
+"i": 59,
+"en": "Two foes must be defeated."
+},
+{
+"i": 60,
+"en": "Three foes must be defeated."
+},
+{
+"i": 61,
+"en": "Five foes must be defeated."
+},
+{
+"i": 62,
+"en": "Return to the temple and enter through its basement."
+},
+{
+"i": 63,
+"en": "A stairway descends beneath the cleansed temple. Once you pass the guardian below, there is no ordinary road back to the surface."
+},
+{
+"i": 64,
+"en": "Every ten Depths reached at this temple unlocks a permanent elevator stop."
+},
+{
+"i": 65,
+"en": "These are the hazards this temple can place in generated rooms. Select a status to inspect it."
+},
+{
+"i": 66,
+"en": "Each generated enemy receives one passive from this pool. Select a status to inspect it."
+},
+{
+"i": 67,
+"en": "A descent is already in progress."
+},
+{
+"i": 68,
+"en": "Finish the current encounter before entering the basement."
+},
+{
+"i": 69,
+"en": "This temple has no known path below it."
+},
+{
+"i": 70,
+"en": "This recovery state should not occur during normal play and will be handled by save recovery."
+},
+{
+"i": 71,
+"en": "Hunting chains the remaining fights automatically. Stop hunting during combat to pause after the current enemy."
+},
+{
+"i": 72,
+"en": "A guardian seals the stairway below. Defeat it to reveal the descent."
+},
+{
+"i": 73,
+"en": "Defeat the entrance guardian before choosing a passage."
+},
+{
+"i": 74,
+"en": "Clear the room before choosing a passage."
+},
+{
+"i": 75,
+"en": "Spend permanent Challenge to restore power during this run. A reclaimed source may be severed again on a later floor."
+},
+{
+"i": 76,
+"en": "Reclaiming the same exact source repeatedly increases only that source's price until this run ends."
+},
+{
+"i": 77,
+"en": "Reclaimed once this run."
+},
+{
+"i": 78,
+"en": "Reaching milestone Depths permanently unlocks these boxes."
+},
+{
+"i": 79,
+"en": "This save contains Depth escrow data that this build cannot restore safely."
+},
+{
+"i": 80,
+"en": "This Depth run contains escrow that could not be restored automatically."
+},
+{
+"i": 81,
+"en": "This save uses a newer Depth run format whose escrow cannot be restored by this build."
+},
+{
+"i": 82,
+"en": "Fire waits for you."
+},
+{
+"i": 83,
+"en": "Buried embers brighten whenever you move."
+},
+{
+"i": 84,
+"en": "Too many small bodies crowd together around the hottest cracks."
+},
+{
+"i": 85,
+"en": "One figure waits beside an anointing channel cut into the floor."
+},
+{
+"i": 86,
+"en": "Blackened icons stare down through faces blistered smooth."
+},
+{
+"i": 87,
+"en": "Thin seams of orange light pulse beneath the flagstones."
+},
+{
+"i": 88,
+"en": "Empty bronze lamps hang from chains warped by heat."
+},
+{
+"i": 89,
+"en": "Every creature looks weak; together, their heat is difficult to ignore."
+},
+{
+"i": 90,
+"en": "Powdery gray ash lies undisturbed across the floor."
+},
+{
+"i": 91,
+"en": "Cracked stone steps descend between scorched pillars."
+},
+{
+"i": 92,
+"en": "A narrow passage opens like the throat of a furnace."
+},
+{
+"i": 93,
+"en": "A tiled hall continues beneath streaks of gleaming oil."
+},
+{
+"i": 94,
+"en": "A chute of loose ash slopes into the dark."
+},
+{
+"i": 95,
+"en": "Only a faint warmth reaches you from ahead."
+},
+{
+"i": 96,
+"en": "Dry pops echo from the stone at irregular intervals."
+},
+{
+"i": 97,
+"en": "Something wet slaps against stone and immediately begins to sizzle."
+},
+{
+"i": 98,
+"en": "Claws scrape quickly across the scorched floor ahead."
+},
+{
+"i": 99,
+"en": "A pocket of impossible cold drifts through the rising heat."
+},
+{
+"i": 100,
+"en": "A small shape shifts somewhere beyond the heat haze."
+},
+{
+"i": 101,
+"en": "A shallow channel carries fragrant sacred oil across the route."
+},
+{
+"i": 102,
+"en": "Thick consecrated pitch bubbles in a basin beside the passage."
+},
+{
+"i": 103,
+"en": "White-gold magma wells up through a crack shaped like an open hand."
+},
+{
+"i": 104,
+"en": "Only one source of heat moves beyond the passage."
+},
+{
+"i": 105,
+"en": "Two small figures move independently through the haze."
+},
+{
+"i": 106,
+"en": "Several weak shapes wait among the glowing cracks."
+},
+{
+"i": 107,
+"en": "A cluster of enemies crowds the passage ahead."
+},
+{
+"i": 108,
+"en": "Many weak creatures wait ahead. Each carries its own spark."
+},
+{
+"i": 109,
+"en": "A solitary guardian waits beyond a clearly prepared anointing floor."
+},
+{
+"i": 110,
+"en": "A familiar lurker's presence gathers around stairs descending through the cracked stone."
+},
+{
+"i": 111,
+"en": "Consecrated pitch adheres to your body consuming both present and potential life."
+},
+{
+"i": 112,
+"en": "Divine magma enters the cracks in your body."
+},
+{
+"i": 113,
+"en": "Sacred flame strips every blessing and affliction from your body."
+},
+{
+"i": 114,
+"en": "Something familiar waits below, preserved where nothing beneath this desert should have been able to freeze."
+},
+{
+"i": 115,
+"en": "A wind with nowhere to come from skates endlessly around the walls."
+},
+{
+"i": 116,
+"en": "Deep cracks answer one another somewhere inside the ice."
+},
+{
+"i": 117,
+"en": "Shapes crowd the ice ahead, packed together like insects in amber."
+},
+{
+"i": 118,
+"en": "One frozen figure stands alone where the frost has been carefully disturbed."
+},
+{
+"i": 119,
+"en": "Temple statues stare through cloudy shells of ice."
+},
+{
+"i": 120,
+"en": "Powder-fine snow drifts across the floor without ever melting."
+},
+{
+"i": 121,
+"en": "Rime crawls over every exposed edge in branching white veins."
+},
+{
+"i": 122,
+"en": "Every surface seems to contain another frozen silhouette waiting to break loose."
+},
+{
+"i": 123,
+"en": "A slick corridor disappears beneath sheets of blue ice."
+},
+{
+"i": 124,
+"en": "Frozen steps descend between walls glazed white with frost."
+},
+{
+"i": 125,
+"en": "A narrow fissure splits the glacier beneath the temple."
+},
+{
+"i": 126,
+"en": "A glassy arcade stretches ahead beneath hanging icicles."
+},
+{
+"i": 127,
+"en": "Only a faint chill moves through the passage."
+},
+{
+"i": 128,
+"en": "Thin cracks race away beneath your feet."
+},
+{
+"i": 129,
+"en": "Something frozen scrapes rapidly against the far side of the ice."
+}
+]

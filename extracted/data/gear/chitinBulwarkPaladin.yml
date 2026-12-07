@@ -1,0 +1,14 @@
+id: chitinBulwarkPaladin
+name: Chitin Bulwark
+heartWeight: 8
+slot: shield
+allowedJobs:
+  - Paladin
+description: >-
+  A door-sized slab of lacquered carapace. Excellent at blocking attacks, views, and nuanced discussion.  It is large enough to fit two, but it never will.
+statBonus:
+  def: 250
+setId: mycelialSeizureSet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

@@ -1,0 +1,8 @@
+id: desertAbsoluteZero
+label: 绝对零度
+description: 一切运动停止。每一秒，寒冷索取你最大与当前生命的 15%，且你无法行动。
+onTick:
+- null
+- null
+onBeforeAction:
+- null

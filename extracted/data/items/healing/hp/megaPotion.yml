@@ -1,0 +1,9 @@
+id: megaPotion
+name: Mega Potion
+description: Restores 100 HP.
+category: consumable
+basePrice: 100
+
+use:
+  - action: heal
+    amount: 100

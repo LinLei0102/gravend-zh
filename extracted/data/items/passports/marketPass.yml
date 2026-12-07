@@ -1,0 +1,7 @@
+id: marketPass
+name: Old Market Pass
+description: A permit allowing access to the Old Market zone.
+category: quest
+basePrice: 0
+tags:
+  - passport

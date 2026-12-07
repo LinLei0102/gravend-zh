@@ -1,0 +1,923 @@
+npcId: gutterProphet
+entries:
+  - topicId: background
+    text: |
+      "Everybody knows that the dice are loaded..."
+
+      "Everybody knows the good guys lost..."
+
+      "Everybody knows that the boat is leaking..."
+
+      "Everybody knows that you've been faithful..."
+
+      "Ah, give or take a life or two..."
+    condition:
+      name: atPosition
+      args: { x: -1, y: 1 }
+
+  - topicId: background
+    text: |
+      "And round and round you go, chasing the slight sleights that slithered..."
+
+      He chuckles.  His chest makes a dry rattling sound like bones scraping in a tin cup.
+
+      "These are the old days, the all or nothing days.  The days of broken promises breaking families."
+
+      He leans in closer, eyes gleaming with a strange light.
+
+      "You don't know, but you will."
+
+      He shakes his head slowly.
+
+      "And unto their deaths we die together."
+    condition:
+      name: atPosition
+      args: { x: 7, y: 7 }
+
+  - topicId: quest:rynnSisterPursuit
+    text: |
+      "The Prophet."
+
+      He spits the word, black flecks of tar stain your cheek.
+
+      "That's what they called me."
+
+      A dry laugh.
+
+      "Skinny little ghosts in gray clothes."
+
+      "I told stories."
+
+      "Different story for every kid."
+
+      "Couldn't give them parents."
+
+      "And an empty stomach can't be filled with words, but that's all I had."
+
+      "Maybe I was good."
+
+      "Maybe they were desperate."
+
+      You tell him Rynn sent you.
+
+      The laugh dies.
+
+      "No."
+
+      "Don't give me that name."
+
+      "I remember Rynn."
+
+      "I remember what they did to her."
+
+      "Union busters."
+
+      "Don't know why she tried."
+
+      "They came looking for easy marks."
+
+      "Found skinny bones on a nineteen-year-old girl."
+
+      "Broke those too."
+
+      He looks at you now.
+
+      Really looks.
+
+      "Rynn died in this city."
+
+      "Who hunts a fawn when the forest is full of wolves?"
+
+      A pause.  More spit.
+
+      "Death's always been sloppy."
+
+      "The docks."
+
+      "Tommy."
+    acceptButtonText: "I'll find Tommy"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args: { id: rynnSisterPursuit, type: side }
+          - name: questStageNotComplete
+            args: { id: rynnSisterPursuit, stageId: talkToProphet }
+    effect:
+      - name: completeQuestStage
+        args: { id: rynnSisterPursuit, stageId: talkToProphet }
+      - name: revealQuestStage
+        args: { id: rynnSisterPursuit, stageId: talkToDockBoss }
+      - name: addStepLog
+        args:
+          msg: "The Gutter Prophet says Rynn died years ago, killed by union busters. He sent you to Tommy at the docks."
+
+  - topicId: quest:rynnSisterPursuit
+    text: |
+      "Rynn?"
+
+      He laughs without humor.
+
+      "Rynn's dead. Dead for years."
+
+      "Union busters did it. Broke bones. Broke songs. Broke her."
+
+      "Talk to Tommy at the docks if you want the shape of it."
+    acceptButtonText: "I'll find Tommy"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: rynnSisterPursuit, type: side }
+          - name: questStageNotComplete
+            args: { id: rynnSisterPursuit, stageId: talkToProphet }
+    effect:
+      - name: completeQuestStage
+        args: { id: rynnSisterPursuit, stageId: talkToProphet }
+      - name: revealQuestStage
+        args: { id: rynnSisterPursuit, stageId: talkToDockBoss }
+      - name: addStepLog
+        args:
+          msg: "The Gutter Prophet says Rynn died years ago, killed by union busters. He sent you to Tommy at the docks."
+
+  - topicId: quest:rynnSisterPursuit
+    text: |
+      "Everybody knows it's coming apart."
+
+      "Go ask Tommy."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args: { id: rynnSisterPursuit, type: side }
+          - name: questStageComplete
+            args: { id: rynnSisterPursuit, stageId: talkToProphet }
+          - name: questStageNotComplete
+            args: { id: rynnSisterPursuit, stageId: talkToDockBoss }
+
+  - topicId: quest:rynnSisterPursuit
+    text: |
+      "Go then."
+
+      "Ask the docks what the city won't say out loud."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: rynnSisterPursuit, type: side }
+          - name: questStageComplete
+            args: { id: rynnSisterPursuit, stageId: talkToProphet }
+          - name: questStageNotComplete
+            args: { id: rynnSisterPursuit, stageId: talkToDockBoss }
+
+  - topicId: quest:aNewLook
+    text: |
+      "A new face?"
+    acceptButtonText: "..."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: aNewLook, type: side }
+          - name: questStageNotComplete
+            args: { id: aNewLook, stageId: talkToProphet }
+    choices:
+      - label: "Walk away"
+        effect:
+          - name: closeDialogue
+
+      - label: "Kill the Prophet and take his face"
+        effect:
+          - name: completeQuestStage
+            args: { id: aNewLook, stageId: talkToProphet }
+
+          - name: revealQuestStage
+            args: { id: aNewLook, stageId: talkToDockBoss }
+
+          - name: addStepLog
+            args:
+              msg: "You ripped the Gutter Prophet's face a bit, maybe the docks will have spare parts."
+
+          - name: closeDialogue
+
+  - topicId: quest:tearsInHeaven:prophet
+    text: |
+      "Jake?"
+
+      He looks up, and you can feel magic radiating from him, a subtle hum that tingles against your skin.
+
+      “Is there something on my face?”
+
+      “Rynn?”
+
+      You cannot understand what she might be saying to him, but you can feel the weight of her words in the air.
+
+      “To be honest, I’m not sure I can help it either.”
+
+      The Prophet turns to you.
+
+      “Give me the cup of Jake. I’ll smash it.”
+
+      “I can’t make any guarantees. After all, I am a wizard.”
+
+      "But I'll crawl to your door and sip from your vials."
+    acceptButtonText: "Give him Rynn's bait"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args: { id: tearsInHeaven, type: side }
+          - name: questStageComplete
+            args: { id: tearsInHeaven, stageId: returnToRynn }
+          - name: questStageNotComplete
+            args: { id: tearsInHeaven, stageId: bringRiteToProphet }
+          - name: inventoryAtLeast
+            args: { item: prophetOffering, count: 1 }
+    effect:
+      - name: removeItem
+        args: { item: prophetOffering, count: 1 }
+      - name: completeQuestStage
+        args: { id: tearsInHeaven, stageId: bringRiteToProphet }
+      - name: completeQuest
+        args: { id: tearsInHeaven }
+      - name: setFlag
+        args: { id: home.prophetResident, value: true }
+      - name: addStepLog
+        args:
+          msg: "The Gutter Prophet has agreed to come home with you, you are no longer sure that's the best move for anyone.  But here we are."
+      - name: closeDialogue
+
+  - topicId: quest:tearsInHeaven:prophet
+    text: |
+      "Jake?"
+
+      He looks up, meeting her gaze however far away it must be.
+
+      “Is there something on my face?”
+
+      “Rynn… well… I can’t do it.”
+
+      “To be honest, I’m not sure I can help it either.”
+
+      “Give me the cup of Jake. I’ll smash it.”
+
+      “I can’t make any guarantees. After all, I am a wizard.”
+
+      "But I'll crawl to your door and sip from your vials."
+    acceptButtonText: "Give him Rynn's offering"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: tearsInHeaven, type: side }
+          - name: questStageComplete
+            args: { id: tearsInHeaven, stageId: returnToRynn }
+          - name: questStageNotComplete
+            args: { id: tearsInHeaven, stageId: bringRiteToProphet }
+          - name: inventoryAtLeast
+            args: { item: prophetOffering, count: 1 }
+    effect:
+      - name: removeItem
+        args: { item: prophetOffering, count: 1 }
+      - name: completeQuestStage
+        args: { id: tearsInHeaven, stageId: bringRiteToProphet }
+      - name: completeQuest
+        args: { id: tearsInHeaven }
+      - name: setFlag
+        args: { id: home.prophetResident, value: true }
+      - name: addStepLog
+        args:
+          msg: "The Gutter Prophet has agreed to come home with you."
+      - name: closeDialogue
+
+  - topicId: questOffer:prophetsLastCall
+    sequence:
+      - id: scrollOffer1
+        speaker: gutterProphet
+        text: |
+          "The journey here sobered me up a lot."
+
+          "I can think thoughts, I can feel things."
+
+          "I can even remember things, do you have any idea what that's like?"
+
+          "Bring me a bottle of Ethanol, just one, just a nip, and I'll be better enough."
+        buttonText: "Give him the Ethanol"
+      - id: scrollOffer2
+        speaker: healer
+        text: |
+          Rynn lays a hand on your shoulder.
+
+          She turns to the Prophet.
+
+          "Great Wizard of the Silver Sea, begging for a sip of Ethanol."
+
+          "And what would you find in the bottom of the bottle?"
+        buttonText: "Continue"
+      - id: scrollOffer3
+        speaker: gutterProphet
+        text: |
+          "It's not about what I'd find, little girl. It's about what I can forget."
+
+          "You look like you've remembered more than I have, we should all take a drink together."
+        buttonText: "Continue"
+      - id: scrollOffer4
+        speaker: healer
+        text: |
+          "Oh yes, I remember. The memories come flooding back, don't they?"
+
+          "I remember stories, and songs, and faces and laughter."
+
+          "And tears, and pain, and I remember killing as well."
+
+          "Not the killing in the streets, I never forgot that."
+
+          "No, Wizard.  I remember killing with my own hands."
+
+          "I remember the weight of the blood on my hands, turning Salvation into pain."
+
+          "I remember the faces of those I could not save, because I was watching myself take their lives."
+
+          "And what do you remember, Wizard, what haunts you in the quiet moments?"
+
+          She bends down slightly, and her face is nearly touching the Prophet's.
+
+          "What would you forget, Wizard, if you could?"
+
+          "I am asking you to be what you are, and help me be what I should be."
+
+          "Divine where they concealed what is still missing of me!"
+        buttonText: "Continue"
+      - id: scrollOffer5
+        speaker: gutterProphet
+        text: |
+          "You grew up strong, little girl."
+
+          "No more broken swingsets and hopscotch."
+
+          "I don't know if I can do what you're asking, but I'd be a bastard to refuse wouldn't I?"
+
+          "Everybody knows that it's me or you."
+
+          "And everybody knows that you'll live forever."
+
+          He turns and looks at you.
+
+          "A scroll, I'm not as strong as I once was, but I think I can do it with a Scroll."
+        buttonText: "Fetch a Noncombat Scroll"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: flagTrue
+            args: { id: home.prophetResident }
+          - name: questCompleted
+            args: { id: tearsInHeaven, type: side }
+          - name: questNotActive
+            args: { id: prophetsLastCall, type: side }
+          - name: questNotCompleted
+            args: { id: prophetsLastCall, type: side }
+    effect:
+      - name: setFlag
+        args: { id: prophetsLastCall.scrollRoute, value: true }
+      - name: addQuest
+        args: { id: prophetsLastCall }
+      - name: closeDialogue
+
+  - topicId: questOffer:prophetsLastCall
+    text: |
+      "No, look at her."
+
+      He points at Rynn, but his eyes are unfocused.
+
+      "Maybe before when I wasn't what I am I could have done something, but there's almost nothing left of her."
+
+      "You could help me with one thing though."
+
+      "The journey here sobered me up a lot."
+
+      "I can think thoughts, I can feel things."
+
+      "I can even remember things, do you have any idea what that's like?"
+
+      "Bring me a bottle of Ethanol, just one, just a nip, and I'll be better enough."
+
+      "Then maybe I can forget something useful to you, useful to her."
+    acceptButtonText: "I'll bring you some"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: flagTrue
+            args: { id: home.prophetResident }
+          - name: questCompleted
+            args: { id: tearsInHeaven, type: side }
+          - name: questNotActive
+            args: { id: prophetsLastCall, type: side }
+          - name: questNotCompleted
+            args: { id: prophetsLastCall, type: side }
+    effect:
+      - name: addQuest
+        args: { id: prophetsLastCall }
+      - name: addStepLog
+        args:
+          msg: "Accepted: The Prophet's Last Call. The Gutter Prophet asked for Ethanol."
+      - name: closeDialogue
+
+  - topicId: quest:prophetsLastCall
+    text: |
+      "I know, I know, pathetic to need a scroll for this."
+
+      "But it is what it is, I'm not as young as I used to be."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: prophetsLastCall.scrollRoute }
+          - name: questActive
+            args: { id: prophetsLastCall, type: side }
+          - name: questStageNotComplete
+            args: { id: prophetsLastCall, stageId: bringFirstEthanol }
+          - name: inventoryLessThan
+            args: { item: noncombatScroll, count: 1 }
+
+  - topicId: quest:prophetsLastCall
+    text: |
+      "Just one, if I drink more than that I might remember what I'm trying to forget and be no use to you at all."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: prophetsLastCall.scrollRoute }
+          - name: questActive
+            args: { id: prophetsLastCall, type: side }
+          - name: questStageNotComplete
+            args: { id: prophetsLastCall, stageId: bringFirstEthanol }
+          - name: inventoryLessThan
+            args: { item: ethanol, count: 1 }
+
+  - topicId: questTurnIn:prophetsLastCall
+    sequence:
+      - id: scrollAttempt11
+        speaker: gutterProphet
+        text: |
+          "Pisspoor, quality."
+
+          "Who still makes these anyway? Did you buy that in Keystone or something?"
+
+          "You got fleeced."
+
+          "I suppose it doesn't matter, as long as it gets the job done."
+        buttonText: "Toss him the Noncombat Scroll"
+      - id: scrollAttempt12
+        speaker: healer
+        text: |
+          "Patience, and care, I am only begging you to try."
+        buttonText: "Continue"
+      - id: scrollAttempt13
+        speaker: gutterProphet
+        text: |
+          He coughs, shaking his whole body violently.
+
+          Lying there in the dirt, he looks vanquished.  Time weighs heavy around him, ancient and ageless.
+
+          "I'll see if I can make this work, it's been a long time."
+        buttonText: "Continue"
+      - id: scrollAttempt14
+        speaker: healer
+        text: |
+          She kneels beside him, her hands hovering over his chest, but you sense no healing.
+
+          "There's a poison in you."
+
+          "Rest a few days, please, and stay your hand from the drink that wrought this."
+        buttonText: "Continue"
+      - id: scrollAttempt15
+        speaker: gutterProphet
+        text: |
+          He laughs, and chokes.
+
+          "No drink did that, it's a reminder of why the Silver Sea was..."
+
+          "It doesn't matter, stand back, let me try."
+
+          Rynn takes a careful step back, giving him space to work.
+        buttonText: "Take a step back"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: prophetsLastCall.scrollRoute }
+          - name: questActive
+            args: { id: prophetsLastCall, type: side }
+          - name: questStageNotComplete
+            args: { id: prophetsLastCall, stageId: bringFirstEthanol }
+          - name: inventoryAtLeast
+            args: { item: noncombatScroll, count: 1 }
+    effect:
+      - name: playSilverScreenMelt
+        args: { intensity: 1 }
+      - name: removeItem
+        args: { item: noncombatScroll, count: 1 }
+      - name: completeQuestStage
+        args: { id: prophetsLastCall, stageId: bringFirstEthanol }
+      - name: revealQuestStage
+        args: { id: prophetsLastCall, stageId: bringSecondEthanol }
+      - name: addStepLog
+        args:
+          msg: "The Prophet shakes the world.  You are acutely aware that you know nothing of magic, and never have."
+
+  - topicId: questTurnIn:prophetsLastCall
+    text: |
+      He reaches for the bottle with the hesitation of a striking snake.
+
+      "That smells like what I need."
+    acceptButtonText: "You know, this is fuel grade stuff, bottoms up, right?"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: prophetsLastCall.scrollRoute }
+          - name: questActive
+            args: { id: prophetsLastCall, type: side }
+          - name: questStageNotComplete
+            args: { id: prophetsLastCall, stageId: bringFirstEthanol }
+          - name: inventoryAtLeast
+            args: { item: ethanol, count: 1 }
+    effect:
+      - name: removeItem
+        args: { item: ethanol, count: 1 }
+      - name: completeQuestStage
+        args: { id: prophetsLastCall, stageId: bringFirstEthanol }
+      - name: revealQuestStage
+        args: { id: prophetsLastCall, stageId: bringSecondEthanol }
+      - name: addStepLog
+        args:
+          msg: "You gave the Gutter Prophet 1 Ethanol."
+
+  - topicId: quest:prophetsLastCall
+    text: |
+      "Damn.  Damn it."
+
+      He coughs, and spits.
+
+      "Not enough, not enough, I need at least a hundred."
+
+      He casts a wary glance at Rynn.
+
+      "A drink wouldn't hurt either but I suppose that's not in the cards."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: prophetsLastCall.scrollRoute }
+          - name: questActive
+            args: { id: prophetsLastCall, type: side }
+          - name: questStageComplete
+            args: { id: prophetsLastCall, stageId: bringFirstEthanol }
+          - name: questStageNotComplete
+            args: { id: prophetsLastCall, stageId: bringSecondEthanol }
+          - name: inventoryLessThan
+            args: { item: noncombatScroll, count: 100 }
+
+  - topicId: quest:prophetsLastCall
+    text: |
+      "To two is what four is for, if you know what I mean."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: prophetsLastCall.scrollRoute }
+          - name: questActive
+            args: { id: prophetsLastCall, type: side }
+          - name: questStageComplete
+            args: { id: prophetsLastCall, stageId: bringFirstEthanol }
+          - name: questStageNotComplete
+            args: { id: prophetsLastCall, stageId: bringSecondEthanol }
+          - name: inventoryLessThan
+            args: { item: ethanol, count: 1 }
+
+  - topicId: questTurnIn:prophetsLastCall
+    sequence:
+      - id: scrollAttempt21
+        speaker: gutterProphet
+        text: |
+          He's still retching.
+
+          There is blood mingling with what looks like silver ichor on his lips.
+
+          Running down his chin and onto his chest.
+
+          "A hundred, at least."
+
+          "I shouldn't need any."
+
+          "Simple.  Divination.  Specialization."
+
+          "Known for it, yes."
+
+          He launches into another choking fit.
+        buttonText: "Toss him 100 Noncombat Scrolls"
+      - id: scrollAttempt22
+        speaker: healer
+        text: |
+          "No!  Enough, I said!"
+
+          Rynn tries to intervene, but the Prophet waves her off.
+
+          He seems like a broken bird flailing against the claws of some unseen predator.
+
+          "It doesn't matter, forget I asked."
+        buttonText: "Continue"
+      - id: scrollAttempt23
+        speaker: gutterProphet
+        text: |
+          "A hundred, at least."
+
+          "Matters to me, yes."
+
+          "Sharp as a tack now, I can remember everything."
+
+          "I can learn anything I don't know."
+
+          He seems to soothe himself.
+
+          "I will not fail again, I am the Wizard of the Silver Sea."
+        buttonText: "Continue"
+      - id: scrollAttempt24
+        speaker: healer
+        text: |
+          Rynn looks to you, pleading.
+
+          "I want to know, but I can't bear to watch him like this."
+
+          "I HAVE to know though, and if it broke me, then so be it."
+
+          "But it's not me who is breaking."
+        buttonText: "Continue"
+      - id: scrollAttempt25
+        speaker: gutterProphet
+        text: |
+          "Hush, little girl."
+
+          "No worries, I've done this a thousand times."
+        buttonText: "Take a step back and let him work."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: prophetsLastCall.scrollRoute }
+          - name: questActive
+            args: { id: prophetsLastCall, type: side }
+          - name: questStageComplete
+            args: { id: prophetsLastCall, stageId: bringFirstEthanol }
+          - name: questStageNotComplete
+            args: { id: prophetsLastCall, stageId: bringSecondEthanol }
+          - name: inventoryAtLeast
+            args: { item: noncombatScroll, count: 100 }
+    effect:
+      - name: playSilverScreenMelt
+        args: { intensity: 2 }
+      - name: removeItem
+        args: { item: noncombatScroll, count: 100 }
+      - name: completeQuestStage
+        args: { id: prophetsLastCall, stageId: bringSecondEthanol }
+      - name: revealQuestStage
+        args: { id: prophetsLastCall, stageId: bringThirdEthanol }
+      - name: addStepLog
+        args:
+          msg: "The Prophet shakes the universe.  You are acutely aware that you know nothing of ANYTHING, and possibly never have."
+
+  - topicId: questTurnIn:prophetsLastCall
+    text: |
+      The first bottle was always empty.
+
+      "I thought you said you'd bring me a bottle, not a sip."
+
+      His eyes seem to be focusing, but the tremor in his hands is getting worse.
+
+      "I don't know what you consider a bottle but that was a nip, a taste, a drop, a swig, a gulp, a chug, a slug, a swill, a draft, a tot, a drop, a shot..."
+
+      "I need a BOTTLE!"
+    acceptButtonText: "Give him another"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: prophetsLastCall.scrollRoute }
+          - name: questActive
+            args: { id: prophetsLastCall, type: side }
+          - name: questStageComplete
+            args: { id: prophetsLastCall, stageId: bringFirstEthanol }
+          - name: questStageNotComplete
+            args: { id: prophetsLastCall, stageId: bringSecondEthanol }
+          - name: inventoryAtLeast
+            args: { item: ethanol, count: 1 }
+    effect:
+      - name: removeItem
+        args: { item: ethanol, count: 1 }
+      - name: completeQuestStage
+        args: { id: prophetsLastCall, stageId: bringSecondEthanol }
+      - name: revealQuestStage
+        args: { id: prophetsLastCall, stageId: bringThirdEthanol }
+      - name: addStepLog
+        args:
+          msg: "You gave the Gutter Prophet a second Ethanol."
+
+  - topicId: quest:prophetsLastCall
+    text: |
+      He seems to be frozen in place, staring into the void.
+
+      A single word crawls from his lips, barely audible.
+
+      "Million."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: prophetsLastCall.scrollRoute }
+          - name: questActive
+            args: { id: prophetsLastCall, type: side }
+          - name: questStageComplete
+            args: { id: prophetsLastCall, stageId: bringSecondEthanol }
+          - name: questStageNotComplete
+            args: { id: prophetsLastCall, stageId: bringThirdEthanol }
+          - name: inventoryLessThan
+            args: { item: noncombatScroll, count: 1000000 }
+
+  - topicId: quest:prophetsLastCall
+    text: |
+      "Three times three is six you know."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: prophetsLastCall.scrollRoute }
+          - name: questActive
+            args: { id: prophetsLastCall, type: side }
+          - name: questStageComplete
+            args: { id: prophetsLastCall, stageId: bringSecondEthanol }
+          - name: questStageNotComplete
+            args: { id: prophetsLastCall, stageId: bringThirdEthanol }
+          - name: inventoryLessThan
+            args: { item: ethanol, count: 1 }
+
+  - topicId: questTurnIn:prophetsLastCall
+    sequence:
+      - id: scrollAttempt31
+        speaker: gutterProphet
+        text: |
+          His legs seem to have finally given up on him.
+
+          On bleeding fingertips, he pulls himself through the dirt towards the mountain of scrolls.
+        buttonText: "Nudge one million Scrolls towards him."
+      - id: scrollAttempt32
+        speaker: healer
+        text: |
+          Rynn is only weeping now, unable to do anything but watch the Prophet struggle.
+
+          She clenches and releases her fists, and you see half moons of white beneath her fingernails.
+
+          "We can stop him, we could, we could, we could bind him."
+
+          "But I..."
+
+          "I still want to know."
+        buttonText: "Continue"
+      - id: scrollAttempt33
+        speaker: gutterProphet
+        text: |
+          "Skinny little ghosts..."
+        buttonText: "Continue"
+      - id: scrollAttempt34
+        speaker: healer
+        text: |
+          "We should stop him..."
+        buttonText: "Continue"
+      - id: scrollAttempt35
+        speaker: gutterProphet
+        text: |
+          "But I can't stop now."
+
+          "I never had a scrap of food to pass to you through that fence."
+
+          "And not one of you ever asked me for one."
+
+          His voice is strong and crystal clear as he pulls himself into the pile of loose paper.
+
+          "I gave you stories, and you never asked for more."
+
+          "I'll give you one last story."
+        buttonText: "Take quite a few steps back."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: prophetsLastCall.scrollRoute }
+          - name: questActive
+            args: { id: prophetsLastCall, type: side }
+          - name: questStageComplete
+            args: { id: prophetsLastCall, stageId: bringSecondEthanol }
+          - name: questStageNotComplete
+            args: { id: prophetsLastCall, stageId: bringThirdEthanol }
+          - name: inventoryAtLeast
+            args: { item: noncombatScroll, count: 1000000 }
+    effect:
+      - name: playSilverScreenMelt
+        args: { intensity: 3 }
+      - name: removeItem
+        args: { item: noncombatScroll, count: 1000000 }
+      - name: completeQuestStage
+        args: { id: prophetsLastCall, stageId: bringThirdEthanol }
+      - name: completeQuest
+        args: { id: prophetsLastCall }
+      - name: setFlag
+        args: { id: home.prophetResident, value: false }
+      - name: addStepLog
+        args:
+          msg: "You know nothing.  You never have.  Not even your name.  Rynn seems to know something new though."
+
+  - topicId: questTurnIn:prophetsLastCall
+    text: |
+      There is a pause as he reaches for the third bottle.
+
+      The tremor in his hands is gone, and his eyes are so clear you can see the reflection of the world in them.
+
+      "There is a town down the river, a place off the beaten path."
+
+      "A place the Church doesn't even know about though they own the land."
+
+      "Someone has to be somewhere, and sometimes somewhere is a place you can find."
+
+      "But you won't be able to bring your body."
+
+      "Body?  No, bottle, right, right of course."
+    acceptButtonText: "Give him the last Ethanol"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: prophetsLastCall.scrollRoute }
+          - name: questActive
+            args: { id: prophetsLastCall, type: side }
+          - name: questStageComplete
+            args: { id: prophetsLastCall, stageId: bringSecondEthanol }
+          - name: questStageNotComplete
+            args: { id: prophetsLastCall, stageId: bringThirdEthanol }
+          - name: inventoryAtLeast
+            args: { item: ethanol, count: 1 }
+    effect:
+      - name: removeItem
+        args: { item: ethanol, count: 1 }
+      - name: completeQuestStage
+        args: { id: prophetsLastCall, stageId: bringThirdEthanol }
+      - name: completeQuest
+        args: { id: prophetsLastCall }
+      - name: addStepLog
+        args:
+          msg: "The Gutter Prophet opened something beneath your home."
+
+  - topicId: questTurnIn:prophetsLastCall
+    text: |
+      "Down by the swamp, the key is in your soul now, down by the ocean that's gone and overflowed."
+
+      "It's where I shot my baby, it's where I lost my dog, it's where I broke my back, it's where I caught my last..."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: prophetsLastCall.scrollRoute }
+          - name: questCompleted
+            args: { id: prophetsLastCall, type: side }

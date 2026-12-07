@@ -1,0 +1,10 @@
+id: memoryRobbed
+label: Being Robbed of Memories
+description: "Someone’s picking your brain! (losing 10% of your banked XP each second)"
+duration: 5
+isPositive: false
+icon: ":memoryRobbed:"
+
+onTick:
+  - action: stealXP
+    percent: 10

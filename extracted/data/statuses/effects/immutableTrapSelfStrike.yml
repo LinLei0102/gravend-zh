@@ -1,0 +1,9 @@
+id: immutableTrapSelfStrike
+label: Self-Fulfilling
+description: "You do what you were always going to do. Most of your attacks turn against you."
+duration: 8
+isPositive: true
+icon: "¿"
+onBeforeAction:
+  - action: confusionAction
+    percent: 90

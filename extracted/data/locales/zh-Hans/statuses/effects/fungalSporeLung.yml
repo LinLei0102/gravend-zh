@@ -1,0 +1,5 @@
+id: fungalSporeLung
+label: 孢子肺
+description: 你的肺里满是活着的孢子。每秒失去 5% 最大生命。
+onTick:
+- null

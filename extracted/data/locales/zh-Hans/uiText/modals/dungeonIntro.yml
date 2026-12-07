@@ -1,0 +1,59 @@
+fallbacks:
+  unknownLocation: 未知地点
+header:
+  eyebrow: 地牢入口
+  title: 进入 {tileName}
+  entryFrom: 来自 {entryTile}（{direction}）。
+  recorded: 已记录：{shown} / {total} 已击败。
+modes:
+  deathQuest: 死亡任务
+  standard: 标准
+  deathQuestTitle: 死亡任务地牢
+  standardTitle: 标准地牢
+directions:
+  north: 北
+  south: 南
+  east: 东
+  west: 西
+route:
+  missingTitle: 没有为进入方向（{direction}）配置路线。
+  missingBody: 无法从这里进入。正在后退……
+  invalidEntry: 此进入方向没有有效路线。
+hoardFight:
+  title: ⚠️ 魔像军团战：魔像会先被消耗 ⚠️
+  body: 这是你的第一场魔像军团战。敌人会在你损失生命值之前先攻击战斗魔像。每次攻击都可能永久摧毁工坊中的魔像，而你的生命值此时不会受到伤害。
+  warning: 只有在你做好了这场战争中失去魔像的准备后才应进入
+rules:
+  title: 规则
+  deathQuest: 死亡任务：即使你通关了地牢，你仍然会死，但你的胜利会被记录。
+  standard: 标准模式：胜利时从指定地块离开；失败时正常复活。
+encounters:
+  title: 遭遇战预览
+  totalFights: 战斗总数：{count}
+  noneConfigured: 尚未配置敌人。
+randomized:
+  title: 随机死亡任务
+  description: 遭遇战在进入时随机生成。此地牢没有固定的敌人列表。
+  rolls: 抽取次数：{count}
+  relativeOdds: 每次抽取的相对概率
+  emptyRoll: 没有遭遇（空结果）
+carry:
+  title: 携带一种消耗品
+  capacity: 容量：{capacity}
+  summarySingular: 你最多可以携带 {capacity} 个。
+  summaryPlural: 你最多可以携带 {capacity} 个。
+  summaryWithOwnedSingular: 你最多可以携带 {capacity} 个（持有：{owned}）。
+  summaryWithOwnedPlural: 你最多可以携带 {capacity} 个（持有：{owned}）。
+  influenceHint: （提升幻影镇的影响力可以提高此上限。）
+  emptyInventory: 你没有消耗品或食物。你仍然可以进入，只是不会携带任何物品。
+  quantity: 数量：
+  zeroMeansNone: （0 表示不携带）
+  enterWithoutConsumable: 不携带消耗品进入
+  rememberChoice: 记住此选择，并在进入死亡任务地牢时自动使用该设置（可在设置中关闭）
+abilities:
+  title: 技能
+  description: 进入前请确认你的技能。
+actions:
+  close: 关闭
+  backAway: 后退
+  enter: 进入

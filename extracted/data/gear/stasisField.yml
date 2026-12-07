@@ -1,0 +1,8 @@
+id: stasisField
+name: Stasis Field
+heartWeight: 90
+slot: shield
+description: >
+  A field projector that arrests hostile motion. Prevents enemy actions by consuming 500 Power per attempt. Fails under time compression.
+grants:
+  - powerArrestsEnemyActions

@@ -1,0 +1,10 @@
+id: goggles
+name: Goggles
+heartWeight: 6
+slot: head
+description: |
+  A sturdy pair of goggles that protect your eyes from dust and debris.
+grantsImmunities:
+  - blindness
+cosmicEffects:
+  - vaultImmunities

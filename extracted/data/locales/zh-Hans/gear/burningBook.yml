@@ -1,0 +1,6 @@
+id: burningBook
+name: 燃烧之书
+description: 无论你是想烧书，还是用火焰法术烧你的敌人，这本典籍都能满足你。这本书会让你自焚——然而燃烧的却是你的敌人。
+combatMods:
+  procs:
+  - label: 燃烧之书

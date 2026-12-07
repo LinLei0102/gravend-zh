@@ -1,0 +1,6 @@
+id: jobChangerDeterminist
+name: 因果记忆
+description: 一段关于在被选择之前便已作出的选择的记忆。它似乎能帮助你成为决定论者，无论你是否已解锁该职业。
+use:
+- message: 你成为了决定论者。
+  lockedMessage: 你还无法理解那道符印的含义。

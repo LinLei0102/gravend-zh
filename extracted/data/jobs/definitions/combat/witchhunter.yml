@@ -1,0 +1,78 @@
+key: "WitchHunter"
+name: "Witch Hunter"
+type: "combat"
+description: |
+  Hunts down and eliminates magic users.
+abilities:
+  - id: "selfFlagellate"
+    type: "Active"
+    cost: 100
+  - id: "defineOutGroup"
+    type: "Active"
+    cost: 500
+  - id: "collectivePunishment"
+    type: "Active"
+    cost: 1000
+  - id: "weaponizedIncompetence"
+    type: "Passive"
+    cost: 1500
+  - id: "antiMagicField"
+    type: "Passive"
+    cost: 7500
+  - id: "institutionalViolence"
+    type: "Active"
+    cost: 15000
+  - id: "persecute"
+    type: "Active"
+    cost: 30000
+  - id: "feignIgnorance"
+    type: "Active"
+    cost: 100000
+  - id: "administrativeErasure"
+    type: "Active"
+    cost: 250000
+
+  - id: "doctrinalCertainty"
+    type: "Active"
+    cost: 5000000
+statGrowth:
+  str: 5
+  mag: 0
+  sta: 0
+  agi: 0
+  def: 0
+  mdef: 10
+  eva: 0
+  meva: 0
+
+upgrades:
+  - to: Inquisitor
+    label: Inquisitor
+    statGrowthDelta:
+      str: 6995
+      mdef: 4990
+    grantsAbility: "inquisitorUltimate"
+
+    realityGateOverride:
+      mode: "consume"
+      blocksXP: true
+      blocksCombatAP: false
+      blocksNoncombatAP: false
+      spendPerXP: 1
+      maxSpendPerAward: 2000
+      logKey: "witchHunterInquisitorGate"
+
+  - to: Magistrate
+    label: Magistrate
+    statGrowthDelta:
+      mdef: 19990
+    grantsAbility: "magistrateUltimate"
+
+    realityGateOverride:
+      mode: "consume"
+      blocksXP: true
+      blocksCombatAP: false
+      blocksNoncombatAP: false
+      spendPerXP: 1
+      maxSpendPerAward: 2000
+      logKey: "witchHunterMagistrateGate"

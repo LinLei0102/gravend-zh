@@ -1,0 +1,29 @@
+header:
+  eyebrow: "Quest Item"
+  title: "Charge the Capacitor"
+  spendPerCharge: "Spend {power} Power per charge."
+
+warnings:
+  inCombat: "You can’t charge this during combat."
+  missingCapacitor: "You no longer have the uncharged capacitor."
+
+labels:
+  charge: "Charge"
+  power: "Power"
+
+status:
+  needMorePower: "Need {power} more Power."
+  fullyCharged: "Fully charged."
+
+autoCharge:
+  label: "Auto-charge while this window is open"
+  active: "Auto-charge is on. It will wait until you have {power} Power, then spend it."
+
+hint:
+  title: "Hint"
+  body: "Arnie said to bring this back to him and NOT AMIE when it was fully charged..."
+
+actions:
+  spendPower: "Spend Power"
+  close: "Close"
+  back: "Back"

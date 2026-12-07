@@ -1,0 +1,27 @@
+npcId: rogerPetDog
+entries:
+  - topicId: background
+    text: |
+      The dog looks up the moment you approach.
+
+      Its tail thumps against the dirt, once. Then again.
+
+      It jumps up and puts both paws on your leg.
+
+      It doesn't seem to miss Roger at all.
+
+  - topicId: petTricks
+    text: |
+      The dog freezes like you just said a magic word.
+
+      It spins in a tight circle, sneezes once, and sits obediently.
+
+      Its tail is wagging so hard it looks like it might take off.
+
+      It seems ready to do something else for you.
+
+    acceptButtonText: "Fetch!"
+    effect:
+      - name: dogFetchRandomItem
+        args: {}
+      - name: closeDialogue

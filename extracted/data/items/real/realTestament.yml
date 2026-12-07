@@ -1,0 +1,11 @@
+id: realTestament
+name: Real Testament
+description: "A Real fragment of testimony offered as proof of something, to someone, somewhere."
+category: consumable
+basePrice: 0
+tags:
+  - real
+use:
+  - action: gainReality
+    amount: 10000000
+    message: "The gift's impossible significance becomes Reality. (+10,000,000 Reality)"

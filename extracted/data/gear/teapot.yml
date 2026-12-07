@@ -1,0 +1,9 @@
+id: teapot
+name: Teapot
+heartWeight: 90
+slot: weapon
+description: >-
+  A battered teapot, I suppose you could hit someone with it.  You could also brew a nice cup of Death.
+
+grantsAbilities:
+  - brewDeathTea

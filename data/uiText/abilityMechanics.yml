@@ -1,0 +1,201 @@
+headings:
+  mechanics: "Mechanics"
+  status: "Status"
+  createsItem: "Creates Item"
+
+targets:
+  self: "Self"
+  enemy: "Enemy"
+  target: "Target"
+
+aria:
+  showStatusDetailsTemplate: "Show {statusLabel} status details"
+  showAbilityDetailsTemplate: "Show {abilityLabel} details"
+  showSetBonusTemplate: "Show {setLabel} set bonus"
+
+resources:
+  reality: "Reality"
+  plancks: "Plancks"
+  power: "Power"
+  corruption: "Corruption"
+  gold: "Gold"
+  silver: "Silver"
+  legitimacy: "Legitimacy"
+
+duration:
+  secondTemplate: "{count} second"
+  secondsTemplate: "{count} seconds"
+  tickTemplate: "{count} tick"
+  ticksTemplate: "{count} ticks"
+  minuteTemplate: "{count} minute"
+  minutesTemplate: "{count} minutes"
+  hourTemplate: "{count} hour"
+  hoursTemplate: "{count} hours"
+  suffixTemplate: " for {duration}"
+  compactSecondsSuffixTemplate: " for {amount}s"
+
+cooldown:
+  lineTemplate: "Cooldown: {duration}."
+
+tiles:
+  currentTile: "current tile"
+  randomVisitedTile: "random visited tile"
+  selectedTile: "selected tile"
+
+nouns:
+  killSingular: "kill"
+  killPlural: "kills"
+  stepSingular: "step"
+  stepPlural: "steps"
+  cycleSingular: "cycle"
+  cyclePlural: "cycles"
+  enemyDropSingular: "enemy drop"
+  enemyDropPlural: "enemy drops"
+  tileTreasureSingular: "tile treasure"
+  tileTreasurePlural: "tile treasures"
+  combatGolemSingular: "combat golem"
+  combatGolemPlural: "combat golems"
+  blankGolemSingular: "blank golem"
+  blankGolemPlural: "blank golems"
+  randomCombatGolemSingular: "random combat golem"
+  randomCombatGolemPlural: "random combat golems"
+  fixedCombatGolemTemplate: "{specialization} golem"
+  fixedCombatGolemsTemplate: "{specialization} golems"
+
+requirements:
+  specificQuestDecision: "Requires: specific quest decision."
+  combat: "Requires: combat."
+  dungeon: "Requires: dungeon."
+  notDungeon: "Requires: not in a dungeon."
+  enemyNotLurker: "Requires: enemy is not a Lurker."
+  outOfCombat: "Requires: out of combat."
+  hasVisitedTiles: "Requires: at least one visited tile."
+  currentTileCleansed: "Requires: current tile is cleansed."
+  currentTileHasTraps: "Requires: current tile has traps."
+  enemyAlive: "Requires: living enemy."
+  noCombatGolems: "Requires: 0 combat golems."
+  specialCondition: "Requires: special condition."
+  custom: "Requires: custom condition."
+
+  modeTemplate: "Requires mode: {mode}."
+  cannotUseModeTemplate: "Cannot be used in mode: {mode}."
+  itemsTemplate: "Requires items: {items}."
+  resourcesTemplate: "Requires resources: {resources}."
+  xpTemplate: "Requires XP: {amount}."
+  currentJobApTemplate: "Requires current-job AP: {amount}."
+  jobTemplate: "Requires job: {jobId}."
+  capabilityTemplate: "Requires capability: {capabilityId}."
+  mpTemplate: "Requires at least {amount} MP."
+  hpTemplate: "Requires at least {amount} HP."
+  hpMustSurviveTemplate: "Requires more than {amount} HP."
+
+blocked:
+  prefix: "Blocked now:"
+  lineTemplate: "Blocked now: {message}"
+  cannotUseRightNow: "Cannot use this right now."
+  outsideTowns: "Cannot be used outside towns."
+  duringCombat: "Cannot be used during combat."
+
+weaponActive:
+  title: "Weapon Active"
+  emptyLabel: "No Weapon Active"
+
+formatting:
+  zero: "0"
+  itemQuantityTemplate: "{quantity}x {itemName}"
+  resourceQuantityTemplate: "{quantity} {resourceName}"
+  listSeparator: ", "
+  countedNounTemplate: "{quantity} {noun}"
+  statusDurationSeparator: " · {duration}"
+
+currency:
+  gold: "gold"
+
+effects:
+  defensePhysical: "physical"
+  defenseIgnore: "ignores defense"
+
+  damageEnemyTemplate: "Effect: deals {amount} {defense} damage."
+  combatStrike: "Effect: performs a combat strike."
+  multiHitComboTemplate: "Effect: {baseHits} guaranteed hit combo; base hit {baseDamage}.{chain}"
+  multiHitChainTemplate: " Can chain up to {maxHits} hits."
+  instantKillEnemy: "Effect: instantly kills the current enemy."
+
+  addTileKillsTemplate: "Effect: adds {quantity} to {tile}."
+  removeTileKillsTemplate: "Effect: removes up to {quantity} from {tile}."
+
+  markCurrentTileConsecrated: "Effect: consecrates the current tile."
+  cleanseCurrentBarrierTile: "Effect: cleanses the current Barrier tile."
+  cleanseCurrentTempleTile: "Effect: cleanses the current Temple tile."
+  clearMycoAnchor: "Effect: disperses the current Spore Anchor."
+  setMycoAnchorToCurrentTile: "Effect: binds your Spore Anchor to the current tile."
+
+  advanceStepsNoEncounterTemplate: "Effect: advances up to {quantity} without a movement encounter."
+  clearCurrentTileTraps: "Effect: clears traps from the current tile."
+  completeStationsInstantTemplate: "Effect: completes up to {quantity} per {stationKind} station."
+
+  stealEnemyDropTemplate: "Effect: steals {quantity}."
+  cutPurseTownTheftTemplate: "Effect: attempts town theft. {percent}% success, capped at {capPercent}%. Typical payout: {goldRange}.{rareLine}{silverLine}"
+  cutPurseGoldRangeTemplate: "{minGold}–{maxGold} {currency}"
+  cutPurseRareOwnedTemplate: " Rare gear here: {name} already owned."
+  cutPurseRareChanceTemplate: " {chancePercent}% chance for rare gear: {name}."
+  cutPurseBohemiaSilver: " In Bohemia, you might score a silver coin."
+  mugEnemyDrop: "Effect: attempts to steal a random enemy drop."
+  stealCurrentTileTreasureTemplate: "Effect: steals {quantity}."
+  grantEnemyApReward: "Effect: grants the enemy AP reward."
+
+  spendMpTemplate: "Cost: {amount} MP."
+  spendHpTemplate: "Cost: {amount} HP."
+  setPlayerHpTemplate: "Effect: sets HP to {amount}."
+  healPlayerTemplate: "Effect: heals up to {amount} HP."
+  restoreMpToFull: "Effect: restores MP to full."
+  clearLongestRemainingActiveAbilityCooldown: "Effect: clears the longest remaining active ability cooldown."
+
+  addRealityCapBoostTemplate: "Effect: adds {amount} Reality cap for {durationTicks} ticks."
+  respawnOrFailDeathQuest: "Effect: respawns or resolves the death quest failure path."
+  clearAllStatuses: "Effect: clears all player statuses."
+  startTimeStop: "Effect: stops time."
+  clearTimeStop: "Effect: resumes time."
+  openOfficerMissionModal: "Effect: opens the Officer mission modal."
+  openMonkComboModal: "Effect: opens the Monk combo command window."
+
+  ifConditionPassesPrefix: "If condition passes: "
+  otherwisePrefix: "Otherwise: "
+  chanceTemplate: "Chance: {percent}%."
+  onSuccessPrefix: "On success: "
+  onFailurePrefix: "On failure: "
+
+  grantItemsTemplate: "Gain: {items}."
+  grantRandomItemFromListTemplate: "Gain: {quantity}x random item from {possibleCount} possible {itemWord}."
+  itemSingular: "item"
+  itemPlural: "items"
+
+  martyrisDeathsThisRunTemplate: "Deaths this run: {deathsThisRun}."
+  martyrisLifetimeKillsTemplate: "Lifetime kills: {totalKills}."
+  martyrisCurrentOmenTemplate: "Current omen: {outcomeName}."
+
+  spendItemsTemplate: "Cost: {items}."
+  removeTailorStatsFromOwnedGear: "Effect: removes Tailor stat bonuses from owned tailored gear."
+  spendCombatGolemsTemplate: "Cost: {quantity}."
+  setSomeOfYouMayDieNextCostTemplate: "After use: next Some of You May Die cost becomes {quantity}."
+  grantFixedCombatGolemsTemplate: "Gain: {quantity}."
+  grantRandomCombatGolemsTemplate: "Gain: {quantity}."
+
+  grantResourcesTemplate: "Gain: {resources}."
+  spendResourcesTemplate: "Cost: {resources}."
+  setEnabledTownInfluenceTemplate: "Effect: sets enabled town Influence to {value}."
+  spendCharacterXpTemplate: "Cost: {amount} XP."
+  spendCurrentJobApTemplate: "Cost: {amount} current-job AP."
+  purchaseBlankGolemsWithGoldTemplate: "Purchase: {quantity} for {costPerBlank} gold each."
+
+  endEncounterTemplate: "Effect: ends the encounter ({reason})."
+  attemptTeleportToTemplate: "Effect: attempts teleport to {dest}."
+
+  applyRandomUnlockedPetStatusTemplate: "Effect: applies a random unlocked pet status{duration}."
+  applyActivePetStatusTemplate: "Effect: applies the active pet status{duration}."
+  applyFixedPetStatusTemplate: "Effect: applies {petId} pet status{duration}."
+  applyPetStatusTemplate: "Effect: applies a pet status{duration}."
+  applyPlayerStatusTemplate: "Effect: applies {statusLabel}{duration}."
+  applyEnemyStatusTemplate: "Effect: applies {statusLabel} to the enemy{duration}."
+
+  custom: "Effect: custom ability behavior."

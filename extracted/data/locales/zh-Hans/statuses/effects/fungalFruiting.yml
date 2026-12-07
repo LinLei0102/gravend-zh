@@ -1,0 +1,8 @@
+id: fungalFruiting
+label: 结实
+description: 菌落借你结实。每一秒，它索取你最大与当前生命的 15%，且你无法行动。
+onTick:
+- null
+- null
+onBeforeAction:
+- null

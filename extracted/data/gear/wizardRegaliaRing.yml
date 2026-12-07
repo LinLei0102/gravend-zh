@@ -1,0 +1,15 @@
+id: wizardRegaliaRing
+name: Wizard Regalia Ring
+heartWeight: 18
+slot: accessory
+description: >-
+  This is the one piece of the outfit that might actually be magic.  At least that's what the ring told you.
+allowedJobs:
+  - Wizard
+statBonus:
+  mag: 50
+  def: 2000
+setId: wizardRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

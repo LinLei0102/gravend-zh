@@ -1,0 +1,142 @@
+id: retailFranchiseCache
+name: Retail Franchise Cache
+description: >
+  There's something to be said about the way the world once valued convenience and consumerism. It wasn't a good thing, certaintly, but it served some purpose right? A communal ideal that people could ascribe to? [Loot Possible: Silver Dust most likely. Extremely rarely, one other gathering item.]
+category: loot
+basePrice: 0
+use:
+  - action: rollLoot
+    rolls: 1
+    dryProtection: true
+    maxRerollsPerPick: 20
+    banner: ":sparkles: Useless stuff spills out of the cache.  Probably useless."
+    table:
+      - kind: item
+        id: silverDust
+        weight: 249975
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: circuitBoard
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: copperWire
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: cpu
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: goldWire
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: pebble
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: shinyPebble
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: silverBracelet
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: stone
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: strangeReceipt
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: coal
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: ore
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: realStone
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: uranium
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: charcoal
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: firewood
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: oakWood
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: realHeart
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: realWood
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: westernHeart
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: babySandworm
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: fungalFish
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: moonfish
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: realRawFish
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: trout
+        weight: 1
+        qty: { min: 1, max: 1 }
+
+      - kind: item
+        id: mycelium
+        weight: 1
+        qty: { min: 1, max: 1 }

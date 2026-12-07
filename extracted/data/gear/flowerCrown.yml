@@ -1,0 +1,7 @@
+id: flowerCrown
+name: Flower Crown
+heartWeight: 64
+slot: head
+description: A delicate wreath of living blooms that turns hostile magic aside.  You always dodge magic attacks while wearing this, unless the attacker is accurate.
+grants:
+  - alwaysDodgeMagic

@@ -1,0 +1,5 @@
+id: chemistToken
+name: Chemist Token
+description: A token given to those who have mastered the art of chemical warfare. Can be exchanged at the Prize Counter.
+category: token
+basePrice: 0

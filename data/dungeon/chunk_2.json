@@ -1,0 +1,470 @@
+[
+{
+"i": 399,
+"en": "There's nothing here worth prying loose."
+},
+{
+"i": 400,
+"en": "You need a lake to sit beside."
+},
+{
+"i": 401,
+"en": "You have not been authorized to remove anyone from the record."
+},
+{
+"i": 402,
+"en": "You must first Define the Out Group."
+},
+{
+"i": 403,
+"en": "You still have MP. Plausible alternatives remain."
+},
+{
+"i": 404,
+"en": "You lack the authority to assign collective guilt."
+},
+{
+"i": 405,
+"en": "You still have MP. Exhaust every reasonable option first."
+},
+{
+"i": 406,
+"en": "You define the Out Group, and condemn yourself with it."
+},
+{
+"i": 407,
+"en": "You remain burdened by nuance."
+},
+{
+"i": 408,
+"en": "You are still capable of understanding the situation."
+},
+{
+"i": 409,
+"en": "You still have MP. Magical alternatives remain."
+},
+{
+"i": 410,
+"en": "You need more HP to Feign Ignorance."
+},
+{
+"i": 411,
+"en": "You feign ignorance, sacrificing {hpSpent} HP to suppress your magical presence."
+},
+{
+"i": 412,
+"en": "You lack the institutional backing."
+},
+{
+"i": 413,
+"en": "You still have MP. Exhaust every reasonable alternative first."
+},
+{
+"i": 414,
+"en": "You have persecuted the nearest witch (yourself) and respawned."
+},
+{
+"i": 415,
+"en": "You tear into yourself and reduce your HP to 1."
+},
+{
+"i": 416,
+"en": "You bind 1000 Combat Scrolls and 10 Special Leather into a Spellbook."
+},
+{
+"i": 417,
+"en": "You cannot Summon Familiar during combat."
+},
+{
+"i": 418,
+"en": "You have no unlocked pets to summon."
+},
+{
+"i": 419,
+"en": "You summon {petName}, gaining its blessing for a shorter time. (-1 Noncombat Scroll, -{mpSpent} MP)"
+},
+{
+"i": 420,
+"en": "You spend {mpSpent} MP and take flight."
+},
+{
+"i": 421,
+"en": "You are cleansed of all status effects!"
+},
+{
+"i": 422,
+"en": "The Resonance battle begins."
+},
+{
+"i": 423,
+"en": "The coin toss favors you. You act first."
+},
+{
+"i": 424,
+"en": "The coin toss favors the opponent. You act second and draw an extra opening card."
+},
+{
+"i": 425,
+"en": "The Web contained the Strike; no overflow or Breach."
+},
+{
+"i": 426,
+"en": "Your first turn begins."
+},
+{
+"i": 427,
+"en": "You don't have enough gold to make that trade."
+},
+{
+"i": 428,
+"en": "You don't have any silver to trade."
+},
+{
+"i": 429,
+"en": "The hermit distills the five kinds of dying flowers into Death Tea."
+},
+{
+"i": 430,
+"en": "You need 100 of each dying flower."
+},
+{
+"i": 431,
+"en": "The hermit brews Life Tea."
+},
+{
+"i": 432,
+"en": "You need a Dragon Scale, a Giant Finger, a Martyr Tear, and a Seraph Feather."
+},
+{
+"i": 433,
+"en": "You need 1 uranium."
+},
+{
+"i": 434,
+"en": "You wonder about your life choices."
+},
+{
+"i": 435,
+"en": "You need 10 River Scrip."
+},
+{
+"i": 436,
+"en": "You bundle a fresh Rabbit Treat."
+},
+{
+"i": 437,
+"en": "You need 25 Rabbit Foot."
+},
+{
+"i": 438,
+"en": "You wrap up a Gryphon Treat in old weather print."
+},
+{
+"i": 439,
+"en": "You need 50 Feather and 50 Big Feather."
+},
+{
+"i": 440,
+"en": "You press a glowing Fish Treat together."
+},
+{
+"i": 441,
+"en": "You need 50 Fungal Fish and 50 Mycelium."
+},
+{
+"i": 442,
+"en": "The Slime Treat quivers in your hand."
+},
+{
+"i": 443,
+"en": "You need 50 Slime Core."
+},
+{
+"i": 444,
+"en": "The Wraith Treat feels colder than before."
+},
+{
+"i": 445,
+"en": "You need 50 Wraith Core."
+},
+{
+"i": 446,
+"en": "You prepare a hearty Wolf Treat."
+},
+{
+"i": 447,
+"en": "You need 50 Perfect Pelt."
+},
+{
+"i": 448,
+"en": "The Spider Treat sloshes in your hand."
+},
+{
+"i": 449,
+"en": "You need 50 Cobwebs."
+},
+{
+"i": 450,
+"en": "You resolve a Stride: North.  Use it to automatically take a step North when you respawn. Works 100 times.  Can be stacked up to 10k.  Is not refunded if diasbled after using."
+},
+{
+"i": 451,
+"en": "You need 1 Length."
+},
+{
+"i": 452,
+"en": "You resolve a Stride: South.  Use it to automatically take a step South when you respawn. Works 100 times. Can be stacked up to 10k.  Is not refunded if diasbled after using."
+},
+{
+"i": 453,
+"en": "You resolve a Stride: East.  Use it to automatically take a step East when you respawn. Works 100 times. Can be stacked up to 10k.  Is not refunded if diasbled after using."
+},
+{
+"i": 454,
+"en": "You resolve a Stride: West.  Use it to automatically take a step West when you respawn. Works 100 times. Can be stacked up to 10k.  Is not refunded if diasbled after using."
+},
+{
+"i": 455,
+"en": "The Professor distills the stolen Aura of Strength."
+},
+{
+"i": 456,
+"en": "You need 1 Real Forest Heart and 100000 of each skin material."
+},
+{
+"i": 457,
+"en": "The Professor distills the stolen Aura of Stamina."
+},
+{
+"i": 458,
+"en": "The Professor distills the stolen Aura of Magic Evasion."
+},
+{
+"i": 459,
+"en": "The Professor distills the stolen Aura of Magic Defense."
+},
+{
+"i": 460,
+"en": "The Professor distills the stolen Aura of Magic."
+},
+{
+"i": 461,
+"en": "The Professor distills the stolen Aura of Evasion."
+},
+{
+"i": 462,
+"en": "The Professor distills the stolen Aura of Defense."
+},
+{
+"i": 463,
+"en": "The Professor distills the stolen Aura of Agility."
+},
+{
+"i": 464,
+"en": "Yours is not to know, you die, and die, and die again, until you learn."
+},
+{
+"i": 465,
+"en": "You can’t start this confrontation while you’re in a dungeon."
+},
+{
+"i": 466,
+"en": "You might have some experience with things like a wood-burning generator, right?"
+},
+{
+"i": 467,
+"en": "The knowledge was lost when the barrier went down,"
+},
+{
+"i": 468,
+"en": "You… did it?"
+},
+{
+"i": 469,
+"en": "You might be able to find some down near the old power plant ruins, unfortunately without the Memory of Steel, those ruins don't really exist."
+},
+{
+"i": 470,
+"en": "No shortcuts,"
+},
+{
+"i": 471,
+"en": "There's not a very good reason for you to go out and gather materials..."
+},
+{
+"i": 472,
+"en": "You can’t just *burn* raw uranium. That’s how you get heat, radiation sickness, and a very memorable crater."
+},
+{
+"i": 473,
+"en": "You don't have to if you don’t want to."
+},
+{
+"i": 474,
+"en": "The last time I saw him was at dinner a few months before Mother died, and the night before he left for good."
+},
+{
+"i": 475,
+"en": "You know, there are small and beautiful things in the world."
+},
+{
+"i": 476,
+"en": "The Church took it, that was the contract afterall."
+},
+{
+"i": 477,
+"en": "No material in this world is strong enough to contain a Second Heart."
+},
+{
+"i": 478,
+"en": "There's an Ontological Professor in the Silver City, a genius.  Not as brilliant as Hollow perhaps, but he's the closest thing we have."
+},
+{
+"i": 479,
+"en": "The pulse architecture is stable. The containment geometry is stable. Even the ontological anchor holds for almost three full seconds."
+},
+{
+"i": 480,
+"en": "The field held. The aperture logic held. Even the ontological anchor stayed coherent long enough to establish a valid threshold."
+},
+{
+"i": 481,
+"en": "You need a destination manifold. A stable referent. A set of coordinates that can survive translation across changing states of reality."
+},
+{
+"i": 482,
+"en": "No return vector. No fixed correspondence. No proof that the person on one side of the threshold is still the same person on the other."
+},
+{
+"i": 483,
+"en": "You're probably just here for fuel rods or something, right? I can do that for you, not that it matters anymore."
+},
+{
+"i": 484,
+"en": "The River Queen controls what steel is remembered."
+},
+{
+"i": 485,
+"en": "The thing is though, if I’m going to do that for you, I need a favor first."
+},
+{
+"i": 486,
+"en": "You should take this,"
+},
+{
+"i": 487,
+"en": "There was only one left. The Barrier went down so long ago… we were both Larvae."
+},
+{
+"i": 488,
+"en": "You've done so much for me already, but I have to ask you to do this one last thing for me.  Please, will you ask the Professor if he can help me find a material like that?"
+},
+{
+"i": 489,
+"en": "You want to contribute?"
+},
+{
+"i": 490,
+"en": "The safety and security everyone deserves,"
+},
+{
+"i": 491,
+"en": "No magic here, my friend.  Just coffee.  Hot Coffee."
+},
+{
+"i": 492,
+"en": "You already killed the only woman I know of that might have had any information."
+},
+{
+"i": 493,
+"en": "You need to relax.  You seem stressed."
+},
+{
+"i": 494,
+"en": "You still seem stressed.  I don't know what to tell you."
+},
+{
+"i": 495,
+"en": "You found us."
+},
+{
+"i": 496,
+"en": "You can pick a piece of armor, made out of the Stacks.  Take your pick."
+},
+{
+"i": 497,
+"en": "You know, saying unusual to one of your kind is like calling water wet."
+},
+{
+"i": 498,
+"en": "You look like the sort who hears a sad story and starts deciding who deserves to keep breathing."
+},
+{
+"i": 499,
+"en": "You look like the dangerous sort to try and enact some kind of justice, but I can make it worth your while if you just drop it."
+},
+{
+"i": 500,
+"en": "You're obviously not going to drop it, so let me rephrase, make it worth your while to let me live.  Just me, personally."
+},
+{
+"i": 501,
+"en": "You ever think it's unfair that people like us are the only ones who can think?  I mean really think, you know.  Like, yeah other people might have thoughts, but are they really sewing them together?"
+},
+{
+"i": 502,
+"en": "The mushrooms that crawl into the flesh and control the mind, are spoiled."
+},
+{
+"i": 503,
+"en": "The ants beneath Dream Hill are an older enemy than the Spoiled Ones, and they fought with no honor."
+},
+{
+"i": 504,
+"en": "The Ants do not hate us. They would strip every thread from this soil without ever knowing that we lived."
+},
+{
+"i": 505,
+"en": "You want to die?"
+},
+{
+"i": 506,
+"en": "You can die."
+},
+{
+"i": 507,
+"en": "The anchor remembers you now. It does not need feeding."
+},
+{
+"i": 508,
+"en": "The Queen is grateful to you for restoring her throne."
+},
+{
+"i": 509,
+"en": "You heard me."
+},
+{
+"i": 510,
+"en": "The company share will come out automatically of course."
+},
+{
+"i": 511,
+"en": "The matter of steel has already been settled."
+},
+{
+"i": 512,
+"en": "You paid 10,000 Memory Shards."
+},
+{
+"i": 513,
+"en": "You don't have enough Memory Shards."
+},
+{
+"i": 514,
+"en": "The knowledge is in you now, but knowledge is not a forge."
+},
+{
+"i": 515,
+"en": "You'll still need to build the Forge, but the blueprints are in your bones now."
+}
+]

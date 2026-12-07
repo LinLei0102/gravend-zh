@@ -1,0 +1,9 @@
+id: slow
+description: 你的敏捷降低 40%。
+onExpire:
+- null
+- text: 你的速度恢复了。
+label: 减速
+onApply:
+- null
+- text: ':slow: 你的动作变得迟缓。'

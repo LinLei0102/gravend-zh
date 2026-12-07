@@ -1,0 +1,6 @@
+key: Chemist
+name: 化学家
+description: 调配药剂，并自动将其运用。以巧妙的配比与精准的时机，在生死之间屹立不倒。
+upgrades:
+- label: 医生
+- label: 破坏者

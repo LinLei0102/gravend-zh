@@ -1,0 +1,12 @@
+id: stoneShirt
+name: Stone Shirt
+heartWeight: 32
+slot: body
+description: >-
+  This is a very revealing tank top made of stone.  Spaghettini straps and all.  It doesn't leave much to the imagination.
+statBonus:
+  def: 90000
+setId: stoneSkinSet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

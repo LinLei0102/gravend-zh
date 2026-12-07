@@ -1,0 +1,8 @@
+id: planckGreaves
+name: Planck Greaves
+heartWeight: 8
+slot: legs
+description: You really have to squeeze into these greaves.
+setId: planckRegalia
+cosmicEffects:
+  - vaultSetPieces

@@ -1,0 +1,13 @@
+id: drunkenEnlightenment
+onApply:
+- null
+- null
+- text: 你的视野收窄。你的双手成为唯一的真理。
+description: 有那么一瞬间，你的身体忘记了恐惧，只记得暴力。
+label: 醉意顿悟
+onExpire:
+- null
+- null
+- null
+- null
+- text: 清明回归，伴随着肉体的淤青。

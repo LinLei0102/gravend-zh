@@ -1,0 +1,9 @@
+id: witchHunterSetBonus
+onExpire:
+- null
+- text: 你的狂热冷却了，防御也恢复了正常。
+onApply:
+- null
+- text: 你对巫术的憎恨凝结成一面盾牌。
+label: 猎巫之狂热
+description: 源于坚定不移的信念，魔法防御提升两倍。

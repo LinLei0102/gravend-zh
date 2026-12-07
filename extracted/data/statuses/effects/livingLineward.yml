@@ -1,0 +1,15 @@
+id: livingLineward
+label: Living Lineward
+description: "MDEF increases by 10% for every 2,000 deaths (max +50%)."
+icon: ":livingLineward:"
+duration: 0
+isPositive: true
+isPersistent: true
+
+onTick:
+  - action: scaleStatByCounterRate
+    counter: deathsThisRun
+    stat: mdef
+    deathsPerStep: 2000
+    percentPerStep: 10
+    capPercent: 50

@@ -1,0 +1,6 @@
+id: uraniumFuelRod
+name: Uranium Fuel Rod
+description: >
+  Refined uranium sealed into a reactor-ready fuel rod.
+category: material
+basePrice: 15000

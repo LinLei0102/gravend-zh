@@ -1,0 +1,8 @@
+id: helloMyNameIs
+name: Hello My Name Is
+heartWeight: 99
+slot: weapon
+description: >
+  A name tag with the name left blank. Whoever you are, you can always be someone else.
+grantsAbilities:
+  - fillInTheBlank

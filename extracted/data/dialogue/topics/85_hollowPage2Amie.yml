@@ -1,0 +1,13 @@
+topics:
+  - id: hollowPage2:amie
+    label: "The Second Page"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: -5 }
+
+          - name: inventoryAtLeast
+            args: { item: hollowPage2, count: 1 }

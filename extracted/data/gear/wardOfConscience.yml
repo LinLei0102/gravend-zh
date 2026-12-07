@@ -1,0 +1,10 @@
+id: wardOfConscience
+name: Ward of Conscience
+heartWeight: 12
+slot: shield
+description: A simple wooden shield etched with a prayer of protection.
+statBonus:
+  def: 150
+  sta: 20
+cosmicEffects:
+  - vaultStats

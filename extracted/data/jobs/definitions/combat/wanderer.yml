@@ -1,0 +1,78 @@
+key: "Wanderer"
+name: "Wanderer"
+type: "combat"
+description: |
+  Recovers faster and trades health for movement. Built to survive and press forward.
+abilities:
+  - id: "toughSkin"
+    type: "Passive"
+    cost: 1
+  - id: "sittinOnTheDock"
+    type: "Active"
+    cost: 5
+  - id: "fastRecovery"
+    type: "Passive"
+    cost: 10
+  - id: "pushOn"
+    type: "Active"
+    cost: 20
+  - id: "forestForTheTrees"
+    type: "Active"
+    cost: 50
+  - id: "leaveNoStoneUnturned"
+    type: "Active"
+    cost: 500
+  - id: "ironLungs"
+    type: "Active"
+    cost: 100
+  - id: "improvisedWeapon"
+    type: "Active"
+    cost: 550
+  - id: "rockSolidArgument"
+    type: "Active"
+    cost: 10000
+  - id: "burnThePath"
+    type: "Active"
+    cost: 750
+  - id: "wellTraveled"
+    type: "Passive"
+    cost: 25000000
+statGrowth:
+  str: 1
+  mag: 0
+  sta: 4
+  agi: 1
+  def: 2
+  mdef: 0
+  eva: 0
+  meva: 0
+
+upgrades:
+  - to: Exile
+    label: Exile
+    statGrowthDelta:
+      str: 9999
+    grantsAbility: "exileUltimate"
+
+    realityGateOverride:
+      mode: "consume"
+      blocksXP: true
+      blocksCombatAP: false
+      blocksNoncombatAP: false
+      spendPerXP: 1
+      maxSpendPerAward: 2000
+      logKey: "wandererExileGate"
+
+  - to: Nomad
+    label: Nomad
+    statGrowthDelta:
+      sta: 39996
+    grantsAbility: "nomadUltimate"
+    realityGateOverride:
+      mode: "consume"
+      blocksXP: true
+      blocksCombatAP: false
+      blocksNoncombatAP: false
+      spendPerXP: 1
+      maxSpendPerAward: 2000
+      logKey: "wandererNomadGate"

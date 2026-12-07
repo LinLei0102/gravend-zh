@@ -1,0 +1,19 @@
+id: slowEnemy
+label: Slowed
+description: "The enemy's movements are slowed."
+icon: ":slow:"
+duration: 5
+isPositive: false
+
+onApply:
+  - action: scaleEnemyStat
+    stat: attackSpeed
+    factor: 1.20
+  - action: log
+    text: ":slow: The enemy's movements become sluggish."
+
+onExpire:
+  - action: restoreEnemyStat
+    stat: attackSpeed
+  - action: log
+    text: "The enemy regains its speed."

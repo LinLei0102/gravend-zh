@@ -1,0 +1,281 @@
+topics:
+  - id: powerPlant:fuelRodsPlaceholder
+    label: "Uranium Fuel Rods"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: 5 }
+          - name: flagTrue
+            args: { id: construction.powerPlant.unlocked }
+
+          - name: questNotActive
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questNotCompleted
+            args: { id: powerPlantFuelRods, type: side }
+
+          - name: inventoryLessThan
+            args: { item: arnieLetter_draft, count: 1 }
+          - name: inventoryLessThan
+            args: { item: arnieLetter_plain, count: 1 }
+          - name: inventoryLessThan
+            args: { item: arnieLetter_vow, count: 1 }
+          - name: inventoryLessThan
+            args: { item: arnieLetter_mall, count: 1 }
+
+  - id: powerPlant:letterWriter_healer
+    label: "Ask for help writing a letter"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questStageNotComplete
+            args: { id: powerPlantFuelRods, stageId: getLetterWritten }
+          - name: questOutcome
+            args: { id: paladinDevotionVow, outcome: paladinVowAccepted, type: side }
+
+  - id: powerPlant:letterWriter_stranger
+    label: "Ask for help writing a letter"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questStageNotComplete
+            args: { id: powerPlantFuelRods, stageId: getLetterWritten }
+          - name: questOutcome
+            args: { id: strangerMallFallout, outcome: mallErased, type: side }
+
+  - id: powerPlant:letterWriter_elder
+    label: "Ask for help writing a letter"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: questActive
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questStageNotComplete
+            args: { id: powerPlantFuelRods, stageId: getLetterWritten }
+
+  - id: powerPlant:deliverLetter_vow
+    label: "Deliver Arnie's letter"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: -5 }
+          - name: questActive
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questNotCompleted
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questStageComplete
+            args: { id: powerPlantFuelRods, stageId: getLetterWritten }
+          - name: inventoryLessThan
+            args: { item: amieReplyLetter, count: 1 }
+          - name: questStageNotComplete
+            args: { id: powerPlantFuelRods, stageId: returnReplyToArnie }
+          - name: or
+            args:
+              conditions:
+                - name: questStageNotComplete
+                  args: { id: powerPlantFuelRods, stageId: deliverLetterToAmie }
+                - name: flagTrue
+                  args: { id: powerPlantFuelRods.letterHandedToAmie.vow }
+          - name: or
+            args:
+              conditions:
+                - name: flagTrue
+                  args: { id: powerPlantFuelRods.letterHandedToAmie.vow }
+                - name: and
+                  args:
+                    conditions:
+                      - name: inventoryAtLeast
+                        args: { item: arnieLetter_vow, count: 1 }
+                      - name: flagFalse
+                        args: { id: powerPlantFuelRods.letterHandedToAmie.vow }
+
+  - id: powerPlant:deliverLetter_mall
+    label: "Deliver Arnie's letter"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: -5 }
+          - name: questActive
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questNotCompleted
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questStageComplete
+            args: { id: powerPlantFuelRods, stageId: getLetterWritten }
+          - name: inventoryLessThan
+            args: { item: amieReplyLetter, count: 1 }
+          - name: questStageNotComplete
+            args: { id: powerPlantFuelRods, stageId: returnReplyToArnie }
+          - name: or
+            args:
+              conditions:
+                - name: questStageNotComplete
+                  args: { id: powerPlantFuelRods, stageId: deliverLetterToAmie }
+                - name: flagTrue
+                  args: { id: powerPlantFuelRods.letterHandedToAmie.mall }
+          - name: or
+            args:
+              conditions:
+                - name: flagTrue
+                  args: { id: powerPlantFuelRods.letterHandedToAmie.mall }
+                - name: and
+                  args:
+                    conditions:
+                      - name: inventoryAtLeast
+                        args: { item: arnieLetter_mall, count: 1 }
+                      - name: flagFalse
+                        args: { id: powerPlantFuelRods.letterHandedToAmie.mall }
+
+  - id: powerPlant:deliverLetter_plain
+    label: "Deliver Arnie's letter"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: -5 }
+          - name: questActive
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questNotCompleted
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questStageComplete
+            args: { id: powerPlantFuelRods, stageId: getLetterWritten }
+          - name: inventoryLessThan
+            args: { item: amieReplyLetter, count: 1 }
+          - name: questStageNotComplete
+            args: { id: powerPlantFuelRods, stageId: returnReplyToArnie }
+          - name: or
+            args:
+              conditions:
+                - name: questStageNotComplete
+                  args: { id: powerPlantFuelRods, stageId: deliverLetterToAmie }
+                - name: flagTrue
+                  args: { id: powerPlantFuelRods.letterHandedToAmie.plain }
+          - name: or
+            args:
+              conditions:
+                - name: flagTrue
+                  args: { id: powerPlantFuelRods.letterHandedToAmie.plain }
+                - name: and
+                  args:
+                    conditions:
+                      - name: inventoryAtLeast
+                        args: { item: arnieLetter_plain, count: 1 }
+                      - name: flagFalse
+                        args: { id: powerPlantFuelRods.letterHandedToAmie.plain }
+  - id: powerPlant:returnReply_vow
+    label: "Bring Amie’s reply to Arnie"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: 5 }
+
+          - name: questActive
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questNotCompleted
+            args: { id: powerPlantFuelRods, type: side }
+
+          - name: questStageComplete
+            args: { id: powerPlantFuelRods, stageId: deliverLetterToAmie }
+          - name: questStageNotComplete
+            args: { id: powerPlantFuelRods, stageId: returnReplyToArnie }
+
+          - name: inventoryAtLeast
+            args: { item: amieReplyLetter, count: 1 }
+
+          - name: flagTrue
+            args: { id: powerPlantFuelRods.deliveredLetter.vow }
+
+  - id: powerPlant:returnReply_mall
+    label: "Bring Amie’s reply to Arnie"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: 5 }
+
+          - name: questActive
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questNotCompleted
+            args: { id: powerPlantFuelRods, type: side }
+
+          - name: questStageComplete
+            args: { id: powerPlantFuelRods, stageId: deliverLetterToAmie }
+          - name: questStageNotComplete
+            args: { id: powerPlantFuelRods, stageId: returnReplyToArnie }
+
+          - name: inventoryAtLeast
+            args: { item: amieReplyLetter, count: 1 }
+
+          - name: flagTrue
+            args: { id: powerPlantFuelRods.deliveredLetter.mall }
+
+  - id: powerPlant:returnReply_plain
+    label: "Bring Amie’s reply to Arnie"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: 5 }
+
+          - name: questActive
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questNotCompleted
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questStageNotComplete
+            args: { id: powerPlantFuelRods, stageId: returnReplyToArnie }
+
+          - name: questStageComplete
+            args: { id: powerPlantFuelRods, stageId: deliverLetterToAmie }
+
+          - name: inventoryAtLeast
+            args: { item: amieReplyLetter, count: 1 }
+
+          - name: flagTrue
+            args: { id: powerPlantFuelRods.deliveredLetter.plain }
+
+  - id: powerPlant:fuelRodsCrafting
+    label: "Uranium Fuel Rods"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: 5 }
+          - name: flagTrue
+            args: { id: construction.powerPlant.unlocked }
+
+          - name: flagTrue
+            args: { id: powerPlantFuelRods.fuelRodCraftingUnlocked }

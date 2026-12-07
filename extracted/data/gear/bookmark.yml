@@ -1,0 +1,8 @@
+id: bookmark
+name: "Bookmark"
+heartWeight: 6
+slot: shield
+description: >
+  You stop exactly where you mean to. While equipped, you take no actions in combat.
+grants:
+  - playerCannotAct

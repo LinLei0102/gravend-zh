@@ -1,0 +1,13 @@
+id: bigSword
+name: Sword of a Hundred Slayings
+heartWeight: 18
+slot: weapon
+description: Indeed, it is a heap of raw iron.  Perhaps too big to be called a sword.
+allowedJobs:
+  - Berserker
+statBonus:
+  str: 100
+grantsAbilities:
+  - hundredSlayingsCleave
+cosmicEffects:
+  - vaultStats

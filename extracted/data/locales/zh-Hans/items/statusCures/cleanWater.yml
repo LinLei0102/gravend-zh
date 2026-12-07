@@ -1,0 +1,6 @@
+id: cleanWater
+name: 净水
+description: 安全饮用或烹饪。
+use:
+- message: 清凉干净的水舒缓了你的灼伤。
+- message: 你喝了干净的水。真清爽！

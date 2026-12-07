@@ -1,0 +1,11 @@
+id: antWrap
+name: Ant Wrap
+heartWeight: 18
+slot: body
+description: Very sturdy shawl, made of Chitin.
+statBonus:
+  def: 10000
+setId: antDanceSet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

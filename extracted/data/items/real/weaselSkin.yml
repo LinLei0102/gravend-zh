@@ -1,0 +1,12 @@
+id: weaselSkin
+name: Weasel Skin
+description: This is the hide of a real weasel. A REAL weasel. You feel weaker just holding it, somehow.
+category: consumable
+basePrice: 10000
+tags:
+  - real
+  - skin
+use:
+  - action: gainReality
+    amount: 1
+    message: "Reality seeps into you. (+1 Reality)"

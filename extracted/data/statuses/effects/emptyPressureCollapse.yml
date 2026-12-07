@@ -1,0 +1,14 @@
+id: emptyPressureCollapse
+label: Pressure Collapse
+description: Spatial disorientation turns half your actions against you and burns 12% maximum HP each second.
+duration: 4
+isPositive: false
+isPersistent: false
+icon: ':milky_way:'
+onBeforeAction:
+  - action: confusionAction
+    percent: 50
+onTick:
+  - action: percentHpDamage
+    percent: 12
+    icon: ':milky_way:'

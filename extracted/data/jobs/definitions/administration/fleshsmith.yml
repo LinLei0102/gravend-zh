@@ -1,0 +1,18 @@
+key: Fleshsmith
+name: Fleshsmith
+type: administration
+description: |
+  Converts one’s own flesh into obedient homunculi.  That which does not kill me, multiplies me.
+abilities:
+  - id: "cheapBlanks"
+    type: "Passive"
+    cost: 300000
+statGrowth:
+  str: 0
+  mag: 0
+  sta: 0
+  agi: 0
+  def: 0
+  mdef: 0
+  eva: 0
+  meva: 0

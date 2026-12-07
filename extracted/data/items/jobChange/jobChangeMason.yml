@@ -1,0 +1,11 @@
+id: jobChangerMason
+name: Memory of Stone
+description: A memory that reminds you of monuments that endure through time. It feels like it could help you become a Mason, regardless of whether you've unlocked the job or not.
+category: consumable
+basePrice: 0
+use:
+  - action: switchJob
+    job: Mason
+    requireUnlocked: false
+    message: "You become a Mason."
+    lockedMessage: "You don't yet understand the sigil's meaning."

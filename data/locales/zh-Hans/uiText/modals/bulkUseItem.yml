@@ -1,0 +1,18 @@
+header:
+  inventory: "库存"
+  useMultiple: "批量使用{itemName}"
+
+instructions:
+  inventory: "输入使用数量（最多 {maxQuantity}）。"
+  generic: "输入数量（最多 {maxQuantity}）。"
+
+labels:
+  maxAllowed: "最多可用"
+  quantity: "数量"
+
+actions:
+  close: "关闭"
+  useQuantity: "使用 {quantity} 个"
+
+fallbacks:
+  itemName: "物品"

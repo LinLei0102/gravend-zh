@@ -1,0 +1,8 @@
+id: flexibleScythe
+name: Flexible Scythe
+heartWeight: 64
+slot: weapon
+description: >-
+  For those with flexible morals.
+grantsAbilities:
+  - flexibleScytheReaping

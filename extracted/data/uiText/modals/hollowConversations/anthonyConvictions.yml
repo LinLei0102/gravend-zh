@@ -1,0 +1,230 @@
+title: "A Conversation Still Happening"
+eyebrow: "The Sixth Page"
+
+speakers:
+  hollow: "Hollow"
+  ethan: "Ethan"
+  anthony: "Anthony"
+
+actions:
+  previous: "Previous fragment"
+  next: "Listen"
+  skipToEnd: "Skip to end"
+  replay: "Listen again"
+  close: "Close"
+
+progress:
+  fragment: "Fragment {current} of {total}"
+
+scene:
+  id: "hollow-anthony-convictions"
+
+  completion:
+    flag: "perk.anthonyConvictions"
+
+    effects:
+
+      - name: triggerScreenShatter
+        args:
+          variant: "explosive"
+          intensity: 3
+          durationMs: 1300
+
+      - name: addStepLog
+        args:
+          msg: "Perk unlocked: Those that toil. Stash production now grants AP to the equipped job."
+      - name: grantPerk
+        args: { id: anthonyConvictions }
+
+  beats:
+    - id: "ethan-wine-vintage"
+      speaker: "ethan"
+      ink: "silver"
+      text: |
+        I don't care for this vintage.
+
+    - id: "hollow-plum-barnyard"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        What ever do you mean, notes of plum, barnyard finish.
+
+    - id: "ethan-barnyard"
+      speaker: "ethan"
+      ink: "silver"
+      text: |
+        Barnyard?
+
+    - id: "hollow-musky-notes"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        The musky notes that linger as you swallow.
+
+    - id: "ethan-hay"
+      speaker: "ethan"
+      ink: "silver"
+      text: |
+        You sir, are up in the night.  I don't want wine that tastes like hay.
+
+    - id: "hollow-sister-enjoyed"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Your sister quite enjoyed it.
+
+    - id: "ethan-puts-on-airs"
+      speaker: "ethan"
+      ink: "silver"
+      text: |
+        My sister puts on airs in your company.
+
+    - id: "anthony-ethan"
+      speaker: "anthony"
+      ink: "rust"
+      text: |
+        Ethan.
+
+    - id: "ethan-she-does"
+      speaker: "ethan"
+      ink: "silver"
+      text: |
+        What, she does.
+
+    - id: "hollow-inoffensive-member"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Where is the only inoffensive member of our coterie?
+
+    - id: "ethan-not-her-keeper"
+      speaker: "ethan"
+      ink: "silver"
+      text: |
+        I am not my sister's keeper.
+
+    - id: "anthony-brunch"
+      speaker: "anthony"
+      ink: "rust"
+      text: |
+        I had brunch with her earlier, she's indisposed.
+
+    - id: "hollow-second-absence"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        This is the second time her absence casts a pall upon our spirits.
+
+    - id: "ethan-old-lech"
+      speaker: "ethan"
+      ink: "silver"
+      text: |
+        You are a dirty old lech.
+
+    - id: "anthony-goals"
+      speaker: "anthony"
+      ink: "rust"
+      text: |
+        Her belief in our goals remains solid.
+
+    - id: "hollow-absence-twice"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        And yet her presence remains intangible, twice now.
+
+    - id: "anthony-still-with-us"
+      speaker: "anthony"
+      ink: "rust"
+      text: |
+        I spoke with her, she is still with us.
+
+    - id: "hollow-affection"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Her affection for you is a testament to skills of observation of which I find myself sorely bereft.
+
+    - id: "ethan-bad-prospects"
+      speaker: "ethan"
+      ink: "silver"
+      text: |
+        Whatever do you mean?  Slouched posture, lank greasy hair, no job, no prospects, colluding with criminals.
+
+    - id: "anthony-speaking-of-yourself"
+      speaker: "anthony"
+      ink: "rust"
+      text: |
+        Are you speaking of yourself?
+
+    - id: "ethan-circumstance-of-birth"
+      speaker: "ethan"
+      ink: "silver"
+      text: |
+        Perhaps, but the question of my sister's affection for me is answered simply by circumstance of birth, what's your excuse?
+
+    - id: "anthony-silence-one"
+      speaker: "anthony"
+      ink: "rust"
+      text: |
+        ...
+
+    - id: "hollow-contacts"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Enough. Boys please temper yourselves. Ethan what progress with your contacts?
+
+    - id: "ethan-river-dwarf"
+      speaker: "ethan"
+      ink: "silver"
+      text: |
+        I have a lead. The weapon can be forged by a River Dwarf.
+
+    - id: "anthony-she-trusts-me"
+      speaker: "anthony"
+      ink: "rust"
+      text: |
+        She trusts me.
+
+    - id: "hollow-the-dwarf"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        The dwarf?
+
+    - id: "anthony-monica"
+      speaker: "anthony"
+      ink: "rust"
+      text: |
+        No. Monica, she trusts me, and she can be herself around me.
+
+    - id: "hollow-jesting"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        We were merely jesting.
+
+    - id: "anthony-labor-and-belief"
+      speaker: "anthony"
+      ink: "rust"
+      text: |
+        You always are, between sips of wine bought with the labor of those that toil while we sit here planning to shatter their belief system and their livelihoods.
+
+    - id: "ethan-you-too"
+      speaker: "ethan"
+      ink: "silver"
+      text: |
+        You're sipping wine too.
+
+    - id: "anthony-silence-two"
+      speaker: "anthony"
+      ink: "rust"
+      text: |
+        ...
+
+    - id: "hollow-no-offense"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        We meant no true offense.

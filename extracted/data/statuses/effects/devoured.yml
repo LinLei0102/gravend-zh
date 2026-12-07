@@ -1,0 +1,16 @@
+id: devoured
+label: Gear Devoured
+description: "Your equipped gear is devoured… you’ll have to dig it out."
+duration: 15
+isPositive: false
+icon: ":gearDevoured:"
+
+onApply:
+  - action: log
+    text: "Your gear has been devoured!"
+  - action: devourAllGear
+
+onExpire:
+  - action: restoreDevouredGear
+  - action: log
+    text: "After digging around, you recover your gear!"

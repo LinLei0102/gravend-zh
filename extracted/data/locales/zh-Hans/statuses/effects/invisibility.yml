@@ -1,0 +1,9 @@
+id: invisibility
+onExpire:
+- null
+- text: 你重新出现，再次变得可见。
+description: 你对敌人隐身。+1500 闪避。移动途中不再遭遇敌人。
+label: 隐身
+onApply:
+- null
+- text: ':invisibility: 你从视野中消失了！'

@@ -1,0 +1,6 @@
+id: jobChangerOntologist
+name: 本体论者的心智
+description: 一段让你回忆起成为本体论者的记忆。
+use:
+- message: 你成为了本体论者。
+  lockedMessage: 你还无法理解那道符印的含义。

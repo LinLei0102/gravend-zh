@@ -1,0 +1,9 @@
+id: slowEnemy
+description: 敌人的动作变慢了。
+onExpire:
+- null
+- text: 敌人的速度恢复了。
+label: 减速
+onApply:
+- null
+- text: ':slow: 敌人的动作变得迟缓。'

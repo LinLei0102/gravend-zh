@@ -1,0 +1,14 @@
+id: witchHunterRegaliaCoat
+name: Witch Hunter Regalia Coat
+heartWeight: 18
+slot: body
+description: A long, black coat that smells faintly of smoke and bad decisions.
+allowedJobs:
+  - WitchHunter
+statBonus:
+  str: 50
+  def: 2000
+setId: witchHunterRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

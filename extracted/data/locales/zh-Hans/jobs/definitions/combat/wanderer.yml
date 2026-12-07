@@ -1,0 +1,6 @@
+key: Wanderer
+name: 旅者
+description: 恢复更快，以血换行。为生存而生，为前行而往。
+upgrades:
+- label: 流放者
+- label: 漂泊者

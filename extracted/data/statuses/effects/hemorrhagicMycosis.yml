@@ -1,0 +1,26 @@
+id: hemorrhagicMycosis
+label: Hemorrhagic Mycosis
+description: >
+  A symbiotic fungus lives within your wounds. You hemorrhage constantly, but your attacks seed enemies with flesh-eating rot.
+duration: 0
+isPositive: true
+isPersistent: true
+
+icon: ":hemorrhagicMycosis:"
+
+onTick:
+  - action: bleedTick
+    statusId: hemorrhagicMycosis
+    args:
+      power: 8000
+  - action: log
+    text: "The fungus feeds on your blood."
+
+onCombatTurn:
+  - action: chance
+    percent: 100
+    then:
+      - action: addEnemyStatus
+        statusId: fungalRotEnemy
+      - action: log
+        text: "Your spores infect the enemy!"

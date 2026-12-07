@@ -1,0 +1,16 @@
+id: knightSetBonus
+label: Landed Gentry
+description: "Your estates, rents, and kickbacks generate a steady, unearned income. Gain 100 gold every second, and all property income is increased by 10x."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: ":knightSetBonus:"
+
+onApply:
+  - action: log
+    text: "Your coffers overflow with the quiet profits of ownership."
+
+onTick:
+  - action: gainGold
+    amount: 500
+    icon: ":knightSetBonus:"

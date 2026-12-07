@@ -1,0 +1,11 @@
+id: miningHelmet
+name: Miner's Helmet
+heartWeight: 8
+slot: head
+description: >-
+  You don't look weird with a light strapped to your head.  Don't let anyone ever tell you that. +10 Mining Bonus.
+allowedJobs:
+  - Miner
+miningBonus: 10
+cosmicEffects:
+  - vaultBonuses

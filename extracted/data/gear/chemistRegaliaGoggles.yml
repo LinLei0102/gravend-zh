@@ -1,0 +1,14 @@
+id: chemistRegaliaGoggles
+name: Chemist Regalia Goggles
+heartWeight: 18
+slot: head
+description: Because safe fun, is the most fun fun.
+allowedJobs:
+  - Chemist
+statBonus:
+  mag: 10
+  def: 2000
+setId: chemistRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

@@ -1,0 +1,11 @@
+topics:
+- id: questOffer:previousTenantTutorial
+  label: 前任住户
+- id: quest:previousTenantTutorial_intro
+  label: 前任住户
+- id: quest:previousTenantTutorial_return
+  label: 关于圣殿
+- id: quest:previousTenantTutorial_arena
+  label: 测试自己
+- id: quest:previousTenantTutorial_afterFight
+  label: 关于战斗

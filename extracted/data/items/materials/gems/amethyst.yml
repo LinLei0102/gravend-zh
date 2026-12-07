@@ -1,0 +1,5 @@
+id: amethyst
+name: Amethyst
+description: A precious purple gemstone. This is incredibly valuable, which means it should probably be kept.
+category: material
+basePrice: 1000000

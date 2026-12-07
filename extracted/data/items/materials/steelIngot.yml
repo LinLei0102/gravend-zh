@@ -1,0 +1,5 @@
+id: steelIngot
+name: Steel Ingot
+description: A bar of smelted steel, ready for shaping.
+category: material
+basePrice: 6000

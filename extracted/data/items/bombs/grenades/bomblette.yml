@@ -1,0 +1,25 @@
+id: bomblette
+name: Bomblette
+description: >
+  A grenade folded around a Planck Egg. Breakfast is cancelled. Deals 10m base damage. Each MAG adds 100m damage. Max damage 1Q under normal circumstances. Ignores defense. Chemists only.
+category: consumable
+basePrice: 300000
+
+allowedJobs:
+  - Chemist
+
+tags:
+  - bomb
+
+use:
+  - action: damageEnemy
+    amount: 10000000
+    ignoreDef: true
+    maxDamageMultiplier: 1000000000000000
+    statScaling:
+      stat: mag
+      scalingPerStat: 10
+      onlyJobs:
+        - Chemist
+    message: "You crack the Bomblette across the {enemyName} for {damageCompact} damage."
+    killMessage: "The Bomblette folds the {enemyName} into breakfast. ({damageCompact} damage)"

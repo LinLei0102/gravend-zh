@@ -1,0 +1,21 @@
+id: salesPitch
+label: Sales Pitch
+description: "Your agility is reduced by 75%."
+icon: ":salesPitch:"
+duration: 8
+isPositive: false
+
+onApply:
+  - action: scaleStats
+    statusId: salesPitch
+    stat: agi
+    factor: 0.25
+  - action: log
+    text: ":salesPitch: Your movements feel sluggish."
+
+onExpire:
+  - action: restoreStats
+    statusId: salesPitch
+    stat: agi
+  - action: log
+    text: "You regain your speed."

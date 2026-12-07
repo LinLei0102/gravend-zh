@@ -1,0 +1,8 @@
+id: plasticWatch
+name: "Plastic Watch"
+heartWeight: 90
+slot: accessory
+description: >
+  A cheap plastic watch, it's always accurate though.  Grants complete immunity to status effects, good and bad.
+grants:
+  - denyAllPlayerStatuses

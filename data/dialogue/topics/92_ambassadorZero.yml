@@ -1,0 +1,32 @@
+topics:
+  - id: questOffer:ambassadorZero
+    label: "Look what I found"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 7, y: 7 }
+          - name: questCompleted
+            args: { id: professorFractureDiplomacy, type: side }
+          - name: inventoryAtLeast
+            args: { item: zero, count: 1 }
+          - name: questNotActive
+            args: { id: ambassadorZero, type: side }
+          - name: questNotCompleted
+            args: { id: ambassadorZero, type: side }
+
+  - id: questTurnIn:ambassadorZero
+    label: "How is it going, you two?"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 7, y: 7 }
+          - name: questActive
+            args: { id: ambassadorZero, type: side }
+          - name: questNotCompleted
+            args: { id: ambassadorZero, type: side }

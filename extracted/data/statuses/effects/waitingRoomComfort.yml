@@ -1,0 +1,21 @@
+id: waitingRoomComfort
+label: Waiting Room Comfort
+description: "Your MDEF increases by 0.5% for every Waiting Room clear."
+icon: ":waitingRoomComfort:"
+duration: 0
+isPositive: true
+isPersistent: true
+
+onApply:
+  - action: scaleStatsByDeathQuestClears
+    stat: mdef
+    perClearPercent: 0.5
+    deathQuestId: waitingRoomDQD
+  - action: log
+    text: "The familiar socks somehow makes you feel safer."
+
+onExpire:
+  - action: restoreStats
+    stat: mdef
+  - action: log
+    text: "You slip out of the socks and feel exposed again."

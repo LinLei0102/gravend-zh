@@ -1,0 +1,9 @@
+id: rootWall
+description: 你召唤出一道根须之墙，防御提升 1,000,000 点。
+label: 根须之墙
+onExpire:
+- null
+- text: ':ironGuard: 你的根须之墙枯萎了。'
+onApply:
+- null
+- text: ':ironGuard: 你召唤出一道根须之墙，大幅提升了你的防御。'

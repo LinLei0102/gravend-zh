@@ -1,0 +1,50 @@
+topics:
+  - id: questOffer:emptyEngineeringIntro_fast
+    label: "Measure Twice"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questCompleted
+            args: { id: atrophicDiplomacyIntro, type: main }
+          - name: questNotActive
+            args: { id: emptyEngineeringIntro, type: main }
+          - name: questNotCompleted
+            args: { id: emptyEngineeringIntro, type: main }
+          - name: lurkerDefeated
+            args: { id: emptyPriest }
+
+  - id: questOffer:emptyEngineeringIntro
+    label: "Measure Twice"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questCompleted
+            args: { id: atrophicDiplomacyIntro, type: main }
+          - name: questNotActive
+            args: { id: emptyEngineeringIntro, type: main }
+          - name: questNotCompleted
+            args: { id: emptyEngineeringIntro, type: main }
+          - name: lurkerNotDefeated
+            args: { id: emptyPriest }
+
+  - id: questTurnIn:emptyEngineeringIntro
+    label: "Report Back"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: emptyEngineeringIntro, type: main }
+          - name: questStageComplete
+            args: { id: emptyEngineeringIntro, stageId: defeatEmptyPriest }

@@ -1,0 +1,7 @@
+id: golemWard
+label: Golem Ward
+description: "If you would die, 10k Combat Golems are destroyed and you are restored to full. This effect has a 10 second cooldown."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: ":⛨:"

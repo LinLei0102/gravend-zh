@@ -1,0 +1,9 @@
+id: authenticIrrefutableEvidence
+label: Irrefutable Evidence
+description: All active statuses are immediately removed. This cannot be denied.
+duration: 5
+isPositive: true
+icon: "¿"
+onApply:
+  - action: clearAllStatuses
+    text: "The evidence is undeniable. Every status has been removed."

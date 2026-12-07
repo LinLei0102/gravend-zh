@@ -1,0 +1,8 @@
+id: berserkerGolemMorale
+label: Berserker Morale
+description: Berserker golems provide twice their normal stat bonuses.
+duration: 600
+isPositive: true
+icon: ":sated1:"
+tags:
+  - boostBerserkerGolemBonus

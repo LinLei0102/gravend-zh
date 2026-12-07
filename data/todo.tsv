@@ -1,0 +1,539 @@
+0	jobMemories.yml	jobTraits.Tailor	Can craft special Leather Armor out of Leather from Golems.   Can scrap Golems into Leather.
+1	gear/base.yml	name	Base
+2	gear/base.yml	description	Be unapologetically yourself, no matter who that might happen to be.  Your Job cannot change.
+3	gear/blackHoleSun.yml	name	Black Hole Sun
+4	gear/blackHoleSun.yml	description	And I'll hear you scream again.  
+5	gear/chainBelt.yml	name	Chain Belt
+6	gear/chainBelt.yml	description	This is a chain.  You can wear it around your waist, and attach two large dogs to the ends.  You can wear it like that to a funeral.
+7	gear/conductorsCup.yml	name	Conductor's Cup
+8	gear/conductorsCup.yml	description	Joel insists the cup is full of coffee. It seems empty. It seems very empty. There is a little bit of dust at the bottom. It is not coffee. It is dust.  
+9	gear/crackedFlask.yml	name	Cracked Flask
+10	gear/crackedFlask.yml	description	A flask containing a volatile, magical liquid. It spills flames that damage enemies over time.
+11	gear/deathcapLancet.yml	name	Deathcap Lancet
+12	gear/deathcapLancet.yml	description	A narrow white blade grown from the flesh of a Destroying Angel. Its edge carries no rust and sheds no blood of its own. When pressed into the earth, pale threads spread beneath the soil and remember the shape of the hand holding it.
+13	gear/dustShield.yml	name	Dust Shield
+14	gear/dustShield.yml	description	A shield made of Dust.
+15	gear/eightHundredArms.yml	name	Eight Hundred Arms
+16	gear/eightHundredArms.yml	description	A reminder of the Depth of the River.
+17	gear/halfTruth.yml	name	Half-Truth
+18	gear/halfTruth.yml	description	Unreal Enemies in the West are Half as Strong.  Or perhaps less Strong than that.
+19	gear/harmonica.yml	name	Harmonica
+20	gear/harmonica.yml	description	Come writers and critics who prophesize with your pen.
+21	gear/harmonica.yml	combatMods.extraAttacks.label	Blowin' the Blues
+22	gear/helloMyNameIs.yml	name	Hello My Name Is
+23	gear/helloMyNameIs.yml	description	A name tag with the name left blank. Whoever you are, you can always be someone else.  
+24	gear/largeDog.yml	name	Two Huge Dogs
+25	gear/largeDog.yml	description	You wouldn't think two large dogs could be useful to an assassin.  Or maybe you would.
+26	gear/largeDog.yml	combatMods.extraAttacks.label	One of the Huge Dogs
+27	gear/mattock.yml	name	Mattock
+28	gear/mattock.yml	description	One side is a pickaxe, for the extraction of interesting minerals, and the other side is a war axe, because the people who own the land with the valuable minerals in it can be so unreasonable sometimes. +30 Mining Bonus.
+29	gear/quillPants.yml	name	Quill Pants
+30	gear/quillPants.yml	description	Pants made from the discarded quills of stripped feathers.
+31	gear/quillPants.yml	combatMods.extraAttacks.label	Uncomfortable Kicking
+32	gear/severancePackage.yml	name	Severance Package
+33	gear/severancePackage.yml	description	Your benefits have been terminated, effective immediately. Your final payout is a world of roads.  
+34	gear/silverBell.yml	name	Silver Bell
+35	gear/silverBell.yml	description	A bell preserved beneath the frozen desert. Its note carries the weight of old coin. Holding this bell multiplies Challenge awards by Depth.
+36	gear/steelWatch.yml	name	Steel Watch
+37	gear/steelWatch.yml	description	Multiplies normal attack damage by the number of Rail Roads built. At least the trains run on time.  
+38	gear/woodenSword.yml	name	Wooden Sword
+39	gear/woodenSword.yml	description	Is this a sword?  It's sword shaped.
+40	items/food/realEnCroute.yml	name	Real en Croûte
+41	items/food/realEnCroute.yml	description	A cornmeal-crusted fish glazed with honey. It tastes remarkably Real.
+42	items/food/realEnCroute.yml	use[0].message	Reality feels a little richer after eating the Real en Croûte.
+43	items/food/spicyFish.yml	name	Spicy Fish
+44	items/food/spicyFish.yml	description	This fish is too spicy.  Eating it will knock your socks off.  Literally.  Your gear being devoured is probably a bad thing, right?  
+45	items/food/spicyFish.yml	use[0].message	The spicy fish devours your gear as you eat it!
+46	items/healing/mp/gutterWater.yml	name	Gutter Water
+47	items/healing/mp/gutterWater.yml	description	You know, drinking this won't make your life feel any better.  Restores 50% MP
+48	items/loot/retailFranchiseCache.yml	name	Retail Franchise Cache
+49	items/loot/retailFranchiseCache.yml	description	There's something to be said about the way the world once valued convenience and consumerism. It wasn't a good thing, certaintly, but it served some purpose right? A communal ideal that people could ascribe to? [Loot Possible: Silver Dust most likely. Extremely rarely, one other gathering item.]  
+50	items/loot/riverCache.yml	name	River Cache
+51	items/loot/riverCache.yml	description	A waterlogged crate that feels heavier than it should, packed with salvaged stone, ore, coal, and the occasional impossible industrial relic. [Possible loot: Stone, Ore, Coal, Iron Ingot • Rare: Steel Plate, Reinforced Concrete • Ultra Rare: Coolant Cell • Legendary: Mattock]  
+52	items/materials/rawFood/hoppingPepper.yml	name	Hopping-Near-You Pepper
+53	items/materials/rawFood/hoppingPepper.yml	description	This pepper seems to want to jump away from you.
+54	items/paperwork/dmvApplication.yml	name	Application for Form {code}
+55	items/paperwork/dmvApplication.yml	description	An Application for Form {code}.
+56	items/paperwork/dmvApplication.yml	use[0].title	This is an Application for a Form
+57	items/paperwork/dmvApplication.yml	use[0].note	{enemy}
+58	items/paperwork/dmvForm.yml	name	Form {code}
+59	items/paperwork/dmvForm.yml	description	A Form {code}.
+60	items/quest/ambassadorNull.yml	name	Null
+61	items/quest/ambassadorNull.yml	description	Null out the kill goal for an area.
+62	items/quest/ambassadorNull.yml	use[0].message	The population has been Nulled.
+63	items/quest/ambassadorOff.yml	name	Off
+64	items/quest/ambassadorOff.yml	description	The opposite of On. Kills anything instantly. Some exceptions may apply, but not very many.
+65	items/quest/ambassadorOff.yml	use[0].message	You turned the {enemyName} off.
+66	items/quest/ambassadorZero.yml	name	Zero
+67	items/quest/ambassadorZero.yml	description	Adding a decimal place is one use for it.
+68	items/quest/joelEasternOasisKeepsake.yml	name	Idea of Heat
+69	items/quest/joelEasternOasisKeepsake.yml	description	You found this while fishing at the Eastern Oasis with the Conductor's Cup.
+70	items/quest/joelFungalLakeKeepsake.yml	name	Idea of Energy
+71	items/quest/joelFungalLakeKeepsake.yml	description	You found this while fishing at Fungal Lake with the Conductor's Cup.
+72	items/quest/joelSouthernLakeKeepsake.yml	name	Idea of Water
+73	items/quest/joelSouthernLakeKeepsake.yml	description	You found this while fishing at Southern Lake with the Conductor's Cup.
+74	items/quest/license.yml	name	License
+75	items/quest/license.yml	description	A License to remember.  On use, allows you to choose a Perk to make permanent.
+76	items/quest/realTreaty.yml	name	Real Treaty
+77	items/quest/realTreaty.yml	description	An almost inconceivably rare agreement returned by Diplomat Golems from the other side of the fracture.
+78	items/quest/rubyCylinder.yml	name	Ruby Cylinder
+79	items/quest/rubyCylinder.yml	description	A rod of ruby, polished flat at both ends. Nine others cracked so this one could exist, there is something poetic about that. Or maybe there isn't.
+80	items/real/harestone.yml	name	Mind of the Hare
+81	items/real/harestone.yml	description	At least it's not the foot.
+82	items/real/harestone.yml	use[0].message	Reality has been thoroughly hare-pressed.
+83	items/real/realAccord.yml	name	Real Accord
+84	items/real/realAccord.yml	description	A Real acknowledgement of something important to someone, somewhere.
+85	items/real/realAccord.yml	use[0].message	The gift's impossible significance becomes Reality. (+100,000,000 Reality)
+86	items/real/realGreeting.yml	name	Real Greeting
+87	items/real/realGreeting.yml	description	A Real message of welcome from someone, somewhere.
+88	items/real/realGreeting.yml	use[0].message	The gift's impossible significance becomes Reality. (+100,000 Reality)
+89	items/real/realKeepsake.yml	name	Real Keepsake
+90	items/real/realKeepsake.yml	description	A Real, but very simple object gifted to an emissary, from someone, somewhere.
+91	items/real/realKeepsake.yml	use[0].message	The gift's impossible significance becomes Reality. (+100,000 Reality)
+92	items/real/realTestament.yml	name	Real Testament
+93	items/real/realTestament.yml	description	A Real fragment of testimony offered as proof of something, to someone, somewhere.
+94	items/real/realTestament.yml	use[0].message	The gift's impossible significance becomes Reality. (+10,000,000 Reality)
+95	items/real/realTribute.yml	name	Real Tribute
+96	items/real/realTribute.yml	description	A Real, and rather extravagant diplomatic gift from someone, somewhere.
+97	items/real/realTribute.yml	use[0].message	The gift's impossible significance becomes Reality. (+1,000,000,000 Reality)
+98	items/teleportation/dreamKiller.yml	name	Dream Killer
+99	items/teleportation/dreamKiller.yml	description	Teleports you to the Death of Dreams. Does not work in Dungeons.
+100	items/teleportation/strangeLeaf.yml	name	Strange Leaf
+101	items/teleportation/strangeLeaf.yml	description	Teleports you to the Den of Leaves. Does not work in Dungeons.
+102	jobs/definitions/combat/priest.yml	description	¿  
+103	omens/barrierOmen.yml	messages[0].text	You let her die.
+104	omens/barrierOmen.yml	messages[1].text	They buried you and they will bury you again.
+105	omens/barrierOmen.yml	messages[2].text	You will never escape.
+106	omens/barrierOmen.yml	messages[3].text	There is no freedom, not even in death.
+107	omens/barrierOmen.yml	messages[4].text	And unto the legion we march with our legion...
+108	omens/barrierOmen.yml	messages[5].text	...and unto their deaths we die together.
+109	omens/barrierOmen.yml	messages[6].text	You are just a pattern in the soil.
+110	omens/barrierOmen.yml	messages[7].text	It is too late.
+111	omens/barrierOmen.yml	messages[8].text	Which you, is the real you?
+112	omens/barrierOmen.yml	messages[9].text	Why do you keep trying?
+113	omens/barrierOmen.yml	messages[10].text	You are already forgotten.
+114	omens/barrierOmen.yml	messages[11].text	You are already dead.
+115	omens/barrierOmen.yml	messages[12].text	They screamed your name once.
+116	omens/barrierOmen.yml	messages[13].text	Abandon this shape.
+117	omens/barrierOmen.yml	messages[14].text	This is not your real body.
+118	omens/barrierOmen.yml	messages[15].text	You have done this before.
+119	omens/barrierOmen.yml	messages[16].text	You will do this again.
+120	omens/barrierOmen.yml	messages[17].text	The ground remembers.
+121	omens/barrierOmen.yml	messages[18].text	Nothing waits beyond this place.
+122	omens/barrierOmen.yml	messages[19].text	You mistake motion for progress.
+123	omens/barrierOmen.yml	messages[20].text	The silence is watching you.
+124	omens/barrierOmen.yml	messages[21].text	You were never meant to cross.
+125	omens/barrierOmen.yml	messages[22].text	The barrier is to protect them.
+126	omens/barrierOmen.yml	messages[23].text	Your fear feeds it.
+127	omens/barrierOmen.yml	messages[24].text	Even now, you hesitate.
+128	omens/barrierOmen.yml	messages[25].text	Turn back.
+129	omens/barrierOmen.yml	messages[26].text	There will be no absolution.
+130	omens/barrierOmen.yml	messages[27].text	They need protection from you.
+131	omens/barrierOmen.yml	messages[28].text	You are not the first to fail.
+132	omens/barrierOmen.yml	messages[29].text	You will not be the last.
+133	statuses/effects/angelicInterdiction.yml	label	Angelic Interdiction
+134	statuses/effects/angelicInterdiction.yml	description	The Destroying Angel denies your attempts to use active abilities or items.  
+135	statuses/effects/assassinGolemMorale.yml	label	Assassin Morale
+136	statuses/effects/assassinGolemMorale.yml	description	Assassin golems provide twice their normal stat bonuses.
+137	statuses/effects/authenticBurdenOfProof.yml	label	Burden of Proof
+138	statuses/effects/authenticBurdenOfProof.yml	description	Each second, incontrovertible evidence costs you 5% of current and maximum HP. But there is no escaping what you know to be true.
+139	statuses/effects/authenticCrossExamination.yml	label	Cross-Examination
+140	statuses/effects/authenticCrossExamination.yml	description	Half of your actions turn against you, but of course the truth shall set you free.
+141	statuses/effects/authenticIrrefutableEvidence.yml	label	Irrefutable Evidence
+142	statuses/effects/authenticIrrefutableEvidence.yml	description	All active statuses are immediately removed. This cannot be denied.
+143	statuses/effects/authenticIrrefutableEvidence.yml	onApply[0].text	The evidence is undeniable. Every status has been removed.
+144	statuses/effects/authenticUncomfortableTruth.yml	label	Uncomfortable Truth
+145	statuses/effects/authenticUncomfortableTruth.yml	description	Each second strips another 500,000 points from every combat stat, progressively accumulating; all reductions are restored on expiration. Sometimes we must sit with what we learn.
+146	statuses/effects/bardGolemMorale.yml	label	Bard Morale
+147	statuses/effects/bardGolemMorale.yml	description	Bard golems provide twice their normal stat bonuses.
+148	statuses/effects/berserkerGolemMorale.yml	label	Berserker Morale
+149	statuses/effects/berserkerGolemMorale.yml	description	Berserker golems provide twice their normal stat bonuses.
+150	statuses/effects/blackwaterBenediction.yml	label	Blackwater Benediction
+151	statuses/effects/blackwaterBenediction.yml	description	The black water blesses both your flesh and the life still clinging to it. Each second, it claims 5% of your maximum and current HP.
+152	statuses/effects/breathOfTheDeep.yml	label	Breath of the Deep
+153	statuses/effects/breathOfTheDeep.yml	description	The Deep fills your lungs and holds you perfectly still. Each second, it claims 15% of your maximum and current HP, and you cannot act.
+154	statuses/effects/chemistGolemMorale.yml	label	Chemist Morale
+155	statuses/effects/chemistGolemMorale.yml	description	Chemist golems provide twice their normal stat bonuses.
+156	statuses/effects/cordycepsFrenzy.yml	label	Cordyceps Frenzy
+157	statuses/effects/cordycepsFrenzy.yml	description	Something else is tugging at your muscles. You sometimes lash out at yourself and slowly lose HP.
+158	statuses/effects/crackedDivineBurn.yml	label	Divine Magma
+159	statuses/effects/crackedDivineBurn.yml	description	Divine magma anoints your body with power. Gain 1,000,000,000 to every combat stat, but lose 48% of your current and maximum HP each second.
+160	statuses/effects/crackedDivineBurn.yml	onApply[1].text	:burn: The Cracked Temple anoints you with divine magma. Power surges through your anointed body!
+161	statuses/effects/crackedDivineBurn.yml	onExpire[0].text	:burn: The divine magma dries up, taking its borrowed power with it.
+162	statuses/effects/crackedEmberBurn.yml	label	Sacred Oil
+163	statuses/effects/crackedEmberBurn.yml	description	Sacred oil anoints your body with power. Gain 100,000 to every combat stat, but lose 8% of your current HP each second.
+164	statuses/effects/crackedEmberBurn.yml	onApply[1].text	:burn: The Cracked Temple anoints you with sacred oil. Power surges through your anointed body!
+165	statuses/effects/crackedEmberBurn.yml	onExpire[0].text	:burn: The sacred oil dries up, taking its borrowed power with it.
+166	statuses/effects/crackedFire.yml	label	Cracked Fire
+167	statuses/effects/crackedFire.yml	description	Flames from the Cracked Flask spill forth. Deals 1% CURRENT HP to enemies per second.
+168	statuses/effects/crackedInferno.yml	label	Cracked Inferno
+169	statuses/effects/crackedInferno.yml	description	Flames from the Cracked Inferno follow you. Deals 35% CURRENT HP to enemies per second.
+170	statuses/effects/crackedInfernoBurn.yml	label	Sacred Napalm
+171	statuses/effects/crackedInfernoBurn.yml	description	Sacred napalm anoints your body with power. Gain 1,000,000 to every combat stat, but lose 8% of your current and maximum HP each second.
+172	statuses/effects/crackedInfernoBurn.yml	onApply[1].text	:burn: The Cracked Temple anoints you with sacred napalm. Power surges through your anointed body!
+173	statuses/effects/crackedInfernoBurn.yml	onExpire[0].text	:burn: The sacred napalm dries up, taking its borrowed power with it.
+174	statuses/effects/deepBlessing.yml	label	Blessing of the Deep
+175	statuses/effects/deepBlessing.yml	description	The Deep has taken notice of you. Each second, it claims 5% of your current HP.
+176	statuses/effects/desertAbsoluteZero.yml	label	Absolute Zero
+177	statuses/effects/desertAbsoluteZero.yml	description	All motion ceases. Each second, the cold claims 15% of your maximum and current HP, and you cannot act.
+178	statuses/effects/desertHoarfrost.yml	label	Hoarfrost
+179	statuses/effects/desertHoarfrost.yml	description	Impossible frost creeps across your body. Each second, it claims 5% of your current HP.
+180	statuses/effects/desertPermafrost.yml	label	Permafrost
+181	statuses/effects/desertPermafrost.yml	description	The cold sinks deeper than flesh. Each second, it claims 5% of your maximum and current HP.
+182	statuses/effects/emptyAccretionDisk.yml	label	Accretion Disk
+183	statuses/effects/emptyAccretionDisk.yml	description	A billion points of every combat stat, bought at a price of 60% maximum and current HP every second.
+184	statuses/effects/emptyAccretionDisk.yml	onApply[1].text	:milky_way: The accretion disk grants power as it begins to consume you.
+185	statuses/effects/emptyBlackHoleHunger.yml	label	Black Hole Hunger
+186	statuses/effects/emptyBlackHoleHunger.yml	description	Your equipped gear is devoured until the hunger ends.
+187	statuses/effects/emptyBlackHoleHunger.yml	onApply[0].text	:milky_way: Your equipment falls into a tiny black hole.
+188	statuses/effects/emptyBlackHoleHunger.yml	onExpire[1].text	:milky_way: The event horizon releases your equipment.
+189	statuses/effects/emptyCosmicDust.yml	label	Cosmic Dust
+190	statuses/effects/emptyCosmicDust.yml	description	Cosmic dust consumes 5% maximum HP every second.
+191	statuses/effects/emptyCryogenicLock.yml	label	Cryogenic Lock
+192	statuses/effects/emptyCryogenicLock.yml	description	Frozen spacetime prevents action and drains 5% current HP per second.
+193	statuses/effects/emptyDarkFilaments.yml	label	Dark Filaments
+194	statuses/effects/emptyDarkFilaments.yml	description	Invisible filaments erode your attributes and consume 4% maximum HP every second.
+195	statuses/effects/emptyDeadStar.yml	label	Dead Star
+196	statuses/effects/emptyDeadStar.yml	description	The dying star erodes your attributes and consumes 3% of maximum HP each second.
+197	statuses/effects/emptyGravitationalTides.yml	label	Gravitational Tides
+198	statuses/effects/emptyGravitationalTides.yml	description	Extreme gravity reduces Evasion by 95% and consumes 6% current HP every second.
+199	statuses/effects/emptyGravitationalTides.yml	onApply[1].text	:milky_way: Gravity crushes your ability to evade.
+200	statuses/effects/emptyGravityShear.yml	label	Gravity Shear
+201	statuses/effects/emptyGravityShear.yml	description	Differential gravity tears at you. Each second takes 28% Max HP and 35% Current HP; you cannot act.
+202	statuses/effects/emptyHungryVoid.yml	label	Hungry Void
+203	statuses/effects/emptyHungryVoid.yml	description	Your magic defense collapses to 10% while you lose 8% maximum HP per second.
+204	statuses/effects/emptyHungryVoid.yml	onApply[1].text	:milky_way: The void eats your resistance.
+205	statuses/effects/emptyIrradiatedCloud.yml	label	Irradiated Cloud
+206	statuses/effects/emptyIrradiatedCloud.yml	description	The cloud consumes 9% maximum and 15% current HP every second.
+207	statuses/effects/emptyPressureCollapse.yml	label	Pressure Collapse
+208	statuses/effects/emptyPressureCollapse.yml	description	Spatial disorientation turns half your actions against you and burns 12% maximum HP each second.
+209	statuses/effects/emptyPulsarDischarge.yml	label	Pulsar Discharge
+210	statuses/effects/emptyPulsarDischarge.yml	description	Pulses have a 45% chance to turn your attack on yourself, and burn 3% maximum HP per second.
+211	statuses/effects/emptySignalObliteration.yml	label	Signal Obliteration
+212	statuses/effects/emptySignalObliteration.yml	description	A total loss of signal strips your entire status stack.
+213	statuses/effects/emptySignalObliteration.yml	onApply[0].text	:milky_way: Every status is lost to interstellar interference.
+214	statuses/effects/emptySpaghettification.yml	label	Spaghettification
+215	statuses/effects/emptySpaghettification.yml	description	The void unravels your attributes, one second at a time.
+216	statuses/effects/emptySterilizingRadiation.yml	label	Sterilizing Radiation
+217	statuses/effects/emptySterilizingRadiation.yml	description	Radiation erases every status you carry.
+218	statuses/effects/emptySterilizingRadiation.yml	onApply[0].text	:milky_way: Sterilizing Radiation erases all your statuses.
+219	statuses/effects/emptyToxicNebula.yml	label	Toxic Nebula
+220	statuses/effects/emptyToxicNebula.yml	description	A toxic nebula burns 25% of maximum HP per second.
+221	statuses/effects/emptyTrapAbsoluteZero.yml	label	Heat Death
+222	statuses/effects/emptyTrapAbsoluteZero.yml	description	The death of motion consumes 15% of current and maximum HP each second and prevents actions.
+223	statuses/effects/emptyTrapBlackwaterBenediction.yml	label	Black Hole Benediction
+224	statuses/effects/emptyTrapBlackwaterBenediction.yml	description	A black hole claims 5% of current and maximum HP each second.
+225	statuses/effects/emptyTrapBreathOfTheDeep.yml	label	Vacuum Collapse
+226	statuses/effects/emptyTrapBreathOfTheDeep.yml	description	The vacuum claims 15% of current and maximum HP each second and prevents actions.
+227	statuses/effects/emptyTrapCleansingFire.yml	label	Sterile Vacuum
+228	statuses/effects/emptyTrapCleansingFire.yml	description	A vacuum strips away every existing status effect immediately.
+229	statuses/effects/emptyTrapCleansingFire.yml	onApply[0].text	:milky_way: Sterile Vacuum erases every status without a trace.
+230	statuses/effects/emptyTrapDivineMagmaAnointing.yml	label	Coronal Ejection
+231	statuses/effects/emptyTrapDivineMagmaAnointing.yml	description	A coronal blast grants 1,000,000,000 of each combat stat while consuming 48% of current and maximum HP each second.
+232	statuses/effects/emptyTrapDivineMagmaAnointing.yml	onApply[1].text	:milky_way: Coronal Ejection bends reality around you.
+233	statuses/effects/emptyTrapDivineMagmaAnointing.yml	onExpire[0].text	:milky_way: Coronal Ejection dissipates into the void.
+234	statuses/effects/emptyTrapFungalFruiting.yml	label	Singularity Bloom
+235	statuses/effects/emptyTrapFungalFruiting.yml	description	A living singularity claims 15% of current and maximum HP each second and prevents actions.
+236	statuses/effects/emptyTrapFungalMycelialBenediction.yml	label	Dark Matter Filaments
+237	statuses/effects/emptyTrapFungalMycelialBenediction.yml	description	Invisible filaments consume 5% of current and maximum HP each second.
+238	statuses/effects/emptyTrapFungalSporeMist.yml	label	Cosmic Dust
+239	statuses/effects/emptyTrapFungalSporeMist.yml	description	The void fills with hostile dust, consuming 5% of current HP each second.
+240	statuses/effects/emptyTrapHoarfrost.yml	label	Interstellar Chill
+241	statuses/effects/emptyTrapHoarfrost.yml	description	A freezing expanse consumes 5% of current HP each second.
+242	statuses/effects/emptyTrapPermafrost.yml	label	Event Horizon Frost
+243	statuses/effects/emptyTrapPermafrost.yml	description	Frozen spacetime consumes 5% of current and maximum HP each second.
+244	statuses/effects/emptyTrapSacredNapalmAnointing.yml	label	Stellar Flare
+245	statuses/effects/emptyTrapSacredNapalmAnointing.yml	description	An impossible flare grants 1,000,000 of each combat stat, but burns 8% of current and maximum HP each second.
+246	statuses/effects/emptyTrapSacredNapalmAnointing.yml	onApply[1].text	:milky_way: Stellar Flare bends reality around you.
+247	statuses/effects/emptyTrapSacredNapalmAnointing.yml	onExpire[0].text	:milky_way: Stellar Flare dissipates into the void.
+248	statuses/effects/emptyTrapSacredOilAnointing.yml	label	Solar Irradiation
+249	statuses/effects/emptyTrapSacredOilAnointing.yml	description	The stars lend you 100,000 of each combat stat, but the radiation consumes 8% of current HP each second.
+250	statuses/effects/emptyTrapSacredOilAnointing.yml	onApply[1].text	:milky_way: Solar Irradiation bends reality around you.
+251	statuses/effects/emptyTrapSacredOilAnointing.yml	onExpire[0].text	:milky_way: Solar Irradiation dissipates into the void.
+252	statuses/effects/emptyTrapSunkenBaptism.yml	label	Gravitational Baptism
+253	statuses/effects/emptyTrapSunkenBaptism.yml	description	A distant tidal force claims 5% of current HP each second.
+254	statuses/effects/emptyVacuumExposure.yml	label	Vacuum Exposure
+255	statuses/effects/emptyVacuumExposure.yml	description	Exposure consumes 5% maximum and 5% current HP every second.
+256	statuses/effects/fungalFruiting.yml	label	Fruiting
+257	statuses/effects/fungalFruiting.yml	description	The colony fruits through you. Each second, it claims 15% of your maximum and current HP, and you cannot act.
+258	statuses/effects/fungalMycelialBenediction.yml	label	Mycelial Benediction
+259	statuses/effects/fungalMycelialBenediction.yml	description	The colony takes root in living and dying tissue alike. Each second, it claims 5% of your maximum and current HP.
+260	statuses/effects/fungalSporeLung.yml	label	Spore Lung
+261	statuses/effects/fungalSporeLung.yml	description	Your lungs are full of living spores. You lose 5% of maximum HP each second.
+262	statuses/effects/fungalSporeMist.yml	label	Spore Mist
+263	statuses/effects/fungalSporeMist.yml	description	Spores root in your lungs. Each second, they consume 5% of your current HP.
+264	statuses/effects/immutableTrapDevour.yml	label	Inventoried
+265	statuses/effects/immutableTrapDevour.yml	description	Everything you carry is catalogued and kept. You'll get it back in time.
+266	statuses/effects/immutableTrapDevour.yml	onApply[0].text	¿ Everything you carry is catalogued and taken into keeping.
+267	statuses/effects/immutableTrapDevour.yml	onExpire[1].text	¿ Your gear is returned, exactly as it was.
+268	statuses/effects/immutableTrapErosion.yml	label	Attrition
+269	statuses/effects/immutableTrapErosion.yml	description	Each second takes 25% Max HP, then 25% Current HP.
+270	statuses/effects/immutableTrapSelfStrike.yml	label	Self-Fulfilling
+271	statuses/effects/immutableTrapSelfStrike.yml	description	You do what you were always going to do. Most of your attacks turn against you.
+272	statuses/effects/immutableTrapStrip.yml	label	Errata
+273	statuses/effects/immutableTrapStrip.yml	description	Your changes are struck out. Every status is removed.
+274	statuses/effects/immutableTrapStrip.yml	onApply[0].text	¿ Errata: every status is struck from the record.
+275	statuses/effects/knightGolemMorale.yml	label	Knight Morale
+276	statuses/effects/knightGolemMorale.yml	description	Knight golems provide twice their normal stat bonuses.
+277	statuses/effects/liminalDoNotDisturb.yml	label	Do Not Disturb
+278	statuses/effects/liminalDoNotDisturb.yml	description	The room politely asks you not to disturb it. You can't use active abilities or items.  
+279	statuses/effects/liminalDoNotDisturb.yml	onApply[0].text	A small sign forbids you from doing anything.
+280	statuses/effects/liminalDoorframeSnag.yml	label	Doorframe Snag
+281	statuses/effects/liminalDoorframeSnag.yml	description	Your gear catches on the doorframe and is pulled away. You'll have to work it loose.
+282	statuses/effects/liminalDoorframeSnag.yml	onApply[0].text	The doorframe takes everything you were wearing.
+283	statuses/effects/liminalDoorframeSnag.yml	onExpire[1].text	You work your gear free of the doorframe.
+284	statuses/effects/liminalHalfPresent.yml	label	Half-Present
+285	statuses/effects/liminalHalfPresent.yml	description	Only half of you made it through the door. All stats are halved.
+286	statuses/effects/liminalHalfPresent.yml	onApply[8].text	You arrive... mostly.
+287	statuses/effects/liminalHalfPresent.yml	onExpire[1].text	The rest of you finally catches up.
+288	statuses/effects/liminalLostWages.yml	label	Lost Wages
+289	statuses/effects/liminalLostWages.yml	description	Your name isn't on the ledger here. None of your multipliers count.
+290	statuses/effects/liminalLostWages.yml	onApply[0].text	The ledger has no record of your bonuses.
+291	statuses/effects/liminalMisfiled.yml	label	Misfiled
+292	statuses/effects/liminalMisfiled.yml	description	You've been reassigned. For a while, you're working a different job.
+293	statuses/effects/liminalMisfiled.yml	onApply[0].text	You've been misfiled as a {job}.
+294	statuses/effects/liminalMisfiled.yml	onExpire[0].text	The paperwork catches up. You're yourself again.
+295	statuses/effects/liminalRevolvingDoor.yml	label	Revolving Door
+296	statuses/effects/liminalRevolvingDoor.yml	description	When this ends, the door lets you out at no more than your maximum HP. Anything over stays inside.
+297	statuses/effects/liminalRevolvingDoor.yml	onApply[0].text	A revolving door starts turning around you.
+298	statuses/effects/liminalRevolvingDoor.yml	onExpire[0].text	The revolving door lets you out. Your extra HP stays behind.
+299	statuses/effects/liminalShiftChange.yml	label	Shift Change
+300	statuses/effects/liminalShiftChange.yml	description	Your shift is over. You can't cast spells.
+301	statuses/effects/liminalShiftChange.yml	onApply[0].text	The clock punches you out. No more spells.
+302	statuses/effects/monkGolemMorale.yml	label	Monk Morale
+303	statuses/effects/monkGolemMorale.yml	description	Monk golems provide twice their normal stat bonuses.
+304	statuses/effects/paladinGolemMorale.yml	label	Paladin Morale
+305	statuses/effects/paladinGolemMorale.yml	description	Paladin golems provide twice their normal stat bonuses.
+306	statuses/effects/priestGolemMorale.yml	label	Priest Morale
+307	statuses/effects/priestGolemMorale.yml	description	Priest golems provide twice their normal stat bonuses.
+308	statuses/effects/realEnCroute.yml	label	Real en Croûte
+309	statuses/effects/realEnCroute.yml	description	A taste of something undeniably real. Gain 25 Reality per second.
+310	statuses/effects/thiefGolemMorale.yml	label	Thief Morale
+311	statuses/effects/thiefGolemMorale.yml	description	Thief golems provide twice their normal stat bonuses.
+312	statuses/effects/wandererGolemMorale.yml	label	Wanderer Morale
+313	statuses/effects/wandererGolemMorale.yml	description	Wanderer golems provide twice their normal stat bonuses.
+314	statuses/effects/witchHunterGolemMorale.yml	label	Witch Hunter Morale
+315	statuses/effects/witchHunterGolemMorale.yml	description	Witch Hunter golems provide twice their normal stat bonuses.
+316	statuses/effects/wizardGolemMorale.yml	label	Wizard Morale
+317	statuses/effects/wizardGolemMorale.yml	description	Wizard golems provide twice their normal stat bonuses.
+318	statuses/effects/woodenGuard.yml	label	Wooden Guard
+319	statuses/effects/woodenGuard.yml	description	Your stance quickens, increasing AGI by 100.
+320	statuses/effects/woodenGuard.yml	onApply[1].text	:ironGuard: You brace yourself behind an iron stance.
+321	statuses/effects/woodenGuard.yml	onExpire[1].text	:ironGuard: You relax your guard.
+322	towns/definitions/bohemia.yml	npcs[0].name	Roger
+323	towns/definitions/bohemia.yml	npcs[1].name	Karen Smith
+324	towns/definitions/bohemia.yml	npcs[2].name	Traitors
+325	towns/definitions/bohemia.yml	shops[0].name	Bohemian Bodega
+326	towns/definitions/bohemia.yml	shops[1].name	Pawnshop
+327	towns/definitions/bohemia.yml	shops[2].name	Impossible Kiosk
+328	towns/definitions/countryClub.yml	npcs[0].name	Mister
+329	towns/definitions/countryClub.yml	npcs[1].name	Missus
+330	towns/definitions/divineSerpent.yml	description	¿¿¿¿¿¿¿  
+331	towns/definitions/divineSerpent.yml	shops[0].name	Serpent's Venom
+332	towns/definitions/dreams.yml	npcs[0].name	Night Owl
+333	towns/definitions/dreams.yml	npcs[1].name	Anthony
+334	towns/definitions/dreams.yml	npcs[2].name	Monica
+335	towns/definitions/dreams.yml	npcs[3].name	Elder Maeve
+336	towns/definitions/dreams.yml	shops[0].name	Minder's Supplies
+337	towns/definitions/dreams.yml	shops[1].name	Nightmares
+338	towns/definitions/dreams.yml	shops[2].name	Quiet Exchange
+339	towns/definitions/dreams.yml	shops[2].offers[0].name	Trade Gold → Silver
+340	towns/definitions/dreams.yml	shops[2].offers[0].description	50,000 gold → 1 silver
+341	towns/definitions/dreams.yml	shops[2].offers[1].name	Trade Silver → Gold
+342	towns/definitions/dreams.yml	shops[2].offers[1].description	1 silver → 20,000 gold
+343	towns/definitions/dreams.yml	propertiesForSale[0].name	Dream Catcher
+344	towns/definitions/dreams.yml	propertiesForSale[0].description	Pleasant dreams guaranteed, no nightmares!
+345	towns/definitions/hermit.yml	shops[0].name	Hermit's Seed Shop
+346	towns/definitions/hermit.yml	shops[1].name	Hermit's Kettle
+347	towns/definitions/hermit.yml	shops[1].offers[0].name	Brew Death Tea
+348	towns/definitions/hermit.yml	shops[1].offers[0].description	100 of each dying flower → 10 Death Tea
+349	towns/definitions/hermit.yml	shops[1].offers[1].name	Brew Life Tea
+350	towns/definitions/hermit.yml	shops[1].offers[1].description	4 rare offerings → 1 Life Tea
+351	towns/definitions/hermit.yml	npcs[0].name	Hermit
+352	towns/definitions/kem.yml	shops[0].name	Kem Surplus
+353	towns/definitions/kem.yml	npcs[0].name	Amie
+354	towns/definitions/kern.yml	shops[0].name	Lamented Memories
+355	towns/definitions/kern.yml	shops[1].name	Uranium Press
+356	towns/definitions/kern.yml	shops[1].offers[0].name	Press Fuel Rods
+357	towns/definitions/kern.yml	shops[1].offers[0].description	1 Uranium → 100 Fuel Rods
+358	towns/definitions/kern.yml	npcs[0].name	Arnie
+359	towns/definitions/kern.yml	npcs[1].name	Johnny
+360	towns/definitions/lastStop.yml	npcs[0].name	Familiar Figure
+361	towns/definitions/lastStop.yml	shops[0].name	Munition Shop
+362	towns/definitions/mirage.yml	npcs[0].name	Joel
+363	towns/definitions/mirage.yml	npcs[1].name	Monica
+364	towns/definitions/mirage.yml	shops[0].name	Delightful Boutique
+365	towns/definitions/mirage.yml	shops[1].name	Northwind Apparel
+366	towns/definitions/mirage.yml	propertiesForSale[0].name	Snow Cone Stand
+367	towns/definitions/mirage.yml	propertiesForSale[0].description	They aren't even flavored!
+368	towns/definitions/mist.yml	npcs[0].name	The Body Smith
+369	towns/definitions/mist.yml	npcs[1].name	Carcass Stacker
+370	towns/definitions/mist.yml	npcs[2].name	The Foreman
+371	towns/definitions/mist.yml	shops[0].name	The Thought Stream
+372	towns/definitions/mist.yml	shops[1].name	Company Store
+373	towns/definitions/mist.yml	shops[2].name	River Supplies
+374	towns/definitions/mist.yml	shops[3].name	Union Store
+375	towns/definitions/mist.yml	shops[3].offers[0].name	River Cache
+376	towns/definitions/mist.yml	shops[3].offers[0].description	The company only accepts River Scrip, which is only available to union members, you'd have to pay a high tribute to be considered for membership.
+377	towns/definitions/mist.yml	propertiesForSale[0].name	Union Hall
+378	towns/definitions/mist.yml	propertiesForSale[0].description	A communal space for the River Dwarves to gather and share ideas.  And pay dues
+379	towns/definitions/spore.yml	npcs[0].name	Red Capped Mushroom
+380	towns/definitions/spore.yml	npcs[1].name	Amber Morel
+381	towns/definitions/spore.yml	npcs[2].name	Destroying Angel
+382	towns/definitions/spore.yml	npcs[3].name	Traitors
+383	towns/definitions/spore.yml	shops[0].name	Sweet Sap Exchange
+384	towns/definitions/spore.yml	shops[1].name	Carapace Atelier
+385	towns/definitions/spore.yml	propertiesForSale[0].name	Mulch Stand
+386	towns/definitions/spore.yml	propertiesForSale[0].description	Fresh woodchips for your decomposing needs.
+387	towns/definitions/starterTown.yml	npcs[0].name	Elder Maeve
+388	towns/definitions/starterTown.yml	npcs[1].name	Acolyte Rynn
+389	towns/definitions/starterTown.yml	npcs[2].name	Old Hunter
+390	towns/definitions/starterTown.yml	npcs[3].name	The Stranger
+391	towns/definitions/starterTown.yml	shops[0].name	Curio & Supply
+392	towns/definitions/starterTown.yml	shops[1].name	Threshold Armory
+393	towns/definitions/starterTown.yml	shops[2].name	Scavenged Goods
+394	towns/definitions/starterTown.yml	shops[3].name	Hunter's Feed
+395	towns/definitions/starterTown.yml	shops[3].offers[0].name	Rabbit Treat
+396	towns/definitions/starterTown.yml	shops[3].offers[0].description	25 Rabbit Foot → 1 Rabbit Treat, reduces Rabbit Pet cooldown by around 10%.
+397	towns/definitions/starterTown.yml	shops[3].offers[1].name	Gryphon Treat
+398	towns/definitions/starterTown.yml	shops[3].offers[1].description	50 Feather + 50 Big Feather → 1 Gryphon Treat, reduces Gryphon Pet cooldown by around 10%.
+399	towns/definitions/starterTown.yml	shops[3].offers[2].name	Fish Treat
+400	towns/definitions/starterTown.yml	shops[3].offers[2].description	50 Fungal Fish + 50 Mycelium → 1 Fish Treat, reduces Fish Pet cooldown by around 10%.
+401	towns/definitions/starterTown.yml	shops[3].offers[3].name	Slime Treat
+402	towns/definitions/starterTown.yml	shops[3].offers[3].description	50 Slime Core → 1 Slime Treat, reduces Slime Pet cooldown by around 10%.
+403	towns/definitions/starterTown.yml	shops[3].offers[4].name	Wraith Treat
+404	towns/definitions/starterTown.yml	shops[3].offers[4].description	50 Wraith Core → 1 Wraith Treat, reduces Wraith Pet cooldown by around 10%.
+405	towns/definitions/starterTown.yml	shops[3].offers[5].name	Wolf Treat
+406	towns/definitions/starterTown.yml	shops[3].offers[5].description	50 Perfect Pelt → 1 Wolf Treat, reduces Wolf Pet cooldown by around 10%.
+407	towns/definitions/starterTown.yml	shops[3].offers[6].name	Spider Treat
+408	towns/definitions/starterTown.yml	shops[3].offers[6].description	50 Cobwebs → 1 Spider Treat, reduces Spider Pet cooldown by around 10%.
+409	towns/definitions/starterTown.yml	propertiesForSale[0].name	Grave Digging Services
+410	towns/definitions/starterTown.yml	propertiesForSale[0].description	Good work if you can get it
+411	towns/definitions/strangerHideout.yml	npcs[0].name	The Stranger
+412	towns/definitions/strangerHideout.yml	npcs[1].name	Blue Boy
+413	towns/definitions/strangerHideout.yml	npcs[2].name	Baby Girl
+414	towns/definitions/strangerHideout.yml	npcs[3].name	Popper
+415	towns/definitions/strangerHideout.yml	npcs[4].name	The Carpenter
+416	towns/definitions/strangerHideout.yml	shops[0].name	The Survivalist
+417	towns/definitions/strangerHideout.yml	shops[1].name	Uncomfortable Merchant
+418	towns/definitions/tarnishedDocks.yml	propertiesForSale[0].name	Smuggler’s Cache
+419	towns/definitions/tarnishedDocks.yml	propertiesForSale[0].description	A hidden cavity beneath the pier. If the tide doesn’t claim it, the guards won’t either.
+420	towns/definitions/tarnishedDocks.yml	npcs[0].name	Tommy
+421	towns/definitions/tarnishedDocks.yml	npcs[1].name	Gina
+422	towns/definitions/tarnishedMarket.yml	propertiesForSale[0].name	Counterfeit Press
+423	towns/definitions/tarnishedMarket.yml	propertiesForSale[0].description	Ink, plates, and a quiet understanding. The guard takes a cut; you take the rest.
+424	towns/definitions/tarnishedMarket.yml	npcs[0].name	Vell
+425	towns/definitions/tarnishedMarket.yml	shops[0].name	Proper Provisions
+426	towns/definitions/tarnishedMarket.yml	shops[1].name	Vell’s Back Room
+427	towns/definitions/tarnishedSilverTemple.yml	npcs[0].name	Low Priest
+428	towns/definitions/tarnishedSilverTemple.yml	propertiesForSale[0].name	Indulgence Desk
+429	towns/definitions/tarnishedSilverTemple.yml	propertiesForSale[0].description	A sanctioned counter where sins are 'resolved.' The Temple takes its tithe. You keep the rest.
+430	towns/definitions/tarnishedSlums.yml	propertiesForSale[0].name	Rotten Fruit Stand
+431	towns/definitions/tarnishedSlums.yml	propertiesForSale[0].description	Not a food desert anymore!
+432	towns/definitions/tarnishedSlums.yml	propertiesForSale[1].name	Slum Tenement
+433	towns/definitions/tarnishedSlums.yml	propertiesForSale[1].description	Leaky roof. Reliable rent.
+434	towns/definitions/tarnishedSlums.yml	npcs[0].name	The Gutter Prophet
+435	towns/definitions/tarnishedSlums.yml	npcs[1].name	Traitors
+436	towns/definitions/universityQuarter.yml	propertiesForSale[0].name	Caffeine Kiosk
+437	towns/definitions/universityQuarter.yml	propertiesForSale[0].description	Fuel for the overworked and underpaid.
+438	towns/definitions/universityQuarter.yml	shops[0].name	Campus Gift Shop
+439	towns/definitions/universityQuarter.yml	shops[1].name	Professor's Lab
+440	towns/definitions/universityQuarter.yml	shops[1].offers[0].name	North
+441	towns/definitions/universityQuarter.yml	shops[1].offers[0].description	1 Length → 1 Stride: North
+442	towns/definitions/universityQuarter.yml	shops[1].offers[1].name	South
+443	towns/definitions/universityQuarter.yml	shops[1].offers[1].description	1 Length → 1 Stride: South
+444	towns/definitions/universityQuarter.yml	shops[1].offers[2].name	East
+445	towns/definitions/universityQuarter.yml	shops[1].offers[2].description	1 Length → 1 Stride: East
+446	towns/definitions/universityQuarter.yml	shops[1].offers[3].name	West
+447	towns/definitions/universityQuarter.yml	shops[1].offers[3].description	1 Length → 1 Stride: West
+448	towns/definitions/universityQuarter.yml	shops[1].offers[4].name	Aura of Strength
+449	towns/definitions/universityQuarter.yml	shops[1].offers[4].description	1M Real Parts + 1 Real Forest Heart → Aura of Strength
+450	towns/definitions/universityQuarter.yml	shops[1].offers[5].name	Aura of Stamina
+451	towns/definitions/universityQuarter.yml	shops[1].offers[5].description	1M Real Parts + 1 Real Forest Heart → Aura of Stamina
+452	towns/definitions/universityQuarter.yml	shops[1].offers[6].name	Aura of Magic Evasion
+453	towns/definitions/universityQuarter.yml	shops[1].offers[6].description	1M Real Parts + 1 Real Forest Heart → Aura of Magic Evasion
+454	towns/definitions/universityQuarter.yml	shops[1].offers[7].name	Aura of Magic Defense
+455	towns/definitions/universityQuarter.yml	shops[1].offers[7].description	1M Real Parts + 1 Real Forest Heart → Aura of Magic Defense
+456	towns/definitions/universityQuarter.yml	shops[1].offers[8].name	Aura of Magic
+457	towns/definitions/universityQuarter.yml	shops[1].offers[8].description	1M Real Parts + 1 Real Forest Heart → Aura of Magic
+458	towns/definitions/universityQuarter.yml	shops[1].offers[9].name	Aura of Evasion
+459	towns/definitions/universityQuarter.yml	shops[1].offers[9].description	1M Real Parts + 1 Real Forest Heart → Aura of Evasion
+460	towns/definitions/universityQuarter.yml	shops[1].offers[10].name	Aura of Defense
+461	towns/definitions/universityQuarter.yml	shops[1].offers[10].description	1M Real Parts + 1 Real Forest Heart → Aura of Defense
+462	towns/definitions/universityQuarter.yml	shops[1].offers[11].name	Aura of Agility
+463	towns/definitions/universityQuarter.yml	shops[1].offers[11].description	1M Real Parts + 1 Real Forest Heart → Aura of Agility
+464	towns/definitions/universityQuarter.yml	npcs[0].name	Professor
+465	tutorials/tutorialText.yml	joyride.back	Back
+466	tutorials/tutorialText.yml	joyride.close	Close
+467	tutorials/tutorialText.yml	joyride.last	Done
+468	tutorials/tutorialText.yml	joyride.next	Next
+469	tutorials/tutorialText.yml	joyride.skip	Skip Tutorial
+470	tutorials/tutorialText.yml	tutorials.lurkerLevelCap.steps.defeated.paragraphs[0]	Lurker defeated!
+471	tutorials/tutorialText.yml	tutorials.lurkerLevelCap.steps.levelCap.paragraphs[0]	Each Lurker you slay permanently raises your level cap.
+472	tutorials/tutorialText.yml	tutorials.lurkerLevelCap.steps.jobRewards.paragraphs[0]	Some jobs also receive special rewards for defeating specific Lurkers. Check your logs, inventory, and gear screens.
+473	tutorials/tutorialText.yml	tutorials.lurkerLevelCap.steps.retry.paragraphs[0]	If you didn't get the reward, don't worry, you can fight the Lurker again once you have the appropriate tier of Arena constructed.
+474	tutorials/tutorialText.yml	tutorials.lurkerLevelCap.steps.later.paragraphs[0]	If that doesn't make sense now, it will later.
+475	tutorials/tutorialText.yml	tutorials.prestige.steps.cleared.paragraphs[0]	Temple cleared!
+476	tutorials/tutorialText.yml	tutorials.prestige.steps.unlockPrestige.paragraphs[0]	Temples unlock Prestige: you can reset your level for permanent growth.
+477	tutorials/tutorialText.yml	tutorials.prestige.steps.statGrowth.paragraphs[0]	Stat growth depends on your current job when you level, and those increases persist even if you change jobs later.
+478	tutorials/tutorialText.yml	tutorials.prestige.steps.resetLevel.paragraphs[0]	You can reset to level 1 at the Temples as well as changing your job.
+479	tutorials/tutorialText.yml	tutorials.prestige.steps.trueMemories.paragraphs[0]	You can also donate your fleeting experiences for True Memories, which provide permanent stat boosts.
+480	tutorials/tutorialText.yml	tutorials.prestige.steps.sanctifyPassives.paragraphs[0]	You can even use your donated experience to sanctify passive skills so they are permanently equipped.
+481	tutorials/tutorialText.yml	tutorials.prestige.steps.templeDetails.paragraphs[0]	Check the Temple for more details.
+482	tutorials/tutorialText.yml	tutorials.ability.steps.spendAp.paragraphs[0]	You earned an AP! Spend it here to unlock job abilities.
+483	tutorials/tutorialText.yml	tutorials.gear.steps.intro.paragraphs[0]	You desperately cling to the stick. Normally you’ll manage gear here. For now, try not to die.
+484	tutorials/tutorialText.yml	tutorials.equip.steps.intro.paragraphs[0]	Unlocked abilities must be equipped here before they do anything.
+485	tutorials/tutorialText.yml	tutorials.equip.steps.intro.paragraphs[1]	Passives work when equipped. Actives must also be equipped to use from the widget or standalone bar.
+486	tutorials/tutorialText.yml	tutorials.equip.steps.intro.paragraphs[2]	You can equip 2 passives at a time. Learned abilities carry over between jobs.
+487	tutorials/tutorialText.yml	tutorials.status.steps.afflicted.paragraphs[0]	You’ve been afflicted with a status effect! This panel tracks buffs and debuffs over time.
+488	tutorials/tutorialText.yml	tutorials.death.steps.vitalStats.paragraphs[0]	Death is not the end. Your journey continues. This panel tracks your life and mana.
+489	tutorials/tutorialText.yml	tutorials.death.steps.goNorth.paragraphs[0]	The map said there was a town to the North.  Maybe you should head that way?
+490	tutorials/tutorialText.yml	tutorials.death.steps.continueAfterFights.paragraphs[0]	Fights interrupt your walking.
+491	tutorials/tutorialText.yml	tutorials.death.steps.continueAfterFights.paragraphs[1]	Enable Continue after fights to automatically resume walking when combat ends.
+492	tutorials/tutorialText.yml	tutorials.death.steps.continueAfterFights.paragraphs[2]	The Wanderer ability Push On lets you travel faster and bypass fights along the way.
+493	tutorials/tutorialText.yml	tutorials.firstItem.steps.intro.paragraphs[0]	You found your first item! Items are managed in your inventory. You can also equip two items at a time to quick slots.
+494	tutorials/tutorialText.yml	tutorials.chef.steps.recipes.paragraphs[0]	This is where you unlock new recipes for cooking. Bon appétit!
+495	tutorials/tutorialText.yml	tutorials.hunting.steps.startHunting.paragraphs[0]	The Old Hunter taught you how to hunt.  Use this to trigger back to back encounters for an area.
+496	tutorials/tutorialText.yml	tutorials.pane.steps.leftPanel.paragraphs[0]	This arrow collapses/expands the left panel.
+497	tutorials/tutorialText.yml	tutorials.pane.steps.rightPanel.paragraphs[0]	This arrow collapses/expands the right panel.
+498	tutorials/tutorialText.yml	tutorials.pane.steps.panelIntro.mobileParagraphs[0]	On Mobile, most of the controls are going to be in the Action Bar, that will appear at the bottom of the screen after the tutorial.
+499	tutorials/tutorialText.yml	tutorials.pane.steps.panelIntro.desktopParagraphs[0]	These side panels start mostly empty on purpose. As you play, you’ll unlock widgets and options to pin here.
+500	tutorials/tutorialText.yml	tutorials.goNorthHint.steps.firstStep.paragraphs[0]	You have taken your first step.  Hopefully, towards the town North of here. But, you do you.
+501	tutorials/tutorialText.yml	tutorials.angler.steps.intro.paragraphs[0]	As an Angler you can fish at Lakes.  There is an excellent fishing spot South of the Nevergrave.
+502	tutorials/tutorialText.yml	tutorials.forester.steps.intro.paragraphs[0]	As a Forester you can chop down trees at any forested area.  There is a great spot West of the Nevergrave and East of the Dunes.
+503	tutorials/tutorialText.yml	tutorials.magic.steps.intro.paragraphs[0]	You have remembered how magic works.  Magic is easy.  You just need to cut down trees and charcoal trees, make paper from scratch, write spells on the paper and that's it.
+504	tutorials/tutorialText.yml	tutorials.farming.steps.intro.paragraphs[0]	You have remembered how Farming works.  As a Farmer, you can restore corrupted fields using Mycelium, plant seeds, and harvest crops. Crops also grow while offline. Tiles that can be farmed, like Midfield, have a dedicated Farming tab with more information.
+505	tutorials/tutorialText.yml	tutorials.reality.steps.leaking.paragraphs[0]	Reality is leaking into this world.
+506	tutorials/tutorialText.yml	tutorials.reality.steps.leaking.paragraphs[1]	That's not good.
+507	tutorials/tutorialText.yml	tutorials.reality.steps.priest.paragraphs[0]	That Priest was a nasty piece of work.
+508	tutorials/tutorialText.yml	tutorials.reality.steps.priest.paragraphs[1]	Pulling a gun on you like that.
+509	tutorials/tutorialText.yml	tutorials.reality.steps.coming.paragraphs[0]	They know you're coming.
+510	tutorials/tutorialText.yml	tutorials.reality.steps.wontMatter.paragraphs[0]	But it won't matter.
+511	tutorials/tutorialText.yml	tutorials.reality.steps.silence.paragraphs[0]	...
+512	tutorials/tutorialText.yml	tutorials.reality.steps.remembered.paragraphs[0]	You have Remembered some things.
+513	tutorials/tutorialText.yml	tutorials.reality.steps.newJobs.paragraphs[0]	On the plus side, you have also unlocked two new jobs:
+514	tutorials/tutorialText.yml	tutorials.reality.steps.newJobs.paragraphs[1]	Philosopher and Determinist.
+515	tutorials/tutorialText.yml	tutorials.reality.steps.wandererPaths.paragraphs[0]	And you unlocked the Upgrade Paths for the Wanderer job.
+516	tutorials/tutorialText.yml	tutorials.reality.steps.permanentDecision.paragraphs[0]	That's a permanent decision, so choose wisely.
+517	tutorials/tutorialText.yml	tutorials.reality.steps.permanentDecision.paragraphs[1]	Just become a Wanderer and go to the Character screen to upgrade.
+518	tutorials/tutorialText.yml	tutorials.reality.steps.realityGate.paragraphs[0]	As far as Reality goes, you'll need it to grow these jobs.
+519	tutorials/tutorialText.yml	tutorials.reality.steps.realityGate.paragraphs[1]	The two new jobs (and the potentially stronger Wanderer) are Reality-gated.
+520	tutorials/tutorialText.yml	tutorials.reality.steps.realityCost.paragraphs[0]	That means you won't be able to gain AP or XP
+521	tutorials/tutorialText.yml	tutorials.reality.steps.realityCost.paragraphs[1]	unless you can spend the same amount of Reality.
+522	tutorials/tutorialText.yml	tutorials.reality.steps.dontWorry.paragraphs[0]	If none of this makes sense now, don't worry.
+523	tutorials/tutorialText.yml	tutorials.reality.steps.dontWorry.paragraphs[1]	It might not later either.
+524	tutorials/tutorialText.yml	tutorials.priestAlarm.steps.priestDies.paragraphs[0]	The High Priest dies…
+525	tutorials/tutorialText.yml	tutorials.priestAlarm.steps.priestDies.paragraphs[1]	and in that last breath, an alarm rings out through the world.
+526	tutorials/tutorialText.yml	tutorials.priestAlarm.steps.run.paragraphs[0]	You can run.
+527	tutorials/tutorialText.yml	tutorials.priestAlarm.steps.run.paragraphs[1]	You can sprint until your lungs shred.
+528	tutorials/tutorialText.yml	tutorials.priestAlarm.steps.noWay.paragraphs[0]	But there is no way to reach the other High Priest before they escape.
+529	tutorials/tutorialText.yml	tutorials.priestAlarm.steps.wanted.paragraphs[0]	Whatever you wanted from them…
+530	tutorials/tutorialText.yml	tutorials.priestAlarm.steps.wanted.paragraphs[1]	you will not take it this time.
+531	tutorials/tutorialText.yml	tutorials.priestAlarm.steps.happy.paragraphs[0]	So.
+532	tutorials/tutorialText.yml	tutorials.priestAlarm.steps.happy.paragraphs[1]	Hopefully you are happy with the memories you regained.
+533	tutorials/tutorialText.yml	tutorials.priestAlarm.steps.jobUpgrades.paragraphs[0]	Three jobs can be upgraded...
+534	tutorials/tutorialText.yml	tutorials.priestAlarm.steps.jobUpgrades.paragraphs[1]	Four if you know someone who can parse that Idea you found, and they're willing to help.
+535	tutorials/tutorialText.yml	tutorials.priestAlarm.steps.diamond.paragraphs[0]	The High Priest also had a Diamond, clutched in their hand.
+536	tutorials/tutorialText.yml	tutorials.priestAlarm.steps.diamond.paragraphs[1]	That should be useful...
+537	uiText/character.yml	resonance.title	Resonances
+538	uiText/viewTabBar.yml	tabs.widgets.label	HUD

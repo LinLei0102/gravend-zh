@@ -1,0 +1,7 @@
+topics:
+  - id: 'questOffer:labGiantJob'
+    label: '我还是会杀了你。'
+  - id: 'quest:labGiantJob'
+    label: '关于实验室'
+  - id: 'questTurnIn:labGiantJob'
+    label: '报告实验室的情况'

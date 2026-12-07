@@ -1,0 +1,8 @@
+id: severancePackage
+name: Severance Package
+heartWeight: 99
+slot: weapon
+description: >
+  Your benefits have been terminated, effective immediately. Your final payout is a world of roads.
+grantsAbilities:
+  - finalSettlement

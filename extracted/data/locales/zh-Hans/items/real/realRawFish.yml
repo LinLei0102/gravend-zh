@@ -1,0 +1,5 @@
+id: realRawFish
+name: 真正的生鱼
+description: 生鱼，你懂的，这条鱼没什么特别的。就是一条来自真正湖泊的普通鱼。没什么特别的。
+use:
+- message: 现实渗入你体内。（+1 现实）

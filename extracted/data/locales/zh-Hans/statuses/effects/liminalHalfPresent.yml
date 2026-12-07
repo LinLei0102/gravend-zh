@@ -1,0 +1,16 @@
+id: liminalHalfPresent
+label: 半抵达
+description: 只有一半的你穿过了门。所有属性减半。
+onApply:
+- null
+- null
+- null
+- null
+- null
+- null
+- null
+- null
+- text: 你抵达了……大部分。
+onExpire:
+- null
+- text: 剩下的你终于赶了上来。

@@ -1,0 +1,15 @@
+id: thousandEnemySetBonus
+label: Thousand Enemy Set
+description: "Minimum Mug chance is 7%.  Mug and Pilfer give vigintuple loot. Be cunning and full of tricks and your people shall never be destroyed."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: "🐇"
+
+onApply:
+  - action: log
+    text: "You become the digger, the listener, the Prince with a Thousand Enemies."
+
+onExpire:
+  - action: log
+    text: "You are no longer the Prince with a Thousand Enemies, but the world is still full of them."

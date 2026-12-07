@@ -1,0 +1,8 @@
+id: boombox
+name: Boombox
+heartWeight: 36
+slot: head
+description: An old-school portable stereo system. It plays loud music that nobody asked for.
+
+grantsStatuses:
+  - feelTheBeat

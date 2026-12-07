@@ -1,0 +1,8 @@
+id: emptyTrapFungalFruiting
+label: 奇点绽放
+description: 活着的奇点每秒索取 15% 当前与最大生命，并阻止行动。
+onTick:
+- null
+- null
+onBeforeAction:
+- null

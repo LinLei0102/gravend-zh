@@ -1,0 +1,15 @@
+id: bloodCracker
+name: 血爆爆竹
+description: '一枚塞满爆竹的血鳞。
+
+  造成 25 点基础伤害。每点耐力额外增加 75 点伤害。
+
+  恢复等同与造成伤害的生命值。
+
+  正常情况下的最大伤害为 25M。
+
+  仅限化学家使用。'
+use:
+- message: 🩸🧨 血爆爆竹炸裂，造成 {damageCompact} 点伤害。
+  killMessage: 🩸🧨 血爆爆竹炸裂。{enemyName} 将地板染成了红色。（{damageCompact} 伤害）
+  healMessage: 🩸 血雾将你缝合，恢复 {healCompact} 点生命值。

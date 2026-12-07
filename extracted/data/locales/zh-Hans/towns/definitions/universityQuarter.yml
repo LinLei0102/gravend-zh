@@ -1,0 +1,42 @@
+name: 褪色之城，大学区
+description: 坍塌的讲堂与过度拥挤的宿舍。知识就是力量，但房租还是要付的。
+exits:
+  North:
+    unlockedLabel: 前往码头区
+  East:
+    unlockedLabel: 前往旧市场
+  West:
+    unlockedLabel: 返回街道
+propertiesForSale:
+- name: 咖啡因售货亭
+  description: 给过劳又低薪的人加点燃料。
+shops:
+- name: 校园礼品店
+- name: 教授的实验室
+  offers:
+  - name: 北
+    description: 1 长度 → 1 跨步：北
+  - name: 南
+    description: 1 长度 → 1 跨步：南
+  - name: 东
+    description: 1 长度 → 1 跨步：东
+  - name: 西
+    description: 1 长度 → 1 跨步：西
+  - name: 力量光环
+    description: 100 万真·部件 + 1 真·森林之心 → 力量光环
+  - name: 耐力光环
+    description: 100 万真·部件 + 1 真·森林之心 → 耐力光环
+  - name: 魔法闪避光环
+    description: 100 万真·部件 + 1 真·森林之心 → 魔法闪避光环
+  - name: 魔法防御光环
+    description: 100 万真·部件 + 1 真·森林之心 → 魔法防御光环
+  - name: 魔法光环
+    description: 100 万真·部件 + 1 真·森林之心 → 魔法光环
+  - name: 闪避光环
+    description: 100 万真·部件 + 1 真·森林之心 → 闪避光环
+  - name: 防御光环
+    description: 100 万真·部件 + 1 真·森林之心 → 防御光环
+  - name: 敏捷光环
+    description: 100 万真·部件 + 1 真·森林之心 → 敏捷光环
+npcs:
+- name: 教授

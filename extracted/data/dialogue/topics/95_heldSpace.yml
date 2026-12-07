@@ -1,0 +1,114 @@
+topics:
+  - id: heldSpace:leaving
+    label: Living Arrangements
+    unlockedByDefault: false
+    exclusive: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questCompleted
+            args: { id: doItUpBig, type: side }
+          - name: questCompleted
+            args: { id: lowPriestKillStranger, type: side }
+          - name: flagFalse
+            args: { id: heldSpace.left }
+          - name: flagFalse
+            args: { id: elder.crackdownAssassinations }
+
+  - id: questOffer:heldSpace
+    label: Another Contract
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: flagTrue
+            args: { id: heldSpace.left }
+          - name: questNotActive
+            args: { id: heldSpace, type: side }
+          - name: questNotCompleted
+            args: { id: heldSpace, type: side }
+
+  - id: quest:heldSpace
+    label: Held Space
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: heldSpace, type: side }
+          - name: questStageNotComplete
+            args: { id: heldSpace, stageId: killTraitors }
+
+  - id: questTurnIn:heldSpace
+    label: Report Back
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: heldSpace, type: side }
+          - name: questStageComplete
+            args: { id: heldSpace, stageId: killTraitors }
+          - name: questNotCompleted
+            args: { id: heldSpace, type: side }
+
+  - id: heldSpace:bohemia
+    label: Traitors
+    unlockedByDefault: false
+    exclusive: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 5, y: 5 }
+          - name: questActive
+            args: { id: heldSpace, type: side }
+          - name: flagFalse
+            args: { id: heldSpace.escapedBohemia }
+
+  - id: heldSpace:slums
+    label: Traitors
+    unlockedByDefault: false
+    exclusive: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 7, y: 7 }
+          - name: questActive
+            args: { id: heldSpace, type: side }
+          - name: flagTrue
+            args: { id: heldSpace.escapedBohemia }
+          - name: flagFalse
+            args: { id: heldSpace.escapedSlums }
+
+  - id: heldSpace:spore
+    label: Traitors
+    unlockedByDefault: false
+    exclusive: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -3, y: -2 }
+          - name: questActive
+            args: { id: heldSpace, type: side }
+          - name: flagTrue
+            args: { id: heldSpace.escapedSlums }
+          - name: questStageNotComplete
+            args: { id: heldSpace, stageId: killTraitors }

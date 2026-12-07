@@ -1,0 +1,11 @@
+name: 最后一站
+description: 从这里开始，便再无回头之路。
+exits:
+  South:
+    unlockedLabel: 前往第一隘口
+  East:
+    lockedLabel: 前往第一隘口
+npcs:
+- name: 熟悉的身影
+shops:
+- name: 军火铺

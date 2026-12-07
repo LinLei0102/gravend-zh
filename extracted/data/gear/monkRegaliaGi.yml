@@ -1,0 +1,14 @@
+id: monkRegaliaGi
+name: Monk Regalia Gi
+heartWeight: 18
+slot: body
+description: Some of the people wearing these look like they know what they're doing.  Some of them.
+allowedJobs:
+  - Monk
+statBonus:
+  sta: 10
+  def: 2000
+setId: monkRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

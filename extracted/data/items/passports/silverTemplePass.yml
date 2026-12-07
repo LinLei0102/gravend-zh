@@ -1,0 +1,7 @@
+id: silverTemplePass
+name: Silver Temple Pass
+description: A permit allowing access to the Silver Temple.
+category: quest
+basePrice: 0
+tags:
+  - passport

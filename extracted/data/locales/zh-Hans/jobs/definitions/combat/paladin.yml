@@ -1,0 +1,6 @@
+key: Paladin
+name: 圣骑士
+description: 一位献身于自以为的正义的圣洁战士。
+upgrades:
+- label: 十字军
+- label: 虔信者

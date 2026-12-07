@@ -1,0 +1,10 @@
+id: tatteredPants
+name: Tattered Pants
+heartWeight: 2
+slot: legs
+description: Worn but functional.
+statBonus:
+  sta: 10
+  str: 2
+cosmicEffects:
+  - vaultStats

@@ -1,0 +1,6 @@
+id: stoneWrapsMonk
+name: 石质缠手带
+description: 石头做的缠手带。你没听错。
+combatMods:
+  extraAttacks:
+    label: 左刺拳

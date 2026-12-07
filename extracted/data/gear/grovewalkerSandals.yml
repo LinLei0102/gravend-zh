@@ -1,0 +1,11 @@
+id: grovewalkerSandals
+name: Ridiculously Expensive Skater Shoes
+heartWeight: 4
+slot: legs
+description: |
+  They fall off every other step, but they're off the wall. +20 Tree Hugger Bonus.
+allowedJobs:
+  - Forester
+treeHuggerBonus: 20
+cosmicEffects:
+  - vaultBonuses

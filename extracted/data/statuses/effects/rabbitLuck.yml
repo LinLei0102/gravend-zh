@@ -1,0 +1,23 @@
+id: rabbitLuck
+label: Luck of the Hare
+description: "Prince with a Thousand Enemies. +1500 evasion. Prevents random encounters while moving."
+duration: 600
+isPositive: true
+icon: ":rabbitLuck:"
+
+tags:
+  - suppressMovementEncounters
+
+onApply:
+  - action: modifyStats
+    deltas:
+      eva: 1500
+  - action: log
+    text: ":rabbitLuck: You feel luckier!"
+
+onExpire:
+  - action: modifyStats
+    deltas:
+      eva: -1500
+  - action: log
+    text: ":rabbitLuck: Your luck fades away."

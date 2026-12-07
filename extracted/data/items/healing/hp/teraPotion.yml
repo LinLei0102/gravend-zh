@@ -1,0 +1,9 @@
+id: teraPotion
+name: Tera Potion
+description: Restores 100k HP.
+category: consumable
+basePrice: 100000
+
+use:
+  - action: heal
+    amount: 100000

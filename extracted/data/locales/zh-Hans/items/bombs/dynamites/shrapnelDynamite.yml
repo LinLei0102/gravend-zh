@@ -1,0 +1,12 @@
+id: shrapnelDynamite
+name: 破片炸药
+description: '炸药包裹在锯齿状的铁质破片中。
+
+  造成 1000 点基础伤害。每 20 点闪避额外增加 1000 点伤害。
+
+  正常情况下的最大伤害为 1B。
+
+  无视防御。仅限化学家使用。'
+use:
+- message: 🧨💥 你掷出破片炸药！铁质碎片撕裂敌人，造成 {damageCompact} 点伤害。
+  killMessage: 🧨💥 破片炸药将 {enemyName} 变成了散落的证据。（{damageCompact} 伤害）

@@ -1,0 +1,546 @@
+[
+  {
+    "en": "This doesn't feel like the right place to use that.",
+    "zh": "这里似乎不是使用此物的地方。"
+  },
+  {
+    "en": "This place is still corrupted.",
+    "zh": "此地仍受腐化侵蚀。"
+  },
+  {
+    "en": "A temple cannot be paved this way.",
+    "zh": "神殿不能这样铺设。"
+  },
+  {
+    "en": "There's already something built here.",
+    "zh": "此处已有建筑。"
+  },
+  {
+    "en": "Not during combat.",
+    "zh": "战斗中不可行。"
+  },
+  {
+    "en": "There is no Cosmic Mail in this life.",
+    "zh": "此生没有宇宙邮件。"
+  },
+  {
+    "en": "Not while conducting an Officer mission.",
+    "zh": "执行军官任务时不可行。"
+  },
+  {
+    "en": "Time loosens. The wait shortens.",
+    "zh": "时间松动。等待缩短。"
+  },
+  {
+    "en": "A thread of fate rewinds. One death is undone.",
+    "zh": "一缕命运回卷。一次死亡被撤销。"
+  },
+  {
+    "en": "Deployed Officers cannot teleport. You have a mission to complete!",
+    "zh": "外派的军官无法传送。你的任务尚未完成！"
+  },
+  {
+    "en": "In a Death Quest, you can only use your chosen consumable.",
+    "zh": "死亡试炼中，你只能使用选定的消耗品。"
+  },
+  {
+    "en": "Finished opening all cache items.",
+    "zh": "已开启所有藏匣物品。"
+  },
+  {
+    "en": "Not enough materials.",
+    "zh": "材料不足。"
+  },
+  {
+    "en": "That weapon is not sealed in the Cosmic Vault.",
+    "zh": "该武器未封存于宇宙宝库。"
+  },
+  {
+    "en": "That gear no longer exists.",
+    "zh": "该装备已不存在。"
+  },
+  {
+    "en": "Favorite outfit saved for this job.",
+    "zh": "已为该职业保存常用装束。"
+  },
+  {
+    "en": "Secondary favorite outfit saved for this job.",
+    "zh": "已为该职业保存备用装束。"
+  },
+  {
+    "en": "There are no other uncleansed barrier tiles.",
+    "zh": "没有其他未净化的屏障地块。"
+  },
+  {
+    "en": "Deployed Officers cannot teleport.  You have a mission to complete!",
+    "zh": "外派的军官无法传送。你的任务尚未完成！"
+  },
+  {
+    "en": "You are here to do a job.",
+    "zh": "你来此是为了完成工作。"
+  },
+  {
+    "en": "Reality snaps back into place. You don't have enough Reality to continue fighting.",
+    "zh": "现实骤然归位。你的现实不足以继续战斗。"
+  },
+  {
+    "en": "Hunt mode ended: this tile has already been cleansed.",
+    "zh": "狩猎模式结束：该地块已被净化。"
+  },
+  {
+    "en": "Hunt mode ended: you escaped.",
+    "zh": "狩猎模式结束：你已逃脱。"
+  },
+  {
+    "en": "Hunt mode ended: you died.",
+    "zh": "狩猎模式结束：你已死亡。"
+  },
+  {
+    "en": "Underpit error: missing gauntlet enemy definition.",
+    "zh": "坑底错误：缺少连战敌人定义。"
+  },
+  {
+    "en": "Twisted Arena error: enemy pool is empty.",
+    "zh": "扭曲竞技场错误：敌人池为空。"
+  },
+  {
+    "en": "Twisted Arena error: missing enemy definition.",
+    "zh": "扭曲竞技场错误：缺少敌人定义。"
+  },
+  {
+    "en": "Arena misconfigured: no enemy selected (or enemy not found).",
+    "zh": "竞技场配置错误：未选择敌人（或未找到敌人）。"
+  },
+  {
+    "en": "Not enough currency to start this fight.",
+    "zh": "货币不足，无法开始这场战斗。"
+  },
+  {
+    "en": "Arena error: fight failed to start. Entry fee refunded.",
+    "zh": "竞技场错误：战斗未能开始。入场费已退还。"
+  },
+  {
+    "en": "Owned tile encounter error: missing enemy definition.",
+    "zh": "自有地块遭遇错误：缺少敌人定义。"
+  },
+  {
+    "en": "Underpit error: gauntlet pool is empty.",
+    "zh": "坑底错误：连战池为空。"
+  },
+  {
+    "en": "Hollow's Journal buckles inward. A page that was not there before slips free.",
+    "zh": "《空洞日志》向内蜷曲。一页本不存在的纸滑落而出。"
+  },
+  {
+    "en": "A Hollow Page has been revealed.",
+    "zh": "一页空洞之页显现。"
+  },
+  {
+    "en": "Final Fanfare resounds. You gain 100 Reality.",
+    "zh": "终末号角回荡。你获得 100 点现实。"
+  },
+  {
+    "en": "Driver Picks the Music lays a Rail Road beneath your feet.",
+    "zh": "「司机选曲」在你脚下铺就一条铁轨。"
+  },
+  {
+    "en": "Vanity run reward: you gain 1 Planck Paver.",
+    "zh": "虚荣模式奖励：你获得 1 块普朗克铺石。"
+  },
+  {
+    "en": "Hunt mode is not unlocked yet.",
+    "zh": "狩猎模式尚未解锁。"
+  },
+  {
+    "en": "You can only hunt on normal world tiles.",
+    "zh": "只能在普通世界地块上狩猎。"
+  },
+  {
+    "en": "You cannot hunt on dungeon tiles.",
+    "zh": "无法在地牢地块上狩猎。"
+  },
+  {
+    "en": "This tile has no natural encounters.",
+    "zh": "该地块没有原生遭遇。"
+  },
+  {
+    "en": "An emissary returned with a Real Treaty. The document has been placed in your Stash.",
+    "zh": "一名使者带回了一份真实条约。文件已存入你的储物箱。"
+  },
+  {
+    "en": "Not enough Plancks.",
+    "zh": "普朗克不足。"
+  },
+  {
+    "en": "This tile must be cleansed before building.",
+    "zh": "建造前须先净化该地块。"
+  },
+  {
+    "en": "Switch to a Construction job to build here.",
+    "zh": "切换到建造职业才能在此施工。"
+  },
+  {
+    "en": "Work crews can only improve normal owned tiles.",
+    "zh": "施工队只能改良普通的自有地块。"
+  },
+  {
+    "en": "A project is already underway here.",
+    "zh": "此处已有工程在进行。"
+  },
+  {
+    "en": "This improvement is already present here.",
+    "zh": "此处已有该改良。"
+  },
+  {
+    "en": "You cannot start construction while in Officer Mode.",
+    "zh": "军官模式下无法开始建造。"
+  },
+  {
+    "en": "That improvement is already present here.",
+    "zh": "此处已有该改良。"
+  },
+  {
+    "en": "Not enough legitimacy to hire that work crew.",
+    "zh": "正当性不足，无法雇佣该施工队。"
+  },
+  {
+    "en": "Steelworks established. Blacksmiths now produce Steel Ingots.",
+    "zh": "炼钢厂已建成。铁匠开始产出钢锭。"
+  },
+  {
+    "en": "Farmers begin gathering rare flowers.",
+    "zh": "农夫开始采集稀有花材。"
+  },
+  {
+    "en": "Not enough golems to found a village.",
+    "zh": "魔像不足，无法建立村庄。"
+  },
+  {
+    "en": "Reality rejects the claim. No AP could be withdrawn from the Accountant pool.",
+    "zh": "现实拒绝了这次申领。会计池中无 AP 可供提取。"
+  },
+  {
+    "en": "Reality rejects the withdrawal. No AP could be withdrawn from the Accountant pool.",
+    "zh": "现实拒绝了这次提取。会计池中无 AP 可供提取。"
+  },
+  {
+    "en": "That withdrawal is too small to survive the Accounting fee.",
+    "zh": "该提取额过小，撑不过会计手续费。"
+  },
+  {
+    "en": "Become a Diplomat to imprint Diplomat Golems.",
+    "zh": "成为外交官才能铭印外交官魔像。"
+  },
+  {
+    "en": "Only a Tailor can dismantle golems.",
+    "zh": "只有裁缝能拆解魔像。"
+  },
+  {
+    "en": "Not enough combat golems for that many runs.",
+    "zh": "战斗魔像不足以支撑这么多轮次。"
+  },
+  {
+    "en": "A new friend has joined your home.",
+    "zh": "一位新朋友加入了你的家。"
+  },
+  {
+    "en": "They need a little more time before more scritches.",
+    "zh": "它还需要一点时间，才能再被挠挠。"
+  },
+  {
+    "en": "PLACEHOLDER: You found all three lake items. Return to Joel in Mirage.",
+    "zh": "占位文本：你已找齐三件湖中之物。回到幻境找乔尔。"
+  },
+  {
+    "en": "Not enough gold to target this contract.",
+    "zh": "金币不足，无法指定该合约。"
+  },
+  {
+    "en": "Not enough gold to reroll this contract.",
+    "zh": "金币不足，无法重掷该合约。"
+  },
+  {
+    "en": "Some equipped gear was removed.",
+    "zh": "部分已装备的物品被移除。"
+  },
+  {
+    "en": "Not a dungeon entrance.",
+    "zh": "这不是地牢入口。"
+  },
+  {
+    "en": "That exit is locked.",
+    "zh": "该出口已锁。"
+  },
+  {
+    "en": "That gate is locked.",
+    "zh": "该门已锁。"
+  },
+  {
+    "en": "Already catching up.",
+    "zh": "已在追赶进度。"
+  },
+  {
+    "en": "Reading Glasses protect you from minor corruption.",
+    "zh": "阅读眼镜能保护你免受轻微腐化。"
+  },
+  {
+    "en": "Original insured contract completed.",
+    "zh": "原始投保合约已完成。"
+  },
+  {
+    "en": "Unable to finance that voyage. Check your silver and fleet size.",
+    "zh": "无法为该航程出资。检查你的白银与舰队规模。"
+  },
+  {
+    "en": "That voyage is not ready to settle.",
+    "zh": "该航程尚未到结算之时。"
+  },
+  {
+    "en": "Filed. No payout.",
+    "zh": "已归档。无赔付。"
+  },
+  {
+    "en": "That gear is already sealed in the vault.",
+    "zh": "该装备已封存于宝库。"
+  },
+  {
+    "en": "That gear is too heavy for your heart.",
+    "zh": "该装备对你的心而言太重了。"
+  },
+  {
+    "en": "That item isn't in the vault.",
+    "zh": "该物品不在宝库中。"
+  },
+  {
+    "en": "That gear is currently held in Depth escrow. Reclaim it before withdrawing the vault copy.",
+    "zh": "该装备正托管于深度之中。须先将其赎回，才能取走宝库中的存件。"
+  },
+  {
+    "en": "That ultimate is already locked in.",
+    "zh": "该绝技已锁定。"
+  },
+  {
+    "en": "This temple's Cosmic Postbox already holds an item. Empty it first.",
+    "zh": "该神殿的宇宙信箱中已有物品。请先清空。"
+  },
+  {
+    "en": "Only a currently cleansed temple can receive a weapon rack.",
+    "zh": "只有当前已净化的神殿才能安置武器架。"
+  },
+  {
+    "en": "This temple already has an installed weapon imprint. Empty it first.",
+    "zh": "该神殿已装有武器铭印。请先清空。"
+  },
+  {
+    "en": "That weapon could not be found.",
+    "zh": "未找到该武器。"
+  },
+  {
+    "en": "You do not own that weapon.",
+    "zh": "你并不拥有该武器。"
+  },
+  {
+    "en": "That weapon must grant exactly one active weapon ability.",
+    "zh": "该武器必须恰好赋予一项主动武器技能。"
+  },
+  {
+    "en": "Land deeds are only sold at the Country Club.",
+    "zh": "地契只在乡村俱乐部出售。"
+  },
+  {
+    "en": "That tile does not exist.",
+    "zh": "该地块不存在。"
+  },
+  {
+    "en": "Country Club deed purchase failed: that tile is already owned.",
+    "zh": "乡村俱乐部地契购买失败：该地块已被拥有。"
+  },
+  {
+    "en": "Country Club deed purchase failed: not enough legitimacy.",
+    "zh": "乡村俱乐部地契购买失败：正当性不足。"
+  },
+  {
+    "en": "This property is not a casino.",
+    "zh": "此处产业并非赌场。"
+  },
+  {
+    "en": "Hotkey binding overrides require at least one input.",
+    "zh": "覆盖快捷键绑定至少需要一个输入。"
+  },
+  {
+    "en": "These memories cannot be reached until Rynn opens the way.",
+    "zh": "在琳恩打开通路之前，这些记忆无法抵达。"
+  },
+  {
+    "en": "Rynn must remember the path to these fragments first.",
+    "zh": "琳恩须先想起通往这些碎片的路。"
+  },
+  {
+    "en": "Return to Rynn and speak with her about A Paladin's Vow.",
+    "zh": "回到琳恩身边，与她谈起《圣骑士的誓约》。"
+  },
+  {
+    "en": "When she realizes something is missing, offer to find what she has forgotten.",
+    "zh": "当她察觉有东西缺失时，主动提出为她寻回被遗忘之物。"
+  },
+  {
+    "en": "Rynn will open the way to Fragments of a Vow.",
+    "zh": "琳恩将开启通往《誓约碎片》的路。"
+  },
+  {
+    "en": "Can't save during combat. Turn on offline combat in Catch-up to allow it.",
+    "zh": "战斗中无法保存。可在「追赶」中开启离线战斗以允许保存。"
+  },
+  {
+    "en": "Can't save during an Officer Mission.",
+    "zh": "军官任务期间无法保存。"
+  },
+  {
+    "en": "This game has no save slot.",
+    "zh": "此存档没有存档位。"
+  },
+  {
+    "en": "Tailor Golems cannot be Imprinted.",
+    "zh": "裁缝魔像无法被铭印。"
+  },
+  {
+    "en": "Unchecked, so not in your stats.",
+    "zh": "未勾选，因此不计入你的属性。"
+  },
+  {
+    "en": "You are Isolated, so golem bonuses are off.",
+    "zh": "你处于孤立状态，魔像加成失效。"
+  },
+  {
+    "en": "Golem bonuses are off in the Underpit.",
+    "zh": "坑底之中魔像加成失效。"
+  },
+  {
+    "en": "Golem bonuses are off in Real Mode.",
+    "zh": "真实模式下魔像加成失效。"
+  },
+  {
+    "en": "Flat stats, added before percentage boosts.",
+    "zh": "固定属性，在百分比增益之前结算。"
+  },
+  {
+    "en": "No kills recorded yet. Go bonk something and check back!",
+    "zh": "尚无击杀记录。去敲点什么，再回来看看！"
+  },
+  {
+    "en": "Top tiles by lifetime enemy kills this save.",
+    "zh": "本存档中累计击杀敌人最多的地块。"
+  },
+  {
+    "en": "Vanity points are stored outside normal save slots. Each combat job has its own separate Vanity balance.",
+    "zh": "虚荣点存放于常规存档位之外。每个战斗职业各有独立的虚荣余额。"
+  },
+  {
+    "en": "The totals above are cross-job summaries only. Spending should use the selected job's row below.",
+    "zh": "上方总计仅为跨职业汇总。消费请使用下方所选职业那一行。"
+  },
+  {
+    "en": "No Vanity points yet. Start a Vanity run, cleanse tiles, defeat Lurkers, then cash out from the title screen.",
+    "zh": "尚无虚荣点。开始一次虚荣旅程，净化地块，击倒潜伏者，再从标题画面结算提取。"
+  },
+  {
+    "en": "Cashing out awards Vanity points for this run's job, then permanently deletes the Vanity save slot.",
+    "zh": "结算提取会按本次旅程的职业发放虚荣点，随后永久删除该虚荣存档位。"
+  },
+  {
+    "en": "This run has no Vanity payout yet. You can still delete it from the save controls, but cashing out would award nothing.",
+    "zh": "本次旅程尚无虚荣收益。你仍可从存档控制中删除它，但结算提取不会得到任何东西。"
+  },
+  {
+    "en": "Buy cosmetic themes with job-specific Vanity points. Owned themes can be equipped across all saves.",
+    "zh": "用职业专属虚荣点购买外观主题。已拥有的主题可在所有存档中装备。"
+  },
+  {
+    "en": "Theme colors affect the interface globally. They do not change combat stats, saves, maps, items, or progression.",
+    "zh": "主题配色全局影响界面，不改变战斗属性、存档、地图、物品或进度。"
+  },
+  {
+    "en": "Container.mixin is deprecated, please use extensions.mixin instead.",
+    "zh": ""
+  },
+  {
+    "en": "Setting both a pivot and origin on a Container is not recommended. This can lead to unexpected behavior if not handled carefully.",
+    "zh": ""
+  },
+  {
+    "en": "Sprite.sourceBounds is deprecated, use visualBounds instead.",
+    "zh": ""
+  },
+  {
+    "en": "Application constructor options are deprecated, please use Application.init() instead.",
+    "zh": ""
+  },
+  {
+    "en": "Application.view is deprecated, please use Application.canvas instead.",
+    "zh": ""
+  },
+  {
+    "en": "Polygon.lastX is deprecated, please use Polygon.lastX instead.",
+    "zh": ""
+  },
+  {
+    "en": "Polygon.y is deprecated, please use Polygon.lastY instead.",
+    "zh": ""
+  },
+  {
+    "en": "Cinematic thumbnails could not be decoded.",
+    "zh": "过场缩略图无法解码。"
+  },
+  {
+    "en": "Some cinematic thumbnails could not be loaded.",
+    "zh": "部分过场缩略图无法载入。"
+  },
+  {
+    "en": "Death Quest: only your chosen consumable is usable.",
+    "zh": "死亡试炼：只能使用你选定的消耗品。"
+  },
+  {
+    "en": "Uncleansed. Some things require more than violence.",
+    "zh": "未净化。有些东西并非暴力所能解决。"
+  },
+  {
+    "en": "Requires something Real. Real items are not consumed, unless they are an ingredient.",
+    "zh": "需要一个真实之物。真实物品不会被消耗，除非作为材料。"
+  },
+  {
+    "en": "Need more specialized golems.",
+    "zh": "需要更多专精魔像。"
+  },
+  {
+    "en": "Missing special tagged materials.",
+    "zh": "缺少带特殊标记的材料。"
+  },
+  {
+    "en": "Replaces your current road immediately.",
+    "zh": "立即替换你当前的道路。"
+  },
+  {
+    "en": "Find seeds by exploring, trading, or completing jobs, then come back here to plant them.",
+    "zh": "通过探索、交易或完成任务获得种子，再回到此处播种。"
+  },
+  {
+    "en": "Build roads here with a Construction job to move even faster.",
+    "zh": "派建造职业在此修路，行进将更快。"
+  },
+  {
+    "en": "This tile can support roads and other structures once you send a Construction job here.",
+    "zh": "派出建造职业之后，该地块便可承载道路与其他建筑。"
+  },
+  {
+    "en": "Use City Districts.",
+    "zh": "请使用城区。"
+  },
+  {
+    "en": "Movement is disabled on dungeon tiles.",
+    "zh": "地牢地块上无法移动。"
+  },
+  {
+    "en": "No weapon-granted active ability.",
+    "zh": "该武器未赋予主动技能。"
+  }
+]

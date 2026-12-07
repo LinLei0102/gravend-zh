@@ -1,0 +1,20 @@
+id: wolfRibVestBuff
+label: Wolf Ribs
+description: "STA is multiplied twentyfold. You feel unstoppable."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: "🐺"
+
+onApply:
+  - action: scaleStats
+    stat: sta
+    factor: 20
+  - action: log
+    text: "Your lungs widen. Your heart hits like a drum. You feel monstrous."
+
+onExpire:
+  - action: restoreStats
+    stat: sta
+  - action: log
+    text: "Your lungs return to normal. The monstrous feeling fades."

@@ -1,0 +1,6 @@
+id: dirtySneakers
+name: 肮脏的运动鞋
+description: 所有穿着时髦运动鞋的其他孩子们，你们最好快跑，最好快跑……
+combatMods:
+  extraAttacks:
+    label: 双脚踢击

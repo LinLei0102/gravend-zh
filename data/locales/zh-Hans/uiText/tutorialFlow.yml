@@ -1,0 +1,54 @@
+map:
+  mapAlt: 一张残破的羊皮纸地图，标着从起始原野出发的大致方向
+  title: 一场胜利，还是一次处决？
+  intro: 史莱姆坍缩成一团。它的残骸在草丛中冒泡嘶嘶作响，留下一片残破的羊皮纸，陷在残留物中。
+  mapDescription: 这是一张粗糙的地图，或者说是一张地图的残骸。四个方向被匆忙地标记出来。其中一个方向完全缺失了。
+  directions:
+    north:
+      label: 北
+      description: 一座安静的小镇。最有可能找到答案的地方。
+    south:
+      label: 南
+      description: 一片波光粼粼的湖泊，静止而倒映着天空。
+    west:
+      label: 西
+      description: 茂密的森林。浓密得足以吞噬光线。
+    east:
+      label: 东
+      description: 被撕掉了。原本在那里的东西已经不见了。
+  residue: 史莱姆的核心在你手中多停留了一会儿。温暖。熟悉。
+  warning: 你本该像那样结束。但你没有。
+  lookForWeapon: 寻找武器
+look:
+  stickAlt: 碎裂的木棍
+  foundStick: 你拨开草丛，发现一根断棍深插在土壤中。
+  familiar: 它看起来太熟悉了。就像你曾经握过它一样。
+  supposedToMelt: 你本该像其他人一样，融入泥土之中。
+  supposedToTwist: 或者像史莱姆一样，变得扭曲而腐烂地归来。
+  stillHere: 但你还在这里。
+  takeStick: 拿起木棍，开始你的旅程
+firstFight:
+  title: 你本应安息
+  slimeApproachesBeforeEmphasis: 一只史莱姆颤抖着靠近。并非是饥饿。只是……
+  slimeApproachesEmphasis: 熟悉
+  instinctsTemplate: 你抓住了你身为 {jobName} 的本能。老习惯。也许你本来就带着它们，也许是原野把它们还给了你。
+  appearsTemplate: 一只 {enemyName} 出现了！
+  xpGainTemplate: +{xp} 经验值
+  defeated: 你被击败了！正在原野中复活……
+  victoryButton: “它留下了些什么。也许它还记得你。”
+jobIntro:
+  title: 择其所存
+  bodyBeforeEmphasis: 你不记得自己是谁。
+  bodyEmphasis: 但原野记得。
+  bodyAfterEmphasis: 此职业决定你的属性成长，以及你尚存的能力。
+  templeWarning: 你无法更改它，除非你抵达一座圣殿。你可还记得圣殿在何处？
+  templeDonation: 你将能够将你的诸多经历奉献给圣殿，并重新习得。
+jobChoice:
+  chosen: 已选择
+  remembered: 已忆起
+  rememberedSelf: 忆起之我
+  noJobSelected: 未选择职业
+  carryForward: 携此自我前行
+  trait: 特性
+  memory: 记忆
+  artworkAltTemplate: "{jobName} 艺术图"

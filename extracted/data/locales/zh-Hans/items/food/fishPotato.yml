@@ -1,0 +1,6 @@
+id: fishPotato
+name: 鱼薯杂烩
+description: 一种鱼和土豆的可疑组合。恢复 1,000,000 点生命值，并施加极致的“饱足”增益。
+use:
+- null
+- message: 吃了鱼薯杂烩后，你感到终极的饱足。真正地饱足……

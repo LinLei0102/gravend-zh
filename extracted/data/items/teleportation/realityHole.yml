@@ -1,0 +1,12 @@
+id: realityHole
+name: "Reality Hole"
+description: "Teleports you to the Hole in Reality.  Does not work in Dungeons."
+category: consumable
+basePrice: 1200000
+tags:
+  - teleport
+use:
+  - action: escapeEncounter
+  - action: teleportTo
+    coord: "-4,-7"
+    allowTeleportIntoDungeon: true

@@ -1,0 +1,310 @@
+[
+  {
+    "en": "Begin Mission",
+    "zh": "开始任务"
+  },
+  {
+    "en": "Begin Puzzle",
+    "zh": "开始解谜"
+  },
+  {
+    "en": "Begin a Different Choice",
+    "zh": "开始另一个选择"
+  },
+  {
+    "en": "Berserker Golems",
+    "zh": "狂战士魔像"
+  },
+  {
+    "en": "Berserker missing-HP scaling (no armor restriction).",
+    "zh": "狂战士按已损失生命值提升强度（无护甲限制）。"
+  },
+  {
+    "en": "Best",
+    "zh": "最佳"
+  },
+  {
+    "en": "Best depth",
+    "zh": "最佳深度"
+  },
+  {
+    "en": "Bet Type",
+    "zh": "下注类型"
+  },
+  {
+    "en": "Bet:",
+    "zh": "下注："
+  },
+  {
+    "en": "Between the Covers",
+    "zh": "书页之间"
+  },
+  {
+    "en": "Bitter Cold",
+    "zh": "刺骨严寒"
+  },
+  {
+    "en": "Blacksmithing",
+    "zh": "锻造"
+  },
+  {
+    "en": "Blacksmiths",
+    "zh": "铁匠"
+  },
+  {
+    "en": "Blank Golems:",
+    "zh": "空白魔像："
+  },
+  {
+    "en": "Blank Scrolls",
+    "zh": "空白卷轴"
+  },
+  {
+    "en": "Blanks after imprint",
+    "zh": "铭印后的空白"
+  },
+  {
+    "en": "Blanks:",
+    "zh": "空白："
+  },
+  {
+    "en": "Bleeding Edge",
+    "zh": "锋刃见血"
+  },
+  {
+    "en": "Blessings",
+    "zh": "祝福"
+  },
+  {
+    "en": "Blinding Glare",
+    "zh": "刺目闪光"
+  },
+  {
+    "en": "Blocked",
+    "zh": "已阻挡"
+  },
+  {
+    "en": "Blood Forge",
+    "zh": "鲜血熔炉"
+  },
+  {
+    "en": "Body",
+    "zh": "身体"
+  },
+  {
+    "en": "Combat timing:",
+    "zh": "战斗节奏："
+  },
+  {
+    "en": "Combat will use normal simulation while these effects are active.",
+    "zh": "这些效果生效期间，战斗仍按正常模拟进行。"
+  },
+  {
+    "en": "Combat-only ability, will not be useable from this armory.",
+    "zh": "仅限战斗中使用的能力，无法从本军械库启用。"
+  },
+  {
+    "en": "Come-Out roll",
+    "zh": "开局掷骰"
+  },
+  {
+    "en": "Coming Soon",
+    "zh": "敬请期待"
+  },
+  {
+    "en": "Command Tower",
+    "zh": "指挥塔"
+  },
+  {
+    "en": "Commons",
+    "zh": "公共厅"
+  },
+  {
+    "en": "Communal Hearths",
+    "zh": "共用火塘"
+  },
+  {
+    "en": "Companions",
+    "zh": "同伴"
+  },
+  {
+    "en": "Compare stats",
+    "zh": "对比属性"
+  },
+  {
+    "en": "Compass",
+    "zh": "指南针"
+  },
+  {
+    "en": "Complete",
+    "zh": "完成"
+  },
+  {
+    "en": "Complete ✓",
+    "zh": "完成 ✓"
+  },
+  {
+    "en": "Complete: Choose a Job",
+    "zh": "完成：选择职业"
+  },
+  {
+    "en": "Complete: Defeat Lurker",
+    "zh": "完成：击败潜伏者"
+  },
+  {
+    "en": "Complete: Found a Stick",
+    "zh": "完成：找到一根木棍"
+  },
+  {
+    "en": "Complete: Found a Town",
+    "zh": "完成：找到一座城镇"
+  },
+  {
+    "en": "Complete: Kill Monsters",
+    "zh": "完成：击杀怪物"
+  },
+  {
+    "en": "Complete: Tutorial Quest",
+    "zh": "完成：新手任务"
+  },
+  {
+    "en": "Completed",
+    "zh": "已完成"
+  },
+  {
+    "en": "Composite",
+    "zh": "复合"
+  },
+  {
+    "en": "Compress Coolant Cells",
+    "zh": "压缩冷却电池"
+  },
+  {
+    "en": "Compress Giga Potions",
+    "zh": "压缩超大型药水"
+  },
+  {
+    "en": "Compress Grenades",
+    "zh": "压缩手雷"
+  },
+  {
+    "en": "Compress Healing Potions",
+    "zh": "压缩治疗药水"
+  },
+  {
+    "en": "Compress Length → Ontologist's Mind",
+    "zh": "压缩长度 → 本体学家的心智"
+  },
+  {
+    "en": "Compress Mega Potions",
+    "zh": "压缩大型药水"
+  },
+  {
+    "en": "Compress Real Stone → Mind of the Hare",
+    "zh": "压缩真实之石 → 野兔之心"
+  },
+  {
+    "en": "Compress Reinforced Concrete",
+    "zh": "压缩钢筋混凝土"
+  },
+  {
+    "en": "Compress Steel Ingots",
+    "zh": "压缩钢锭"
+  },
+  {
+    "en": "Compress Steel Plates",
+    "zh": "压缩钢板"
+  },
+  {
+    "en": "Compress Stone Blocks",
+    "zh": "压缩石块"
+  },
+  {
+    "en": "Compress Trout",
+    "zh": "压缩鳟鱼"
+  },
+  {
+    "en": "Compress matter into useful forms.",
+    "zh": "将物质压缩成有用的形态。"
+  },
+  {
+    "en": "Compression Pattern",
+    "zh": "压缩图样"
+  },
+  {
+    "en": "Compressor",
+    "zh": "压缩机"
+  },
+  {
+    "en": "Concrete Mixer",
+    "zh": "混凝土搅拌机"
+  },
+  {
+    "en": "Confirm Job",
+    "zh": "确认职业"
+  },
+  {
+    "en": "Confirm Recalibration",
+    "zh": "确认重校准"
+  },
+  {
+    "en": "That room’s sat on your mind long enough. Here, something to keep the pressure in.",
+    "zh": "那间屋子在你心里压得够久了。来，拿点东西，帮你把那股劲儿兜住。"
+  },
+  {
+    "en": "Hopefully those help a bit.  Give you something to listen to, at least.",
+    "zh": "希望这些能帮你一点。  至少能让你有点东西听听。"
+  },
+  {
+    "en": "If you’re still going back in, I can’t help you.",
+    "zh": "你要是还打算再进去，那我帮不了你。"
+  },
+  {
+    "en": "I'm going to go ahead and give you these socks.  Someone was bound to.  You can call them slippers if that makes you feel better.",
+    "zh": "我就先把这双袜子给你吧。  总得有人给。  你要是觉得好受点，叫它拖鞋也行。"
+  },
+  {
+    "en": "That’s it. That’s the payout.",
+    "zh": "就这些。这就是全部报酬。"
+  },
+  {
+    "en": "Maybe you can find some use for it.",
+    "zh": "也许你能拿它派上点用场。"
+  },
+  {
+    "en": "Dream Hill, eh? Inverted mound full of ants.",
+    "zh": "梦丘，是吧？一座倒扣的土堆，里面全是蚂蚁。"
+  },
+  {
+    "en": "Five clears gets you paid first. You're not there yet.",
+    "zh": "先通关五次才给你结账。你还差点。"
+  },
+  {
+    "en": "You’ve cleared Dream Hill at least five times.",
+    "zh": "你至少通关梦丘五次了。"
+  },
+  {
+    "en": "First bounty’s paid. Next mark is twenty-five clears.",
+    "zh": "第一笔赏金已付。下一个门槛是二十五次通关。"
+  },
+  {
+    "en": "Past that, you start dreaming in mandibles.",
+    "zh": "过了那关，你做梦都是大颚。"
+  },
+  {
+    "en": "Twenty-five clears. Ants don’t scare you anymore.",
+    "zh": "二十五次通关。蚂蚁已经吓不到你了。"
+  },
+  {
+    "en": "Claim your 25-clear bounty while you’re still you.",
+    "zh": "趁你还是你自己，把这二十五次的赏金领了。"
+  },
+  {
+    "en": "Second bounty’s paid. Next mark is one hundred clears.",
+    "zh": "第二笔赏金已付。下一个门槛是一百次通关。"
+  },
+  {
+    "en": "Don’t ask what I think that says about you.",
+    "zh": "别问我这说明你成了什么样的人。"
+  }
+]

@@ -1,0 +1,6 @@
+id: assassinRegaliaMainGauche
+name: 刺客盛装左手刃
+description: 因为你不能用盾牌捅人。
+combatMods:
+  extraAttacks:
+    label: 副手打击

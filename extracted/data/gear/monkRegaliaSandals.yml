@@ -1,0 +1,14 @@
+id: monkRegaliaSandals
+name: Monk Regalia Sandals
+heartWeight: 18
+slot: legs
+description: As long as you're not wearing socks with these, you're doing great.
+allowedJobs:
+  - Monk
+statBonus:
+  sta: 10
+  def: 2000
+setId: monkRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

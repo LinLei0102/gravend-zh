@@ -1,0 +1,9 @@
+id: emptyBlackHoleHunger
+label: 黑洞饥饿
+description: 你装备的物品被吞噬，直到饥饿结束。
+onApply:
+- text: ':milky_way: 你的装备落入一个微小的黑洞。'
+- null
+onExpire:
+- null
+- text: ':milky_way: 事件视界把你的装备还了回来。'

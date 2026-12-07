@@ -1,0 +1,7 @@
+id: license
+name: License
+description: "A License to remember.  On use, allows you to choose a Perk to make permanent."
+category: consumable
+basePrice: 0
+use:
+  - action: openLicenseModal

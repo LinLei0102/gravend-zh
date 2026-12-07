@@ -1,0 +1,11 @@
+id: realTribute
+name: 真·贡礼
+description: 来自某人某处的一份真实而相当奢华的外交赠礼。
+category: consumable
+basePrice: 0
+tags:
+- real
+use:
+- action: gainReality
+  amount: 1000000000
+  message: 这份礼物不可思议的意义化为了现实。（+1,000,000,000 现实）

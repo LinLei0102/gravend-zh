@@ -1,0 +1,13 @@
+id: thiefRegaliaTrousers
+name: Thief Regalia Jeans
+heartWeight: 18
+slot: legs
+description: The bottoms of your pants legs are touching the ground.  Don't step in a puddle.
+allowedJobs:
+  - Thief
+statBonus:
+  def: 2000
+setId: thiefRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

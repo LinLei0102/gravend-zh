@@ -1,0 +1,16 @@
+id: chitinTorchWitchHunter
+name: Chitin Fungal Torch
+heartWeight: 8
+slot: weapon
+description: You can see the light of your own hypocrisy.
+allowedJobs:
+  - WitchHunter
+statBonus:
+  mdef: 50
+  str: 17
+grantsAbilities:
+  - igniteEnemy
+setId: mycelialSeizureSet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

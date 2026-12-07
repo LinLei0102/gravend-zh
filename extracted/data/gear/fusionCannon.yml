@@ -1,0 +1,8 @@
+id: fusionCannon
+name: Fusion Cannon
+heartWeight: 90
+slot: weapon
+description: >-
+  A brutal relic that turns a single target into a statistic.
+grantsAbilities:
+  - fusionCannon

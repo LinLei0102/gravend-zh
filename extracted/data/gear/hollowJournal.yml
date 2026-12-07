@@ -1,0 +1,10 @@
+id: hollowJournal
+name: Hollow's Journal
+heartWeight: 18
+slot: accessory
+description: You can't open it, but even if you could, you wouldn't be able to read it.  Maybe you should be grateful for that.  Enemy passive abilities have a 50% chance to fail.
+cosmicEffects:
+  - vaultSpecial
+grants:
+  - enemyPassiveFailChance
+  - { tag: hollowPageDrops, when: equipped }

@@ -1,0 +1,9 @@
+id: monkSetBonus
+onExpire:
+- null
+- text: 你走神了一瞬间。
+onApply:
+- null
+- text: 呼吸趋于平稳，重心愈发稳固。
+description: 穿戴全套武僧盛装时，耐力提升三倍。
+label: 纪律之魂

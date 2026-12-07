@@ -1,0 +1,81 @@
+topics:
+  - id: questOffer:lowPriestKillStranger
+    label: "A Strange Contract"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 7, y: 7 }
+          - name: jobIs
+            args: { job: "Assassin" }
+          - name: questNotActive
+            args: { id: lowPriestKillStranger, type: side }
+          - name: questNotCompleted
+            args: { id: lowPriestKillStranger, type: side }
+
+  - id: questAction:lowPriestKillStranger_attempt
+    label: "Try to Kill Him"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: lowPriestKillStranger, type: side }
+          - name: questStageNotComplete
+            args: { id: lowPriestKillStranger, stageId: killLowPriest }
+
+          - name: flagFalse
+            args: { id: stranger.killAttempt.06 }
+
+  - id: questAction:lowPriestKillStranger_seventh
+    label: "Try Again"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: lowPriestKillStranger, type: side }
+          - name: questStageNotComplete
+            args: { id: lowPriestKillStranger, stageId: killLowPriest }
+          - name: flagTrue
+            args: { id: stranger.killAttempt.06 }
+
+  - id: questAction:killLowPriest
+    label: "Kill the Low Priest"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 7, y: 7 }
+          - name: questActive
+            args: { id: lowPriestKillStranger, type: side }
+          - name: questStageComplete
+            args: { id: lowPriestKillStranger, stageId: attemptStranger }
+          - name: questStageNotComplete
+            args: { id: lowPriestKillStranger, stageId: killLowPriest }
+
+  - id: questTurnIn:lowPriestKillStranger
+    label: "Report Back"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: lowPriestKillStranger, type: side }
+          - name: questStageComplete
+            args: { id: lowPriestKillStranger, stageId: killLowPriest }
+          - name: questStageNotComplete
+            args: { id: lowPriestKillStranger, stageId: reportBack }

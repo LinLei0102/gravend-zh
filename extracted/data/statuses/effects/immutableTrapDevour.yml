@@ -1,0 +1,14 @@
+id: immutableTrapDevour
+label: Inventoried
+description: "Everything you carry is catalogued and kept. You'll get it back in time."
+duration: 15
+isPositive: true
+icon: "¿"
+onApply:
+  - action: log
+    text: "¿ Everything you carry is catalogued and taken into keeping."
+  - action: devourAllGear
+onExpire:
+  - action: restoreDevouredGear
+  - action: log
+    text: "¿ Your gear is returned, exactly as it was."

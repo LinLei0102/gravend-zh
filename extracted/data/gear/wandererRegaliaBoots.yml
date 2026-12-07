@@ -1,0 +1,14 @@
+id: wandererRegaliaBoots
+name: Wanderer Regalia Boots
+heartWeight: 18
+slot: accessory
+description: Boots that never quite seem to wear out, no matter how far you go.
+allowedJobs:
+  - Wanderer
+statBonus:
+  str: 100
+  def: 2000
+setId: wandererRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

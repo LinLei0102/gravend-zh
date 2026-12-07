@@ -1,0 +1,13 @@
+topics:
+  - id: hollowPage6:scarecrow
+    label: "The Sixth Page"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+
+          - name: inventoryAtLeast
+            args: { item: hollowPage6, count: 1 }

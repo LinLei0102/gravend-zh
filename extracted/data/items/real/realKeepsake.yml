@@ -1,0 +1,11 @@
+id: realKeepsake
+name: Real Keepsake
+description: "A Real, but very simple object gifted to an emissary, from someone, somewhere."
+category: consumable
+basePrice: 0
+tags:
+  - real
+use:
+  - action: gainReality
+    amount: 100000
+    message: "The gift's impossible significance becomes Reality. (+100,000 Reality)"

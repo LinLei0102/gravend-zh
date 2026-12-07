@@ -1,0 +1,22 @@
+name: 凯恩镇
+description: '一座由毛虫和其他昆虫居住的小镇。它们看起来相当友好。
+
+  到处都有标志，宣传着这里制造的武器。'
+exits:
+  South:
+    unlockedLabel: 前往外围屏障
+  East:
+    unlockedLabel: 前往普朗克空间
+  North:
+    unlockedLabel: 前往营地
+  West:
+    unlockedLabel: 前往凯恩镇以西
+shops:
+- name: 哀悼的记忆
+- name: 铀压厂
+  offers:
+  - name: 压制燃料棒
+    description: 1 铀 → 100 燃料棒
+npcs:
+- name: 阿尼
+- name: 强尼

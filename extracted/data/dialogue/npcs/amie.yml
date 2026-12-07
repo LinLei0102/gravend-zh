@@ -1,0 +1,979 @@
+npcId: amie
+entries:
+  - topicId: background
+    text: |
+      Amie startles when she sees you.
+
+      Her antennae twitch toward the empty space on the bench.
+
+      "It was here," she says quietly.
+
+      She looks down at her hands.
+
+      "I only turned away for a moment."
+
+      "Please leave me to my work."
+    condition:
+      name: flagTrue
+      args: { id: perk.secondHeart.cruelAmieClaimed }
+  - topicId: background
+    text: |
+      "Hi, I'm Amie. Welcome to Kem!"
+
+  - topicId: power:rumors
+    text: |
+      Amie’s antennae twitch at the word power, then fall still.
+
+      "It hardly matters now," she says quietly.
+
+      She stares past you, toward the workbench.
+
+      "I was so close."
+
+      "Now I’m not even sure what I was building for."
+    condition:
+      name: flagTrue
+      args: { id: perk.secondHeart.cruelAmieClaimed }
+  - topicId: power:rumors
+    text: |
+      Amie’s antennae perk up as you mention power.
+
+      "Power’s been tricky since the Barrier went down," she says, clicking her mandibles thoughtfully.
+
+      "You might have some experience with things like a wood-burning generator, right?"
+
+      "Or a hydroelectric setup, if you’re near a river, though you would need an engineer with gills for that. Or maybe a set of Borrowed Lungs."
+
+      She mutters to herself for a moment about the flow of water and the seasonal changes.
+
+  - topicId: steel:rumors
+    text: |
+      Amie’s antennae tilt toward the yard beyond the town square.
+
+      "Armor’s what we make here in Kem," she says, proudly.
+
+      The silence of the place feels heavy, and oppressive.
+
+      "What we used to make," she continues, voice dropping, "for the war."
+
+      She glances around, as if expecting someone to overhear.
+
+      "But without steel, we can’t make armor anymore. Not properly."
+
+      "The knowledge was lost when the barrier went down," she says, sadly.
+
+      "And the River Queen won't trade with us."
+
+  - topicId: questOffer:steelWorksKem
+    text: |
+      Amie’s antennae curl inward.
+
+      "Steel is above my pay grade," she says, quietly.
+
+      "If you’ve got the River Queen’s ear… ask her what she remembers."
+    acceptButtonText: "Ask about steel"
+    effect:
+      - name: addQuest
+        args: { id: steelWorks }
+      - name: revealQuestStage
+        args: { id: steelWorks, stageId: speakToQueen }
+      - name: addStepLog
+        args:
+          msg: "Amie pointed you toward the River Queen in Mist."
+      - name: closeDialogue
+
+  - topicId: quest:steelWorks
+    text: |
+      Amie watches the silent yard like it might start moving again if she stares hard enough.
+
+      "If the Queen remembers steel… then maybe the war-towns can pretend they're towns again."
+
+  - topicId: questTurnIn:steelWorksKem
+    text: |
+      Amie stares at you for a long moment.
+
+      Then her antennae quivers small and involuntary.
+
+      "You… did it?"
+
+      She looks past you toward the silent yard, like she expects the presses to wake on command.
+
+      "Steel," she says, reverent. "Real steel. Well, real enough for us."
+
+      The reverence fades into something sharper.
+
+      "But the furnaces are still dark."
+
+      "Steel is only half the throat," she murmurs.
+
+      "We still need power."
+    acceptButtonText: "Tell her steel is back"
+    effect:
+      - name: completeQuestStage
+        args: { id: steelWorks, stageId: returnToTowns }
+      - name: completeQuest
+        args: { id: steelWorks }
+      - name: closeDialogue
+
+  - topicId: questOffer:powerPlantBlueprint
+    text: |
+      Amie looks up as you approach, already mid-thought, mandibles clicking softly as if she’s chewing on an idea.
+
+      "How familiar are you with zero-point energy derived from the residual interference patterns of an impenetrable metaphysical barrier?"
+
+      Her antennae freeze.
+
+      "No, don’t answer that.  We know it was illegal, but they had so much excess, right?"
+
+      One antenna twitches, tasting the air. The other curls, impatient.
+
+      "When the Barrier went up, all that leftover potential got scraped off the world."
+
+      She drums her fingers on the table in a rapid, uneven rhythm.
+
+      "Pressure, motion, intent. All that force, nowhere to go."
+
+      "And they kept sending us more orders for armor, always more advanced designs."
+
+      A dry, rasping sound escapes her. Laughter, maybe.
+
+      "Well we can't make power armor without power, can we?"
+
+      Her antennae sway now, tracing invisible currents.
+
+      "Regardless, two lifetimes ago the barrier goes down, and our power plants all just… quit."
+
+      She pauses, searching for a better word.
+
+      "But they send us more orders, and we can't feed the larvae without fulfilling them."
+
+      She sketches a looping shape in the air, like a cocoon.
+
+      "But I've got an idea.  I just need someone to help me gather the materials."
+
+      She finally stills and looks directly at you, compound eyes unblinking.
+
+    acceptButtonText: "Go on…"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questNotActive
+            args: { id: powerPlantBlueprint, type: side }
+          - name: questNotCompleted
+            args: { id: powerPlantBlueprint, type: side }
+          - name: flagFalse
+            args: { id: amie.powerPlantIntroSeen }
+    effect:
+      - name: setFlag
+        args: { id: amie.powerPlantIntroSeen, value: true }
+  - topicId: questOffer:powerPlantBlueprint
+    text: |
+      "So here's the plan," Amie says, spreading a series of rough sketches across the table.
+
+      "We build a new power plant, one that can draw energy from the power of matter itself."
+
+      She points to a list of materials scrawled in the margin.
+
+      "Most of this stuff is pretty basic, but Steel Plates and Coolant Cells might be tricky."
+
+      She meets your gaze steadily.
+
+      "Especially because Steel is a lost memory here in Kem.  The Coolant Cells though, I've heard you can extract from Nuclear Trolls."
+
+      She looks to the South.  
+
+      "You might be able to find some down near the old power plant ruins, unfortunately without the Memory of Steel, those ruins don't really exist."
+
+      "Anyway," she continues, "if you can gather all this stuff for me, I'll give you the blueprint for the plant."
+
+    acceptButtonText: "Accept: Power for the Town"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questNotActive
+            args: { id: powerPlantBlueprint, type: side }
+          - name: questNotCompleted
+            args: { id: powerPlantBlueprint, type: side }
+          - name: flagTrue
+            args: { id: amie.powerPlantIntroSeen }
+    effect:
+      - name: addQuest
+        args: { id: powerPlantBlueprint }
+      - name: addStepLog
+        args: { msg: "Accepted quest: Power for the Town (Blueprint)." }
+      - name: closeDialogue
+
+  - topicId: quest:powerPlantBlueprint
+    text: |
+      "No shortcuts," Amie says.
+
+      "A power plant is just a promise until it has weight."
+
+      "Bring me what I asked for. Then we talk diagrams."
+    condition:
+      name: questActive
+      args: { id: powerPlantBlueprint, type: side }
+
+  - topicId: questTurnIn:powerPlantBlueprint
+    text: |
+      "I realized something," Amie says, her antennae twitching.
+
+      "There's not a very good reason for you to go out and gather materials..."
+
+      "For something you can't even use yourself."
+
+      "Take the blueprint.  You can build it if you want, but I don't need the materials."
+
+      She seems to be thinking about something else, and her antennae droop.
+
+      "Sometimes you think there's a reason for something, a reason to do something."
+
+      "A reason to stay somewhere."
+
+      "But there isn't."
+
+      "I digress, for some reason I was thinking about the past, and the past should stay where it is."
+
+    acceptButtonText: "Accept the Design"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: -5 }
+          - name: questActive
+            args: { id: powerPlantBlueprint, type: side }
+          - name: flagTrue
+            args: { id: perk.impossibleLogistics }
+    effect:
+      - name: setFlag
+        args: { id: construction.powerPlant.unlocked, value: true }
+
+      - name: completeQuestStage
+        args: { id: powerPlantBlueprint, stageId: deliverMaterials }
+      - name: completeQuest
+        args: { id: powerPlantBlueprint }
+
+      - name: addStepLog
+        args: { msg: "Unlocked blueprint: Power Plant." }
+      - name: closeDialogue
+
+  - topicId: questTurnIn:powerPlantBlueprint
+    text: |
+      You lay out the materials before Amie, who inspects each item with meticulous care.
+
+      After a long moment, she nods, satisfied.
+
+      "Excellent work," she says, a smile touching her mandibles.
+
+      She offers you a folded blueprint, its lines precise and promising.
+
+    acceptButtonText: "Accept the Design"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: -5 }
+          - name: questActive
+            args: { id: powerPlantBlueprint, type: side }
+          - name: flagFalse
+            args: { id: perk.impossibleLogistics }
+          - name: inventoryAllAtLeast
+            args:
+              items:
+                - { item: stone, count: 15000 }
+                - { item: ironIngot, count: 8000 }
+                - { item: copperWire, count: 500 }
+                - { item: goldWire, count: 200 }
+                - { item: circuitBoard, count: 250 }
+                - { item: steelPlate, count: 2000 }
+                - { item: reinforcedConcrete, count: 1500 }
+                - { item: coolantCell, count: 100 }
+    effect:
+      - name: setFlag
+        args: { id: construction.powerPlant.unlocked, value: true }
+
+      - name: completeQuestStage
+        args: { id: powerPlantBlueprint, stageId: deliverMaterials }
+      - name: completeQuest
+        args: { id: powerPlantBlueprint }
+
+      - name: addStepLog
+        args: { msg: "Unlocked blueprint: Power Plant." }
+      - name: closeDialogue
+
+  - topicId: powerPlant:reactorFuel
+    text: |
+      Amie’s antennae droop the instant you mention uranium.
+
+      "No. No no no."
+
+      She rubs at one forearm with the other, like something under her shell is itching again.
+
+      "You can’t just *burn* raw uranium. That’s how you get heat, radiation sickness, and a very memorable crater."
+
+      One antenna perks up.
+
+      "What you need is refinement. Alignment. Containment."
+
+      She makes a small rolling motion with her fingers.
+
+      "Fuel rods. Proper ones. Balanced geometry, neutron moderation, casing that won’t shear when the field starts to hum."
+
+      She clicks her mandibles once, decisive.
+
+      "Arnie handles that, I miss him sometimes, I really do but it wasn't meant to be."
+
+      "Kern still has the presses. Conversion furnaces. The tools for turning heavy stone into something polite."
+
+      "Or something incredibly impolite, when the orders come down.  But we all craft what we must."
+
+      Her antennae angle toward the north, sharp and certain.
+
+      "Talk to him. Tell him I sent you."
+
+      She pauses, then adds:
+
+      "And tell him I miss him.  No, wait, no you don't need to mention me. Just ask for fuel rods."
+
+  - topicId: powerPlant:deliverLetter_vow
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: powerPlantFuelRods.letterHandedToAmie.vow }
+          - name: inventoryAtLeast
+            args: { item: arnieLetter_vow, count: 1 }
+
+    text: |
+      "He wrote me a letter himself," Amie says softly.
+
+      Her antennae go still, as if the paper itself is loud.
+
+      "…Alright," she says quietly.
+
+      "Let me see it."
+    acceptButtonText: "Hand her the letter"
+    effect:
+      - name: removeItem
+        args: { item: arnieLetter_vow, count: 1 }
+
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.letterHandedToAmie.mall }
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.letterHandedToAmie.plain }
+      - name: setFlag
+        args: { id: powerPlantFuelRods.letterHandedToAmie.vow, value: true }
+
+      - name: addStepLog
+        args: { msg: "You handed Arnie’s letter to Amie." }
+  - topicId: powerPlant:deliverLetter_vow
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: powerPlantFuelRods.letterHandedToAmie.vow }
+          - name: questActive
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questNotCompleted
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questStageNotComplete
+            args: { id: powerPlantFuelRods, stageId: returnReplyToArnie }
+          - name: inventoryLessThan
+            args: { item: amieReplyLetter, count: 1 }
+
+    text: |
+      The silence that follows is clean. Surgical.
+
+      "Of course he did it like this," she murmurs.
+
+      She folds the paper with care, like returning a blade to its sheath.
+
+      "Tell him…"
+
+      She stops, recalculating.
+
+      "No. I’ll write it."
+    acceptButtonText: "Let her write a reply"
+    effect:
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.deliveredLetter.mall }
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.deliveredLetter.plain }
+      - name: setFlag
+        args: { id: powerPlantFuelRods.deliveredLetter.vow, value: true }
+
+      - name: giveItem
+        args: { item: amieReplyLetter, count: 1 }
+
+      - name: completeQuestStage
+        args: { id: powerPlantFuelRods, stageId: deliverLetterToAmie }
+      - name: addStepLog
+        args: { msg: "You received Amie’s reply for Arnie." }
+      - name: closeDialogue
+
+  - topicId: powerPlant:deliverLetter_mall
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: powerPlantFuelRods.letterHandedToAmie.mall }
+          - name: inventoryAtLeast
+            args: { item: arnieLetter_mall, count: 1 }
+
+    text: |
+      "He wrote me a letter himself," Amie says softly.
+
+      She doesn’t look at you yet.
+
+      "Let’s see what he thinks is necessary this time."
+    acceptButtonText: "Hand her the letter"
+    effect:
+      - name: removeItem
+        args: { item: arnieLetter_mall, count: 1 }
+
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.letterHandedToAmie.vow }
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.letterHandedToAmie.plain }
+      - name: setFlag
+        args: { id: powerPlantFuelRods.letterHandedToAmie.mall, value: true }
+
+      - name: addStepLog
+        args: { msg: "You handed Arnie’s letter to Amie." }
+
+  - topicId: powerPlant:deliverLetter_mall
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: powerPlantFuelRods.letterHandedToAmie.mall }
+          - name: questActive
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questNotCompleted
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questStageNotComplete
+            args: { id: powerPlantFuelRods, stageId: returnReplyToArnie }
+          - name: inventoryLessThan
+            args: { item: amieReplyLetter, count: 1 }
+
+    text: |
+      Amie curls in on herself as she reads.
+
+      Her antennae droop, heavy.
+
+      "This is… so cruel," she says finally.
+
+      She presses the paper flat.
+
+      "Tell him I’m not angry.  Wait, no, don’t tell him that either."
+
+      She reaches for ink.
+
+      "I’ll write. You can carry it."
+    acceptButtonText: "Wait for her reply"
+    effect:
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.deliveredLetter.vow }
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.deliveredLetter.plain }
+      - name: setFlag
+        args: { id: powerPlantFuelRods.deliveredLetter.mall, value: true }
+
+      - name: giveItem
+        args: { item: amieReplyLetter, count: 1 }
+
+      - name: completeQuestStage
+        args: { id: powerPlantFuelRods, stageId: deliverLetterToAmie }
+      - name: addStepLog
+        args: { msg: "You received Amie’s reply for Arnie." }
+      - name: closeDialogue
+
+  - topicId: powerPlant:deliverLetter_plain
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: powerPlantFuelRods.letterHandedToAmie.plain }
+          - name: inventoryAtLeast
+            args: { item: arnieLetter_plain, count: 1 }
+
+    text: |
+      "He wrote me a letter himself," Amie says softly.
+
+      Her antennae dip slightly.
+
+      "Okay," she says. "Let me read."
+    acceptButtonText: "Hand her the letter"
+    effect:
+      - name: removeItem
+        args: { item: arnieLetter_plain, count: 1 }
+
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.letterHandedToAmie.vow }
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.letterHandedToAmie.mall }
+      - name: setFlag
+        args: { id: powerPlantFuelRods.letterHandedToAmie.plain, value: true }
+
+      - name: addStepLog
+        args: { msg: "You handed Arnie’s letter to Amie." }
+
+  - topicId: powerPlant:deliverLetter_plain
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: powerPlantFuelRods.letterHandedToAmie.plain }
+          - name: questActive
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questNotCompleted
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questStageNotComplete
+            args: { id: powerPlantFuelRods, stageId: returnReplyToArnie }
+          - name: inventoryLessThan
+            args: { item: amieReplyLetter, count: 1 }
+    text: |
+      Amie reads the letter.
+
+      Her antennae droop a fraction, like something heavy finally found a place to sit.
+
+      "This is… honest," she says quietly.
+
+      She presses the paper flat with her palm.
+
+      "Tell him I’m not angry."
+
+      A pause.
+
+      "No, don’t tell him that either."
+
+      She reaches for ink.
+
+      "I’ll write. You can carry it."
+    acceptButtonText: "Take her reply"
+    effect:
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.deliveredLetter.vow }
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.deliveredLetter.mall }
+      - name: setFlag
+        args: { id: powerPlantFuelRods.deliveredLetter.plain, value: true }
+
+      - name: giveItem
+        args: { item: amieReplyLetter, count: 1 }
+
+      - name: completeQuestStage
+        args: { id: powerPlantFuelRods, stageId: deliverLetterToAmie }
+      - name: addStepLog
+        args: { msg: "You received Amie’s reply for Arnie." }
+      - name: closeDialogue
+
+  - topicId: powerPlant:capacitorTurnIn_amie
+    text: |
+      Amie’s antennae lift the moment she sees the charged capacitor.
+
+      "Oh."
+
+      "He told you not to give this to me," she says, voice tight.
+
+      She hesitates, then continues.
+
+      "You don't have to if you don’t want to."
+
+      She clicks her mandibles nervously.
+
+      "I know why he stole it, and I don't hate him."
+
+      "I could never hate my first love.  But logic is the most important thing."
+
+      She looks at you directly through her multifaceted eyes.
+
+      "But if you give it to me… I can use it to get OUR factories online."
+
+      Her antennae sway slightly, hopeful.
+
+      "And I will give you a shield such as you have never seen before."
+    acceptButtonText: "Give her the capacitor"
+    effect:
+      - name: removeItem
+        args: { item: chargedCapacitor, count: 1 }
+
+      - name: setFlag
+        args: { id: powerPlantCapacitor.turnedIn.amie, value: true }
+      - name: clearFlag
+        args: { id: powerPlantCapacitor.turnedIn.arnie }
+
+      - name: setFlag
+        args: { id: powerPlantCapacitor.outcome.amie, value: true }
+      - name: clearFlag
+        args: { id: powerPlantCapacitor.outcome.arnie }
+
+      - name: giveGear
+        args: { gearId: stasisField }
+
+      - name: completeQuestStage
+        args: { id: powerPlantCapacitor, stageId: chargeCapacitor }
+      - name: completeQuestStage
+        args: { id: powerPlantCapacitor, stageId: deliverCapacitor }
+      - name: completeQuest
+        args: { id: powerPlantCapacitor }
+
+      - name: addStepLog
+        args: { msg: "You gave the charged capacitor to Amie. Unlocked reward: Stasis Field." }
+      - name: closeDialogue
+
+  - topicId: quest:hollowThread_amie
+    text: |
+      "Professor Hollow?"
+
+      Amie goes very still.
+
+      One antenna lifts. Then the other.
+
+      "My mother said he was the most brilliant mind of his generation," her voice is stripped of weight and childlike.
+
+      "He was a traitor in the end, but she said it wasn't his fault, not really.  She defended him to her dying day."
+
+      "She blamed that circle of rich snobs in Mirage, I guess they got what was coming to them?"
+
+      "I do miss watching the sun setting behind the mountains."
+
+      Her mandibles click.
+
+      "Mother was a good person, but she was a little… dramatic.  I don't know how much of anything is true, and I've learned to stop caring."
+
+      "I really didn't know what to say at her eulogy."
+
+      She shakes her head back and forth.
+
+      "I was still in my apprenticeship when he left the first time, and went West into the Mountains."
+
+      "Mother was devastated, she raved for hours at my father, I don't know if it was jealousy or something else, but he just sat there, silent, staring at the wall.  Until he just left."
+
+      "Then Professor Hollow came back, and he was… different.  He was more distant, more focused on his work.  I was out of my apprenticeship by then, so I didn't see him as much, but I could tell something had changed."
+
+      "The last time I saw him was at dinner a few months before Mother died, and the night before he left for good."
+
+      "Mother confessed everything to him, about the MycoFolk and the Barrier, and the theft of energy, I wanted to stop her, but she was so upset."
+
+      "He politely listened, stood up from the table, and said he needed to go for a walk.  He never came back."
+    acceptButtonText: "Thank you Amie"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: hollowThread, type: side }
+          - name: questStageComplete
+            args: { id: hollowThread, stageId: talkToProfessor }
+          - name: questStageNotComplete
+            args: { id: hollowThread, stageId: talkToAmie }
+    effect:
+      - name: completeQuestStage
+        args: { id: hollowThread, stageId: talkToAmie }
+      - name: revealQuestStage
+        args: { id: hollowThread, stageId: talkToAmber }
+      - name: addStepLog
+        args:
+          msg: "Amie said Hollow left for the MycoFolk, maybe Amber will know something."
+      - name: closeDialogue
+
+  - topicId: powerPlant:cruelSecondHeart_amie
+    text: |
+      Amie is huddled over a workbench, the capacitor gone into a sea of wired and delicate components.
+
+      She looks as fragile as the device she’s working on, but her eyes are sharp and focused.
+
+      "He couldn't have meant that," she mutters to herself.
+
+      The smell of solder fills your perception as you creep closer.
+
+      "I know he could never be that cruel. He’s not like that. He’s not a monster."
+
+      You edge closer, and your steps are like dust falling on the broken spine of a torn romance novel.
+
+      Whatever she’s working on, it looks half-finished, but of course, whatever it is, is rightfully yours.
+
+      The power in the capacitor was yours, and you could have given it to Arnie, but you gave it to her instead.
+
+      You chose her.
+
+      "If I can just..." She still hasn’t noticed you, not yet. Her work consumes her.
+
+      "If we could reopen the portal, I could see him, talk to him, show him what I’ve done, and maybe understand what he has been through."
+
+      She sits up sharply, like a switch has been flipped.
+
+      "No, no, the housing is wrong."
+
+      You melt into the shadows as she scurries off to fetch a ceramic sleeve from the back room.
+
+      It’s yours, after all.
+
+      You earned it.
+
+      Why shouldn’t you take it?
+    acceptButtonText: "Take the prototype heart"
+    effect:
+      - name: setSecondHeartVariant
+        args: { variant: cruel_amie }
+      - name: setFlag
+        args: { id: perk.secondHeart.claimed, value: true }
+      - name: setFlag
+        args: { id: perk.secondHeart.cruelAmieClaimed, value: true }
+      - name: addStepLog
+        args: { msg: "Perk unlocked: Cruel Second Heart (Amie)." }
+      - name: closeDialogue
+
+  - topicId: powerPlant:plainSecondHeart_amie
+    text: |
+      She doesn't answer your question.
+
+      "You know, there are small and beautiful things in the world."
+
+      She never stops moving, intricate wires and delicate components dance across black velvet beneath her attention.
+
+      "A first kiss is small, but it can be beautiful. A single flower, a single note, a single word."  Her voice cracks slightly.
+
+      "I don't claim to know everything, it doesn't matter how much I've studied."
+
+      She moves away from the workbench, and looks at you directly.
+
+      "We had a portal once, a gateway through time and space.  It was not a small thing."
+
+      "To be honest, it wasn't beautiful either. It was a cruel, evil device used for military logistics."
+
+      She looks down and her antennae droop.
+
+      "But it let me see him.  It let me talk to him.  It let me show him what I was working on. It let me understand what he was going through."
+
+      "The Church took it, that was the contract afterall."
+
+      "I want to build something like it, I have the skill, I have mother's notes.  Thanks to you I have the power now."
+
+      "I just need to know one thing."
+
+      "No material in this world is strong enough to contain a Second Heart."
+
+      "There's an Ontological Professor in the Silver City, a genius.  Not as brilliant as Hollow perhaps, but he's the closest thing we have."
+
+      "Hollow spoke of him with respect, and I know he has the knowledge to name a material strong enough, strong enough to contain the framework of the meta-physical portal I intend to build."
+    acceptButtonText: "I'll ask the Professor"
+    effect:
+      - name: addQuest
+        args: { id: plainSecondHeart }
+      - name: revealQuestStage
+        args: { id: plainSecondHeart, stageId: speakToCaterpillar }
+      - name: completeQuestStage
+        args: { id: plainSecondHeart, stageId: speakToCaterpillar }
+      - name: revealQuestStage
+        args: { id: plainSecondHeart, stageId: speakToProfessor }
+      - name: setFlag
+        args: { id: plainSecondHeart.target.amie, value: true }
+      - name: clearFlag
+        args: { id: plainSecondHeart.target.arnie }
+      - name: addStepLog
+        args:
+          msg: "Amie thinks she can build a real second heart, if the Professor can name a material strong enough to hold it."
+      - name: closeDialogue
+
+  - topicId: powerPlant:plainSecondHeartTurnIn_amie
+    text: |
+      Amie has stopped working, the workbench is quiet, and the air is still.
+
+      "Did you actually find it?" she asks, voice small.
+
+      Her antennae twitch, but they don't lift.
+
+      "That may be the single most valuable material in the world right now."
+
+      "I can't believe you'd give it to me."
+
+      She is already reaching for it, but she doesn't take it from you yet.
+
+      "Place it on the dolly here."  Tears stream down her face as she says it, but her voice is steady.
+    acceptButtonText: "Place the lattice on the dolly"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: inventoryAtLeast
+            args: { item: neutronLattice, count: 1 }
+          - name: flagFalse
+            args: { id: amie.secondHeartLatticeGiven }
+          - name: flagFalse
+            args: { id: amie.secondHeartReadyToAttempt }
+    effect:
+      - name: removeItem
+        args: { item: neutronLattice, count: 1 }
+      - name: setFlag
+        args: { id: amie.secondHeartLatticeGiven, value: true }
+
+  - topicId: powerPlant:plainSecondHeartTurnIn_amie
+    text: |
+      She moves to a locked door and opens it with a key.
+
+      "I don't know if any of this will work." The tears are gone, and her voice has shifted into the relentless academic tone of someone who has found a problem and intends to solve it.
+
+      She pushes the dolly into the back room, waving for you to follow.
+
+      Inside, a massive machine crouches beneath coils.  It looks predatory, like it could tear itself apart if it tried hard enough.
+
+      "I was able to isolate the inertial shear problem," she says, already reaching for tools. "Not solve it, obviously, but isolate it."
+
+      She brushes one hand across a ring of blackened metal, then points toward a chamber at the center of the machine.
+
+      "The pulse architecture is stable. The containment geometry is stable. Even the ontological anchor holds for almost three full seconds."
+
+      Her antennae twitch sharply.
+
+      "But every material I tried collapsed at the moment of recursive load. Steel shears. Ceramic powders. Composite shells delaminate. The whole structure remembers that it is impossible and tears itself apart."
+
+      She lays a hand on the Neutron Lattice like she is afraid it might vanish.
+
+      "This won't."
+
+      Time passes, and she never stops talking, the words flow over you like a river in all directions, but when at last she steps back from her work, it is glorious.
+
+      "If the lattice holds the shape, I can force the field to hold the opening."
+
+      Her mandibles tighten.
+
+      "Or I can prove, conclusively and forever, that I have built an extraordinarily expensive disappointment."
+
+      She turns toward the control bank.
+
+      "I can't do it, I can't risk it.  I need you to do it."
+
+      "Say a prayer for me, and pull the lever when you're ready."  She is shaking now, but her eyes are fierce and determined.
+    acceptButtonText: "Pull the lever"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: amie.secondHeartLatticeGiven }
+          - name: flagFalse
+            args: { id: amie.secondHeartReadyToAttempt }
+    effect:
+      - name: setFlag
+        args: { id: amie.secondHeartReadyToAttempt, value: true }
+      - name: triggerScreenShatter
+        args: { variant: implosive, intensity: 3, durationMs: 1000 }
+
+  - topicId: powerPlant:plainSecondHeartTurnIn_amie
+    text: |
+      You see the past, you see the future.
+
+      The War, four fools that thought they could change it.  The River Queen, the MycoFolk, the barrier, the theft of energy, the collapse of civilization, the rise of the Church, the loss of knowledge, the desperate attempts to regain it, and through it all, two lovers never reunited.
+
+      And you see nothing, but the room and Amie.
+
+      She is not weeping, she is laughing.
+
+      "Well, I guess that answers the question of whether or not I could build it."
+
+      "I did it. I actually did it. I built a Second Heart."
+
+      Her laughter thins, but does not quite vanish.
+
+      "But I was never suited to the navigation problem."
+
+      She wipes at one eye with the back of her hand, still smiling in disbelief.
+
+      "The field held. The aperture logic held. Even the ontological anchor stayed coherent long enough to establish a valid threshold."
+
+      She looks back at the machine, already dissecting the failure.
+
+      "But transit needs a destination, I thought my math..."
+
+      Her antennae twitch rapidly.
+
+      "To open a portal is only half mathematics. The other half is address resolution."
+
+      She gestures weakly toward the silent assembly.
+
+      "You need a destination manifold. A stable referent. A set of coordinates that can survive translation across changing states of reality."
+
+      She laughs again, smaller this time.
+
+      "And I had what!?  I had the notes my mother left me, from a world that doesn't exist anymore, and a vague memory."  Her laughter is somewhat shrill.
+
+      She presses her palm against the housing of the finished device.
+
+      "I could generate the pulse. I could force the opening. I could even hold the topology together for a fraction of a second."
+
+      "But without a navigational solution, the system had nowhere true to go."
+
+      Her mandibles tighten.
+
+      "No return vector. No fixed correspondence. No proof that the person on one side of the threshold is still the same person on the other."
+
+      A long pause.
+
+      "So the machine did the only sane thing."
+
+      She looks down at the Heart in the center of the machine.
+
+      "It refused transit and preserved the viable structure."
+
+      She turns back to you, and now the wonder in her expression is gentler, steadier.
+
+      "Which means the impossible part succeeded, and the logical part failed.  Which means I built a Second Heart, but it’s a one-way trip to here."
+
+      She points at the lattice, which is still intact.
+
+      "And the useful part survived."
+
+      "I don't want this thing here, it's a reminder of what is and isn't possible, but I can't throw it away.  Take it. It's yours.  You earned it."
+    acceptButtonText: "Take the heart"
+    condition:
+      name: flagTrue
+      args: { id: amie.secondHeartReadyToAttempt }
+    effect:
+      - name: clearFlag
+        args: { id: amie.secondHeartLatticeGiven }
+      - name: clearFlag
+        args: { id: amie.secondHeartReadyToAttempt }
+      - name: completeQuestStage
+        args: { id: plainSecondHeart, stageId: speakToProfessor }
+      - name: revealQuestStage
+        args: { id: plainSecondHeart, stageId: gatherNeutronLattice }
+      - name: completeQuestStage
+        args: { id: plainSecondHeart, stageId: gatherNeutronLattice }
+      - name: revealQuestStage
+        args: { id: plainSecondHeart, stageId: returnToCaterpillar }
+      - name: completeQuestStage
+        args: { id: plainSecondHeart, stageId: returnToCaterpillar }
+      - name: setSecondHeartVariant
+        args: { variant: plain_amie }
+      - name: setFlag
+        args: { id: perk.secondHeart.claimed, value: true }
+      - name: completeQuest
+        args: { id: plainSecondHeart }
+      - name: addStepLog
+        args: { msg: "Perk unlocked: Second Heart (Amie)." }
+      - name: closeDialogue
+
+  - topicId: hollowPage2:amie
+    text: |
+      The second Hollow page shifts.
+
+      The dinner party is over.
+
+      Plates sit abandoned across the table. The room has gone quiet.
+
+      Somewhere nearby, a larvae pretends to sleep.
+
+    acceptButtonText: "Eavesdrop through the page"
+    hollowConversationId: "hollow-amie-dinner-party"

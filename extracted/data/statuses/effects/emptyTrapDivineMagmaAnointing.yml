@@ -1,0 +1,29 @@
+id: emptyTrapDivineMagmaAnointing
+label: Coronal Ejection
+description: A coronal blast grants 1,000,000,000 of each combat stat while consuming 48% of current and maximum HP each second.
+duration: 8
+isPositive: true
+icon: ':milky_way:'
+onApply:
+  - action: modifyStats
+    deltas:
+      str: 1000000000
+      mag: 1000000000
+      sta: 1000000000
+      agi: 1000000000
+      def: 1000000000
+      mdef: 1000000000
+      eva: 1000000000
+      meva: 1000000000
+  - action: log
+    text: ':milky_way: Coronal Ejection bends reality around you.'
+onTick:
+  - action: percentCurrentHpDamage
+    percent: 48
+    icon: ':milky_way:'
+  - action: percentHpDamage
+    percent: 48
+    icon: ':milky_way:'
+onExpire:
+  - action: log
+    text: ':milky_way: Coronal Ejection dissipates into the void.'

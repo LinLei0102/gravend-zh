@@ -1,0 +1,77 @@
+id: shadyNote
+name: Shady Note
+description: >-
+  A folded note with rushed writing.
+category: quest
+basePrice: 0
+consumeOnUse: false
+use:
+  - action: openItemNote
+    message: "You unfold note."
+    title: "Shady Note"
+    note: |
+      ~~They turned~~ **world against you.**
+
+      No matter what we did.
+
+      And yet, everything changed.
+
+      church grew stronger after our fall. ~~They~~ know you are coming.
+
+      Hunters streets, knives dark, and worse than both: ~~they have~~ become your teachers.
+
+      Expect you to break barrier and take revenge.
+
+      **You must break box and take revenge.**
+
+      Lies about you extend pulpit bonfire.
+
+      From fire to rewarding hands.
+
+      From ~~hungry~~ hands ~~into~~ mouths cowardly and hungry.
+
+      whole world learns fear you, or lies buried money seeking you, or both.
+
+      **Don't wait coming.**
+
+      Break where they tied you, someone will die now.
+
+      Will die again later.
+
+      I know that.
+
+      ~~I will take care them if I can.~~ ~~Can't take care myself.~~
+
+      ~~Barrier extraction produced artificial carrying capacities. Settlements expanded beyond sustainable ecological limits on siphoned Church power, then converted scarcity into militarization and war.~~
+
+      I miss thread, no big deal, no big deal. No longer professor, traitor now, no right speak anything but truth.
+
+      **Right is right, wrong is wrong.**
+
+      Go first **Bayou** and **Canyon**. That's where they're gathering soldiers and killers. That's where you'll find most evidence you need.
+
+      **Take fight church.**
+
+      Bring evidence. If you can show him what they're building, what they're making, my ship might be ready help you.
+
+      Trust his mind every day. Hurt him. Good man. ~~It~~ embarrasses me when I use it, but less embarrassing than what awaits us if I stop.
+
+      Product given revolution. Brutal. Had deal violence past, but not be silent.
+
+      There's temple East where they stole minds philosophers and scholars. If you can afford it, can use leftovers.
+
+      people **Kern** and **Kem**, west, were loyal, but did not know who. Can support you.
+
+      **Queen Misty River** will not speak you without **silver dust**, nor work you without money. Powerful woman. Demands much.
+
+      No one can create **wealth** like you, **wealth** rivaling Church.
+
+      ~~We believed that if killed God Questioned~~ ~~we can~~
+
+      Anthony and I paid with our bodies, Owl with his name
+
+      Monica, poor Monica
+
+      Write no, vector taking control
+
+      ~ Hollow

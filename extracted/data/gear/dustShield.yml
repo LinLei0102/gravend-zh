@@ -1,0 +1,12 @@
+id: dustShield
+name: Dust Shield
+slot: shield
+description: A shield made of Dust.
+heartWeight: 10
+statBonus:
+  mag: 500
+  def: 500
+allowedJobs:
+  - Paladin
+cosmicEffects:
+  - vaultStats

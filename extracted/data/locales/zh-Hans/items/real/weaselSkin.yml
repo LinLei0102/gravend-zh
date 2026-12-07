@@ -1,0 +1,5 @@
+id: weaselSkin
+name: 黄鼠狼皮
+description: 这是一张来自真正的黄鼠狼的皮。真正的黄鼠狼。不知为何，仅仅握着它就让你感到虚弱。
+use:
+- message: 现实渗入你体内。（+1 现实）

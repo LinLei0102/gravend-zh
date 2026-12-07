@@ -1,0 +1,12 @@
+id: harpoon
+name: Harpoon
+heartWeight: 50
+slot: weapon
+description: >-
+  How have you been fishing?  With your bare hands? That's pretty hardcore, like a bear or something. You should probably use tools though, like something that walks on two legs.  Grants 10 loot rolls when fishing.
+allowedJobs:
+  - Angler
+cosmicEffects:
+  - vaultSpecial
+grants:
+  - extraFishingRolls

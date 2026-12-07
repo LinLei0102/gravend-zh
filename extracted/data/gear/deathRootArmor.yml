@@ -1,0 +1,9 @@
+id: deathRootArmor
+name: Death Root Armor
+heartWeight: 4
+slot: body
+description: DEF increases by 10 for every 10% HP missing.
+statBonus:
+  def: 0
+grantsStatuses:
+  - lowHpDefense

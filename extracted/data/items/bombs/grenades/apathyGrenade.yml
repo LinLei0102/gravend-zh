@@ -1,0 +1,18 @@
+id: apathyGrenade
+name: Apathy Grenade
+description: >
+  A grenade wrapped in real weasel skins. Grants Don’t Care for 12 seconds, making immune to Negative Status Effects. Chemists only.
+category: consumable
+basePrice: 300000
+
+allowedJobs:
+  - Chemist
+
+tags:
+  - bomb
+
+use:
+  - action: addStatus
+    statusId: dontCareBuff
+    duration: 12
+    message: ":dontCareBuff: The Apathy Grenade goes off. You just don’t care."

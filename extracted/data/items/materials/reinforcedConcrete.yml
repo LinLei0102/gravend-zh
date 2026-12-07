@@ -1,0 +1,5 @@
+id: reinforcedConcrete
+name: Reinforced Concrete
+description: A strong, durable building material.
+category: material
+basePrice: 9000

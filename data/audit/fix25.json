@@ -1,0 +1,14 @@
+{
+ "When you level up, you gain {a} based on your current {b}. Your {c} stays the same.": "升级时，你会根据当前{b}获得{a}。你的{c}保持不变。",
+ "By donating all your {d}, you can level up again as a different {b}, potentially with better {a}.": "捐出全部的{d}后，你可以作为另一个{b}再次升级，可能获得更好的{a}。",
+ "Spend donated {a} to permanently sanctify passive abilities so they are always {b} and use no {c}.": "消耗捐献的{a}，永久圣化被动能力，使其始终处于{b}状态且不占用{c}。",
+ "Sanctify Passives": "圣化被动",
+ "True Memory Recall": "真忆回溯",
+ "Donate Gold → {a}Max": "捐献金币 → {a}上限",
+ "Donate Gold → {a}": "捐献金币 → {a}",
+ "Level Cap": "等级上限",
+ "Stat Growth": "属性成长",
+ "Stats": "属性",
+ "Equipped": "已装备",
+ "Slots": "槽位"
+}

@@ -1,0 +1,9 @@
+id: specialLeatherShirt
+name: Special Leather Shirt
+heartWeight: 100
+slot: body
+statBonus:
+  def: 1
+description: The softest leather shirt, tailored by you, of you.
+cosmicEffects:
+  - vaultStats

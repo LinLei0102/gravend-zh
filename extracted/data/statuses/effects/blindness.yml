@@ -1,0 +1,21 @@
+id: blindness
+label: Blindness
+description: "Your agility is reduced by 80%."
+icon: ":blind:"
+duration: 8
+isPositive: false
+
+onApply:
+  - action: scaleStats
+    statusId: blindness
+    stat: agi
+    factor: 0.2
+  - action: log
+    text: ":blind: You can't see.  Your agility is greatly reduced."
+
+onExpire:
+  - action: restoreStats
+    statusId: blindness
+    stat: agi
+  - action: log
+    text: "You regain your speed."

@@ -1,0 +1,16 @@
+id: venomStilettoAssassin
+name: Venom Stiletto
+heartWeight: 8
+slot: weapon
+description: A Chitin stiletto, hollowed to a capillary edge.
+allowedJobs:
+  - Assassin
+statBonus:
+  str: 18
+  agi: 23
+grantsAbilities:
+  - venomStilettoThrust
+setId: mycelialSeizureSet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

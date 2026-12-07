@@ -1,0 +1,70 @@
+id: bohemia
+name: Bohemia
+description: |
+  Bohemia, Bohemia's a fallacy in your head.
+npcs:
+  - id: roger
+    name: Roger
+    dialogueStarter: background
+
+  - id: karen
+    name: Karen Smith
+    dialogueStarter: background
+
+  - id: blueBoy
+    name: Traitors
+    dialogueStarter: heldSpace:bohemia
+    condition:
+      type: and
+      params:
+        conditions:
+          - type: questActive
+            params: { questId: heldSpace, type: side }
+          - type: flagFalse
+            params: { id: heldSpace.escapedBohemia }
+
+shops:
+  - id: generalStore
+    name: Bohemian Bodega
+    type: item
+    currency: silver
+    inventory:
+      - slimeEssence
+      - wraithEssence
+      - smallFocus
+      - mapleWood
+
+  - id: pawnshop
+    name: Pawnshop
+    currency: silver
+
+    type: gear
+    inventory:
+      - burner
+
+    prices:
+      burner: 2000
+
+  - id: impossibleKiosk
+    name: Impossible Kiosk
+    type: item
+    currency: silver
+    inventory:
+      - realityHole
+    condition:
+      type: ngPlusRunsAtLeast
+      params:
+        value: 1
+exits:
+  - direction: East
+    unlockedLabel: To Quarry of the Colossus
+    destinationCoord: "6,5"
+  - direction: South
+    unlockedLabel: To Outer Barrier
+    destinationCoord: "5,4"
+  - direction: North
+    unlockedLabel: Entropy Mountain
+    destinationCoord: "5,6"
+  - direction: West
+    unlockedLabel: To Casual Mountain
+    destinationCoord: "4,5"

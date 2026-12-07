@@ -1,0 +1,5 @@
+id: immutableTrapStrip
+label: 勘误
+description: 你的改动被划掉。所有状态被移除。
+onApply:
+- text: ¿ 勘误：所有状态都被从记录中划除。

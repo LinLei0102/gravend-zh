@@ -1,0 +1,11 @@
+id: chitinMask
+name: Chitin Mask
+heartWeight: 10
+slot: head
+description: A mask made from the chitinous shell of a giant ant. It pulses with a faint, toxic energy.
+statBonus: {}
+grantsImmunities:
+  - toxic
+  - poison
+cosmicEffects:
+  - vaultImmunities

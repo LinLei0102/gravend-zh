@@ -1,0 +1,10 @@
+id: burnEnemy
+label: Burning
+description: "Flames scorch the enemy, dealing 10% of its CURRENT HP per second."
+duration: 6
+isPositive: false
+icon: ":burn:"
+onTick:
+  - action: percentHpDamage
+    target: enemy
+    percent: 10

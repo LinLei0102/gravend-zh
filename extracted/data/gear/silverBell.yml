@@ -1,0 +1,11 @@
+id: silverBell
+name: Silver Bell
+heartWeight: 99
+slot: weapon
+description: A bell preserved beneath the frozen desert. Its note carries the weight of old coin. Holding this bell multiplies Challenge awards by Depth.
+
+grantsAbilities:
+  - ringSilverBell
+
+grants:
+  - depthChallengeScalesWithDepth

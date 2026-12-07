@@ -1,0 +1,26 @@
+id: lastStop
+name: Last Stop
+description: |
+  There is no going back from here.
+
+npcs:
+  - id: familiarFigure
+    name: Familiar Figure
+    dialogueStarter: background
+
+shops:
+  - id: munitionShop
+    name: Munition Shop
+    type: item
+    inventory:
+      - firecracker
+      - dynamite
+      - grenade
+
+exits:
+  - direction: South
+    unlockedLabel: To the First Pass
+    destinationCoord: "-7,6"
+  - direction: East
+    lockedLabel: To the First Pass
+    destinationCoord: "-6,7"

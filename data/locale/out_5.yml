@@ -1,0 +1,223 @@
+title: 仍在继续的对话
+eyebrow: 第六页
+speakers:
+  hollow: 霍洛
+  ethan: 伊桑
+  anthony: 安东尼
+actions:
+  previous: 上一段
+  next: 聆听
+  skipToEnd: 跳到结尾
+  replay: 再听一遍
+  close: 关闭
+progress:
+  fragment: 第 {current} 段，共 {total} 段
+scene:
+  id: hollow-anthony-convictions
+  completion:
+    flag: perk.anthonyConvictions
+    effects:
+    - name: triggerScreenShatter
+      args:
+        variant: explosive
+        intensity: 3
+        durationMs: 1300
+    - name: addStepLog
+      args:
+        msg: 特长已解锁：劳作者。藏匿点产出现在会为当前职业提供 AP。
+    - name: grantPerk
+      args:
+        id: anthonyConvictions
+  beats:
+  - id: ethan-wine-vintage
+    speaker: ethan
+    ink: silver
+    text: '我不太中意这个年份的酒。
+
+      '
+  - id: hollow-plum-barnyard
+    speaker: hollow
+    ink: shadow
+    text: '你这话怎么说的，李子香，收尾带点谷仓味。
+
+      '
+  - id: ethan-barnyard
+    speaker: ethan
+    ink: silver
+    text: '谷仓味？
+
+      '
+  - id: hollow-musky-notes
+    speaker: hollow
+    ink: shadow
+    text: '咽下去时余留的那股麝香气息。
+
+      '
+  - id: ethan-hay
+    speaker: ethan
+    ink: silver
+    text: '先生，你怕是睡糊涂了。我可不想喝味道像干草的葡萄酒。
+
+      '
+  - id: hollow-sister-enjoyed
+    speaker: hollow
+    ink: shadow
+    text: '你姐姐可享受了。
+
+      '
+  - id: ethan-puts-on-airs
+    speaker: ethan
+    ink: silver
+    text: '我姐姐在你面前爱摆架子。
+
+      '
+  - id: anthony-ethan
+    speaker: anthony
+    ink: rust
+    text: '伊桑。
+
+      '
+  - id: ethan-she-does
+    speaker: ethan
+    ink: silver
+    text: '怎么，她就这样。
+
+      '
+  - id: hollow-inoffensive-member
+    speaker: hollow
+    ink: shadow
+    text: '我们这个小圈子里唯一不冒犯人的那位，人在哪儿？
+
+      '
+  - id: ethan-not-her-keeper
+    speaker: ethan
+    ink: silver
+    text: '我不是我姐姐的看护人。
+
+      '
+  - id: anthony-brunch
+    speaker: anthony
+    ink: rust
+    text: '我早些时候和她吃过早午餐，她身体不适。
+
+      '
+  - id: hollow-second-absence
+    speaker: hollow
+    ink: shadow
+    text: '这是她第二次缺席，给我们的兴致蒙上阴影。
+
+      '
+  - id: ethan-old-lech
+    speaker: ethan
+    ink: silver
+    text: '你是个肮脏的老色鬼。
+
+      '
+  - id: anthony-goals
+    speaker: anthony
+    ink: rust
+    text: '她对我们目标的信念依然坚定。
+
+      '
+  - id: hollow-absence-twice
+    speaker: hollow
+    ink: shadow
+    text: '然而她的身影始终虚无缥缈，这已是第二次。
+
+      '
+  - id: anthony-still-with-us
+    speaker: anthony
+    ink: rust
+    text: '我和她谈过了，她还和我们在一起。
+
+      '
+  - id: hollow-affection
+    speaker: hollow
+    ink: shadow
+    text: '她对你的情意，足以证明某种观察力——而我恰恰极度缺乏这种观察力。
+
+      '
+  - id: ethan-bad-prospects
+    speaker: ethan
+    ink: silver
+    text: '你这话什么意思？  弓着背、头发油腻稀薄、没工作、没前途，还和罪犯勾结。
+
+      '
+  - id: anthony-speaking-of-yourself
+    speaker: anthony
+    ink: rust
+    text: '你是在说你自己吗？
+
+      '
+  - id: ethan-circumstance-of-birth
+    speaker: ethan
+    ink: silver
+    text: '也许吧，但我姐姐对我的情意，光凭出生的巧合就能解释。你又怎么解释？
+
+      '
+  - id: anthony-silence-one
+    speaker: anthony
+    ink: rust
+    text: '……
+
+      '
+  - id: hollow-contacts
+    speaker: hollow
+    ink: shadow
+    text: '够了。小子们，都收敛些。伊桑，你的门路有进展吗？
+
+      '
+  - id: ethan-river-dwarf
+    speaker: ethan
+    ink: silver
+    text: '我有一条线索。那武器可以由一名河矮人锻造。
+
+      '
+  - id: anthony-she-trusts-me
+    speaker: anthony
+    ink: rust
+    text: '她信任我。
+
+      '
+  - id: hollow-the-dwarf
+    speaker: hollow
+    ink: shadow
+    text: '那个矮人？
+
+      '
+  - id: anthony-monica
+    speaker: anthony
+    ink: rust
+    text: '不。是莫妮卡，她信任我，在我身边她能做自己。
+
+      '
+  - id: hollow-jesting
+    speaker: hollow
+    ink: shadow
+    text: '我们只是开玩笑。
+
+      '
+  - id: anthony-labor-and-belief
+    speaker: anthony
+    ink: rust
+    text: '你们总是在开玩笑，一边小口喝着酒——买酒的钱出自那些劳作者的双手，他们辛苦干活，我们却坐在这里，盘算着如何打碎他们的信仰和生计。
+
+      '
+  - id: ethan-you-too
+    speaker: ethan
+    ink: silver
+    text: '你也在小口喝酒。
+
+      '
+  - id: anthony-silence-two
+    speaker: anthony
+    ink: rust
+    text: '……
+
+      '
+  - id: hollow-no-offense
+    speaker: hollow
+    ink: shadow
+    text: '我们并无真正冒犯之意。
+
+      '

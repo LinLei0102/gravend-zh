@@ -1,0 +1,24 @@
+id: ampouleOfVows
+name: Ampoule of Vows
+heartWeight: 10
+slot: accessory
+description: >-
+  A sealed ampoule etched with a vow on one side and a formula on the other. It begs your followers to lay down their lives for you. On critical hits, it shatters in your veins and forces your body to persist.
+
+allowedJobs:
+  - Paladin
+  - Chemist
+
+grantsStatuses:
+  - golemWard
+
+combatMods:
+  procs:
+    - trigger: onCrit
+      chance: 1.0
+      label: "Vowed Catalyst"
+      effect:
+        kind: applyStatus
+        statusId: sanctifiedReagent
+        duration: 10
+        target: player

@@ -1,0 +1,10 @@
+id: hoardRot
+label: Horde Rot
+description: "Something eats through your ranks. Lose 2% of your combat golems each second."
+duration: 5
+isPositive: false
+icon: ":hoardRot:"
+
+onTick:
+  - action: percentHoardDamage
+    percent: 2

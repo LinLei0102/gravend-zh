@@ -1,0 +1,518 @@
+[
+ {
+  "en": "Build this generator to start producing power.",
+  "zh": "建造这台发电机，开始产出电力。"
+ },
+ {
+  "en": "Offer items to tame pets. Each pet can be petted for a short buff, then needs some time to rest.",
+  "zh": "献上物品以驯服宠物。每只宠物可被抚摸，换取一段短暂增益，随后需要些时间休息。"
+ },
+ {
+  "en": "This arena chooses a random enemy for you. It continues chaining fights while your effective corruption is above 0.",
+  "zh": "这座竞技场为你随机挑选敌人。只要你的有效腐化仍高于 0，战斗便会一场接一场。"
+ },
+ {
+  "en": "Crafting failed. Check the job requirement and required items.",
+  "zh": "制作失败。请检查工序要求与所需材料。"
+ },
+ {
+  "en": "The apparatus is complete, but the Professor has not supplied a usable definition yet.",
+  "zh": "装置已完备，但教授仍未给出可用的定义。"
+ },
+ {
+  "en": "Spend 10 Nutrition per golem to double that specialization's stat bonuses. Additional feasts extend the morale duration.",
+  "zh": "每只魔像消耗 10 点营养，使该专精的属性加成翻倍。额外的盛宴可延长士气持续时间。"
+ },
+ {
+  "en": "Nice! Puzzle complete.",
+  "zh": "不错。谜题已解。"
+ },
+ {
+  "en": "Oops! Try again?",
+  "zh": "失手了。要再来一次？"
+ },
+ {
+  "en": "Weapons infused here retain their infusion across future lives and return with that level when claimed through Cosmic Mail.",
+  "zh": "在此注入的武器，其注入等级会跨越往后的每一次生命保留；通过星界邮驿领取时，将以该等级归还。"
+ },
+ {
+  "en": "You don't have any quests yet. Talk to people in town or explore the world to find some.",
+  "zh": "你还没有任何任务。去镇上与人攀谈，或往世界深处走走，自会寻得。"
+ },
+ {
+  "en": "Area map. Drag to pan. Tap a tile to center on it.",
+  "zh": "区域地图。拖动以平移，点击格子以居中。"
+ },
+ {
+  "en": "A fighting pit carved from living maple. Only Tier 3 enemies and previously defeated Tier 3 lurkers may be challenged here.",
+  "zh": "由活枫木凿成的斗坑。此处只可挑战三阶敌人，与曾被你击败的三阶潜伏者。"
+ },
+ {
+  "en": "A fighting pit carved from living oak. Only Tier 1 enemies and previously defeated Tier 1 lurkers may be challenged here.",
+  "zh": "由活橡木凿成的斗坑。此处只可挑战一阶敌人，与曾被你击败的一阶潜伏者。"
+ },
+ {
+  "en": "Allows basic cooking.",
+  "zh": "可进行基础烹饪。"
+ },
+ {
+  "en": "Converts unlocked item-crafting active abilities into direct batch recipes at home.",
+  "zh": "将已解锁的物品制作主动能力，化为家中可直接使用的批量配方。"
+ },
+ {
+  "en": "Cut Dry Paper into Blank Scrolls.",
+  "zh": "把干纸裁成空白卷轴。"
+ },
+ {
+  "en": "Write scrolls, essential for Scribes.",
+  "zh": "抄写卷轴，抄写员的立身之本。"
+ },
+ {
+  "en": "A well-lit writing desk that speeds up scribing by consuming power.",
+  "zh": "光线充足的书写台，以消耗电力加快抄写。"
+ },
+ {
+  "en": "Provides shelter and light storage.",
+  "zh": "提供栖身之所，与轻便的储物。"
+ },
+ {
+  "en": "Pave this tile with oak planks to speed travel.  Movement Cost 80.",
+  "zh": "以橡木板铺设此格，加快通行。移动消耗 80。"
+ },
+ {
+  "en": "A sturdy stand with shelves for storing Combat Scrolls (and more).",
+  "zh": "结实的架子，层格间存放战斗卷轴（以及别的什么）。"
+ },
+ {
+  "en": "A nursery for Golems, made with the Heart of the Western Forest.  Animating Blanks creates 100 instead of 1.  The nursery is a quiet place.",
+  "zh": "魔像的育养所，以西域森林之心筑成。赋予空白生命时，产出 100，而非 1。育养所是个安静的地方。"
+ },
+ {
+  "en": "An industrial mixer that produces Reinforced Concrete. Requires a steady power supply to operate.",
+  "zh": "工业搅拌机，产出钢筋混凝土。运转需要稳定的电力供应。"
+ },
+ {
+  "en": "A powered processing line that ferments and distills Corn Cobs into Ethanol. Requires a steady power supply to operate.",
+  "zh": "电力驱动的加工线，将玉米芯发酵、蒸馏为乙醇。运转需要稳定的电力供应。"
+ },
+ {
+  "en": "A heavy rolling mill that turns steel ingots into steel plates. Requires a steady power supply to operate.",
+  "zh": "沉重的轧机，把钢锭压成钢板。运转需要稳定的电力供应。"
+ },
+ {
+  "en": "Burns Coal to produce Power for your home. Can draw fuel from your golem stash automatically.",
+  "zh": "燃烧煤炭，为你的居所产出电力。可自动从魔像储备中取用燃料。"
+ },
+ {
+  "en": "Burns Ethanol to produce Power for your home. Can draw fuel from your golem stash automatically.",
+  "zh": "燃烧乙醇，为你的居所产出电力。可自动从魔像储备中取用燃料。"
+ },
+ {
+  "en": "Allows the Fleshsmith to drain their vital juices ten times faster. Greatly increases power consumption.",
+  "zh": "让血肉工匠汲取生命汁液的速度快上十倍。电力消耗大幅攀升。"
+ },
+ {
+  "en": "A compact fission reactor for your home. Runs on Uranium Fuel Rods. Produces enormous power.",
+  "zh": "为居所配备的紧凑裂变反应堆。以铀燃料棒运转，产出惊人的电力。"
+ },
+ {
+  "en": "Lay down rail tracks to enable faster travel. Movement Cost 20.",
+  "zh": "铺设轨道，加快通行。移动消耗 20。"
+ },
+ {
+  "en": "Burns Firewood to produce Power for your home. Can draw fuel from your golem stash automatically.",
+  "zh": "燃烧柴薪，为你的居所产出电力。可自动从魔像储备中取用燃料。"
+ },
+ {
+  "en": "Use harvested mycelium to rebuild the fertile layer here.",
+  "zh": "用采集来的菌丝，重建此地肥沃的土层。"
+ },
+ {
+  "en": "Restore the Altar of the temple to its former glory with skilled masonry.",
+  "zh": "以精湛的石工，让神殿的祭坛重归昔日光耀。"
+ },
+ {
+  "en": "A fighting pit carved from solid stone. Only Tier 2 enemies and previously defeated Tier 2 lurkers may be challenged here.",
+  "zh": "由整块坚石凿成的斗坑。此处只可挑战二阶敌人，与曾被你击败的二阶潜伏者。"
+ },
+ {
+  "en": "Some power their forges with fire... You prefer a more... visceral approach.",
+  "zh": "有人以火驱动锻炉……你偏爱更……血淋淋的路子。"
+ },
+ {
+  "en": "A river-dwarf minting rig. Stubborn metallurgy and ugly math.",
+  "zh": "河矮人的铸币机组。固执的冶金，难看的算术。"
+ },
+ {
+  "en": "Compresses steel into a sealed memory, crack it open to spill more steel than you deserve.",
+  "zh": "把钢压成一枚封存的记忆；敲开它，淌出的钢会多过你应得的。"
+ },
+ {
+  "en": "A hotter, tighter forge for alloy work. Combine iron and coal to produce steel.",
+  "zh": "更热、更紧实的合金锻炉。以铁与煤炼出钢。"
+ },
+ {
+  "en": "Home is where the Fungal Heart is.  Allows you to regrow yourself from the fungus at your Home Site, instead of the Nevergrave.",
+  "zh": "菌心所在，即是家。你可在居所从菌丝中重新生长，而不必回到永寂归所。"
+ },
+ {
+  "en": "Pave this tile with cobblestones to speed travel.  Movement Cost 40.",
+  "zh": "以卵石铺设此格，加快通行。移动消耗 40。"
+ },
+ {
+  "en": "Directs your golem legion, allowing them to clear scouted Death Quest Dungeons for you.",
+  "zh": "统率你的魔像军团，令其为你清剿已侦察出的死亡任务地牢。"
+ },
+ {
+  "en": "Pave this tile with gravel to speed travel.  Movement Cost 60.",
+  "zh": "以碎石铺设此格，加快通行。移动消耗 60。"
+ },
+ {
+  "en": "A sacred space for reflection and worship, built with care and devotion .",
+  "zh": "一处供沉思与礼拜的圣地，以心血与虔诚筑成。"
+ },
+ {
+  "en": "Only consequences occur here.",
+  "zh": "此处只发生后果。"
+ },
+ {
+  "en": "Fold objects into smaller statements about themselves.",
+  "zh": "把物件折叠成关于自身的、更小的陈述。"
+ },
+ {
+  "en": "Pave this tile with Planck length segments to enable near-instant travel. Movement Cost 1.",
+  "zh": "以普朗克长度为砖铺设此格，通行近乎瞬时。移动消耗 1。"
+ },
+ {
+  "en": "That would hardly be an Authentic way to kill.",
+  "zh": "那可算不上地道的杀法。"
+ },
+ {
+  "en": "The guards eye you up. No papers? No entry, unless you grease a palm.",
+  "zh": "卫兵上下打量你。没有文书？不得入内——除非打点一番。"
+ },
+ {
+  "en": "Not available yet.",
+  "zh": "暂不可用。"
+ },
+ {
+  "en": "Select to browse shops and services.",
+  "zh": "选择以浏览商铺与服务。"
+ },
+ {
+  "en": "Not accessible yet.",
+  "zh": "尚未开放。"
+ },
+ {
+  "en": "When the opponent Invokes, counter that Invoke.",
+  "zh": "当对手祈请时，反制那次祈请。"
+ },
+ {
+  "en": "Battle has ended.",
+  "zh": "战斗已结束。"
+ },
+ {
+  "en": "Main hand action already used this turn.",
+  "zh": "本回合的主手行动已用过。"
+ },
+ {
+  "en": "This card requires a Sacrifice. Choose Manifest with Sacrifice.",
+  "zh": "此牌需要一次献祭。请选择「带献祭显现」。"
+ },
+ {
+  "en": "Choose a friendly Resonance to Sacrifice. Save 1 Trauma and trigger its Sacrifice effect (except Echoes).",
+  "zh": "选择一张友方共鸣体献祭。省下 1 点创伤，并触发其献祭效果（回响除外）。"
+ },
+ {
+  "en": "Manifest this Assault using Threshold's bonus. Your normal hand action remains available.",
+  "zh": "借门槛镇的加成显现此突袭。你的常规手牌行动仍然可用。"
+ },
+ {
+  "en": "This card requires a prepared Sacrifice.",
+  "zh": "此牌需要一份已备好的献祭。"
+ },
+ {
+  "en": "Already Set a Trap this turn.",
+  "zh": "本回合已设过伏。"
+ },
+ {
+  "en": "This Resonance has already acted this round.",
+  "zh": "此共鸣体本轮已行动。"
+ },
+ {
+  "en": "Newly Manifested Resonances must wait until next round.",
+  "zh": "新显现的共鸣体须等到下一轮。"
+ },
+ {
+  "en": "Echoes cannot Focus, Guard, or create another Echo.",
+  "zh": "回响不能凝神、不能守御，也不能再造出另一个回响。"
+ },
+ {
+  "en": "Main hand action already used; you cannot Manifest again this turn.",
+  "zh": "主手行动已用过；本回合无法再次显现。"
+ },
+ {
+  "en": "Spend this Resonance's action to Guard and gain 1 Shield. Guards can intercept enemy Strikes.",
+  "zh": "消耗此共鸣体的行动进行守御，获得 1 层护盾。守御者可拦截敌方打击。"
+ },
+ {
+  "en": "Spend this Resonance's action to remove 1 harmful stack (Wound first, then Dread, then Fracture).",
+  "zh": "消耗此共鸣体的行动，移除 1 层有害状态（先伤口，再惊惧，后骨裂）。"
+ },
+ {
+  "en": "This Resonance has no harmful status stacks.",
+  "zh": "此共鸣体没有有害状态层数。"
+ },
+ {
+  "en": "Echoes do not trigger Sacrifice effects.",
+  "zh": "回响不会触发献祭效果。"
+ },
+ {
+  "en": "Select an action or tap ? to learn more.",
+  "zh": "选择一项行动，或点击 ? 了解更多。"
+ },
+ {
+  "en": "This capture is no longer available to Release.",
+  "zh": "这份捕获已不可放归。"
+ },
+ {
+  "en": "Could not Release this Resonance. It remains in your collection.",
+  "zh": "没能放归此共鸣体。它仍留在你的藏品里。"
+ },
+ {
+  "en": "Maximum Repress roll!",
+  "zh": "压制掷骰满值！"
+ },
+ {
+  "en": "This capture is no longer in your collection.",
+  "zh": "这份捕获已不在你的藏品里。"
+ },
+ {
+  "en": "Cannot use Plancks while time is stopped.",
+  "zh": "时间停止之时，普朗克不可动用。"
+ },
+ {
+  "en": "Currently catching up.",
+  "zh": "正在追赶。"
+ },
+ {
+  "en": "Socket medals into your uniform.",
+  "zh": "把勋章嵌进你的制服。"
+ },
+ {
+  "en": "For the first time, the room does not answer.",
+  "zh": "第一次，那个房间没有回应。"
+ },
+ {
+  "en": "Nothing selected. You will enter the next timeline without adding new gear to the Vault.",
+  "zh": "未选择任何物品。进入下一条时间线时，宝库不会添入新装备。"
+ },
+ {
+  "en": "When this life ends, access to your inheritance returns. The Sixth Gate stays open permanently.",
+  "zh": "此生终结之时，继承权将归还于你。第六道门永久敞开。"
+ },
+ {
+  "en": "The Church remains, and with it, all of your enemies. The Event may or may not have still happened.",
+  "zh": "教会仍在，你的敌人也悉数仍在。「事件」究竟有没有发生，尚未可知。"
+ },
+ {
+  "en": "Starting this run permanently opens the Third Gate. The only way out of this life is A Way Out.",
+  "zh": "开始此次轮回，将永久开启第三道门。走出此生的唯一途径，是「一条出路」。"
+ },
+ {
+  "en": "Couldn't create a backup, so the run didn't start.",
+  "zh": "备份创建失败，轮回没有开始。"
+ },
+ {
+  "en": "Hopefully you exported a backup!",
+  "zh": "但愿你已经导出过备份。"
+ },
+ {
+  "en": "Continue: Ultimate not locked, are you sure you don't want to lock it?",
+  "zh": "继续：终极技尚未锁定，你确定不锁定它？"
+ },
+ {
+  "en": "Select at least one golem type to auto-balance.",
+  "zh": "至少选择一种魔像进行自动平衡。"
+ },
+ {
+  "en": "Choose a mission target for your Officer.",
+  "zh": "为你的军官选定任务目标。"
+ },
+ {
+  "en": "All tiles in this barrier ring are already cleansed.",
+  "zh": "这道屏障环内的格子皆已净化。"
+ },
+ {
+  "en": "You have no combat golems in your hoard yet.",
+  "zh": "你的库藏里还没有战斗魔像。"
+ },
+ {
+  "en": "Black Hole Sun must still be equipped.",
+  "zh": "「黑洞之日」仍须装备。"
+ },
+ {
+  "en": "Each turn you may Manifest one additional Assault Resonance (normal Trauma cost).",
+  "zh": "每回合你可额外显现一张突袭共鸣体（照常支付创伤）。"
+ },
+ {
+  "en": "Strikes blocked by your non-Echo Bulwarks cannot overflow into Resolve or trigger Breach.",
+  "zh": "由非回响壁垒挡下的打击，不会溢出到意志，也不会触发破口。"
+ },
+ {
+  "en": "Then the opponent loses Resolve equal to the total Dread on their non-Echo Resonances.",
+  "zh": "随后，对手失去意志，数值等同于其非回响共鸣体上的惊惧总和。"
+ },
+ {
+  "en": "Resonance battlefield. Click any card to inspect its art, stats, and available actions.",
+  "zh": "共鸣体战场。点击任意卡牌，查看其画面、数值与可用行动。"
+ },
+ {
+  "en": "Resolve Location upkeep first.",
+  "zh": "先结算据点维持。"
+ },
+ {
+  "en": "Already Established a Location this turn.",
+  "zh": "本回合已建立过据点。"
+ },
+ {
+  "en": "Not enough Trauma.",
+  "zh": "创伤不足。"
+ },
+ {
+  "en": "Participating Resonances gained two levels.",
+  "zh": "参战共鸣体提升了两级。"
+ },
+ {
+  "en": "Participating Resonances gained five levels.",
+  "zh": "参战共鸣体提升了五级。"
+ },
+ {
+  "en": "No cards collected yet. Capture Resonances or win a Location to start your collection.",
+  "zh": "尚未收藏任何卡牌。捕获共鸣体，或赢下一处据点，开始你的收藏。"
+ },
+ {
+  "en": "Status values appear on Resonances during battle. Harmful afflictions cap at 20 stacks; protective effects can build higher.",
+  "zh": "战斗中，状态数值会浮现在共鸣体上。有害状态至多叠 20 层；防护效果可以更高。"
+ },
+ {
+  "en": "Click a hand card, then choose Set Trap. Setting a Trap is free and does not use Repress, your main action, or a Resonance action.",
+  "zh": "点击一张手牌，再选择设伏。设伏不耗代价，也不占用压制、主行动或共鸣体行动。"
+ },
+ {
+  "en": "Pay its Manifest cost to put it on your field as a Resonance.",
+  "zh": "支付其显现代价，把它作为共鸣体置入你的战场。"
+ },
+ {
+  "en": "Pay its Invoke cost and discard it to use its effect right away.",
+  "zh": "支付其祈请代价并弃掉此牌，即刻取其效果。"
+ },
+ {
+  "en": "Start Guarding and gain 1 Shield. Guarding Resonances block enemy Strikes.",
+  "zh": "进入守御，获得 1 层护盾。处于守御的共鸣体会拦下敌方打击。"
+ },
+ {
+  "en": "Every Resonance that blocked deals its Power back to the attacker, all together.",
+  "zh": "每个完成拦截的共鸣体，一同将自身力量回敬攻击者。"
+ },
+ {
+  "en": "Each side can have one active Location. You can Establish once per turn.",
+  "zh": "每方只能有一处生效据点。每回合可建立一次。"
+ },
+ {
+  "en": "A Location is free on the turn you Establish it.",
+  "zh": "据点在你建立的那一回合不取代价。"
+ },
+ {
+  "en": "Build a field, create Echoes, and break the enemy Resolve.",
+  "zh": "铺开战场，造出回响，击碎敌方意志。"
+ },
+ {
+  "en": "Opponents are matched to the strength of this equipped deck. Pick how far above or below your rating the search may reach.",
+  "zh": "对手会按这套牌组的强度匹配。选择搜索能在你的评分之上或之下延伸多远。"
+ },
+ {
+  "en": "Every distinct Resonance in the equipped deck gains the listed levels, even if it was not drawn. Duplicate copies do not stack.",
+  "zh": "牌组中每一种不同的共鸣体都获得所列等级，即便未曾抽到。同名重复不叠加。"
+ },
+ {
+  "en": "Can't teleport from inside a dungeon.",
+  "zh": "身在牢狱之内，传送无门。"
+ },
+ {
+  "en": "Piercing, explosive, and spread-fire behavior.",
+  "zh": "穿透、爆破与散射的表现。"
+ },
+ {
+  "en": "Reticle control and lock forgiveness.",
+  "zh": "准星控制与锁定宽容。"
+ },
+ {
+  "en": "Longer runs before the signal collapses.",
+  "zh": "信号崩解之前的续航更久。"
+ },
+ {
+  "en": "More shards from each finished breach.",
+  "zh": "每次完成破口，收获更多碎片。"
+ },
+ {
+  "en": "Late apparatus mutations with larger consequences.",
+  "zh": "后期装置异变，后果更重。"
+ },
+ {
+  "en": "Disable this upgrade without refunding it. Requirements and purchased levels stay intact.",
+  "zh": "停用此升级，不退还消耗。前置要求与已购等级保持原样。"
+ },
+ {
+  "en": "Dismantle the current upgrade network and convert this cycle's best depth into permanent power. Deeper recalibrations grant more power.",
+  "zh": "拆解当前的升级网络，把本轮的最佳深度转化为永久力量。重校越深，力量越盛。"
+ },
+ {
+  "en": "Spend shards recovered from breaches. Drag the map, then tap an upgrade node to inspect or purchase it.",
+  "zh": "花费从破口中回收的碎片。拖动地图，点击升级节点即可查看或购买。"
+ },
+ {
+  "en": "Raise this town to 500,000 golems. It will repay you in Length.",
+  "zh": "把这座镇子养到 500,000 只魔像。它会以「长度」回报你。"
+ },
+ {
+  "en": "Vaulted gear stats disabled.",
+  "zh": "已停用宝库装备属性。"
+ },
+ {
+  "en": "Vaulted gear stats enabled.",
+  "zh": "已启用宝库装备属性。"
+ },
+ {
+  "en": "XP gain disabled.",
+  "zh": "已停用经验获取。"
+ },
+ {
+  "en": "XP gain enabled.",
+  "zh": "已启用经验获取。"
+ },
+ {
+  "en": "AP gain disabled.",
+  "zh": "已停用 AP 获取。"
+ },
+ {
+  "en": "AP gain enabled.",
+  "zh": "已启用 AP 获取。"
+ },
+ {
+  "en": "There is no Lurker to confront here.",
+  "zh": "此处没有可对峙的潜伏者。"
+ },
+ {
+  "en": "Cleanse this tile before confronting its Lurker.",
+  "zh": "先净化此格，再去对峙它的潜伏者。"
+ },
+ {
+  "en": "This tile's Lurker has already been defeated.",
+  "zh": "此格的潜伏者已被击败。"
+ },
+ {
+  "en": "That Lurker could not be found.",
+  "zh": "没寻见那名潜伏者。"
+ }
+]

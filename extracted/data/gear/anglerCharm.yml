@@ -1,0 +1,12 @@
+id: anglerCharm
+name: Lure of the Depths
+heartWeight: 1
+slot: accessory
+description: >
+  An ancient charm from the lakebed. Grants: Defensive Meal. Usable by any job. +6 Stamina, Defensive Meal
+grantsAbilities:
+  - defensiveMeal
+statBonus:
+  sta: 6
+cosmicEffects:
+  - vaultStats

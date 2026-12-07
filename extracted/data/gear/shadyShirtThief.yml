@@ -1,0 +1,14 @@
+id: shadyShirtThief
+name: Shady Shirt
+heartWeight: 6
+slot: body
+description: A lightweight shirt designed for stealthy movements.
+allowedJobs:
+  - Thief
+  - Assassin
+statBonus:
+  meva: 50
+setId: shadySet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

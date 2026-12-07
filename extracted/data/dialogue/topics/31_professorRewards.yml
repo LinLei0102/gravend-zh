@@ -1,0 +1,12 @@
+topics:
+  - id: defianceSecrets
+    label: "Defiance"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: inventoryAtLeast
+            args: { item: defiance, count: 1 }
+          - name: atPosition
+            args: { x: 7, y: 7 }

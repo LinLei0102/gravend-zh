@@ -1,0 +1,202 @@
+[
+{
+"path": "items/paperwork/dmvApplication.yml",
+"key": "use[0].note",
+"zh": "{enemy}"
+},
+{
+"path": "uiText/controls.yml",
+"key": "searchPlaceholder",
+"zh": "Search actions, keys, gamepad buttons, unassigned, disabled..."
+},
+{
+"path": "uiText/controls.yml",
+"key": "cancel",
+"zh": "Cancel"
+},
+{
+"path": "uiText/controls.yml",
+"key": "row.reset",
+"zh": "Reset"
+},
+{
+"path": "uiText/gameMenu.yml",
+"key": "quitConfirm.cancel",
+"zh": "Keep playing"
+},
+{
+"path": "uiText/gearScreen.yml",
+"key": "search.placeholder",
+"zh": "Search gear..."
+},
+{
+"path": "uiText/gearScreen.yml",
+"key": "weaponActive.empty",
+"zh": "No Weapon Active"
+},
+{
+"path": "uiText/settings.yml",
+"key": "screen.searchPlaceholder",
+"zh": "Search settings..."
+},
+{
+"path": "uiText/settings.yml",
+"key": "sections.hud.title",
+"zh": "HUD"
+},
+{
+"path": "uiText/settings.yml",
+"key": "sections.legacyHud.title",
+"zh": "HUD"
+},
+{
+"path": "uiText/settings.yml",
+"key": "settings.applySaveSettingsToAll.cancel",
+"zh": "Cancel"
+},
+{
+"path": "uiText/settings.yml",
+"key": "settings.applySaveSettingsToAll.off",
+"zh": "Off"
+},
+{
+"path": "uiText/settings.yml",
+"key": "scaleControl.heading",
+"zh": "{label}: {percent}%"
+},
+{
+"path": "uiText/settings.yml",
+"key": "scaleControl.reset",
+"zh": "Reset to 100%"
+},
+{
+"path": "uiText/settings.yml",
+"key": "scaleControl.apply",
+"zh": "Apply sidebar scale"
+},
+{
+"path": "uiText/settings.yml",
+"key": "scaleControl.cancel",
+"zh": "Cancel"
+},
+{
+"path": "uiText/settings.yml",
+"key": "scaleControl.pendingNote",
+"zh": "Current: {percent}%. Changes won't affect the layout until Apply."
+},
+{
+"path": "uiText/settingsTools.yml",
+"key": "killScoreboard.empty",
+"zh": "No kills recorded yet. Go bonk something and check back!"
+},
+{
+"path": "uiText/viewTabBar.yml",
+"key": "tabs.widgets.label",
+"zh": "HUD"
+},
+{
+"path": "uiText/modals/hollowConversations/amieDinnerParty.yml",
+"key": "scene.completion.effects[0].name",
+"zh": "triggerScreenShatter"
+},
+{
+"path": "uiText/modals/hollowConversations/amieDinnerParty.yml",
+"key": "scene.completion.effects[1].name",
+"zh": "addStepLog"
+},
+{
+"path": "uiText/modals/hollowConversations/amieDinnerParty.yml",
+"key": "scene.completion.effects[2].name",
+"zh": "grantPerk"
+},
+{
+"path": "uiText/modals/hollowConversations/anthonyConvictions.yml",
+"key": "scene.completion.effects[0].name",
+"zh": "triggerScreenShatter"
+},
+{
+"path": "uiText/modals/hollowConversations/anthonyConvictions.yml",
+"key": "scene.completion.effects[1].name",
+"zh": "addStepLog"
+},
+{
+"path": "uiText/modals/hollowConversations/anthonyConvictions.yml",
+"key": "scene.completion.effects[2].name",
+"zh": "grantPerk"
+},
+{
+"path": "uiText/modals/hollowConversations/ethanSkiDinner.yml",
+"key": "scene.completion.effects[0].name",
+"zh": "triggerScreenShatter"
+},
+{
+"path": "uiText/modals/hollowConversations/ethanSkiDinner.yml",
+"key": "scene.completion.effects[1].name",
+"zh": "addStepLog"
+},
+{
+"path": "uiText/modals/hollowConversations/ethanSkiDinner.yml",
+"key": "scene.completion.effects[2].name",
+"zh": "grantPerk"
+},
+{
+"path": "uiText/modals/hollowConversations/maeveRose.yml",
+"key": "scene.completion.effects[0].name",
+"zh": "triggerScreenShatter"
+},
+{
+"path": "uiText/modals/hollowConversations/maeveRose.yml",
+"key": "scene.completion.effects[1].name",
+"zh": "addStepLog"
+},
+{
+"path": "uiText/modals/hollowConversations/maeveRose.yml",
+"key": "scene.completion.effects[2].name",
+"zh": "grantPerk"
+},
+{
+"path": "uiText/modals/hollowConversations/monicaSkiLift.yml",
+"key": "scene.completion.effects[0].name",
+"zh": "triggerScreenShatter"
+},
+{
+"path": "uiText/modals/hollowConversations/monicaSkiLift.yml",
+"key": "scene.completion.effects[1].name",
+"zh": "addStepLog"
+},
+{
+"path": "uiText/modals/hollowConversations/monicaSkiLift.yml",
+"key": "scene.completion.effects[2].name",
+"zh": "grantPerk"
+},
+{
+"path": "uiText/modals/hollowConversations/professorAcademia.yml",
+"key": "scene.completion.effects[0].name",
+"zh": "triggerScreenShatter"
+},
+{
+"path": "uiText/modals/hollowConversations/professorAcademia.yml",
+"key": "scene.completion.effects[1].name",
+"zh": "addStepLog"
+},
+{
+"path": "uiText/modals/hollowConversations/professorAcademia.yml",
+"key": "scene.completion.effects[2].name",
+"zh": "grantPerk"
+},
+{
+"path": "uiText/modals/hollowConversations/riverQueenKnife.yml",
+"key": "scene.completion.effects[0].name",
+"zh": "triggerScreenShatter"
+},
+{
+"path": "uiText/modals/hollowConversations/riverQueenKnife.yml",
+"key": "scene.completion.effects[1].name",
+"zh": "addStepLog"
+},
+{
+"path": "uiText/modals/hollowConversations/riverQueenKnife.yml",
+"key": "scene.completion.effects[2].name",
+"zh": "grantPerk"
+}
+]

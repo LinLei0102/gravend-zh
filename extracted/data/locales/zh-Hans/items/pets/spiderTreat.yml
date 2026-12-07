@@ -1,0 +1,8 @@
+id: spiderTreat
+name: 蜘蛛口粮
+description: '一小瓶苦涩的灵液，不过你知道，蜘蛛也得吃东西。又不是让你喝下去。
+
+  可减少瘟疫蜘蛛 30 分钟冷却时间。'
+use:
+- message: 蛛丝开始收紧。蜘蛛的耐心已经耗尽。
+  failMessage: 它们已经准备好了。

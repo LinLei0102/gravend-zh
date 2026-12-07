@@ -1,0 +1,13 @@
+id: thiefRegaliaPurse
+name: Thief Regalia Purse
+heartWeight: 18
+slot: shield
+description: Did you really snatch this purse?
+allowedJobs:
+  - Thief
+statBonus:
+  def: 2000
+setId: thiefRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

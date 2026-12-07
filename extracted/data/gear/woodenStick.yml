@@ -1,0 +1,11 @@
+id: woodenStick
+name: Wooden Stick
+heartWeight: 1
+slot: weapon
+description: Barely better than nothing.
+statBonus:
+  str: 1
+grantsAbilities:
+  - cleaveArmor
+cosmicEffects:
+  - vaultStats

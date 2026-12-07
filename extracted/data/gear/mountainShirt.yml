@@ -1,0 +1,9 @@
+id: mountainShirt
+name: Mountain Shirt
+heartWeight: 12
+slot: body
+description: Durable and warm, perfect for high altitudes.
+grantsImmunities:
+  - altitudeSickness
+cosmicEffects:
+  - vaultImmunities

@@ -1,0 +1,7 @@
+id: emptyPulsarDischarge
+label: 脉冲星放电
+description: 脉冲有 45% 概率使你的攻击转向自己，并每秒烧掉 3% 最大生命。
+onTick:
+- null
+onBeforeAction:
+- null

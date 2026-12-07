@@ -1,0 +1,10 @@
+id: emptyTrapHoarfrost
+label: Interstellar Chill
+description: A freezing expanse consumes 5% of current HP each second.
+duration: 5
+isPositive: true
+icon: ':milky_way:'
+onTick:
+  - action: percentCurrentHpDamage
+    percent: 5
+    icon: ':milky_way:'

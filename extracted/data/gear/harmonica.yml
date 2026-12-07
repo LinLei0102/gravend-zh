@@ -1,0 +1,19 @@
+id: harmonica
+name: Harmonica
+heartWeight: 16
+slot: weapon
+isInstrument: true
+description: Come writers and critics who prophesize with your pen.
+statBonus:
+  str: 60
+  agi: 60
+  mag: 60
+combatMods:
+  extraAttacks:
+    count: 3
+    damageMult: 0.25
+    label: Blowin' the Blues
+grantsAbilities:
+  - timeAreChanging
+cosmicEffects:
+  - vaultStats

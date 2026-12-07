@@ -1,0 +1,10 @@
+id: specialLeatherHood
+name: Special Leather Hood
+heartWeight: 100
+slot: head
+statBonus:
+  eva: 1
+  agi: 1
+description: The softest leather hood, tailored by you, of you.
+cosmicEffects:
+  - vaultStats

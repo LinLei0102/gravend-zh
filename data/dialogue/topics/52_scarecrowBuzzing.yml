@@ -1,0 +1,49 @@
+topics:
+  - id: questOffer:scarecrowBuzzing
+    label: "What's That Buzzing?"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questCompleted
+            args: { id: previousTenantMaple, type: main }
+          - name: questNotActive
+            args: { id: scarecrowBuzzing, type: main }
+          - name: questNotCompleted
+            args: { id: scarecrowBuzzing, type: main }
+
+  - id: quest:scarecrowBuzzing
+    label: "What's That Buzzing?"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: scarecrowBuzzing, type: main }
+          - name: lurkerNotDefeated
+            args: { id: westFlyNest }
+
+  - id: questTurnIn:scarecrowBuzzing
+    label: "Report Back"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: scarecrowBuzzing, type: main }
+          - name: or
+            args:
+              conditions:
+                - name: questStageComplete
+                  args: { id: scarecrowBuzzing, stageId: defeatWestFlyNest }
+                - name: lurkerDefeated
+                  args: { id: westFlyNest }

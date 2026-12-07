@@ -1,0 +1,12 @@
+topics:
+  - id: hollowJournal:mist
+    label: "Hollow's Journal?"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: -3 }
+          - name: gearOwned
+            args: { gearId: hollowJournal }

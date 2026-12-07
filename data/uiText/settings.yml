@@ -1,0 +1,366 @@
+screen:
+  searchPlaceholder: "Search settings..."
+  clearSearch: "Clear"
+  noMatchesTitle: "No matches"
+  noMatchesBody: "No settings match {query}. Try a shorter keyword."
+  jumpTo: "Jump to"
+  wiki: "Wiki"
+  discord: "Discord"
+  support: "Support"
+  experimental: "Experimental"
+  dangerous: "Dangerous"
+  scopeGlobal: "Shared by every save on this device once you change them."
+  scopeSavePref: "Saved with this save only."
+  scopeMixed: "Some of these are shared by every save, the rest are saved with this save."
+  sharedNoticeTitle: "Some settings are now shared"
+  sharedNoticeBody: "When you change a setting in Display, Interface, Notifications, Controls, System or Legacy UI, every save on this device uses it. Settings you haven't changed still come from each save. Your save files aren't changed."
+  sharedNoticeDismiss: "Got it"
+
+categories:
+  display: "Display"
+  interface: "Interface"
+  notifications: "Notifications"
+  system: "System"
+  gameplay: "Gameplay"
+  logs: "Logs"
+  catchup: "Catch-up"
+  legacy: "Legacy UI"
+
+sections:
+  scale:
+    title: "Scale"
+  dimmer:
+    title: "Dimmer"
+  graphics:
+    title: "Graphics & Performance"
+  motion:
+    title: "Motion"
+  hud:
+    title: "HUD"
+  legacyHud:
+    title: "HUD"
+  screenLayouts:
+    title: "Screen Layouts"
+  widgetControls:
+    title: "Widget Controls"
+    description: "Toggle HUD widgets and reset your widget layout."
+  widgetLayoutBackup:
+    title: "Save & Backup HUD/Widgets"
+    description: "Save your current HUD/widget layout as the default for this device."
+  popups:
+    title: "Notifications & Popups"
+    description: "Control when Gravend shows informational popups/logs."
+  autosave:
+    title: "Autosave"
+    description: "Choose how often Gravend automatically saves. Lower values are safer, but may be heavier on slower devices."
+  refocusCatchup:
+    title: "Refocus"
+  sharedSettings:
+    title: "Shared Settings"
+  survival:
+    title: "Automatic Survival Skills"
+    description: "Toggle whether certain passive skills may automatically consume items during combat. These settings apply per save file."
+  jobGear:
+    title: "Job & Gear Behavior"
+    description: "Control job/gear behavior and some combat gain preferences."
+  towns:
+    title: "Towns & Crafting"
+  dungeons:
+    title: "Dungeons"
+  warnings:
+    title: "Warnings"
+  encounterLogs:
+    title: "Logs"
+  logMessages:
+    title: "Log Messages"
+  stepLogFilters:
+    title: "Step Log Filters"
+    description: "Choose which messages are recorded in the step log."
+  offlineCatchup:
+    title: "Catchup"
+
+settings:
+  uiGameplayScalePercent:
+    label: "Gameplay content scale"
+    description: "Scales the five desktop gameplay screens, including their compass and controls. HUD, sidebars, backgrounds and mobile layouts stay unchanged."
+    keywords: [ "gameplay", "stage", "scale", "size", "compass", "layout", "4k" ]
+  uiHudScalePercent:
+    label: "Top HUD scale"
+    description: "Scales HP/MP, stats, tabs and top-docked action bars without changing the HUD's full-width alignment with the sidebars."
+    keywords: [ "top", "hud", "bars", "status", "navigation", "scale" ]
+  uiSidebarScalePercent:
+    label: "Sidebar scale"
+    description: "Scales both docked sidebars, widgets, and their controls. Drag or type a percentage, then Apply to resize the docks once. Larger docks reserve more width for themselves."
+    keywords: [ "sidebar", "dock", "widget", "panel", "scale" ]
+  screenDimOverlayEnabled:
+    label: "Enable dimmer"
+    keywords: [ "dim", "overlay", "darken", "brightness", "accessibility" ]
+  screenDimOverlayOpacity:
+    label: "Dim overlay strength: {percent}%"
+    keywords: [ "dim", "overlay", "opacity", "darkness", "brightness", "strength" ]
+  performanceMode:
+    label: "Performance mode (reduce continuous visual effects)"
+    keywords: [ "performance", "gpu", "battery", "animations", "effects", "visuals" ]
+  ambientFogEnabled:
+    label: "Occasional drifting fog across location artwork"
+    description: "Off in Performance Mode and with reduced motion."
+    keywords: [ "fog", "mist", "atmosphere", "art", "ambient", "background" ]
+  disableTabGlow:
+    label: "Disable tab glow effects"
+    keywords: [ "tabs", "glow", "attention", "visuals", "flashing" ]
+  showAttackTimers:
+    label: "Show combat attack timer bars (disable if they cause issues on your device)"
+    keywords: [ "combat", "timers", "bars", "performance" ]
+  disableTooltips:
+    label: "Disable tooltips (improves performance on older devices)"
+    keywords: [ "tooltip", "tooltips", "hover", "performance", "old", "slow" ]
+  toastEffectsEnabled:
+    label: "Animated toast and tutorial-tip smoke and fragments"
+    keywords: [ "toast", "tutorial", "joyride", "smoke", "animation", "fragments", "effects", "motion" ]
+  modalEffectsEnabled:
+    label: "Animated modal transitions"
+    keywords: [ "modal", "dialog", "opening", "closing", "melt", "liquid", "animation", "effects", "motion" ]
+  upgradeFanfareEnabled:
+    label: "Animated job upgrade fanfare"
+    keywords: [ "job", "upgrade", "fanfare", "ascension", "animation", "effects", "motion", "flash" ]
+
+  showWidgetsTab:
+    label: "Show Widgets tab in the top navigation bar"
+    keywords: [ "widgets", "tab", "top bar", "navigation", "hud" ]
+  showAutosaveStatus:
+    label: "Show autosave status text in the action bar"
+    keywords: [ "autosave", "status", "action bar" ]
+  showStandaloneAbilitiesBar:
+    label: "Show standalone horizontal Abilities bar (new tabbed UI only)"
+    keywords: [ "abilities", "ability", "hotbar", "horizontal", "bar", "standalone", "action bar", "view tab bar", "mmo" ]
+  useLegacyActionBarUi:
+    label: "Use legacy Action Bar (instead of the tabbed ViewTabBar)"
+    keywords: [ "action bar", "legacy", "tab bar", "view tabs", "hud" ]
+  isWidgetLayoutLocked:
+    label: "Lock HUD layout (disable dragging / docking widgets)"
+    keywords: [ "hud", "layout", "lock", "widgets", "dragging", "docking" ]
+  miniMapUseImages:
+    label: "Show images on the minimap (instead of text)"
+    keywords: [ "minimap", "images", "visuals" ]
+  useWalkingTravelFigure:
+    label: "Show animated walking figure for travel progress (turning this off restores the progress bar)"
+    keywords: [ "walking", "walker", "travel", "movement", "progress", "animation", "steps", "bar" ]
+  preferDesktopEncounterOnMobile:
+    label: "Always use desktop encounter panel"
+    description: "Skips the compact, tabbed encounter layout on phones and narrow split-screen windows. Other mobile layouts are unchanged."
+    keywords: [ "encounter", "combat", "desktop", "mobile", "split-screen", "compact", "tabbed", "layout", "scale" ]
+  useTabbedHomeUi:
+    label: "Use tabbed Home screen (turning this off restores the legacy home screen)"
+    keywords: [ "home", "legacy", "tabs", "tabbed", "layout", "experimental" ]
+  useTabbedInventoryUi:
+    label: "Use tabbed Inventory screen (turning this off restores the legacy inventory screen)"
+    keywords: [ "inventory", "tabs", "tabbed", "ui", "layout", "experimental", "legacy" ]
+  useInventoryGridUi:
+    label: "Use inventory grid view (turning this off restores the legacy list view)"
+    keywords: [ "inventory", "grid", "list", "legacy", "items", "item cards", "ui", "layout" ]
+  useTabbedAbilitiesUi:
+    label: "Use tabbed Abilities screen (turning this off restores the legacy abilities screen)"
+    keywords: [ "abilities", "tabs", "tabbed", "ui", "layout", "experimental", "legacy" ]
+  useTabbedQuestUi:
+    label: "Use tabbed Quest screen (turning this off restores the legacy quest screen)"
+    keywords: [ "quest", "quests", "tabs", "tabbed", "ui", "layout", "experimental", "legacy" ]
+  useTabbedWorldUi:
+    label: "Use tabbed World UI (turning this off restores the legacy world screen)"
+    keywords: [ "world", "tabs", "tabbed", "ui", "layout", "experimental", "legacy" ]
+  useSlotGearUi:
+    label: "Use slot-based Gear screen (turning this off restores the tabbed or legacy gear screen)"
+    keywords: [ "gear", "slots", "doll", "compare", "ui", "layout", "legacy" ]
+  useTabbedGearUi:
+    label: "Use tabbed Gear screen (turning this off restores the legacy gear screen)"
+    keywords: [ "gear", "tabs", "tabbed", "ui", "layout", "experimental", "legacy" ]
+  useNewCharacterUi:
+    label: "Use single-page Character screen (turning this off restores the tabbed or legacy character screen)"
+    keywords: [ "character", "single page", "ui", "layout", "legacy" ]
+  useTabbedCharacterUi:
+    label: "Use tabbed Character screen (turning this off restores the legacy character screen)"
+    keywords: [ "character", "tabs", "tabbed", "ui", "layout", "experimental", "legacy" ]
+  disableLegacyUi:
+    label: "Disable legacy UI panels (use only the new HUD layout)"
+    keywords: [ "legacy", "ui", "hud" ]
+  widgetControls:
+    label: "Widget Controls"
+    keywords: [ "widgets", "hud", "layout", "mini map", "step log", "compass", "quick slots", "stats", "abilities", "active quest", "location" ]
+  widgetLayoutDefaults:
+    label: "Save & Backup (Widget layout defaults)"
+    keywords: [ "widgets", "hud", "layout", "dock", "backup", "save", "default" ]
+    saveAsDefault: "Save as default"
+    applyDefault: "Apply default"
+    clearDefault: "Clear default"
+    exportImport: "Export / Import…"
+    noSavedLayout: "No saved widget layout found."
+
+  toastsEnabled:
+    label: "Enable toast popups"
+    keywords: [ "toast", "popups", "notifications", "messages" ]
+  disableOfflineCatchupModal:
+    label: "Disable the offline summary popup when returning to the game"
+    keywords: [ "offline", "summary", "popup", "modal", "catchup", "refocus", "afk" ]
+  showLevelLockToast:
+    label: "Show level lock popups when you hit the current cap"
+    keywords: [ "toast", "popup", "cap", "level" ]
+  disableGearUnlockModal:
+    label: "Disable gear unlock popup when acquiring new gear"
+    keywords: [ "gear", "unlock", "modal", "popup", "equipment", "new gear" ]
+
+  autosaveIntervalMs:
+    label: "Autosave frequency: {interval}"
+    keywords: [ "autosave", "auto save", "save", "frequency", "interval", "performance", "backup" ]
+    seconds: "{seconds}s"
+    default: "Default"
+    defaultNote: "Default is {interval}. Manual saves still happen immediately when allowed."
+  disableAutomaticCatchup:
+    label: "Disable refocus catchup"
+    description: "Gravend will instead try to keep ticking in the background, when permitted by the browser."
+    keywords: [ "offline", "catchup", "refocus", "background", "tab", "focus", "afk", "experimental" ]
+
+  applySaveSettingsToAll:
+    label: "Apply this save's settings to all saves"
+    description: "Copies the Display, Interface, Notifications, Controls and System settings this save had when you loaded it. Every save on this device uses them from then on."
+    keywords: [ "copy", "sync", "shared", "global", "device", "all saves", "slot" ]
+    review: "These will change in your saves:"
+    slot: "Slot {slot}"
+    vanitySlot: "Vanity slot"
+    confirm: "Apply to all saves"
+    cancel: "Cancel"
+    nothingToApply: "Every save already uses these settings."
+    notLoaded: "Load a save to copy its settings."
+    applied: "Done. Every save on this device now uses these settings."
+    "on": "On"
+    "off": "Off"
+    keybindsOne: "{count} keybind"
+    keybindsMany: "{count} keybinds"
+  useSlotSettings:
+    label: "Use a save's settings"
+    description: "Copies one save's Display, Interface, Notifications, Controls and System settings. Every save on this device uses them from then on. The save itself isn't changed."
+    keywords: [ "copy", "sync", "shared", "global", "device", "all saves", "slot" ]
+    slotButton: "Use Slot {slot}'s settings"
+    vanityButton: "Use the vanity slot's settings"
+    noSaves: "No saves yet."
+
+  enableEmergencyMeal:
+    label: "Enable Emergency Meal"
+    keywords: [ "meal", "emergency", "auto", "survival" ]
+  enableDefensiveMeal:
+    label: "Enable Defensive Meal"
+    keywords: [ "meal", "defensive", "auto", "survival" ]
+  enableAutoHeal:
+    label: "Enable Auto Heal (Healing Potion)"
+    keywords: [ "heal", "healing", "potion", "auto", "survival" ]
+  enableMegaAutoHeal:
+    label: "Enable Mega Auto Heal (Mega Potion)"
+    keywords: [ "heal", "mega", "potion", "auto", "survival" ]
+  enableManaShield:
+    label: "Enable Mana Shield"
+    keywords: [ "mana", "shield", "auto", "survival" ]
+  survivalUnlockHint:
+    label: "Unlock survival-oriented passive skills to configure them here."
+    keywords: [ "unlock", "survival", "passive" ]
+  autoReequipGearOnJobChange:
+    label: "Automatically re-equip previous gear when returning to a job"
+    keywords: [ "gear", "job", "reequip", "equipment" ]
+  activeBatchUse10:
+    label: "Active abilities: click casts ×10 (where applicable)"
+    description: "Applies to: {abilities}"
+    keywords: [ "abilities", "hotbar", "batch", "x10", "rage", "multicast" ]
+  autoEquipGearGrantedActives:
+    label: "Auto-equip active abilities granted by newly equipped gear"
+    keywords: [ "auto equip", "actives", "abilities", "gear" ]
+  golemImprintMaxAlwaysArmed:
+    label: "Always arm Golem Imprint Max"
+    description: "Imprint Max is ready without ticking Arm first."
+    keywords: [ "golem", "imprint", "imprint max", "imprint all", "arm", "armed", "blank", "fleshsmith" ]
+  allowPushOnNoOp:
+    label: "Allow Push On to spend HP even when not moving (no-op self-damage)"
+    keywords: [ "push on", "hp", "no-op", "self-damage" ]
+  disableXpGain:
+    label: "Disable XP gain"
+    keywords: [ "xp" ]
+  disableApGain:
+    label: "Disable AP gain"
+    keywords: [ "ap" ]
+  hideVaultedStats:
+    label: "Disable vaulted stats"
+    description: "Excludes stats contributed by vaulted gear"
+    keywords: [ "vault", "vaulted", "gear", "stats", "bank", "storage", "hide" ]
+  enableTownUpkeepFromInventory:
+    label: "Allow towns to automatically draw missing upkeep from your inventory when golem output is not enough"
+    keywords: [ "town", "upkeep", "inventory", "golem" ]
+  preferLakeWater:
+    label: "Use lake water automatically when crafting at a lake"
+    keywords: [ "water", "lake", "crafting" ]
+  skipNormalDungeonPendingEntry:
+    label: "Dungeon Passes"
+    description: "Automatically enter normal dungeons without showing the entry prompt."
+    keywords: [ "dungeon", "dungeons", "normal dungeon", "entry", "auto enter", "skip", "prompt", "passes", "dungeon passes" ]
+  deathQuestAutoEnterEnabled:
+    label: "Automatically enter Death Quest dungeons when a saved carry preference exists"
+    keywords: [ "death quest", "dungeon", "auto enter", "carry" ]
+  showRealModeWarning:
+    label: "Show Real Mode warning when entering the West"
+    keywords: [ "real mode", "warning", "west" ]
+  warnOnGolemSacrificeTiles:
+    label: "Show warning when entering tiles where golems take damage before you"
+    keywords: [ "warning", "golem", "damage", "tiles" ]
+
+  showEncounterLogs:
+    label: "Show combat / step logs during encounters (disable to reduce flashing or improve performance)"
+    keywords: [ "combat", "step", "logs", "flashing", "performance" ]
+  logNoncombatApGain:
+    label: "Log non-combat AP gains in the step log"
+    keywords: [ "ap", "log", "steps" ]
+  fleshMerchantGolemNotifications:
+    label: "Show logs/toasts when Flesh Merchant Golems buy Blank Golems or fail due to low gold"
+    keywords: [ "flesh", "merchant", "golem", "blank", "gold", "toast", "log" ]
+  logTownUpkeepInventoryWithdrawals:
+    label: "Log when towns pull missing upkeep from your inventory"
+    keywords: [ "town", "upkeep", "inventory", "log", "withdraw", "golem" ]
+  logBrokerHirelingAssignments:
+    label: "Log broker hireling assignment messages"
+    keywords: [ "broker", "hireling", "assignment", "log", "golem", "steps" ]
+  logRealityCapMessage:
+    label: "Log “Reality is full” messages"
+    keywords: [ "reality", "log", "message", "full" ]
+  stepLogFilters:
+    label: "Step Log Filters"
+    keywords: [ "step log", "log", "categories", "filters", "movement", "job" ]
+    enableAll: "Enable all"
+    disableAll: "Disable all"
+    categories:
+      quest: "Quest"
+      dialogue: "Dialogue"
+      ability: "Ability"
+      movement: "Movement"
+      combat: "Combat"
+      golems: "Golems"
+      loot: "Loot"
+      status: "Status"
+      inventory: "Inventory"
+      system: "System"
+      diplomacy: "Diplomacy"
+      activity: "Activity"
+      job: "Job"
+
+  allowOfflineCombat:
+    label: "Continue combat while offline"
+    description: "Allows active combat to be saved and continued during FULLY offline catch-up. This changes the traditional refresh behavior: reloading or exiting to the title screen during combat will no longer return you to before the fight. This feature is experimental and may have edge cases with automated combat."
+    warning: "DOES NOT WORK WITH DUNGEONS. There is no saving in the middle of a dungeon."
+    keywords: [ "combat", "offline", "save", "saving", "reload", "refresh", "encounter", "catchup", "catch-up", "dangerous", "experimental" ]
+  enableCombatCatchupFastPath:
+    label: "Use fast combat catch-up"
+    description: "Speeds up repeated safe Normal Arena and owned-tile victories by skipping full combat simulation. Disable this to process spell casts, MP costs, combat procs, and status effects normally during those fights. This may make catch-up slower."
+    keywords: [ "combat", "catchup", "catch-up", "fast path", "arena", "offline", "timeskip", "time skip", "spells", "status effects", "mp", "procs", "simulation", "safe fights" ]
+
+scaleControl:
+  heading: "{label}: {percent}%"
+  headingPending: "{label}: {percent}% (not applied)"
+  percentageLabel: "{label} percentage"
+  tick: "{percent}%"
+  reset: "Reset to 100%"
+  apply: "Apply sidebar scale"
+  cancel: "Cancel"
+  pendingNote: "Current: {percent}%. Changes won't affect the layout until Apply."

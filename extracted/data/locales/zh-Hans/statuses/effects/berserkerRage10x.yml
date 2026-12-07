@@ -1,0 +1,9 @@
+id: berserkerRage10x
+onApply:
+- null
+- text: 你舔了舔纹身，把它贴了在身上。力量 ×10。
+onExpire:
+- null
+- text: 那可怕的狂怒燃尽了。你的身体正在抗议这种负荷。
+description: 力量提升十倍。
+label: 狂战士之力（10 倍）

@@ -1,0 +1,11 @@
+id: jobChangerEngineer
+name: Memory of Machines
+description: A memory that reminds you of impossible systems made reliable through clever hands. It feels like it could help you become an Engineer, regardless of whether you've unlocked the job or not.
+category: consumable
+basePrice: 0
+use:
+  - action: switchJob
+    job: Engineer
+    requireUnlocked: false
+    message: "You become an Engineer."
+    lockedMessage: "You don't yet understand the sigil's meaning."

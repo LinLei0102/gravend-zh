@@ -1,0 +1,25 @@
+id: countryClub
+name: Country Club
+description: |
+  Harrumph.
+
+shops: []
+
+npcs:
+  - id: mister
+    name: Mister
+    dialogueStarter: background
+  - id: missus
+    name: Missus
+    dialogueStarter: background
+
+exits:
+  - direction: South
+    unlockedLabel: To The Encampment
+    destinationCoord: "-4,6"
+  - direction: East
+    unlockedLabel: To Mountain Barrier
+    destinationCoord: "-3,7"
+  - direction: West
+    unlockedLabel: To West of Wise
+    destinationCoord: "-5,7"

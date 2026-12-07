@@ -1,0 +1,7 @@
+id: planckPaver
+name: 普朗克铺路石
+description: 立即在被净化的地块上铺设一条普朗克道路。
+use:
+- message: 你将距离压缩为确定性。道路已完成。
+  notCleansedMessage: 腐化阻碍了你对现实的塑造。
+  alreadyBuiltMessage: 该地块已存在建筑。

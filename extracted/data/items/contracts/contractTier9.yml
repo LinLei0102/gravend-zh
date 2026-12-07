@@ -1,0 +1,12 @@
+id: contractTier9
+name: "Contract, Tier 9"
+description: >
+  Seals a contract with a random Tier 9 foe. While the contract is active, you deal 10× damage to that target. You will receive a reward of 810 Assassin Tokens upon completion. You cannot accept another contract until this one is fulfilled.
+category: consumable
+tags:
+  - contract
+basePrice: 200000
+use:
+  - action: startContract
+    tier: 9
+    message: "You sign a Tier 9 contract. The ink crawls toward a distant name..."

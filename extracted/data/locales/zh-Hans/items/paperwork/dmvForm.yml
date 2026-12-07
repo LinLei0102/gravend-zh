@@ -1,0 +1,6 @@
+id: dmvForm
+paperworkTemplate: form
+name: 表格 {code}
+description: 一份表格 {code}。
+category: paperwork
+basePrice: 0

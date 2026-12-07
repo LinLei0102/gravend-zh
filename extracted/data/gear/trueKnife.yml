@@ -1,0 +1,9 @@
+id: trueKnife
+name: Knife of Truth
+heartWeight: 65
+slot: weapon
+description: >-
+  A knife that cuts through illusions to reveal reality.
+
+grantsAbilities:
+  - thiefShift

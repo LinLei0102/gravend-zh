@@ -1,0 +1,15 @@
+id: rage
+label: Rage
+description: "Negates direct enemy attacks. Status/DoT and counters still deal damage. You die when Rage ends. You are also unable to cast spells while in Rage."
+duration: 5
+isPositive: true
+icon: ":rage:"
+
+onApply:
+  - action: log
+    text: ":rage: You fly into a berserk rage!"
+onExpire:
+  - action: log
+    text: ":rage: Your rage burns out..."
+  - action: killPlayer
+    immediateRespawn: false

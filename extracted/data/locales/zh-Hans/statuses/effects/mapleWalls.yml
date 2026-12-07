@@ -1,0 +1,9 @@
+id: mapleWalls
+description: 你感到被高耸的枫木栅栏安全地环绕着。+10,000 防御。
+onExpire:
+- null
+- text: 枫木栅栏被拆除，你的防御恢复正常。
+label: 枫木之墙
+onApply:
+- null
+- text: ':mapleWalls: 枫木栅栏在你周围升起，加固了你的防御。'

@@ -1,0 +1,11 @@
+id: waitingRoomHeadphones
+name: Noise-Cancelling Headphones
+heartWeight: 24
+slot: head
+description: Block out the endless announcements. STR increases by 0.5% per Waiting Room clear.
+statBonus:
+  str: 2000
+grantsStatuses:
+  - waitingRoomResolve
+cosmicEffects:
+  - vaultStats

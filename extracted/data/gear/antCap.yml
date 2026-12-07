@@ -1,0 +1,11 @@
+id: antCap
+name: Ant Cap
+heartWeight: 18
+slot: head
+description: Very sturdy cap, made of Chitin.
+statBonus:
+  def: 1000
+setId: antDanceSet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

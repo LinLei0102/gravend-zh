@@ -1,0 +1,130 @@
+topics:
+  - id: powerPlant:plainSecondHeart_amie
+    label: "Ask what she's building"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: -5 }
+          - name: flagTrue
+            args: { id: powerPlantFuelRods.replyStyle.plain }
+          - name: flagTrue
+            args: { id: powerPlantCapacitor.outcome.amie }
+          - name: flagFalse
+            args: { id: perk.secondHeart.claimed }
+          - name: questNotActive
+            args: { id: plainSecondHeart, type: side }
+          - name: questNotCompleted
+            args: { id: plainSecondHeart, type: side }
+
+  - id: powerPlant:plainSecondHeart_amieProfessor
+    label: "Ask about impossible materials"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 7, y: 7 }
+          - name: questActive
+            args: { id: plainSecondHeart, type: side }
+          - name: flagTrue
+            args: { id: plainSecondHeart.target.amie }
+          - name: questStageComplete
+            args: { id: plainSecondHeart, stageId: speakToCaterpillar }
+          - name: questStageNotComplete
+            args: { id: plainSecondHeart, stageId: speakToProfessor }
+
+  - id: powerPlant:plainSecondHeartTurnIn_amie
+    label: "Bring her the impossible metal"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: -5 }
+          - name: questActive
+            args: { id: plainSecondHeart, type: side }
+          - name: flagTrue
+            args: { id: plainSecondHeart.target.amie }
+          - name: questStageComplete
+            args: { id: plainSecondHeart, stageId: speakToProfessor }
+          - name: questStageNotComplete
+            args: { id: plainSecondHeart, stageId: returnToCaterpillar }
+          - name: or
+            args:
+              conditions:
+                - name: inventoryAtLeast
+                  args: { item: neutronLattice, count: 1 }
+                - name: flagTrue
+                  args: { id: amie.secondHeartLatticeGiven }
+                - name: flagTrue
+                  args: { id: amie.secondHeartReadyToAttempt }
+
+  - id: powerPlant:plainSecondHeart_arnie
+    label: "Ask what he's making"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: 5 }
+          - name: flagTrue
+            args: { id: powerPlantFuelRods.replyStyle.plain }
+          - name: flagTrue
+            args: { id: powerPlantCapacitor.outcome.arnie }
+          - name: flagFalse
+            args: { id: perk.secondHeart.claimed }
+          - name: questNotActive
+            args: { id: plainSecondHeart, type: side }
+          - name: questNotCompleted
+            args: { id: plainSecondHeart, type: side }
+
+  - id: powerPlant:plainSecondHeart_arnieProfessor
+    label: "Ask about impossible materials"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 7, y: 7 }
+          - name: questActive
+            args: { id: plainSecondHeart, type: side }
+          - name: flagTrue
+            args: { id: plainSecondHeart.target.arnie }
+          - name: questStageComplete
+            args: { id: plainSecondHeart, stageId: speakToCaterpillar }
+          - name: questStageNotComplete
+            args: { id: plainSecondHeart, stageId: speakToProfessor }
+
+  - id: powerPlant:plainSecondHeartTurnIn_arnie
+    label: "Bring him the impossible metal"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: 5 }
+          - name: questActive
+            args: { id: plainSecondHeart, type: side }
+          - name: flagTrue
+            args: { id: plainSecondHeart.target.arnie }
+          - name: questStageComplete
+            args: { id: plainSecondHeart, stageId: speakToProfessor }
+          - name: questStageNotComplete
+            args: { id: plainSecondHeart, stageId: returnToCaterpillar }
+          - name: or
+            args:
+              conditions:
+                - name: inventoryAtLeast
+                  args: { item: neutronLattice, count: 1 }
+                - name: flagTrue
+                  args: { id: arnie.secondHeartLatticeGiven }
+                - name: flagTrue
+                  args: { id: arnie.secondHeartReadyToAttempt }

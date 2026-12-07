@@ -1,0 +1,14 @@
+id: chemistRegaliaTrousers
+name: Chemist Regalia Trousers
+heartWeight: 18
+slot: legs
+description: Approved for use in laboratories and workshops alike.
+allowedJobs:
+  - Chemist
+statBonus:
+  mag: 10
+  def: 2000
+setId: chemistRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

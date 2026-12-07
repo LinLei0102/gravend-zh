@@ -1,0 +1,13 @@
+id: planckPaver
+name: Planck Paver
+category: consumable
+description: Instantly lays a Planck Road on a cleansed tile.
+basePrice: 0
+use:
+  - action: buildPlanckRoad
+    requireStandingOnCoord: true
+    requireEmpty: true
+    disallowTemples: true
+    message: "You compress distance into certainty. The road is complete."
+    notCleansedMessage: "The corruption resists your attempt to pave reality."
+    alreadyBuiltMessage: "This tile already has a structure."

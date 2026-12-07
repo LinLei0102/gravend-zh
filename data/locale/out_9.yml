@@ -1,0 +1,57 @@
+tabs:
+  weaponActive: 武器生效中
+  equipped: 已装备
+  all: 全部
+search:
+  placeholder: 搜索装备……
+  clear: 清除
+filters:
+  onlyEquippable: 只显示你能装备的装备
+sort:
+  label: 排序：
+  name: 名称
+visibility:
+  label: 可见性：
+  all: 全部
+  visible: 可见
+  hidden: 隐藏
+  hiddenCount: '已隐藏：{count}'
+widget:
+  open: 打开装备面板
+  hide: 隐藏装备面板
+weaponActive:
+  empty: 无生效武器
+empty:
+  noGear: 你没有任何装备。
+  noMatches: 没有匹配的装备。
+row:
+  tag: '[{slot}]'
+  tagWithJobs: '[{slot} | {jobs}]'
+  jobSeparator: ', '
+  grants: '提供：'
+  grantedBy: 由装备提供。
+  diamondOverride: 💎 钻石品质可无视职业限制。
+  equip: 装备
+  unequip: 卸下
+  hideFromQuickEquip: 从快速装备面板中隐藏
+  equippedNote: （已装备）
+layout:
+  allSlots: 全部
+  listHeading: '{slot} · {count}'
+  allHeading: 全部装备 · {count}
+compare:
+  title: 对比
+  hint: 悬停或点按一件装备，与身上所穿的作对比。点击可固定。
+  pinned: 已固定
+  nothingWorn: 未穿任何装备
+  versus: 对比 {name}
+  worn: 当前
+  this: 此件
+  change: 变化
+  noStatChange: —
+  setName: '{set}'
+  setLine: '现已穿 {now}/{slots} · 之后 {after}/{slots}'
+  cantEquip: 你当前职业无法装备此物。
+  close: 关闭
+  critChance: 暴击%
+  critMultBonus: 暴击倍率×

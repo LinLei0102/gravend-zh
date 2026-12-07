@@ -1,0 +1,8 @@
+id: trueWand
+name: Convincing Wand
+heartWeight: 65
+slot: weapon
+description: >-
+  It's obviously not just a stick. It's as magic as you believe it to be.
+grantsAbilities:
+  - wizardShift

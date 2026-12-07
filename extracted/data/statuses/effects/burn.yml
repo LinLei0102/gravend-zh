@@ -1,0 +1,11 @@
+id: burn
+label: Burning
+description: "Takes 10% of your max HP each second."
+duration: 6
+isPositive: false
+icon: ":burn:"
+
+onTick:
+  - action: percentHpDamage
+    percent: 10
+    target: player

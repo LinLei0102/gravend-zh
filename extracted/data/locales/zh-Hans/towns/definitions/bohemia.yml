@@ -1,0 +1,19 @@
+name: 波西米亚
+description: 波西米亚，波西米亚只是你脑海中的谬误。
+exits:
+  East:
+    unlockedLabel: 前往巨像采石场
+  South:
+    unlockedLabel: 前往外围屏障
+  North:
+    unlockedLabel: 熵山
+  West:
+    unlockedLabel: 前往休闲之山
+npcs:
+- name: 罗杰
+- name: 卡伦·史密斯
+- name: 叛徒们
+shops:
+- name: 波希米亚杂货铺
+- name: 当铺
+- name: 不可能售货亭

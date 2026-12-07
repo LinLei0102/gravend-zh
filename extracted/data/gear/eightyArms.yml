@@ -1,0 +1,16 @@
+id: eightyArms
+name: Eighty Arms
+heartWeight: 52
+slot: accessory
+description: She said that it washed up from the river.  Hopefully nothing is coming to claim it soon.
+statBonus:
+  str: 800000
+  agi: 800000
+  sta: 800000
+  mag: 800000
+  def: 800000
+  eva: 800000
+  mdef: 800000
+  meva: 800000
+cosmicEffects:
+  - vaultStats

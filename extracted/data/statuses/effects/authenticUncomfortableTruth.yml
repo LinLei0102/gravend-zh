@@ -1,0 +1,14 @@
+id: authenticUncomfortableTruth
+label: Uncomfortable Truth
+description: Each second strips another 500,000 points from every combat stat, progressively accumulating; all reductions are restored on expiration. Sometimes we must sit with what we learn.
+duration: 15
+isPositive: true
+icon: "🥀"
+onTick:
+  - action: bleedTick
+    statusId: authenticUncomfortableTruth
+    args:
+      power: 500000
+onExpire:
+  - action: restoreBleedStats
+    statusId: authenticUncomfortableTruth

@@ -1,0 +1,6 @@
+id: paperTrail
+label: Paper Trail
+description: "CYA.  Your Accountant Golems know they need to cover their tracks.  100x AP added to the Accounting pool."
+duration: 1800
+isPositive: true
+icon: "📄"

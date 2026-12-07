@@ -1,0 +1,60 @@
+topics:
+  - id: questOffer:previousTenantDebt
+    label: "Collections"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questCompleted
+            args: { id: previousTenantTutorial, type: main }
+          - name: questNotActive
+            args: { id: previousTenantDebt, type: main }
+          - name: questNotCompleted
+            args: { id: previousTenantDebt, type: main }
+
+  - id: quest:previousTenantDebt_collect
+    label: "Ask about the debt"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 4, y: 1 }
+          - name: questActive
+            args: { id: previousTenantDebt, type: main }
+          - name: questStageNotComplete
+            args: { id: previousTenantDebt, stageId: collectFromMonica }
+
+  - id: quest:previousTenantDebt_return
+    label: "Return the money"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: previousTenantDebt, type: main }
+          - name: questStageComplete
+            args: { id: previousTenantDebt, stageId: collectFromMonica }
+          - name: questStageNotComplete
+            args: { id: previousTenantDebt, stageId: returnToScarecrow }
+
+  - id: quest:previousTenantDebt_reminder
+    label: "About that debt..."
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: previousTenantDebt, type: main }
+          - name: questStageNotComplete
+            args: { id: previousTenantDebt, stageId: collectFromMonica }

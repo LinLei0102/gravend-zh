@@ -1,0 +1,18 @@
+topics:
+  - id: precarityRewards
+    label: "Precarity"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: inventoryAtLeast
+            args:
+              item: precarity
+              count: 1
+          - name: atPosition
+            args:
+              x: 5
+              y: 5
+          - name: flagFalse
+            args: { id: roger.precarityRewards.rewardClaimed }

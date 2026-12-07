@@ -1,0 +1,129 @@
+topics:
+  - id: questOffer:collectiveBargaining
+    label: Collective Bargaining
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 0
+              y: 2
+          - name: questCompleted
+            args:
+              id: featherBed
+              type: side
+          - name: questNotActive
+            args:
+              id: collectiveBargaining
+              type: side
+          - name: questNotCompleted
+            args:
+              id: collectiveBargaining
+              type: side
+          - name: flagFalse
+            args:
+              id: perk.collectiveBargaining
+
+  - id: quest:collectiveBargaining
+    label: Collective Bargaining
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 0
+              y: 2
+          - name: questActive
+            args:
+              id: collectiveBargaining
+              type: side
+          - name: or
+            args:
+              conditions:
+                - name: inventoryLessThan
+                  args: { item: assassinToken, count: 100 }
+                - name: inventoryLessThan
+                  args: { item: berserkerToken, count: 100 }
+                - name: inventoryLessThan
+                  args: { item: chemistToken, count: 100 }
+                - name: inventoryLessThan
+                  args: { item: knightToken, count: 100 }
+                - name: inventoryLessThan
+                  args: { item: monkToken, count: 100 }
+                - name: inventoryLessThan
+                  args: { item: paladinToken, count: 100 }
+                - name: inventoryLessThan
+                  args: { item: thiefToken, count: 100 }
+                - name: inventoryLessThan
+                  args: { item: wandererToken, count: 100 }
+                - name: inventoryLessThan
+                  args: { item: witchHunterToken, count: 100 }
+                - name: inventoryLessThan
+                  args: { item: wizardToken, count: 100 }
+
+  - id: questTurnIn:collectiveBargaining
+    label: Collective Bargaining
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 0
+              y: 2
+          - name: questActive
+            args:
+              id: collectiveBargaining
+              type: side
+          - name: questNotCompleted
+            args:
+              id: collectiveBargaining
+              type: side
+          - name: inventoryAllAtLeast
+            args:
+              items:
+                - item: assassinToken
+                  count: 100
+                - item: berserkerToken
+                  count: 100
+                - item: chemistToken
+                  count: 100
+                - item: knightToken
+                  count: 100
+                - item: monkToken
+                  count: 100
+                - item: paladinToken
+                  count: 100
+                - item: thiefToken
+                  count: 100
+                - item: wandererToken
+                  count: 100
+                - item: witchHunterToken
+                  count: 100
+                - item: wizardToken
+                  count: 100
+
+  - id: questComplete:collectiveBargaining
+    label: Collective Bargaining
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 0
+              y: 2
+          - name: questCompleted
+            args:
+              id: collectiveBargaining
+              type: side
+          - name: questNotActive
+            args: { id: doItUpBig, type: side }
+          - name: questNotCompleted
+            args: { id: doItUpBig, type: side }

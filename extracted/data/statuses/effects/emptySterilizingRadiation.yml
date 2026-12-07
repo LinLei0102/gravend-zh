@@ -1,0 +1,9 @@
+id: emptySterilizingRadiation
+label: Sterilizing Radiation
+description: Radiation erases every status you carry.
+icon: ':milky_way:'
+isPositive: true
+duration: 5
+onApply:
+  - action: clearAllStatuses
+    text: ':milky_way: Sterilizing Radiation erases all your statuses.'

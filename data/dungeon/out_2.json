@@ -1,0 +1,470 @@
+[
+  {
+    "en": "There's nothing here worth prying loose.",
+    "zh": "这里没有值得撬下来的东西。"
+  },
+  {
+    "en": "You need a lake to sit beside.",
+    "zh": "你需要一片可以坐在旁边的湖。"
+  },
+  {
+    "en": "You have not been authorized to remove anyone from the record.",
+    "zh": "你未获授权将任何人从记录中抹去。"
+  },
+  {
+    "en": "You must first Define the Out Group.",
+    "zh": "你必须先界定「外群体」。"
+  },
+  {
+    "en": "You still have MP. Plausible alternatives remain.",
+    "zh": "你仍有 MP。可行的替代方案依然存在。"
+  },
+  {
+    "en": "You lack the authority to assign collective guilt.",
+    "zh": "你没有裁定集体罪责的权力。"
+  },
+  {
+    "en": "You still have MP. Exhaust every reasonable option first.",
+    "zh": "你仍有 MP。先穷尽每一个合理的选项。"
+  },
+  {
+    "en": "You define the Out Group, and condemn yourself with it.",
+    "zh": "你界定了「外群体」，并随之一同定罪于己。"
+  },
+  {
+    "en": "You remain burdened by nuance.",
+    "zh": "你仍为细微之处所累。"
+  },
+  {
+    "en": "You are still capable of understanding the situation.",
+    "zh": "你尚能理解眼下的处境。"
+  },
+  {
+    "en": "You still have MP. Magical alternatives remain.",
+    "zh": "你仍有 MP。法术的替代方案依然存在。"
+  },
+  {
+    "en": "You need more HP to Feign Ignorance.",
+    "zh": "装聋作哑需要更多 HP。"
+  },
+  {
+    "en": "You feign ignorance, sacrificing {hpSpent} HP to suppress your magical presence.",
+    "zh": "你佯装不知，牺牲 {hpSpent} 点 HP，以压制自身的法术气息。"
+  },
+  {
+    "en": "You lack the institutional backing.",
+    "zh": "你缺少体制的背书。"
+  },
+  {
+    "en": "You still have MP. Exhaust every reasonable alternative first.",
+    "zh": "你仍有 MP。先穷尽每一个合理的替代方案。"
+  },
+  {
+    "en": "You have persecuted the nearest witch (yourself) and respawned.",
+    "zh": "你迫害了最近的猎巫对象（也就是你自己），随即重生。"
+  },
+  {
+    "en": "You tear into yourself and reduce your HP to 1.",
+    "zh": "你撕开自己，将 HP 降至 1。"
+  },
+  {
+    "en": "You bind 1000 Combat Scrolls and 10 Special Leather into a Spellbook.",
+    "zh": "你将 1000 卷战斗卷轴与 10 份特制皮革装订成一本法术书。"
+  },
+  {
+    "en": "You cannot Summon Familiar during combat.",
+    "zh": "战斗中不可召唤使魔。"
+  },
+  {
+    "en": "You have no unlocked pets to summon.",
+    "zh": "你没有已解锁的可召唤宠物。"
+  },
+  {
+    "en": "You summon {petName}, gaining its blessing for a shorter time. (-1 Noncombat Scroll, -{mpSpent} MP)",
+    "zh": "你召唤了 {petName}，获得的祝福持续时间更短。（-1 非战斗卷轴，-{mpSpent} MP）"
+  },
+  {
+    "en": "You spend {mpSpent} MP and take flight.",
+    "zh": "你消耗 {mpSpent} 点 MP，腾空而起。"
+  },
+  {
+    "en": "You are cleansed of all status effects!",
+    "zh": "你身上所有状态效果尽数清除！"
+  },
+  {
+    "en": "The Resonance battle begins.",
+    "zh": "共鸣之战开始。"
+  },
+  {
+    "en": "The coin toss favors you. You act first.",
+    "zh": "抛币结果偏向于你。你先行动。"
+  },
+  {
+    "en": "The coin toss favors the opponent. You act second and draw an extra opening card.",
+    "zh": "抛币结果偏向对手。你后行动，并额外抽一张起手牌。"
+  },
+  {
+    "en": "The Web contained the Strike; no overflow or Breach.",
+    "zh": "网接住了这一击；未发生溢出，也未破界。"
+  },
+  {
+    "en": "Your first turn begins.",
+    "zh": "你的首个回合开始。"
+  },
+  {
+    "en": "You don't have enough gold to make that trade.",
+    "zh": "你的金币不足以完成这笔交易。"
+  },
+  {
+    "en": "You don't have any silver to trade.",
+    "zh": "你没有可用于交易的银币。"
+  },
+  {
+    "en": "The hermit distills the five kinds of dying flowers into Death Tea.",
+    "zh": "隐者将五种垂死之花蒸馏成死亡之茶。"
+  },
+  {
+    "en": "You need 100 of each dying flower.",
+    "zh": "每一种垂死之花你都需要 100 份。"
+  },
+  {
+    "en": "The hermit brews Life Tea.",
+    "zh": "隐者正在冲泡生命之茶。"
+  },
+  {
+    "en": "You need a Dragon Scale, a Giant Finger, a Martyr Tear, and a Seraph Feather.",
+    "zh": "你需要一片龙鳞、一根巨人手指、一滴殉道者之泪与一根炽天使之羽。"
+  },
+  {
+    "en": "You need 1 uranium.",
+    "zh": "你需要 1 份铀。"
+  },
+  {
+    "en": "You wonder about your life choices.",
+    "zh": "你开始怀疑自己人生的选择。"
+  },
+  {
+    "en": "You need 10 River Scrip.",
+    "zh": "你需要 10 张河流券。"
+  },
+  {
+    "en": "You bundle a fresh Rabbit Treat.",
+    "zh": "你打包出一份新鲜的兔食。"
+  },
+  {
+    "en": "You need 25 Rabbit Foot.",
+    "zh": "你需要 25 只兔足。"
+  },
+  {
+    "en": "You wrap up a Gryphon Treat in old weather print.",
+    "zh": "你用旧报纸将一份狮鹫口粮包好。"
+  },
+  {
+    "en": "You need 50 Feather and 50 Big Feather.",
+    "zh": "你需要 50 根羽毛与 50 根巨羽。"
+  },
+  {
+    "en": "You press a glowing Fish Treat together.",
+    "zh": "你压合出一份发光的鱼食。"
+  },
+  {
+    "en": "You need 50 Fungal Fish and 50 Mycelium.",
+    "zh": "你需要 50 条真菌鱼与 50 份菌丝。"
+  },
+  {
+    "en": "The Slime Treat quivers in your hand.",
+    "zh": "史莱姆口粮在你手中微微颤动。"
+  },
+  {
+    "en": "You need 50 Slime Core.",
+    "zh": "你需要 50 枚史莱姆核心。"
+  },
+  {
+    "en": "The Wraith Treat feels colder than before.",
+    "zh": "幽魂口粮比先前更冷了。"
+  },
+  {
+    "en": "You need 50 Wraith Core.",
+    "zh": "你需要 50 枚幽魂核心。"
+  },
+  {
+    "en": "You prepare a hearty Wolf Treat.",
+    "zh": "你备好一份厚实的狼食。"
+  },
+  {
+    "en": "You need 50 Perfect Pelt.",
+    "zh": "你需要 50 张完美毛皮。"
+  },
+  {
+    "en": "The Spider Treat sloshes in your hand.",
+    "zh": "蜘蛛口粮在你手中晃荡作响。"
+  },
+  {
+    "en": "You need 50 Cobwebs.",
+    "zh": "你需要 50 份蛛网。"
+  },
+  {
+    "en": "You resolve a Stride: North.  Use it to automatically take a step North when you respawn. Works 100 times.  Can be stacked up to 10k.  Is not refunded if diasbled after using.",
+    "zh": "你凝聚出一道「跨越：北」。使用后，重生时将自动向北迈出一步。可用 100 次，最多叠至 1 万。若在使用后关闭，不予退还。"
+  },
+  {
+    "en": "You need 1 Length.",
+    "zh": "你需要 1 个「长度」。"
+  },
+  {
+    "en": "You resolve a Stride: South.  Use it to automatically take a step South when you respawn. Works 100 times. Can be stacked up to 10k.  Is not refunded if diasbled after using.",
+    "zh": "你凝聚出一道「跨越：南」。使用后，重生时将自动向南迈出一步。可用 100 次，最多叠至 1 万。若在使用后关闭，不予退还。"
+  },
+  {
+    "en": "You resolve a Stride: East.  Use it to automatically take a step East when you respawn. Works 100 times. Can be stacked up to 10k.  Is not refunded if diasbled after using.",
+    "zh": "你凝聚出一道「跨越：东」。使用后，重生时将自动向东迈出一步。可用 100 次，最多叠至 1 万。若在使用后关闭，不予退还。"
+  },
+  {
+    "en": "You resolve a Stride: West.  Use it to automatically take a step West when you respawn. Works 100 times. Can be stacked up to 10k.  Is not refunded if diasbled after using.",
+    "zh": "你凝聚出一道「跨越：西」。使用后，重生时将自动向西迈出一步。可用 100 次，最多叠至 1 万。若在使用后关闭，不予退还。"
+  },
+  {
+    "en": "The Professor distills the stolen Aura of Strength.",
+    "zh": "教授将窃取的力量光环蒸馏提纯。"
+  },
+  {
+    "en": "You need 1 Real Forest Heart and 100000 of each skin material.",
+    "zh": "你需要 1 颗真实的森林之心，以及每种表皮材料各 100000 份。"
+  },
+  {
+    "en": "The Professor distills the stolen Aura of Stamina.",
+    "zh": "教授将窃取的耐力光环蒸馏提纯。"
+  },
+  {
+    "en": "The Professor distills the stolen Aura of Magic Evasion.",
+    "zh": "教授将窃取的法术闪避光环蒸馏提纯。"
+  },
+  {
+    "en": "The Professor distills the stolen Aura of Magic Defense.",
+    "zh": "教授将窃取的法术防御光环蒸馏提纯。"
+  },
+  {
+    "en": "The Professor distills the stolen Aura of Magic.",
+    "zh": "教授将窃取的法术光环蒸馏提纯。"
+  },
+  {
+    "en": "The Professor distills the stolen Aura of Evasion.",
+    "zh": "教授将窃取的闪避光环蒸馏提纯。"
+  },
+  {
+    "en": "The Professor distills the stolen Aura of Defense.",
+    "zh": "教授将窃取的防御光环蒸馏提纯。"
+  },
+  {
+    "en": "The Professor distills the stolen Aura of Agility.",
+    "zh": "教授将窃取的敏捷光环蒸馏提纯。"
+  },
+  {
+    "en": "Yours is not to know, you die, and die, and die again, until you learn.",
+    "zh": "你本不该知晓；你死去，再死去，一死再死，直到学会为止。"
+  },
+  {
+    "en": "You can’t start this confrontation while you’re in a dungeon.",
+    "zh": "身处地牢时，你不可发起这场对峙。"
+  },
+  {
+    "en": "You might have some experience with things like a wood-burning generator, right?",
+    "zh": "烧木发电机之类的东西，你大概还算有点经验吧？"
+  },
+  {
+    "en": "The knowledge was lost when the barrier went down,",
+    "zh": "屏障崩塌之时，那份知识便已失传，"
+  },
+  {
+    "en": "You… did it?",
+    "zh": "你……做到了？"
+  },
+  {
+    "en": "You might be able to find some down near the old power plant ruins, unfortunately without the Memory of Steel, those ruins don't really exist.",
+    "zh": "也许你能在旧发电厂的废墟附近找到一些；可惜没有「钢铁的记忆」，那片废墟其实并不存在。"
+  },
+  {
+    "en": "No shortcuts,",
+    "zh": "没有捷径，"
+  },
+  {
+    "en": "There's not a very good reason for you to go out and gather materials...",
+    "zh": "并没有太好的理由，要你出门去采集材料……"
+  },
+  {
+    "en": "You can’t just *burn* raw uranium. That’s how you get heat, radiation sickness, and a very memorable crater.",
+    "zh": "你不能就这么*烧掉*生铀。那样你只会得到热量、辐射病，和一个令人难忘的弹坑。"
+  },
+  {
+    "en": "You don't have to if you don’t want to.",
+    "zh": "你若不愿，就不必如此。"
+  },
+  {
+    "en": "The last time I saw him was at dinner a few months before Mother died, and the night before he left for good.",
+    "zh": "我最后一次见到他，是在母亲去世前几个月的晚餐上，也是在他永远离开的前一夜。"
+  },
+  {
+    "en": "You know, there are small and beautiful things in the world.",
+    "zh": "你知道的，这世上也有微小而美丽的东西。"
+  },
+  {
+    "en": "The Church took it, that was the contract afterall.",
+    "zh": "教会拿走了它——毕竟那就是契约。"
+  },
+  {
+    "en": "No material in this world is strong enough to contain a Second Heart.",
+    "zh": "这世上没有任何材料坚固到足以容纳第二颗心脏。"
+  },
+  {
+    "en": "There's an Ontological Professor in the Silver City, a genius.  Not as brilliant as Hollow perhaps, but he's the closest thing we have.",
+    "zh": "银城里有一位本体论教授，是个天才。也许不如 Hollow 那般耀眼，但他已是与我们最接近的人。"
+  },
+  {
+    "en": "The pulse architecture is stable. The containment geometry is stable. Even the ontological anchor holds for almost three full seconds.",
+    "zh": "脉冲架构稳定。约束几何稳定。连本体论锚点也能维持将近整整三秒。"
+  },
+  {
+    "en": "The field held. The aperture logic held. Even the ontological anchor stayed coherent long enough to establish a valid threshold.",
+    "zh": "场维持住了。孔径逻辑维持住了。连本体论锚点也保持了足够的连贯，足以建立一道有效的阈界。"
+  },
+  {
+    "en": "You need a destination manifold. A stable referent. A set of coordinates that can survive translation across changing states of reality.",
+    "zh": "你需要一个目的流形。一个稳定的指涉物。一组能在现实状态更迭中存续的坐标。"
+  },
+  {
+    "en": "No return vector. No fixed correspondence. No proof that the person on one side of the threshold is still the same person on the other.",
+    "zh": "没有回程矢量。没有固定的对应。也没有任何证明，能说明阈界这一侧的人，仍是那一侧的同一个人。"
+  },
+  {
+    "en": "You're probably just here for fuel rods or something, right? I can do that for you, not that it matters anymore.",
+    "zh": "你大概只是来取燃料棒之类的吧？我可以替你办，尽管这已经无关紧要了。"
+  },
+  {
+    "en": "The River Queen controls what steel is remembered.",
+    "zh": "河之女王掌管着哪一块钢铁被记住。"
+  },
+  {
+    "en": "The thing is though, if I’m going to do that for you, I need a favor first.",
+    "zh": "不过话说回来，如果我要替你做那件事，我得先要你帮个忙。"
+  },
+  {
+    "en": "You should take this,",
+    "zh": "这个你该收下，"
+  },
+  {
+    "en": "There was only one left. The Barrier went down so long ago… we were both Larvae.",
+    "zh": "只剩这一件了。屏障倒下太久了……那时我们都还是幼虫。"
+  },
+  {
+    "en": "You've done so much for me already, but I have to ask you to do this one last thing for me.  Please, will you ask the Professor if he can help me find a material like that?",
+    "zh": "你已经为我做了太多，但我还得请你替我做完最后一件事。拜托，你能不能去问问教授，看他能不能帮我找到那样的材料？"
+  },
+  {
+    "en": "You want to contribute?",
+    "zh": "你想出一份力？"
+  },
+  {
+    "en": "The safety and security everyone deserves,",
+    "zh": "人人都该得的那份安稳与保障，"
+  },
+  {
+    "en": "No magic here, my friend.  Just coffee.  Hot Coffee.",
+    "zh": "这里没有魔法，朋友。只有咖啡。热咖啡。"
+  },
+  {
+    "en": "You already killed the only woman I know of that might have had any information.",
+    "zh": "你已经杀了我知道的唯一一个可能掌握情报的女人。"
+  },
+  {
+    "en": "You need to relax.  You seem stressed.",
+    "zh": "你该放松些。你看起来很紧绷。"
+  },
+  {
+    "en": "You still seem stressed.  I don't know what to tell you.",
+    "zh": "你看起来还是很紧绷。我不知道还能说什么。"
+  },
+  {
+    "en": "You found us.",
+    "zh": "你找到我们了。"
+  },
+  {
+    "en": "You can pick a piece of armor, made out of the Stacks.  Take your pick.",
+    "zh": "你可以挑一件用「叠层」打造的护甲。挑吧。"
+  },
+  {
+    "en": "You know, saying unusual to one of your kind is like calling water wet.",
+    "zh": "你知道，对你这一类说「不寻常」，就像说水是湿的。"
+  },
+  {
+    "en": "You look like the sort who hears a sad story and starts deciding who deserves to keep breathing.",
+    "zh": "你看起来像是那种听完一个悲惨故事，就开始掂量谁还配呼吸的人。"
+  },
+  {
+    "en": "You look like the dangerous sort to try and enact some kind of justice, but I can make it worth your while if you just drop it.",
+    "zh": "你看起来像是危险的那一类，会想着去施行某种正义；但只要你放手，我可以让这值得。"
+  },
+  {
+    "en": "You're obviously not going to drop it, so let me rephrase, make it worth your while to let me live.  Just me, personally.",
+    "zh": "你显然不会放手，那我换个说法：让我活着，对你有好处。只说我，只我一人。"
+  },
+  {
+    "en": "You ever think it's unfair that people like us are the only ones who can think?  I mean really think, you know.  Like, yeah other people might have thoughts, but are they really sewing them together?",
+    "zh": "你有没有觉得不公平——像我们这样的人，是唯一能思考的？我是说真正的思考，你懂吧。别人或许也有念头，可他们真把那些念头缝到一起了吗？"
+  },
+  {
+    "en": "The mushrooms that crawl into the flesh and control the mind, are spoiled.",
+    "zh": "那些钻进血肉、操控心智的蘑菇，已经腐坏了。"
+  },
+  {
+    "en": "The ants beneath Dream Hill are an older enemy than the Spoiled Ones, and they fought with no honor.",
+    "zh": "梦境之丘下的蚂蚁，是比「腐坏者」更古老的敌人，它们作战全无荣誉可言。"
+  },
+  {
+    "en": "The Ants do not hate us. They would strip every thread from this soil without ever knowing that we lived.",
+    "zh": "蚂蚁并不恨我们。它们会把这片土壤里每一根丝线都剥走，却从不知道我们曾活过。"
+  },
+  {
+    "en": "You want to die?",
+    "zh": "你想死？"
+  },
+  {
+    "en": "You can die.",
+    "zh": "你可以去死。"
+  },
+  {
+    "en": "The anchor remembers you now. It does not need feeding.",
+    "zh": "锚点如今记得你了。它不再需要喂养。"
+  },
+  {
+    "en": "The Queen is grateful to you for restoring her throne.",
+    "zh": "女王感激你为她重登王座。"
+  },
+  {
+    "en": "You heard me.",
+    "zh": "你听见我说的了。"
+  },
+  {
+    "en": "The company share will come out automatically of course.",
+    "zh": "公司的份额自然会自动扣除。"
+  },
+  {
+    "en": "The matter of steel has already been settled.",
+    "zh": "钢铁之事早已了结。"
+  },
+  {
+    "en": "You paid 10,000 Memory Shards.",
+    "zh": "你支付了 10,000 枚记忆碎片。"
+  },
+  {
+    "en": "You don't have enough Memory Shards.",
+    "zh": "你的记忆碎片不足。"
+  },
+  {
+    "en": "The knowledge is in you now, but knowledge is not a forge.",
+    "zh": "知识如今已在你体内，可知识不是一座锻炉。"
+  },
+  {
+    "en": "You'll still need to build the Forge, but the blueprints are in your bones now.",
+    "zh": "你仍须亲手建起那座锻炉，但蓝图已刻进你的骨头里。"
+  }
+]

@@ -1,0 +1,11 @@
+topics:
+- id: questOffer:scarecrowKnife
+  label: 梦中之刃
+- id: questOffer:scarecrowKnife_fast
+  label: 梦中之刃
+- id: quest:scarecrowKnife
+  label: 关于那把刀……
+- id: quest:scarecrowKnife_nightOwl
+  label: 关于那把刀
+- id: questTurnIn:scarecrowKnife
+  label: 回来报告

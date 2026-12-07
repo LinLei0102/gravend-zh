@@ -1,0 +1,7 @@
+[
+", {seconds}s",
+"for {amount}s",
+"{days}d {hours}h {minutes}m",
+"{hours}h {minutes}m",
+"{minutes}m {seconds}s"
+]

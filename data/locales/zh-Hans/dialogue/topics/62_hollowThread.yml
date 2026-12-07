@@ -1,0 +1,7 @@
+topics:
+  - id: 'questOffer:hollowThread'
+    label: '你认识一位名叫霍洛的教授吗？'
+  - id: 'quest:hollowThread_amie'
+    label: '询问霍洛'
+  - id: 'questTurnIn:hollowThread'
+    label: '向琥珀询问霍洛'

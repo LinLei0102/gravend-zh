@@ -1,0 +1,5 @@
+id: wizardToken
+name: Wizard Token
+description: A token given to those who have bent raw arcane forces to their will. Can be exchanged at the Prize Counter.
+category: token
+basePrice: 0

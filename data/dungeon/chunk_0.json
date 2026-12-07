@@ -1,0 +1,470 @@
+[
+{
+"i": 0,
+"en": "The argument must be a React element, but you passed "
+},
+{
+"i": 119,
+"en": "The : indicator must be at most 1024 chars after the start of an implicit block mapping key"
+},
+{
+"i": 120,
+"en": "The : indicator must be at most 1024 chars after the start of an implicit flow sequence key"
+},
+{
+"i": 168,
+"en": "The Body Smith's is just a pattern in the soil now.  You snatch up some of his tokens.  What a chump."
+},
+{
+"i": 169,
+"en": "You can now fish at lakes and rivers if you change your job to Angler."
+},
+{
+"i": 170,
+"en": "You can now cook food in town if you change your job to Chef."
+},
+{
+"i": 171,
+"en": "The Cosmic Postman vanishes into folded space. Somewhere nearby, another bag rustles."
+},
+{
+"i": 172,
+"en": "You feel the weight of the Ecclesial Company's judgment pressing down on you. A sense of impending doom settles in."
+},
+{
+"i": 173,
+"en": "The Ecclesial Loyalist's forces you to endure the Clean Room Protocol. They swear it's a good thing and company policy."
+},
+{
+"i": 174,
+"en": "You defeated the Empty Priest. What did you place in the void?"
+},
+{
+"i": 175,
+"en": "The Wraith Slime slaps you with a gooey appendage! You’re slowed!"
+},
+{
+"i": 176,
+"en": "The foothills are calm once more."
+},
+{
+"i": 177,
+"en": "You have defeated the Sandworm lurking in the Eastern Oasis. You cut out its Heart as proof of your victory."
+},
+{
+"i": 178,
+"en": "The Bigger Fungal Fish collapses into a heap. The air grows still."
+},
+{
+"i": 179,
+"en": "The fungal infection seems to recede from the lake as the Bigger Fungal Fish falls."
+},
+{
+"i": 180,
+"en": "Your gear is swallowed up along with the hay!"
+},
+{
+"i": 181,
+"en": "The Cordyceps Possum collapses into a heap. The air grows still."
+},
+{
+"i": 182,
+"en": "The mycelium web recedes."
+},
+{
+"i": 183,
+"en": "The buzzing fades to silence."
+},
+{
+"i": 184,
+"en": "The Flannel Man collapses into corn husks. The air grows still."
+},
+{
+"i": 185,
+"en": "The corn ceases its whispering."
+},
+{
+"i": 186,
+"en": "The Hogweed Matron collapses, her umbels scattering like pale stars."
+},
+{
+"i": 187,
+"en": "The bells stop tolling. The weeds loosen their grip."
+},
+{
+"i": 188,
+"en": "The sky clears as the last buzz fades."
+},
+{
+"i": 189,
+"en": "You have defeated the Pebbles lurking in the Pile of Pebbles."
+},
+{
+"i": 190,
+"en": "The Pebbles have been cleansed."
+},
+{
+"i": 191,
+"en": "The tide falls silent."
+},
+{
+"i": 192,
+"en": "The ripples smooth out to glass."
+},
+{
+"i": 193,
+"en": "The eddies lose their hunger."
+},
+{
+"i": 194,
+"en": "The water settles as the severed limb sinks below."
+},
+{
+"i": 195,
+"en": "The shallows stop their pounding."
+},
+{
+"i": 196,
+"en": "The swarm envelops you in flashing teeth, devouring all of your equipped gear!"
+},
+{
+"i": 197,
+"en": "The shadows scatter; the water clears."
+},
+{
+"i": 198,
+"en": "The current loosens its grip. The undertow fades."
+},
+{
+"i": 199,
+"en": "The silt settles; the pull relents."
+},
+{
+"i": 200,
+"en": "The mud settles; the pressure lifts."
+},
+{
+"i": 201,
+"en": "The Arch Wizard disarms you with a cheap spell he seems to use too often, causing you to drop all your equipped gear!"
+},
+{
+"i": 202,
+"en": "You have defeated the Arch Wizard and cleansed the area of his influence."
+},
+{
+"i": 203,
+"en": "The Bull Rhino stumbles off the rails, and the field grows quiet."
+},
+{
+"i": 204,
+"en": "The thunder of hooves fades. The sleepers rest again."
+},
+{
+"i": 205,
+"en": "You have defeated the Veteran General and cleansed the area of his influence."
+},
+{
+"i": 206,
+"en": "The Howling collapses into dust and breathless quiet."
+},
+{
+"i": 207,
+"en": "The fumes thin, and the worst reactions sputter out."
+},
+{
+"i": 208,
+"en": "The Unpayable Debt crumbles, its books finally closed."
+},
+{
+"i": 209,
+"en": "The pressure lifts. For the first time in a long while, you breathe freely."
+},
+{
+"i": 210,
+"en": "The shadow bows once, then unravels."
+},
+{
+"i": 211,
+"en": "The hollow radiance gutters out, leaving only honest darkness behind."
+},
+{
+"i": 212,
+"en": "The Fallen Beacon crumbles, its judgment scattered like ash."
+},
+{
+"i": 213,
+"en": "The heat in your tracks fades. The barrier here grows thinner."
+},
+{
+"i": 214,
+"en": "The knot of paths loosens, and the barrier thins."
+},
+{
+"i": 215,
+"en": "The fire gutters low, leaving only the smell of incense and ash."
+},
+{
+"i": 216,
+"en": "The Burning Tribunal passes its last judgment and falls silent."
+},
+{
+"i": 217,
+"en": "You force the spell to conclude, breaking its endless loop."
+},
+{
+"i": 218,
+"en": "You have defeated the Real Elephant and cleansed the area of its influence."
+},
+{
+"i": 219,
+"en": "You have defeated the Real Grizzly and cleansed the area of its influence."
+},
+{
+"i": 220,
+"en": "The ground finally stills. Something ancient has decided to stop."
+},
+{
+"i": 221,
+"en": "The Real Hound bites you with rabies! That's not good!"
+},
+{
+"i": 222,
+"en": "You have defeated the Real Hound and cleansed the area of its influence."
+},
+{
+"i": 223,
+"en": "You have defeated the Real Raven and cleansed the area of its influence."
+},
+{
+"i": 224,
+"en": "You have defeated the Real Spider and cleansed the area of its influence."
+},
+{
+"i": 225,
+"en": "You have defeated the Real Viper and cleansed the area of his influence."
+},
+{
+"i": 226,
+"en": "You have defeated the Real Wolf and cleansed the area of his influence."
+},
+{
+"i": 227,
+"en": "The Accounting Bird slumps off its branch. The forest's scrutiny lifts, and your breathing feels like it counts again."
+},
+{
+"i": 228,
+"en": "The clicking stops. The woods return to being trees instead of tallies."
+},
+{
+"i": 229,
+"en": "The Acorn Man topples backward into the leaf-muck. The trees stop watching you."
+},
+{
+"i": 230,
+"en": "The chittering dies away. The forest feels like a place again, not a mouth."
+},
+{
+"i": 231,
+"en": "The Hiking Club drags you into the chorus, forcing you to drop all your equipped gear!"
+},
+{
+"i": 232,
+"en": "The producer shouts 'release forms!' You sign under duress and drop all your equipped gear!"
+},
+{
+"i": 233,
+"en": "The cameras cut. The boom mic rises. The swamp finally stops performing."
+},
+{
+"i": 234,
+"en": "The bayou exhales. Even the insects sound less judgmental."
+},
+{
+"i": 235,
+"en": "The Apprentice Witch casts a deadly curse upon you..."
+},
+{
+"i": 236,
+"en": "The Bare Owl averts its eyes and vanishes into the dark. The forest exhales."
+},
+{
+"i": 237,
+"en": "You probably weren't supposed to see that."
+},
+{
+"i": 238,
+"en": "The team scatters. The contract flutters to the ground, unsigned."
+},
+{
+"i": 239,
+"en": "You break their formation, then their nerve. The canyon breathes again."
+},
+{
+"i": 240,
+"en": "The Cougar slinks away into the shadows. The forest feels safer now."
+},
+{
+"i": 241,
+"en": "The Croco Gator slides off the rock and disappears into the depths. The mountain feels less judgmental."
+},
+{
+"i": 242,
+"en": "No one is going to believe you."
+},
+{
+"i": 243,
+"en": "Your sins line up and demand accounting. You can’t move, you can only regret."
+},
+{
+"i": 244,
+"en": "The Patriarch slumps into the water and sinks without a ripple. The lake finally exhales."
+},
+{
+"i": 245,
+"en": "The water clears. The quiet stops feeling hostile."
+},
+{
+"i": 246,
+"en": "The Warden cracks, hollow and quiet. The forest stops watching you quite so closely."
+},
+{
+"i": 247,
+"en": "The trees stand down. The air feels less… owned."
+},
+{
+"i": 248,
+"en": "The Hemorrhage Horse shudders, then dissolves into drifting red petals that refuse to land."
+},
+{
+"i": 249,
+"en": "The summit stops judging you. The light softens. You can breathe again."
+},
+{
+"i": 250,
+"en": "The Lounge Lizard slips beneath the water with a lazy sigh. The swamp stops appraising you."
+},
+{
+"i": 251,
+"en": "The swamp goes quiet again. It feels like a place, not an audience."
+},
+{
+"i": 252,
+"en": "The Embodiment of Mercy gently removes memories she thinks burden you. She doesn’t ask which ones."
+},
+{
+"i": 253,
+"en": "The Mire-Elder unravels into mist and sinking roots. The swamp finally goes still."
+},
+{
+"i": 254,
+"en": "The buzzing hushes. The mire’s malice breaks."
+},
+{
+"i": 255,
+"en": "The oppressive quiet eases. The halls no longer feel like they’re judging you."
+},
+{
+"i": 256,
+"en": "The Chemical Toad deflates with a wet hiss. Rainbow slick drains into the mud, and the air finally thins."
+},
+{
+"i": 257,
+"en": "The buzzing eases. The mire’s chemical fever breaks."
+},
+{
+"i": 258,
+"en": "You break their timing, then their nerve. The bayou breathes again."
+},
+{
+"i": 259,
+"en": "You break their formation, then their certainty. The canyon breathes again."
+},
+{
+"i": 260,
+"en": "The petals soften."
+},
+{
+"i": 261,
+"en": "The darkness recedes."
+},
+{
+"i": 262,
+"en": "The bloom finally yields."
+},
+{
+"i": 263,
+"en": "The Sky Harpy’s chilling wind sweeps over you, cleansing you of all effects. You are STERILIZED!"
+},
+{
+"i": 264,
+"en": "You break her dominance."
+},
+{
+"i": 265,
+"en": "You found the body."
+},
+{
+"i": 266,
+"en": "The Heart unspools into fog and scum. The swamp exhales. Its dream thinning, its hunger quieter."
+},
+{
+"i": 267,
+"en": "The water stills. The shadow’s memory fades back into mud."
+},
+{
+"i": 268,
+"en": "The witch traces a dead sigil in the air. Your pulse forgets the rhythm..."
+},
+{
+"i": 269,
+"en": "The witch exhales, and the swamp loosens its grip on the world."
+},
+{
+"i": 270,
+"en": "The air stops buzzing. The reeds stop listening."
+},
+{
+"i": 271,
+"en": "You defeated the Immutable High Priest.  The Liminal High Priest has fled."
+},
+{
+"i": 272,
+"en": "You defeated the Liminal High Priest.  The Immutable High Priest has fled."
+},
+{
+"i": 273,
+"en": "The Acting General cleanses the battlefield. Your effects are wiped clean. You are STERILIZED!"
+},
+{
+"i": 274,
+"en": "The air releases. The dark stops insisting."
+},
+{
+"i": 275,
+"en": "The drawers slide shut. Your case is marked CLOSED, but you don't feel safe."
+},
+{
+"i": 276,
+"en": "You hold the line until the chorus settles into a calm, steady refrain."
+},
+{
+"i": 277,
+"en": "The world feels closer, and easier to endure."
+},
+{
+"i": 278,
+"en": "Your mind is picked clean like a carcass. Something important is *missing*."
+},
+{
+"i": 279,
+"en": "The rot releases its grip."
+},
+{
+"i": 280,
+"en": "You withstand the chorus until it breaks apart into quiet fragments."
+},
+{
+"i": 281,
+"en": "The Twisted Phantom points at you like an accusation. Your heartbeat forgets its next step..."
+}
+]

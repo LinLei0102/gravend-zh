@@ -1,0 +1,6 @@
+id: lifeTea
+name: 生命之茶
+description: 一种温暖的、不可能的茶。咽下时，你感觉更有活力了。
+use:
+- message: 世界缓缓呼出一口气。一千个结局消散，化作了未发生的可能。
+  failMessage: 什么都没发生。（你本轮还没有死过。）

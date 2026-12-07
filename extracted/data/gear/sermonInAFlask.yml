@@ -1,0 +1,24 @@
+id: sermonInAFlask
+name: Sermon in a Flask
+heartWeight: 44
+slot: weapon
+description: >-
+  A cheap bottle with an expensive lesson. On critical hits, it breaks your mind open for 200 seconds.
+
+grantsAbilities:
+  - sermonInAFlask
+
+allowedJobs:
+  - Monk
+  - Berserker
+
+combatMods:
+  procs:
+    - trigger: onCrit
+      chance: 1.0
+      label: "Bottle Sermon"
+      effect:
+        kind: applyStatus
+        statusId: drunkenEnlightenment
+        duration: 200
+        target: player

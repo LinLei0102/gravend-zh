@@ -1,0 +1,5 @@
+id: fungalSporeMist
+label: 孢子雾
+description: 孢子在你的肺里扎根。每一秒，它们消耗你当前生命的 5%。
+onTick:
+- null

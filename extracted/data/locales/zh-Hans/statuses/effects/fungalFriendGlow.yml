@@ -1,0 +1,9 @@
+id: fungalFriendGlow
+onExpire:
+- null
+- text: 真菌辉光消退了。
+label: 菌友之辉
+description: 你的魔法防御提升一百倍。
+onApply:
+- null
+- text: 一层友好的真菌辉光绕着你。你的魔法防御巨量提升了。

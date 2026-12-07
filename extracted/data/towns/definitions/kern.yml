@@ -1,0 +1,53 @@
+id: kern
+name: Kern
+description: |
+  A small town populated by caterpillars and other insects.  They seem friendly enough.  
+  There are signs everywhere advertising weapons manufactured here.
+
+shops:
+  - id: memoryShop
+    name: Lamented Memories
+    type: item
+    currency: silver
+    inventory:
+      - memoryFragment
+      - memoryShard
+    condition:
+      type: questCompleted
+      params:
+        questId: steelWorks
+
+  - id: fuelRodPress
+    name: Uranium Press
+    type: exchange
+    condition: "flagTrue:id=powerPlantFuelRods.fuelRodCraftingUnlocked"
+    offers:
+      - id: uraniumToRods
+        name: Press Fuel Rods
+        description: "1 Uranium → 100 Fuel Rods"
+        costs: [ { item: uranium, qty: 1 } ]
+        rewards: [ { item: uraniumFuelRod, qty: 100 } ]
+        okMsg: "A bundle of reactor-ready fuel rods drops into your hands."
+        failMsg: "You need 1 uranium."
+
+npcs:
+  - id: arnie
+    name: Arnie
+    dialogueStarter: background
+  - id: johnny
+    name: Johnny
+    dialogueStarter: background
+
+exits:
+  - direction: South
+    unlockedLabel: To Outer Barrier
+    destinationCoord: "-4,4"
+  - direction: East
+    unlockedLabel: To Planck Space
+    destinationCoord: "-3,5"
+  - direction: North
+    unlockedLabel: To The Encampment
+    destinationCoord: "-4,6"
+  - direction: West
+    unlockedLabel: To West of Kern
+    destinationCoord: "-5,5"

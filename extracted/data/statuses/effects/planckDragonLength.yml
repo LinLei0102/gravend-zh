@@ -1,0 +1,12 @@
+id: planckDragonLength
+label: Planck Dragon
+description: The dragon scrounges up 10 Length every second.
+duration: 120
+isPositive: true
+icon: "🐉"
+
+onTick:
+  - action: gainItem
+    itemId: length
+    amount: 10
+    silent: false

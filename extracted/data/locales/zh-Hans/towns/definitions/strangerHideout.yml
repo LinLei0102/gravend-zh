@@ -1,0 +1,20 @@
+name: 叶隐巢穴
+description: 森林茂密，你所走的路通向黑暗。
+exits:
+  South:
+    unlockedLabel: 返回门扉镇
+  North:
+    unlockedLabel: 北部尸骸原野
+  West:
+    unlockedLabel: 西部尸骸原野
+  East:
+    unlockedLabel: 东部尸骸原野
+npcs:
+- name: 陌生人
+- name: 蓝孩
+- name: 宝贝姑娘
+- name: 爆爆
+- name: 木匠
+shops:
+- name: 生存主义者
+- name: 别扭商人

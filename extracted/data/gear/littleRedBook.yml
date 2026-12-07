@@ -1,0 +1,10 @@
+id: littleRedBook
+name: REDACTED
+heartWeight: 8
+slot: shield
+description: >-
+  REDACTED. Your spells have a 33% chance to consume no MP or fuel.
+cosmicEffects:
+  - vaultSpecial
+grants:
+  - chanceToWaiveSpellCosts

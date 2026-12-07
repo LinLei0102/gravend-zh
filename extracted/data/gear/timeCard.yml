@@ -1,0 +1,10 @@
+id: timeCard
+name: Time Card
+heartWeight: 78
+slot: accessory
+description: |
+  You're never going to be able to retire, but at least you get free coffee.
+grantsImmunities:
+  - deathCurse
+cosmicEffects:
+  - vaultImmunities

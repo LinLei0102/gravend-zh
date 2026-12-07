@@ -1,0 +1,14 @@
+id: horseBoneScythe
+name: Horse Bone Scythe
+heartWeight: 18
+slot: weapon
+description: A scythe hewn from the femur of The Harnessed One.
+allowedJobs:
+  - Assassin
+statBonus:
+  str: 30
+  agi: 35
+grantsAbilities:
+  - horseBoneReaping
+cosmicEffects:
+  - vaultStats

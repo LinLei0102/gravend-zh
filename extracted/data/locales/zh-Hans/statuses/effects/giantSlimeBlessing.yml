@@ -1,0 +1,7 @@
+id: giantSlimeBlessing
+onCombatTurn:
+- then:
+  - null
+  - text: 你的巨型史莱姆之祝福用腐蚀粘液覆盖了敌人！
+description: 你的攻击会在敌人身上覆盖一层腐蚀粘液，使其每秒损失当前生命值的 50%。必须穿透敌人防御才能生效。
+label: 巨型史莱姆之祝福

@@ -1,0 +1,14 @@
+id: emptyBlackHoleHunger
+label: Black Hole Hunger
+description: Your equipped gear is devoured until the hunger ends.
+duration: 15
+isPositive: false
+icon: ':milky_way:'
+onApply:
+  - action: log
+    text: ':milky_way: Your equipment falls into a tiny black hole.'
+  - action: devourAllGear
+onExpire:
+  - action: restoreDevouredGear
+  - action: log
+    text: ':milky_way: The event horizon releases your equipment.'

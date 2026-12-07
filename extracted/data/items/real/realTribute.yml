@@ -1,0 +1,11 @@
+id: realTribute
+name: Real Tribute
+description: "A Real, and rather extravagant diplomatic gift from someone, somewhere."
+category: consumable
+basePrice: 0
+tags:
+  - real
+use:
+  - action: gainReality
+    amount: 1000000000
+    message: "The gift's impossible significance becomes Reality. (+1,000,000,000 Reality)"

@@ -1,0 +1,5 @@
+id: strangeReceipt
+name: Strange Receipt
+description: A half-burned receipt from a mall that no longer exists.
+category: material
+basePrice: 100000

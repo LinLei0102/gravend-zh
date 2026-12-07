@@ -1,0 +1,21 @@
+key: "Engineer"
+name: "Engineer"
+type: "construction"
+description: |
+  Engineers are skilled in building and maintaining infrastructure, enabling efficient travel and robust structures.
+abilities:
+  - id: "engineerFactorySpell"
+    type: "Active"
+    cost: 1200000
+  - id: "engineerFactorySpellBulk"
+    type: "Active"
+    cost: 120000000
+statGrowth:
+  str: 0
+  mag: 0
+  sta: 0
+  agi: 0
+  def: 0
+  mdef: 0
+  eva: 0
+  meva: 0

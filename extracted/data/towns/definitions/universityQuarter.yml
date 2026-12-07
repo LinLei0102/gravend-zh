@@ -1,0 +1,356 @@
+id: universityQuarter
+name: Tarnished City, The University Quarter
+description: |
+  Crumbling lecture halls and overcrowded dorms. Knowledge is power, but rent is due.
+
+propertiesForSale:
+  - id: coffeeStand
+    name: Caffeine Kiosk
+    description: "Fuel for the overworked and underpaid."
+    cost: 150000
+    currency: silver
+    dividendPerTick: 40
+    maxOwned: 10
+
+shops:
+  - id: armory
+    name: Campus Gift Shop
+    currency: silver
+
+    type: gear
+    inventory:
+      - grovewalkerBeanie
+      - grovewalkerTote
+      - grovewalkerCharm
+      - grovewalkerPoncho
+      - grovewalkerSandals
+    prices:
+      grovewalkerBeanie: 2000000
+      grovewalkerTote: 2500000
+      grovewalkerCharm: 3000000
+      grovewalkerPoncho: 4000000
+      grovewalkerSandals: 3500000
+
+  - id: professorResolver
+    name: Professor's Lab
+    type: exchange
+    offers:
+      - id: strideNorth
+        name: North
+        description: "1 Length → 1 Stride: North"
+        costs:
+          - item: length
+            qty: 1
+        rewards:
+          - item: strideNorth
+            qty: 1
+        okMsg: "You resolve a Stride: North.  Use it to automatically take a step North when you respawn. Works 100 times.  Can be stacked up to 10k.  Is not refunded if diasbled after using."
+        failMsg: "You need 1 Length."
+
+      - id: strideSouth
+        name: South
+        description: "1 Length → 1 Stride: South"
+        costs:
+          - item: length
+            qty: 1
+        rewards:
+          - item: strideSouth
+            qty: 1
+        okMsg: "You resolve a Stride: South.  Use it to automatically take a step South when you respawn. Works 100 times. Can be stacked up to 10k.  Is not refunded if diasbled after using."
+        failMsg: "You need 1 Length."
+
+      - id: strideEast
+        name: East
+        description: "1 Length → 1 Stride: East"
+        costs:
+          - item: length
+            qty: 1
+        rewards:
+          - item: strideEast
+            qty: 1
+        okMsg: "You resolve a Stride: East.  Use it to automatically take a step East when you respawn. Works 100 times. Can be stacked up to 10k.  Is not refunded if diasbled after using."
+        failMsg: "You need 1 Length."
+
+      - id: strideWest
+        name: West
+        description: "1 Length → 1 Stride: West"
+        costs:
+          - item: length
+            qty: 1
+        rewards:
+          - item: strideWest
+            qty: 1
+        okMsg: "You resolve a Stride: West.  Use it to automatically take a step West when you respawn. Works 100 times. Can be stacked up to 10k.  Is not refunded if diasbled after using."
+        failMsg: "You need 1 Length."
+
+      - id: stolenSTRAura
+        name: Aura of Strength
+        description: "1M Real Parts + 1 Real Forest Heart → Aura of Strength"
+        costs:
+          - item: realHeart
+            qty: 1
+          - item: bearSkin
+            qty: 100000
+          - item: elephantSkin
+            qty: 100000
+          - item: horseShoe
+            qty: 100000
+          - item: owlFeather
+            qty: 100000
+          - item: rabbitSkin
+            qty: 100000
+          - item: raccoonSkin
+            qty: 100000
+          - item: ratSkin
+            qty: 100000
+          - item: realHoneycomb
+            qty: 100000
+          - item: snakeSkin
+            qty: 100000
+          - item: weaselSkin
+            qty: 100000
+        rewards:
+          - item: stolenSTRAura
+            qty: 1
+        okMsg: "The Professor distills the stolen Aura of Strength."
+        failMsg: "You need 1 Real Forest Heart and 100000 of each skin material."
+
+      - id: stolenSTAAura
+        name: Aura of Stamina
+        description: "1M Real Parts + 1 Real Forest Heart → Aura of Stamina"
+        costs:
+          - item: realHeart
+            qty: 1
+          - item: bearSkin
+            qty: 100000
+          - item: elephantSkin
+            qty: 100000
+          - item: horseShoe
+            qty: 100000
+          - item: owlFeather
+            qty: 100000
+          - item: rabbitSkin
+            qty: 100000
+          - item: raccoonSkin
+            qty: 100000
+          - item: ratSkin
+            qty: 100000
+          - item: realHoneycomb
+            qty: 100000
+          - item: snakeSkin
+            qty: 100000
+          - item: weaselSkin
+            qty: 100000
+        rewards:
+          - item: stolenSTAAura
+            qty: 1
+        okMsg: "The Professor distills the stolen Aura of Stamina."
+        failMsg: "You need 1 Real Forest Heart and 100000 of each skin material."
+
+      - id: stolenMEVAAura
+        name: Aura of Magic Evasion
+        description: "1M Real Parts + 1 Real Forest Heart → Aura of Magic Evasion"
+        costs:
+          - item: realHeart
+            qty: 1
+          - item: bearSkin
+            qty: 100000
+          - item: elephantSkin
+            qty: 100000
+          - item: horseShoe
+            qty: 100000
+          - item: owlFeather
+            qty: 100000
+          - item: rabbitSkin
+            qty: 100000
+          - item: raccoonSkin
+            qty: 100000
+          - item: ratSkin
+            qty: 100000
+          - item: realHoneycomb
+            qty: 100000
+          - item: snakeSkin
+            qty: 100000
+          - item: weaselSkin
+            qty: 100000
+        rewards:
+          - item: stolenMEVAAura
+            qty: 1
+        okMsg: "The Professor distills the stolen Aura of Magic Evasion."
+        failMsg: "You need 1 Real Forest Heart and 100000 of each skin material."
+
+      - id: stolenMDEFAura
+        name: Aura of Magic Defense
+        description: "1M Real Parts + 1 Real Forest Heart → Aura of Magic Defense"
+        costs:
+          - item: realHeart
+            qty: 1
+          - item: bearSkin
+            qty: 100000
+          - item: elephantSkin
+            qty: 100000
+          - item: horseShoe
+            qty: 100000
+          - item: owlFeather
+            qty: 100000
+          - item: rabbitSkin
+            qty: 100000
+          - item: raccoonSkin
+            qty: 100000
+          - item: ratSkin
+            qty: 100000
+          - item: realHoneycomb
+            qty: 100000
+          - item: snakeSkin
+            qty: 100000
+          - item: weaselSkin
+            qty: 100000
+        rewards:
+          - item: stolenMDEFAura
+            qty: 1
+        okMsg: "The Professor distills the stolen Aura of Magic Defense."
+        failMsg: "You need 1 Real Forest Heart and 100000 of each skin material."
+
+      - id: stolenMAGAura
+        name: Aura of Magic
+        description: "1M Real Parts + 1 Real Forest Heart → Aura of Magic"
+        costs:
+          - item: realHeart
+            qty: 1
+          - item: bearSkin
+            qty: 100000
+          - item: elephantSkin
+            qty: 100000
+          - item: horseShoe
+            qty: 100000
+          - item: owlFeather
+            qty: 100000
+          - item: rabbitSkin
+            qty: 100000
+          - item: raccoonSkin
+            qty: 100000
+          - item: ratSkin
+            qty: 100000
+          - item: realHoneycomb
+            qty: 100000
+          - item: snakeSkin
+            qty: 100000
+          - item: weaselSkin
+            qty: 100000
+        rewards:
+          - item: stolenMAGAura
+            qty: 1
+        okMsg: "The Professor distills the stolen Aura of Magic."
+        failMsg: "You need 1 Real Forest Heart and 100000 of each skin material."
+
+      - id: stolenEVAAura
+        name: Aura of Evasion
+        description: "1M Real Parts + 1 Real Forest Heart → Aura of Evasion"
+        costs:
+          - item: realHeart
+            qty: 1
+          - item: bearSkin
+            qty: 100000
+          - item: elephantSkin
+            qty: 100000
+          - item: horseShoe
+            qty: 100000
+          - item: owlFeather
+            qty: 100000
+          - item: rabbitSkin
+            qty: 100000
+          - item: raccoonSkin
+            qty: 100000
+          - item: ratSkin
+            qty: 100000
+          - item: realHoneycomb
+            qty: 100000
+          - item: snakeSkin
+            qty: 100000
+          - item: weaselSkin
+            qty: 100000
+        rewards:
+          - item: stolenEVAAura
+            qty: 1
+        okMsg: "The Professor distills the stolen Aura of Evasion."
+        failMsg: "You need 1 Real Forest Heart and 100000 of each skin material."
+
+      - id: stolenDEFAura
+        name: Aura of Defense
+        description: "1M Real Parts + 1 Real Forest Heart → Aura of Defense"
+        costs:
+          - item: realHeart
+            qty: 1
+          - item: bearSkin
+            qty: 100000
+          - item: elephantSkin
+            qty: 100000
+          - item: horseShoe
+            qty: 100000
+          - item: owlFeather
+            qty: 100000
+          - item: rabbitSkin
+            qty: 100000
+          - item: raccoonSkin
+            qty: 100000
+          - item: ratSkin
+            qty: 100000
+          - item: realHoneycomb
+            qty: 100000
+          - item: snakeSkin
+            qty: 100000
+          - item: weaselSkin
+            qty: 100000
+        rewards:
+          - item: stolenDEFAura
+            qty: 1
+        okMsg: "The Professor distills the stolen Aura of Defense."
+        failMsg: "You need 1 Real Forest Heart and 100000 of each skin material."
+
+      - id: stolenAGIAura
+        name: Aura of Agility
+        description: "1M Real Parts + 1 Real Forest Heart → Aura of Agility"
+        costs:
+          - item: realHeart
+            qty: 1
+          - item: bearSkin
+            qty: 100000
+          - item: elephantSkin
+            qty: 100000
+          - item: horseShoe
+            qty: 100000
+          - item: owlFeather
+            qty: 100000
+          - item: rabbitSkin
+            qty: 100000
+          - item: raccoonSkin
+            qty: 100000
+          - item: ratSkin
+            qty: 100000
+          - item: realHoneycomb
+            qty: 100000
+          - item: snakeSkin
+            qty: 100000
+          - item: weaselSkin
+            qty: 100000
+        rewards:
+          - item: stolenAGIAura
+            qty: 1
+        okMsg: "The Professor distills the stolen Aura of Agility."
+        failMsg: "You need 1 Real Forest Heart and 100000 of each skin material."
+
+npcs:
+  - id: professor
+    name: Professor
+    dialogueStarter: background
+
+exits:
+  - direction: North
+    unlockedLabel: To Dockward
+    destinationCoord: "7,7"
+  - direction: East
+    unlockedLabel: To Old Market
+    destinationCoord: "7,7"
+  - direction: West
+    unlockedLabel: Back to the Streets
+    destinationCoord: "7,7"

@@ -1,0 +1,662 @@
+[
+  {
+    "en": "Living Arrangements",
+    "zh": "居住安排"
+  },
+  {
+    "en": "Living Grainstep",
+    "zh": "活体谷阶"
+  },
+  {
+    "en": "Living Lineward",
+    "zh": "活体线向"
+  },
+  {
+    "en": "Long Way Home",
+    "zh": "漫漫归途"
+  },
+  {
+    "en": "Lost Wages",
+    "zh": "丢失的工资"
+  },
+  {
+    "en": "Luck of the Hare",
+    "zh": "野兔之运"
+  },
+  {
+    "en": "Magistrate",
+    "zh": "治安官"
+  },
+  {
+    "en": "Magnate",
+    "zh": "大亨"
+  },
+  {
+    "en": "Maple Arena",
+    "zh": "枫木竞技场"
+  },
+  {
+    "en": "Maple Palisade",
+    "zh": "枫木木栅"
+  },
+  {
+    "en": "Maple Walls",
+    "zh": "枫木墙"
+  },
+  {
+    "en": "Master",
+    "zh": "大师"
+  },
+  {
+    "en": "Matter Compressor",
+    "zh": "物质压缩机"
+  },
+  {
+    "en": "Mess Hall",
+    "zh": "食堂"
+  },
+  {
+    "en": "Metal Detector",
+    "zh": "金属探测器"
+  },
+  {
+    "en": "Mining Drill",
+    "zh": "采矿钻机"
+  },
+  {
+    "en": "Mirage Winter Set Bonus",
+    "zh": "蜃景冬季套装加成"
+  },
+  {
+    "en": "Misfiled",
+    "zh": "归档错乱"
+  },
+  {
+    "en": "Mnemonic Fumes",
+    "zh": "助记烟气"
+  },
+  {
+    "en": "Monarch",
+    "zh": "君主"
+  },
+  {
+    "en": "Monk Morale",
+    "zh": "武僧士气"
+  },
+  {
+    "en": "Mycelial Benediction",
+    "zh": "菌丝祝福"
+  },
+  {
+    "en": "Mycelial Seizure",
+    "zh": "菌丝抽搐"
+  },
+  {
+    "en": "Nature Trail",
+    "zh": "自然小径"
+  },
+  {
+    "en": "Nomad",
+    "zh": "游牧民"
+  },
+  {
+    "en": "North",
+    "zh": "北"
+  },
+  {
+    "en": "Nuclear Reactor",
+    "zh": "核反应堆"
+  },
+  {
+    "en": "Oak Arena",
+    "zh": "橡木竞技场"
+  },
+  {
+    "en": "Oak Road",
+    "zh": "橡木路"
+  },
+  {
+    "en": "Obelisk",
+    "zh": "方尖碑"
+  },
+  {
+    "en": "Off-hand strike",
+    "zh": "副手打击"
+  },
+  {
+    "en": "One of the Huge Dogs",
+    "zh": "巨犬之一"
+  },
+  {
+    "en": "Ontological Press",
+    "zh": "本体论压机"
+  },
+  {
+    "en": "Owl's Mind",
+    "zh": "枭之智"
+  },
+  {
+    "en": "Paladin Morale",
+    "zh": "圣骑士士气"
+  },
+  {
+    "en": "Paper Tiger",
+    "zh": "纸老虎"
+  },
+  {
+    "en": "Paper Trail",
+    "zh": "文书踪迹"
+  },
+  {
+    "en": "Perdition",
+    "zh": "沉沦"
+  },
+  {
+    "en": "Perfect Tempo",
+    "zh": "完美节拍"
+  },
+  {
+    "en": "Permafrost",
+    "zh": "永久冻土"
+  },
+  {
+    "en": "Pillbox",
+    "zh": "掩体碉堡"
+  },
+  {
+    "en": "Pinned Down",
+    "zh": "火力压制"
+  },
+  {
+    "en": "Planck Dragon",
+    "zh": "普朗克龙"
+  },
+  {
+    "en": "Planck Lengthened Existence",
+    "zh": "普朗克延展存在"
+  },
+  {
+    "en": "Planck Road",
+    "zh": "普朗克之路"
+  },
+  {
+    "en": "Poison Glove",
+    "zh": "毒手套"
+  },
+  {
+    "en": "Poisoned",
+    "zh": "中毒"
+  },
+  {
+    "en": "Potato",
+    "zh": "土豆"
+  },
+  {
+    "en": "Pressure Collapse",
+    "zh": "压力坍缩"
+  },
+  {
+    "en": "Priest Morale",
+    "zh": "牧师士气"
+  },
+  {
+    "en": "Pulsar Discharge",
+    "zh": "脉冲星放电"
+  },
+  {
+    "en": "Pyramid",
+    "zh": "金字塔"
+  },
+  {
+    "en": "Questions of Dust",
+    "zh": "尘埃之问"
+  },
+  {
+    "en": "Questions of Life",
+    "zh": "生命之问"
+  },
+  {
+    "en": "Rabid",
+    "zh": "狂犬病"
+  },
+  {
+    "en": "Rage",
+    "zh": "暴怒"
+  },
+  {
+    "en": "Rage Fueled",
+    "zh": "暴怒激发"
+  },
+  {
+    "en": "Rail Road",
+    "zh": "铁路"
+  },
+  {
+    "en": "Reality Show",
+    "zh": "现实秀"
+  },
+  {
+    "en": "Reaper",
+    "zh": "收割者"
+  },
+  {
+    "en": "Receipt Printer",
+    "zh": "收据打印机"
+  },
+  {
+    "en": "Reeling",
+    "zh": "踉跄"
+  },
+  {
+    "en": "Report Back",
+    "zh": "上报"
+  },
+  {
+    "en": "Resonant Strike",
+    "zh": "共鸣打击"
+  },
+  {
+    "en": "Restore Soil",
+    "zh": "恢复土壤"
+  },
+  {
+    "en": "Restore Temple Altar",
+    "zh": "修复神殿祭坛"
+  },
+  {
+    "en": "Returning the empty cup",
+    "zh": "归还空杯"
+  },
+  {
+    "en": "Revolving Door",
+    "zh": "旋转门"
+  },
+  {
+    "en": "Riot Gear Set Bonus",
+    "zh": "防暴装备套装加成"
+  },
+  {
+    "en": "Risen",
+    "zh": "复生"
+  },
+  {
+    "en": "River Dam Segment",
+    "zh": "河坝段"
+  },
+  {
+    "en": "Rolling Mill",
+    "zh": "轧机"
+  },
+  {
+    "en": "Root Wall",
+    "zh": "根墙"
+  },
+  {
+    "en": "Rustic Sheet Frame",
+    "zh": "质朴板框"
+  },
+  {
+    "en": "Saboteur",
+    "zh": "破坏者"
+  },
+  {
+    "en": "Sacred Napalm",
+    "zh": "神圣凝固汽油"
+  },
+  {
+    "en": "Sacred Oil",
+    "zh": "圣油"
+  },
+  {
+    "en": "Sales Pitch",
+    "zh": "推销话术"
+  },
+  {
+    "en": "Sanctified Reagent",
+    "zh": "圣化试剂"
+  },
+  {
+    "en": "Sated",
+    "zh": "饱足"
+  },
+  {
+    "en": "Scroll Stand",
+    "zh": "卷轴架"
+  },
+  {
+    "en": "Self-Fulfilling",
+    "zh": "自我实现"
+  },
+  {
+    "en": "Seriously",
+    "zh": "认真"
+  },
+  {
+    "en": "Shadowstep",
+    "zh": "暗影步"
+  },
+  {
+    "en": "Shaman",
+    "zh": "萨满"
+  },
+  {
+    "en": "Shattered Armor",
+    "zh": "破甲"
+  },
+  {
+    "en": "Shift Change",
+    "zh": "换班"
+  },
+  {
+    "en": "Signal Obliteration",
+    "zh": "信号湮灭"
+  },
+  {
+    "en": "Silent Overkill",
+    "zh": "静默屠戮"
+  },
+  {
+    "en": "Silver Mint",
+    "zh": "银币铸造厂"
+  },
+  {
+    "en": "Singularity Bloom",
+    "zh": "奇点绽放"
+  },
+  {
+    "en": "Slowed",
+    "zh": "减速"
+  },
+  {
+    "en": "Snowblindness",
+    "zh": "雪盲"
+  },
+  {
+    "en": "So Cool",
+    "zh": "凉爽"
+  },
+  {
+    "en": "So Full",
+    "zh": "饱胀"
+  },
+  {
+    "en": "Solar Irradiation",
+    "zh": "太阳辐射"
+  },
+  {
+    "en": "South",
+    "zh": "南"
+  },
+  {
+    "en": "Spaghettification",
+    "zh": "面条化"
+  },
+  {
+    "en": "Spiderweb Walking",
+    "zh": "蛛网行走"
+  },
+  {
+    "en": "Spirit of Discipline",
+    "zh": "纪律之魂"
+  },
+  {
+    "en": "Spore Lung",
+    "zh": "孢子肺"
+  },
+  {
+    "en": "Spore Mist",
+    "zh": "孢子雾"
+  },
+  {
+    "en": "Starter Shelter",
+    "zh": "初始庇护所"
+  },
+  {
+    "en": "Steam Veil",
+    "zh": "蒸汽帷幕"
+  },
+  {
+    "en": "Steel Furnace",
+    "zh": "钢熔炉"
+  },
+  {
+    "en": "Steel Reminiscence Press",
+    "zh": "钢铁追忆压机"
+  },
+  {
+    "en": "Stellar Flare",
+    "zh": "恒星耀斑"
+  },
+  {
+    "en": "Sterile Vacuum",
+    "zh": "无菌真空"
+  },
+  {
+    "en": "Sterilized",
+    "zh": "无菌化"
+  },
+  {
+    "en": "Sterilizing Radiation",
+    "zh": "灭菌辐射"
+  },
+  {
+    "en": "Stone Arena",
+    "zh": "石制竞技场"
+  },
+  {
+    "en": "Stone Ring",
+    "zh": "石环"
+  },
+  {
+    "en": "Stone Skin Set Bonus",
+    "zh": "石肤套装加成"
+  },
+  {
+    "en": "Strength Up",
+    "zh": "力量提升"
+  },
+  {
+    "en": "Strum Pattern",
+    "zh": "拨弦型"
+  },
+  {
+    "en": "Stunned",
+    "zh": "震晕"
+  },
+  {
+    "en": "Sucking Mud",
+    "zh": "吸陷泥沼"
+  },
+  {
+    "en": "Suppressed",
+    "zh": "压制"
+  },
+  {
+    "en": "Swamp Rot",
+    "zh": "沼泽腐病"
+  },
+  {
+    "en": "The Juicer",
+    "zh": "榨汁机"
+  },
+  {
+    "en": "The Long Road",
+    "zh": "长路"
+  },
+  {
+    "en": "The idea of Coffee",
+    "zh": "咖啡的概念"
+  },
+  {
+    "en": "Thief Morale",
+    "zh": "盗贼士气"
+  },
+  {
+    "en": "Thirst Trap",
+    "zh": "口渴陷阱"
+  },
+  {
+    "en": "Thousand Enemy Set",
+    "zh": "千敌套装"
+  },
+  {
+    "en": "Timber Enclosure",
+    "zh": "木料围栏"
+  },
+  {
+    "en": "Toxic",
+    "zh": "剧毒"
+  },
+  {
+    "en": "Toxic Glove",
+    "zh": "剧毒手套"
+  },
+  {
+    "en": "Toxic Nebula",
+    "zh": "毒星云"
+  },
+  {
+    "en": "Traitors",
+    "zh": "叛徒"
+  },
+  {
+    "en": "Troll Reality Show",
+    "zh": "巨魔现实秀"
+  },
+  {
+    "en": "Uncomfortable Kicking",
+    "zh": "不适踢击"
+  },
+  {
+    "en": "Uncomfortable Truth",
+    "zh": "不适真相"
+  },
+  {
+    "en": "Under Fire",
+    "zh": "身陷火线"
+  },
+  {
+    "en": "Vacuum Collapse",
+    "zh": "真空坍缩"
+  },
+  {
+    "en": "Vacuum Exposure",
+    "zh": "真空暴露"
+  },
+  {
+    "en": "Vampire Cloak",
+    "zh": "吸血鬼斗篷"
+  },
+  {
+    "en": "Vell Set Bonus",
+    "zh": "维尔套装加成"
+  },
+  {
+    "en": "Venom",
+    "zh": "毒液"
+  },
+  {
+    "en": "Waiting Room Comfort",
+    "zh": "候诊室舒适"
+  },
+  {
+    "en": "Waiting Room Focus",
+    "zh": "候诊室专注"
+  },
+  {
+    "en": "Waiting Room Resilience",
+    "zh": "候诊室韧性"
+  },
+  {
+    "en": "Waiting Room Resolve",
+    "zh": "候诊室决心"
+  },
+  {
+    "en": "Waiting Room Restlessness",
+    "zh": "候诊室焦躁"
+  },
+  {
+    "en": "Wanderer Morale",
+    "zh": "流浪者士气"
+  },
+  {
+    "en": "Watchtower",
+    "zh": "瞭望塔"
+  },
+  {
+    "en": "We need to talk",
+    "zh": "我们需要谈谈"
+  },
+  {
+    "en": "Weakened",
+    "zh": "虚弱"
+  },
+  {
+    "en": "Weight of the Purse",
+    "zh": "钱袋之重"
+  },
+  {
+    "en": "Weight of the Road",
+    "zh": "道路之重"
+  },
+  {
+    "en": "Well Fed",
+    "zh": "饱食"
+  },
+  {
+    "en": "West",
+    "zh": "西"
+  },
+  {
+    "en": "Witch Fire",
+    "zh": "巫火"
+  },
+  {
+    "en": "Witch Hunter Morale",
+    "zh": "猎巫人士气"
+  },
+  {
+    "en": "Witch Hunter's Zeal",
+    "zh": "猎巫人热忱"
+  },
+  {
+    "en": "Withering",
+    "zh": "凋零"
+  },
+  {
+    "en": "Wizard Morale",
+    "zh": "法师士气"
+  },
+  {
+    "en": "Wolf Pack Ascendant",
+    "zh": "狼群崛起"
+  },
+  {
+    "en": "Wolf Ribs",
+    "zh": "狼肋排"
+  },
+  {
+    "en": "Wood-Burning Generator",
+    "zh": "燃木发电机"
+  },
+  {
+    "en": "Wooden Guard",
+    "zh": "木制岗哨"
+  },
+  {
+    "en": "Wooden Soak Barrel",
+    "zh": "木制浸泡桶"
+  },
+  {
+    "en": "Writing Desk",
+    "zh": "书桌"
+  },
+  {
+    "en": "Zero",
+    "zh": "零"
+  },
+  {
+    "en": "Ziggurat",
+    "zh": "金字形神塔"
+  }
+]

@@ -1,0 +1,16 @@
+id: phariseeTorch
+name: Pharisee Torch
+heartWeight: 52
+slot: weapon
+description: The light does not seek guilt, it only seeks.
+allowedJobs:
+  - WitchHunter
+statBonus:
+  str: 500
+  mdef: 20000
+setId: witchHunterRegalia
+grantsAbilities:
+  - phariseeFireTorch
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

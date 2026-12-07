@@ -1,0 +1,75 @@
+common:
+  eyebrow: 无法进入
+  close: 关闭
+  okay: 确定
+  howToPass: 如何通关
+mining:
+  requirementTemplate: 采矿加成 ≥ {needed}
+  haveTemplate: 你现在有 {have}。
+  tips:
+    - 带上可以提供采矿加成的装备或被动技能。
+    - 迷雾镇的矮人或许会提供装备——但他们最近似乎沉迷于死亡任务。
+    - 铁镐和矿工技能是个不错的开始，但你需要的矿工头盔在堆尸者·斯塔克手上，你需要通关巨魔洞 50 次，从而获取赏金奖励。
+    - 以你这点实力，还是算了吧，什么都别想了。
+ngPlusRuns:
+  intro: 此地只向那些已经重写过足够多时间线的人敞开。
+  requirementSingularTemplate: 至少 {needed} 次 NG+ 通关
+  requirementPluralTemplate: 至少 {needed} 次 NG+ 通关
+  haveTemplate: 你现在有 {have}。
+  tips:
+    - 完成更多次 New Game+ 通关。
+    - 你每完成一次重编写，就离那些“不可能之地”更近一步。
+    - 有些门不是靠力量就能打开。
+selector:
+  intro: 此地只认一条特定的道路。
+  requirementTemplate: 需要 {selectorName}。
+  trueViablePath: 真正可行之路
+  tips:
+    - 你之前的所有选择都必须符合此区域对你的期待。
+    - 乡村俱乐部对“可行”的标准极其苛刻。
+equippedGear:
+  requirementTemplate: 需要装备 {gearName}。
+  requirementWithSlotTemplate: 你需要在 {slot} 栏位装备 {gearName}。
+  equipTemplate: 装备 {gearName}。
+  equipWithSlotTemplate: 在你的 {slot} 栏位装备 {gearName}。
+  tips:
+    - 乡村俱乐部要求得体的盛装。标准，我亲爱的访客，标准。
+naked:
+  requirement: 卸下所有装备才能进入。
+  instruction: 请卸下所有装备再试一次。
+  tips:
+    - 卸下所有物品（武器、护甲、饰品等等）。
+    - 此地排斥人造物品。只接受血肉之躯。
+job:
+  requiredJobTemplate: 需要职业 {requiredJob}。
+  allowedJobsTemplate: 需要以下之一：{allowedJobs}。
+  currentJobTemplate: 你当前是 {currentJob}。
+  forbiddenJobTemplate: 你的职业 {currentJob} 无法进入此区域。
+  fallback: 由于未满足职业要求，你无法进入。
+combatGolems:
+  minRequirementTemplate: 至少需要 {needed} 个战斗魔像
+  maxRequirementTemplate: 不能拥有超过 {needed} 个魔像
+  commandTemplate: 你当前指挥 {have} 个魔像。
+  minTips:
+    - 在工坊中锻造更多魔像。
+    - 分配更多的战斗魔像。
+    - 先从简单的关卡开始，建立你的军团，壮大你的队伍，然后再进军此处。
+  maxTips:
+    - 在工坊中拆解一些魔像以减少数量。
+    - 考虑派出一支较小的军官突击队，而非你的所有部队。
+    - 此区域不稳定；大规模部队在此处弊大于利。
+quest:
+  mustComplete: 完成
+  mustStart: 开始
+  requirementTemplate: 在进入之前，你必须 {action} 任务 {questName}。
+  finishIt: 完成任务
+  beginIt: 开始任务
+  tips:
+    - 在任务日志中查看所需任务。
+    - 按照阶段逐步推进，从而 {action}。
+    - 如果你在日志中未看到该任务，那么你可能需要先进行更多探索，或者满足特定条件。
+    - 很多时候，或许你应该与他人交谈——有时他们会提供新的信息。
+barrier:
+  requirementTemplate: "{barrierName} 仍然完好。它的魔力阻止你继续前进。"
+  tips:
+    - 净化和此屏障关联的所有地块。

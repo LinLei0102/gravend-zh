@@ -1,0 +1,18 @@
+labels:
+  str: 力量
+  mag: 魔法
+  sta: 耐力
+  agi: 敏捷
+  def: 防御
+  mdef: 魔防
+  eva: 闪避
+  meva: 魔法闪避
+fullNames:
+  str: 力量
+  mag: 魔法
+  sta: 耐力
+  agi: 敏捷
+  def: 防御
+  mdef: 魔法防御
+  eva: 闪避
+  meva: 魔法闪避

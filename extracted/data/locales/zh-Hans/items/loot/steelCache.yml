@@ -1,0 +1,5 @@
+id: steelCache
+name: 钢铁记忆
+description: 一个沉重的包裹，当你倾斜它时会发出清脆的响声。制造这个包裹的人显然是希望让世界运转得更快一些。
+use:
+- banner: ':hammer: 宝箱破裂开来！'

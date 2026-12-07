@@ -1,0 +1,12 @@
+id: contractTier3
+name: "Contract, Tier 3"
+description: >
+  Seals a contract with a random Tier 3 foe. While the contract is active, you deal 10× damage to that target. You will receive a reward of 90 Assassin Tokens upon completion. You cannot accept another contract until this one is fulfilled.
+category: consumable
+tags:
+  - contract
+basePrice: 10000
+use:
+  - action: startContract
+    tier: 3
+    message: "You sign a Tier 3 contract. The ink crawls toward a distant name..."

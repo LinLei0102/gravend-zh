@@ -1,0 +1,13 @@
+id: bakedPotato
+name: Baked Potato
+description: A delicious baked potato. Restores 100k HP and applies a hefty “fullness” buff.
+category: food
+basePrice: 6000
+healAmount: 100000
+nutritionValue: 5
+use:
+  - action: heal
+    amount: 100000
+  - action: addStatus
+    statusId: sated5
+    message: "You feel very full after eating the baked potato. Deliciously full..."

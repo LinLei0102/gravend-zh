@@ -1,0 +1,16 @@
+id: mattock
+name: Mattock
+heartWeight: 50
+slot: weapon
+description: One side is a pickaxe, for the extraction of interesting minerals, and the other side is a war axe, because the people who own the land with the valuable minerals in it can be so unreasonable sometimes. +30 Mining Bonus.
+allowedJobs:
+  - Miner
+  - Blacksmith
+statBonus:
+  str: 400
+grantsAbilities:
+  - gnu
+miningBonus: 30
+cosmicEffects:
+  - vaultStats
+  - vaultBonuses

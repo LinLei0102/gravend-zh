@@ -1,0 +1,52 @@
+id: tarnishedDocks
+name: Tarnished City, Dockward
+description: |
+  Salt rot and creaking timber. The water is black, and so are the deals.
+
+propertiesForSale:
+  - id: smugglerCache
+    name: Smuggler’s Cache
+    description: "A hidden cavity beneath the pier. If the tide doesn’t claim it, the guards won’t either."
+    cost: 95000
+    currency: silver
+    dividendPerTick: 13
+    maxOwned: 10
+
+npcs:
+  - id: dockBoss
+    name: Tommy
+    dialogueStarter: background
+    condition:
+      type: not
+      params:
+        condition:
+          type: or
+          params:
+            conditions:
+              - type: questStageCompleteActive
+                params:
+                  questId: aNewLook
+                  stageId: talkToDockBoss
+              - type: questCompleted
+                params:
+                  questId: aNewLook
+                  type: side
+
+  - id: gina
+    name: Gina
+    dialogueStarter: background
+    condition:
+      type: flagFalse
+      params:
+        id: gina.ticketBought
+
+exits:
+  - direction: South
+    unlockedLabel: To The Slums
+    destinationCoord: "7,7"
+  - direction: East
+    unlockedLabel: To Old Market
+    destinationCoord: "7,7"
+  - direction: West
+    unlockedLabel: Back to the Streets
+    destinationCoord: "7,7"

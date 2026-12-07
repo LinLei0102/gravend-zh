@@ -1,0 +1,20 @@
+name: 幻影镇
+description: 这里似乎没人说得清他们自己是怎么到这儿的。不过咖啡倒是不错。
+exits:
+  West:
+    unlockedLabel: 前往绿洲
+  South:
+    unlockedLabel: 前往焦灼沙丘
+  East:
+    unlockedLabel: 前往柔软沙地
+  North:
+    unlockedLabel: 前往恰如其分
+npcs:
+- name: 乔尔
+- name: 莫妮卡
+shops:
+- name: 愉悦精品店
+- name: 北风服饰
+propertiesForSale:
+- name: 刨冰摊
+  description: 他们连口味都没有！

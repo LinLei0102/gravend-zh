@@ -1,0 +1,12 @@
+site-original/
+dist/
+dist-zh-*/
+*.bak
+*.bak.html
+node_modules/
+__pycache__/
+*.pyc
+tools/test_*.mjs
+tools/dump_*.py
+tools/probe_*.py
+tools/chk.py

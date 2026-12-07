@@ -1,0 +1,20 @@
+id: rootWall
+label: Root Wall
+description: "You summon a wall of roots, DEF is increased by 1M"
+duration: 3600
+isPositive: true
+icon: ":ironGuard:"
+
+onApply:
+  - action: modifyStats
+    deltas:
+      def: 1000000
+  - action: log
+    text: ":ironGuard: You summon a wall of roots, increasing your defense drastically."
+
+onExpire:
+  - action: modifyStats
+    deltas:
+      def: -1000000
+  - action: log
+    text: ":ironGuard: Your wall of roots withers away."

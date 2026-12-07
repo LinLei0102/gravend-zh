@@ -1,0 +1,81 @@
+topics:
+  - id: questOffer:destroyingAngelDreamHill
+    label: "About the ants"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: -3
+              y: -2
+
+          - name: questCompleted
+            args:
+              id: fungalSanctum
+              type: main
+
+          - name: questNotActive
+            args:
+              id: destroyingAngelDreamHill
+              type: side
+
+          - name: questNotCompleted
+            args:
+              id: destroyingAngelDreamHill
+              type: side
+
+  - id: quest:destroyingAngelDreamHill
+    label: "The war beneath Dream Hill"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: -3
+              y: -2
+
+          - name: questActive
+            args:
+              id: destroyingAngelDreamHill
+              type: side
+
+          - name: questNotCompleted
+            args:
+              id: destroyingAngelDreamHill
+              type: side
+
+          - name: questStageNotComplete
+            args:
+              id: destroyingAngelDreamHill
+              stageId: scourDreamHill
+
+  - id: questTurnIn:destroyingAngelDreamHill
+    label: "Dream Hill remembers me"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: -3
+              y: -2
+
+          - name: questActive
+            args:
+              id: destroyingAngelDreamHill
+              type: side
+
+          - name: deathQuestClearsAtLeast
+            args:
+              id: dreamHill
+              clears: 100
+
+          - name: questStageNotComplete
+            args:
+              id: destroyingAngelDreamHill
+              stageId: returnToDestroyingAngel

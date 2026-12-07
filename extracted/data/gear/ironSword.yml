@@ -1,0 +1,15 @@
+id: ironSword
+name: Iron Sword
+heartWeight: 2
+slot: weapon
+description: A basic but reliable sword.
+allowedJobs:
+  - Wanderer
+  - Monk
+  - Knight
+statBonus:
+  str: 5
+grantsAbilities:
+  - ironStance
+cosmicEffects:
+  - vaultStats

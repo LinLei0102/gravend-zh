@@ -1,0 +1,18 @@
+id: underWater
+label: You're Under Water.
+description: "You are submerged underwater and struggling to breathe. Takes 5% of max HP each second."
+isPositive: false
+icon: ":drowning:"
+isPersistent: true
+duration: 0
+
+onApply:
+  - action: log
+    text: "You are submerged underwater and struggling to breathe."
+
+onTick:
+  - action: percentHpDamage
+    percent: 5
+onExpire:
+  - action: log
+    text: "You can breathe normally again."

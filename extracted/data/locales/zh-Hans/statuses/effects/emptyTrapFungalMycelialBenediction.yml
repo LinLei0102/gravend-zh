@@ -1,0 +1,6 @@
+id: emptyTrapFungalMycelialBenediction
+label: 暗物质丝
+description: 看不见的丝线每秒消耗 5% 当前与最大生命。
+onTick:
+- null
+- null

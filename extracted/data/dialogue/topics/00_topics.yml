@@ -1,0 +1,857 @@
+topics:
+  - id: background
+    label: "Background"
+    unlockedByDefault: true
+
+  - id: rumors
+    label: "Rumors"
+    unlockedByDefault: true
+
+  - id: quest:slimeHunt
+    label: "Slime Trouble"
+    unlockedByDefault: true
+
+  - id: quest:cleanseTemple
+    label: "Find Priest"
+    unlockedByDefault: true
+
+  - id: healing
+    label: "Request Healing"
+    unlockedByDefault: true
+
+  - id: intro:stranger
+    label: "The Stranger"
+    unlockedByDefault: false
+    condition:
+      name: atPosition
+      args:
+        x: 0
+        y: 1
+
+  - id: lore:lurkers
+    label: "Lurkers"
+    unlockedByDefault: true
+
+  - id: strangerReveal
+    label: "The Stranger's Offer"
+    unlockedByDefault: false
+    condition:
+      name: atPosition
+      args:
+        x: 0
+        y: 2
+
+  - id: quest:firstAssassination
+    label: "A Quiet Job"
+    unlockedByDefault: false
+    condition:
+      name: questActive
+      args:
+        id: firstAssassination
+        type: side
+
+  - id: quest:desertSanctum
+    label: "Secrets of the Sanctum"
+    unlockedByDefault: true
+
+  - id: quest:fungalSanctum
+    label: "Purify the Fungal Sanctum"
+    unlockedByDefault: true
+
+  - id: corpseFlies
+    label: "Corpse Flies"
+    unlockedByDefault: true
+
+  - id: quest:restoreMemories
+    label: "Gathering the Fallen"
+    unlockedByDefault: false
+    condition:
+      name: questOutcome
+      args:
+        id: firstAssassination
+        outcome: warnedRynn
+        type: side
+
+  - id: questOffer:secondAssassination
+    label: "New Contract"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questCompleted
+            args: { id: firstAssassination, type: side }
+          - name: questStageComplete
+            args: { id: firstAssassination, stageId: killRynn }
+          - name: questNotActive
+            args: { id: secondAssassination, type: side }
+          - name: questNotCompleted
+            args: { id: secondAssassination, type: side }
+
+  - id: quest:secondAssassination
+    label: "A Quieter Job"
+    unlockedByDefault: false
+    condition:
+      name: questActive
+      args:
+        id: secondAssassination
+        type: side
+
+  - id: questTurnIn:secondAssassination
+    label: "Collect Payment"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: secondAssassination, type: side }
+          - name: questStageComplete
+            args: { id: secondAssassination, stageId: killBarista }
+
+  - id: tentacles
+    label: "Tentacles"
+    unlockedByDefault: false
+    condition:
+      name: inventoryAtLeast
+      args: { item: tentacle, count: 1 }
+
+  - id: realRabbitDiscussion
+    label: "Rabbit Discussion"
+    unlockedByDefault: false
+    condition:
+      name: inventoryAtLeast
+      args: { item: rabbitSkin, count: 1 }
+
+  - id: essenceOffer
+    label: "The Essence of Truth"
+    unlockedByDefault: false
+    condition:
+      name: atPosition
+      args:
+        x: -1
+        y: 1
+
+  - id: questOffer:thirdAssassination
+    label: "Another Contract"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questCompleted
+            args: { id: secondAssassination, type: side }
+          - name: questStageComplete
+            args: { id: secondAssassination, stageId: killBarista }
+          - name: questNotActive
+            args: { id: thirdAssassination, type: side }
+          - name: questNotCompleted
+            args: { id: thirdAssassination, type: side }
+
+  - id: quest:thirdAssassination
+    label: "The Quiet Rot"
+    unlockedByDefault: false
+    condition:
+      name: questActive
+      args:
+        id: thirdAssassination
+        type: side
+
+  - id: questTurnIn:thirdAssassination
+    label: "Collect Payment"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: thirdAssassination, type: side }
+          - name: questStageComplete
+            args: { id: thirdAssassination, stageId: killMushroom }
+
+  - id: questOffer:firstGolemWarHealer
+    label: "A New Threat"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+
+          - name: questCompleted
+            args: { id: slimeEssenceRetrieval, type: side }
+
+          - name: lurkerDefeated
+            args: { id: emptyPriest }
+
+          - name: questNotActive
+            args: { id: firstGolemWar, type: main }
+          - name: questNotCompleted
+            args: { id: firstGolemWar, type: main }
+
+  - id: questOffer:firstGolemWarStranger
+    label: "A New Threat"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+
+          - name: questCompleted
+            args: { id: thirdAssassination, type: side }
+
+          - name: lurkerDefeated
+            args: { id: emptyPriest }
+
+          - name: questNotActive
+            args: { id: firstGolemWar, type: main }
+          - name: questNotCompleted
+            args: { id: firstGolemWar, type: main }
+
+  - id: quest:firstGolemWar
+    label: "A New Pattern"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: firstGolemWar
+              type: main
+          - name: questStageComplete
+            args:
+              id: firstGolemWar
+              stageId: secondHalfFirstFour
+          - name: questStageNotComplete
+            args:
+              id: firstGolemWar
+              stageId: reportToElder
+
+  - id: quest:confrontBodySmith
+    label: "Confront the Body Smith"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: firstGolemWar
+              type: main
+
+          - name: questStageComplete
+            args:
+              id: firstGolemWar
+              stageId: reportToElder
+
+          - name: questStageNotComplete
+            args:
+              id: firstGolemWar
+              stageId: breakThePattern
+
+  - id: questTurnIn:firstGolemWarHealer
+    label: "A Broken Pattern"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: firstGolemWar, type: main }
+          - name: questStageComplete
+            args: { id: firstGolemWar, stageId: breakThePattern }
+          - name: questStageNotComplete
+            args: { id: firstGolemWar, stageId: reportToPatron }
+
+  - id: questTurnIn:firstGolemWarStranger
+    label: "A Broken Pattern"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: firstGolemWar, type: main }
+          - name: questStageComplete
+            args: { id: firstGolemWar, stageId: breakThePattern }
+          - name: questStageNotComplete
+            args: { id: firstGolemWar, stageId: reportToPatron }
+
+  - id: diplomacy:threshold
+    label: "Negotiate Terms"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: or
+            args:
+              conditions:
+                - name: jobIs
+                  args: { job: "Diplomat" }
+
+                - name: hasTag
+                  args:
+                    id: negotiateWithoutDiplomat
+
+  - id: diplomacy:mirage
+    label: "Negotiate Terms"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 4, y: 1 }
+          - name: or
+            args:
+              conditions:
+                - name: jobIs
+                  args: { job: "Diplomat" }
+
+                - name: hasTag
+                  args:
+                    id: negotiateWithoutDiplomat
+
+  - id: diplomacy:spore
+    label: "Negotiate Terms"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -3, y: -2 }
+          - name: or
+            args:
+              conditions:
+                - name: jobIs
+                  args: { job: "Diplomat" }
+
+                - name: hasTag
+                  args:
+                    id: negotiateWithoutDiplomat
+
+  - id: diplomacy:dreams
+    label: "Negotiate Terms"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -3, y: 0 }
+          - name: or
+            args:
+              conditions:
+                - name: jobIs
+                  args: { job: "Diplomat" }
+
+                - name: hasTag
+                  args:
+                    id: negotiateWithoutDiplomat
+
+  - id: scarecrow:hints
+    label: "What should I do next?"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questCompleted
+            args: { id: previousTenantTutorial, type: main }
+
+  - id: scarecrow:hints-burden
+    label: "The Burden of Power"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questCompleted
+            args: { id: previousTenantTutorial, type: main }
+
+  - id: scarecrow:rewards
+    label: "Scarecrow Rewards"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questCompleted
+            args: { id: previousTenantTutorial, type: main }
+          - name: lurkerDefeated
+            args: { id: corruptedPriest }
+          - name: lurkerDefeated
+            args: { id: desertedPriest }
+          - name: lurkerDefeated
+            args: { id: mycelialGuardian }
+          - name: flagFalse
+            args: { id: scarecrow.pumpkinSet.claimed }
+
+  - id: scarecrow:hints-teleport
+    label: "Teleportation?"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questCompleted
+            args: { id: previousTenantTutorial, type: main }
+
+  - id: scarecrow:hints-combat-healing
+    label: "Combat Healing?"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questCompleted
+            args: { id: previousTenantTutorial, type: main }
+
+  - id: scarecrow:hints-lurker-fighting
+    label: "Lurker Fighting?"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questCompleted
+            args: { id: previousTenantTutorial, type: main }
+
+  - id: scarecrow:hints-seeds
+    label: "Seeds?"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: jobUnlocked
+            args:
+              job: "Farmer"
+          - name: questCompleted
+            args: { id: previousTenantTutorial, type: main }
+
+  - id: scarecrow:hints-farming-ap
+    label: "Farming Knowledge?"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: jobUnlocked
+            args:
+              job: "Farmer"
+          - name: questCompleted
+            args: { id: previousTenantTutorial, type: main }
+
+  - id: questOffer:paladinDevotionVow
+    label: "A Test of Devotion"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questCompleted
+            args: { id: firstGolemWar, type: main }
+          - name: barrierCleared
+            args: { barrierId: outerRing }
+          - name: questNotActive
+            args: { id: paladinDevotionVow, type: side }
+          - name: questNotCompleted
+            args: { id: paladinDevotionVow, type: side }
+
+  - id: quest:paladinDevotionExplain
+    label: "The Cost of a Vow"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: paladinDevotionVow, type: side }
+          - name: questStageComplete
+            args: { id: paladinDevotionVow, stageId: hearVow }
+          - name: questStageNotComplete
+            args: { id: paladinDevotionVow, stageId: understandCost }
+
+  - id: quest:paladinDevotionChoice
+    label: "Swear the Vow"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: paladinDevotionVow, type: side }
+          - name: questStageComplete
+            args: { id: paladinDevotionVow, stageId: understandCost }
+          - name: questStageNotComplete
+            args: { id: paladinDevotionVow, stageId: makeChoice }
+
+  - id: questOffer:strangerMallErasure
+    label: "A New Kind of Work"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questCompleted
+            args: { id: firstGolemWar, type: main }
+          - name: barrierCleared
+            args: { barrierId: outerRing }
+          - name: questNotActive
+            args: { id: strangerMallFallout, type: side }
+          - name: questNotCompleted
+            args: { id: strangerMallFallout, type: side }
+          - name: flagFalse
+            args: { id: stranger.mallBombGiven }
+
+  - id: strangerMallFallout:inProgress
+    label: "What Happened to the Mall?"
+    unlockedByDefault: false
+    condition:
+      name: questActive
+      args:
+        id: strangerMallFallout
+        type: side
+
+  - id: questOffer:strangerMallFallout
+    label: "So much for quiet work..."
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: tileVariantIs
+            args:
+              coord: "-1,3"
+              variantId: mallRubble
+          - name: questNotCompleted
+            args:
+              id: strangerMallFallout
+              type: side
+
+  - id: questOffer:songOfWitnesses
+    label: "A Song of Witnesses"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questOutcome
+            args:
+              id: paladinDevotionVow
+              outcome: paladinVowAccepted
+              type: side
+          - name: questNotActive
+            args:
+              id: songOfWitnesses
+              type: side
+          - name: questNotCompleted
+            args:
+              id: songOfWitnesses
+              type: side
+
+  - id: quest:songOfWitnesses
+    label: "A Song of Witnesses"
+    unlockedByDefault: false
+    condition:
+      name: questActive
+      args:
+        id: songOfWitnesses
+        type: side
+
+  - id: economy:nightOwlExchange
+    label: "Trade in Silver"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: songOfWitnesses, type: side }
+
+  - id: questOffer:silversJustAsGoodAsGold
+    label: "Silver's just as good as gold"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questOutcome
+            args:
+              id: strangerMallFallout
+              outcome: mallErased
+              type: side
+          - name: questNotActive
+            args: { id: silversJustAsGoodAsGold, type: side }
+          - name: questNotCompleted
+            args: { id: silversJustAsGoodAsGold, type: side }
+
+  - id: dwarfQueen:greeting
+    label: "Approach the River Queen"
+    unlockedByDefault: true
+
+  - id: dwarfQueen:audience
+    label: "Request an Audience"
+    unlockedByDefault: false
+    condition:
+      name: inventoryAtLeast
+      args: { item: silverDust, count: 1 }
+
+  - id: dwarfQueen:invest
+    label: "Invest in the River"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: dwarfQueen.heardOut }
+          - name: inventoryAtLeast
+            args: { item: silverDust, count: 1 }
+          - name: silverAtLeast
+            args: { amount: 30 }
+
+  - id: diplomacy:mist
+    label: "Negotiate Terms"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: -3 }
+
+          - name: or
+            args:
+              conditions:
+                - name: jobIs
+                  args: { job: "Diplomat" }
+
+                - name: hasTag
+                  args:
+                    id: negotiateWithoutDiplomat
+
+  - id: quest:findRealEstateAgent
+    label: "Real Estate"
+    unlockedByDefault: false
+    condition:
+      name: questActive
+      args:
+        id: findRealEstateAgent
+        type: side
+
+  - id: next:healer:paladin
+    label: "Less Fantasy, More Reality"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: tookPaladinVow
+          - name: questCompleted
+            args: { id: songOfWitnesses, type: side }
+          - name: flagFalse
+            args: { id: "paladin:light" }
+
+  - id: next:healer:refused
+    label: "The Price of Greed"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: refusedPaladinVow
+
+  - id: questOffer:rynnSisterPursuit
+    label: "Follow the Song"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questCompleted
+            args: { id: songOfWitnesses, type: side }
+          - name: questNotActive
+            args: { id: rynnSisterPursuit, type: side }
+          - name: questNotCompleted
+            args: { id: rynnSisterPursuit, type: side }
+
+  - id: quest:rynnSisterPursuit
+    label: "Follow the Song"
+    unlockedByDefault: false
+    condition:
+      name: questActive
+      args:
+        id: rynnSisterPursuit
+        type: side
+
+  - id: questTurnIn:rynnSisterPursuit
+    label: "Report to Rynn"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: rynnSisterPursuit, type: side }
+          - name: questStageComplete
+            args: { id: rynnSisterPursuit, stageId: talkToVell }
+          - name: questStageNotComplete
+            args: { id: rynnSisterPursuit, stageId: returnToRynn }
+
+  - id: questOffer:aNewLook
+    label: "A New Look"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questCompleted
+            args: { id: silversJustAsGoodAsGold, type: side }
+          - name: questNotActive
+            args: { id: aNewLook, type: side }
+          - name: questNotCompleted
+            args: { id: aNewLook, type: side }
+
+  - id: quest:aNewLook
+    label: "A New Look"
+    unlockedByDefault: false
+    condition:
+      name: questActive
+      args: { id: aNewLook, type: side }
+
+  - id: questTurnIn:aNewLook
+    label: "Report Back"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 2 }
+          - name: questActive
+            args: { id: aNewLook, type: side }
+          - name: questStageComplete
+            args: { id: aNewLook, stageId: talkToVell }
+          - name: questStageNotComplete
+            args: { id: aNewLook, stageId: returnToStranger }
+
+  - id: questOffer:ontologist
+    label: "The Ontologist"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questNotActive
+            args: { id: ontologistProof, type: side }
+          - name: questNotCompleted
+            args: { id: ontologistProof, type: side }
+          - name: jobNotUnlocked
+            args: { job: Ontologist }
+
+  - id: questTurnIn:ontologist
+    label: "Present the Proof"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: ontologistProof, type: side }
+          - name: inventoryAllAtLeast
+            args:
+              items:
+                - { item: bearSkin, count: 1000 }
+                - { item: elephantSkin, count: 1000 }
+                - { item: horseShoe, count: 1000 }
+                - { item: owlFeather, count: 1000 }
+                - { item: rabbitSkin, count: 1000 }
+                - { item: raccoonSkin, count: 1000 }
+                - { item: ratSkin, count: 1000 }
+                - { item: realHoneycomb, count: 1000 }
+                - { item: realRawFish, count: 1000 }
+                - { item: realStone, count: 1000 }
+                - { item: realWood, count: 1000 }
+                - { item: snakeSkin, count: 1000 }
+                - { item: weaselSkin, count: 1000 }
+                - { item: length, count: 40 }
+          - name: jobNotUnlocked
+            args: { job: Ontologist }
+
+  - id: gina:ampouleOfVows
+    label: "Ampoule of Vows"
+    unlockedByDefault: true
+
+  - id: gina:burningBook
+    label: "Burning Book"
+    unlockedByDefault: true
+
+  - id: gina:confiscationWarrant
+    label: "Confiscation Warrant"
+    unlockedByDefault: true
+
+  - id: gina:eyepatch
+    label: "Eyepatch"
+    unlockedByDefault: true
+
+  - id: gina:misalignedCompass
+    label: "Misaligned Compass"
+    unlockedByDefault: true
+
+  - id: gina:sermonInAFlask
+    label: "Sermon in a Flask"
+    unlockedByDefault: true
+
+  - id: professor:strides
+    label: "Resolve a Direction"
+    unlockedByDefault: true

@@ -1,0 +1,17 @@
+name: 褪色之城，贫民窟
+description: 歪斜的公寓与沟渠中的火光。每个人都在卖些什么，包括谎言。
+exits:
+  North:
+    unlockedLabel: 前往码头区
+  East:
+    unlockedLabel: 前往旧市场
+  West:
+    unlockedLabel: 返回街道
+propertiesForSale:
+- name: 烂水果摊
+  description: 不再是食物荒漠了！
+- name: 贫民公寓
+  description: 屋顶漏水。租金可靠。
+npcs:
+- name: 沟渠先知
+- name: 叛徒们

@@ -1,0 +1,10 @@
+id: poisonEnemy
+label: Poisoned
+description: "Toxins weaken the enemy, dealing 5% of its CURRENT HP per second."
+duration: 5
+isPositive: false
+icon: ":poison:"
+onTick:
+  - action: percentHpDamage
+    target: enemy
+    percent: 5

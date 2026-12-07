@@ -1,0 +1,613 @@
+npcId: barista
+entries:
+  - topicId: background
+    text: |
+      "Once upon a time, I worked in a Silver City, with shining machines and rain swept streets."
+
+      "It's far to the North East, if it still exists."
+
+  - topicId: healing
+    text: '"Nothing takes the chill off like a scalding cup of coffee," the barista says, pouring you a steaming mug. "Drink up, it''ll warm you right to your bones."'
+    acceptButtonText: "Drink the Scalding Coffee"
+    condition:
+      name: hpBelowMax
+    effect:
+      - name: healToFull
+      - name: addStepLog
+        args:
+          msg: "You feel refreshed. Also a little buzzed."
+
+  - topicId: healing
+    text: "You look fine. I don't think you need any more coffee right now."
+
+  - topicId: quest:secondAssassination
+    text: |
+      "Another cup?" he asks, smiling over the steam.
+
+      The smile doesn't reach his eyes.
+    acceptButtonText: "..."
+    condition:
+      name: questActive
+      args: { id: secondAssassination, type: side }
+    choices:
+      - label: "Kill him"
+        effect:
+          - name: completeQuestStage
+            args: { id: secondAssassination, stageId: killBarista }
+          - name: addStepLog
+            args: { msg: "The barista in Mirage is dead. No witnesses." }
+          - name: closeDialogue
+
+  - topicId: quest:healerTour
+    text: >-
+      "I don't know anything about magic, my friend.  I just serve coffee."
+
+
+      He looks to the left and the right, you follow his eyes but see nothing that would allow him to brew coffee.
+
+
+      "Very hot coffee."
+
+
+      He takes a step back.
+
+
+      "What more could you want, than a hot cup of coffee?"
+
+
+      "If you're interested in magic, you might want to talk to the MycoFolk in Spore, I know they're obsessed with magic."
+
+
+      "No magic here, my friend.  Just coffee.  Hot Coffee."
+    acceptButtonText: I'll go to Spore.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: healerTour
+              type: side
+          - name: questStageNotComplete
+            args:
+              id: healerTour
+              stageId: talkToJoel
+    effect:
+      - name: revealQuestStage
+        args:
+          id: healerTour
+          stageId: talkToJoel
+      - name: completeQuestStage
+        args:
+          id: healerTour
+          stageId: talkToJoel
+      - name: addStepLog
+        args:
+          msg: Joel wasn't much help at all.  He said to go to Spore.
+      - name: revealQuestStage
+        args:
+          id: healerTour
+          stageId: talkToRedCap
+      - name: closeDialogue
+
+  - topicId: quest:healerNomadWisdom
+    text: |-
+      "You already killed the only woman I know of that might have had any information."
+
+      Joel sips his brew.
+
+      "Doesn't matter, it probably wouldn't have helped anyway."
+
+      "And like I keep saying, I don't know anything about magic.  I just make coffee."
+    acceptButtonText: I'll let Rynn know
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: healerNomadWisdom
+              type: side
+          - name: questStageNotComplete
+            args:
+              id: healerNomadWisdom
+              stageId: talkToJoel
+          - name: lurkerDefeated
+            args:
+              id: mother
+          - name: questStageNotComplete
+            args:
+              id: healerNomadWisdom
+              stageId: reportToJoel
+    effect:
+      - name: revealQuestStage
+        args:
+          id: healerNomadWisdom
+          stageId: talkToJoel
+      - name: completeQuestStage
+        args:
+          id: healerNomadWisdom
+          stageId: talkToJoel
+      - name: revealQuestStage
+        args:
+          id: healerNomadWisdom
+          stageId: speakToMother
+      - name: completeQuestStage
+        args:
+          id: healerNomadWisdom
+          stageId: speakToMother
+      - name: revealQuestStage
+        args:
+          id: healerNomadWisdom
+          stageId: reportToJoel
+      - name: completeQuestStage
+        args:
+          id: healerNomadWisdom
+          stageId: reportToJoel
+      - name: addStepLog
+        args:
+          msg: Joel still claims to know nothing.  Good coffee though, you can let Rynn know.
+      - name: revealQuestStage
+        args:
+          id: healerNomadWisdom
+          stageId: returnToGiver
+      - name: closeDialogue
+  - topicId: quest:healerNomadWisdom
+    text: |-
+      Joel watches you approach and immediately begins wiping down a perfectly clean counter.
+
+      “Back already?”
+
+      You tell him what the Red-Capped said.
+
+      For a moment, his smile disappears.
+
+      “No roots. No soil. Right.”
+
+      He resumes polishing the counter.
+
+      “I still don't know anything about healing magic.”
+
+      “Or missing souls.”
+
+      “Or whatever it is you're asking about.”
+
+      He leans closer.
+
+      “But the Nomads have a wise woman.”
+
+      “They call her Mother.”
+
+      “She doesn't speak much. Not with words, anyway.”
+
+      Joel glances over your shoulder.
+
+      “They don't welcome strangers. Wanderers, though…”
+
+      He shrugs.
+
+      “Wanderers understand that a road is sometimes the closest thing a person has to a home.”
+
+      “If you remember how to be one, it might make the conversation easier.”
+
+      He places an empty cup in front of you.
+
+      “Go speak with her.”
+
+      He emphasizes the final word.
+
+      “Speak.”
+    acceptButtonText: I'll speak with Mother.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: healerNomadWisdom
+              type: side
+          - name: questStageNotComplete
+            args:
+              id: healerNomadWisdom
+              stageId: talkToJoel
+    effect:
+      - name: revealQuestStage
+        args:
+          id: healerNomadWisdom
+          stageId: talkToJoel
+      - name: completeQuestStage
+        args:
+          id: healerNomadWisdom
+          stageId: talkToJoel
+      - name: addStepLog
+        args:
+          msg: >-
+            Joel reluctantly sent you to seek Mother among the Nomads. He strongly emphasized that you should speak with her.
+      - name: revealQuestStage
+        args:
+          id: healerNomadWisdom
+          stageId: speakToMother
+      - name: closeDialogue
+  - topicId: quest:healerNomadWisdom
+    text: >-
+      Joel looks at the dust clinging to your clothes.
+
+
+      Then at the blood.
+
+
+      Then back at you.
+
+
+      “You spoke with her.”
+
+
+      You explain what happened.
+
+
+      “No.”
+
+
+      He raises one finger.
+
+
+      “That is not what speaking means.”
+
+
+      “You cannot simply walk into someone’s home, kill everyone who objects, and call the resulting silence a conversation.”
+
+
+      He pauses.
+
+
+      His expression tightens.
+
+
+      “Even if silence was the only answer they were ever going to give you.”
+
+
+      Joel takes the empty cup from the counter and begins cleaning it again.
+
+
+      “So.”
+
+
+      "Like I said, nothing to learn in the desert."
+
+
+      "Sometimes I miss the city, and the rain swept streets, but what can you do?"
+
+
+      "Let Rynn know I don't know anything, and I don't know her.  No one does."
+    acceptButtonText: I'll let Rynn know
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: healerNomadWisdom
+              type: side
+          - name: or
+            args:
+              conditions:
+                - name: questStageComplete
+                  args:
+                    id: healerNomadWisdom
+                    stageId: speakToMother
+                - name: lurkerDefeated
+                  args:
+                    id: mother
+          - name: questStageNotComplete
+            args:
+              id: healerNomadWisdom
+              stageId: reportToJoel
+    effect:
+      - name: revealQuestStage
+        args:
+          id: healerNomadWisdom
+          stageId: speakToMother
+      - name: completeQuestStage
+        args:
+          id: healerNomadWisdom
+          stageId: speakToMother
+      - name: revealQuestStage
+        args:
+          id: healerNomadWisdom
+          stageId: reportToJoel
+      - name: completeQuestStage
+        args:
+          id: healerNomadWisdom
+          stageId: reportToJoel
+      - name: addStepLog
+        args:
+          msg: Joel seems incredibly cagey, but you should probably let Rynn know.
+      - name: revealQuestStage
+        args:
+          id: healerNomadWisdom
+          stageId: returnToGiver
+      - name: closeDialogue
+
+  - topicId: questOffer:dirtyCoffee
+    text: |-
+      "Rynn send you again?"
+
+      Joel looks around, and behind you.
+
+      "No?  The box you're carrying?"
+
+      You feel a pulse from the Dust Box.
+
+      "I don't know anything about Dust, or magic."
+
+      "I just brew coffee, but I'm running low on ingredients."
+
+      "Maybe you could help me out."
+
+      "I need 100 Rail Horns."
+
+      He reacts to your reaction.
+
+      "To brew coffee, of course.  What else would they be for?"
+    acceptButtonText: I'll get the coffee ingredients
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args:
+              id: healerNomadWisdom
+              type: side
+          - name: questNotActive
+            args:
+              id: dirtyCoffee
+              type: side
+          - name: questNotCompleted
+            args:
+              id: dirtyCoffee
+              type: side
+          - name: gearEquipped
+            args:
+              slot: accessory
+              gearId: dustBox
+              match: baseId
+    effect:
+      - name: addQuest
+        args:
+          id: dirtyCoffee
+      - name: revealQuestStage
+        args:
+          id: dirtyCoffee
+          stageId: completeObjective
+      - name: closeDialogue
+  - topicId: quest:dirtyCoffee
+    text: |-
+      Joel glances at the Dust Box.
+
+      “Still waiting on those Rail Horns.”
+
+      “All one hundred.”
+
+      He begins wiping down the counter.
+
+      “To make Coffee.  Coffee is precise.”
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: dirtyCoffee
+              type: side
+          - name: inventoryLessThan
+            args:
+              item: railHorn
+              count: 100
+  - topicId: questTurnIn:dirtyCoffee
+    text: |-
+      Joel counts the Rail Horns.
+
+      One at a time.
+
+      He seems to sniff a few of them.
+
+      The Dust Box pulses.
+
+      For one moment, the room smells like rain falling on warm stone.
+
+      He does not look at you.
+
+      From beneath the counter, he produces a cup and places it in front of you.
+
+      “There.”
+
+      You look inside.
+
+      It is empty.
+
+      “Coffee,” Joel says.
+
+      There is a little dust at the bottom.
+    acceptButtonText: Take the cup
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: dirtyCoffee
+              type: side
+          - name: questNotCompleted
+            args:
+              id: dirtyCoffee
+              type: side
+          - name: inventoryAllAtLeast
+            args:
+              items:
+                - item: railHorn
+                  count: 100
+    effect:
+      - name: removeItems
+        args:
+          items:
+            - item: railHorn
+              count: 100
+      - name: completeQuestStage
+        args:
+          id: dirtyCoffee
+          stageId: completeObjective
+      - name: revealQuestStage
+        args:
+          id: dirtyCoffee
+          stageId: returnToJoel
+      - name: completeQuestStage
+        args:
+          id: dirtyCoffee
+          stageId: returnToJoel
+      - name: completeQuest
+        args:
+          id: dirtyCoffee
+      - name: closeDialogue
+  - topicId: questComplete:dirtyCoffee
+    text: |-
+      Joel continues polishing the counter.
+
+      “The cup isn’t empty.”
+
+      You look inside again.
+
+      It remains extremely empty.
+    condition:
+      name: questCompleted
+      args:
+        id: dirtyCoffee
+        type: side
+
+  - topicId: questOffer:joelCoffeeLakeQuest
+    text: |-
+      "If you think it's empty, that's between you and the cup."
+
+      "You need to relax.  You seem stressed."
+
+      "Take your cup of Coffee, and go fishing or something."
+
+      "I left the hustle and bustle of the city behind me, and I don't miss it."
+
+    acceptButtonText: Fine.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questNotActive
+            args:
+              id: joelCoffeeLakeQuest
+              type: side
+          - name: questNotCompleted
+            args:
+              id: joelCoffeeLakeQuest
+              type: side
+          - name: gearEquipped
+            args:
+              slot: accessory
+              gearId: conductorsCup
+              match: baseId
+    effect:
+      - name: addQuest
+        args:
+          id: joelCoffeeLakeQuest
+      - name: revealQuestStage
+        args:
+          id: joelCoffeeLakeQuest
+          stageId: fishTheLakes
+      - name: closeDialogue
+
+  - topicId: quest:joelCoffeeLakeQuest
+    text: |-
+      "You still seem stressed.  I don't know what to tell you."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: joelCoffeeLakeQuest
+              type: side
+          - name: or
+            args:
+              conditions:
+                - name: inventoryLessThan
+                  args:
+                    item: joelFungalLakeKeepsake
+                    count: 1
+                - name: inventoryLessThan
+                  args:
+                    item: joelSouthernLakeKeepsake
+                    count: 1
+                - name: inventoryLessThan
+                  args:
+                    item: joelEasternOasisKeepsake
+                    count: 1
+
+  - topicId: questTurnIn:joelCoffeeLakeQuest
+    text: |-
+      "Feel better?"
+
+      "Coffee is a state of mind, you know."
+
+      "Grinding yourself is all well and good."
+
+      "But sometimes you need to take a step back, and just enjoy the cup."
+    acceptButtonText: Thanks for the coffee.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: joelCoffeeLakeQuest
+              type: side
+          - name: questNotCompleted
+            args:
+              id: joelCoffeeLakeQuest
+              type: side
+          - name: inventoryAllAtLeast
+            args:
+              items:
+                - item: joelFungalLakeKeepsake
+                  count: 1
+                - item: joelSouthernLakeKeepsake
+                  count: 1
+                - item: joelEasternOasisKeepsake
+                  count: 1
+    effect:
+      - name: setFlag
+        args:
+          id: perk.hypotheticalCoffee
+          value: true
+      - name: completeQuestStage
+        args:
+          id: joelCoffeeLakeQuest
+          stageId: fishTheLakes
+      - name: revealQuestStage
+        args:
+          id: joelCoffeeLakeQuest
+          stageId: returnToJoel
+      - name: completeQuestStage
+        args:
+          id: joelCoffeeLakeQuest
+          stageId: returnToJoel
+      - name: completeQuest
+        args:
+          id: joelCoffeeLakeQuest
+      - name: closeDialogue
+      - name: grantPerk
+        args: { id: hypotheticalCoffee }
+
+  - topicId: questComplete:joelCoffeeLakeQuest
+    text: |-
+      "It's delicious, isn't it?"
+    condition:
+      name: questCompleted
+      args:
+        id: joelCoffeeLakeQuest
+        type: side

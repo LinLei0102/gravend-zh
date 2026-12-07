@@ -1,0 +1,3 @@
+id: drowning
+label: 你正在溺水。
+description: 你正在溺水！每秒损失最大生命值的 5%。

@@ -1,0 +1,5 @@
+id: coal
+name: Coal
+description: A lump of coal.
+category: material
+basePrice: 250

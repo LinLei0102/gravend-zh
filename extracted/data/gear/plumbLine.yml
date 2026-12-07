@@ -1,0 +1,8 @@
+id: plumbLine
+name: "Plumb Line"
+heartWeight: 12
+slot: shield
+description: >
+  A weighted cord used to find true vertical. As long as it hangs, you remain standing. Your STA contributes far more to your maximum HP.
+grants:
+  - strongerStaToHp

@@ -1,0 +1,5 @@
+id: owlMindStatus
+description: 每秒恢复 10,000 法力值。嗬。
+label: 鸮之心智
+onApply:
+- text: 法力如无声之翼在你心中扑动。

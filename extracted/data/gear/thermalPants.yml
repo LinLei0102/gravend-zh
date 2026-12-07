@@ -1,0 +1,11 @@
+id: thermalPants
+name: Thermal Pants
+heartWeight: 4
+slot: legs
+description: Insulated for blizzards.
+statBonus:
+  sta: 15
+setId: mirageWinter
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

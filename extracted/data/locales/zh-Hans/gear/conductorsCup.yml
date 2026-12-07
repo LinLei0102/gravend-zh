@@ -1,0 +1,7 @@
+id: conductorsCup
+name: 指挥家的杯子
+slot: accessory
+heartWeight: 1
+description: 乔尔坚称杯子里装满了咖啡。它看起来是空的。它看起来非常空。杯底有一点灰。那不是咖啡。那是灰。
+statBonus:
+  agi: 100

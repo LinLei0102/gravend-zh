@@ -1,0 +1,16 @@
+id: fangNecklaceCurse
+label: Fang Necklace Venom
+description: "15% chance to afflict the enemy with venom each combat turn, you must penetrate enemy defense."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: "🐍"
+
+onCombatTurn:
+  - action: chance
+    percent: 15
+    then:
+      - action: addEnemyStatus
+        statusId: venomEnemy
+      - action: log
+        text: "The Enemy is afflicted by a venomous wound!"

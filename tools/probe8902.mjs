@@ -1,0 +1,13 @@
+import { createRequire } from "node:module";
+const require = createRequire("file:///C:/Users/Administrator/AppData/Local/npm-cache/_npx/e41f203b7505f1fb/node_modules/");
+const { chromium } = require("playwright");
+const browser = await chromium.launch();
+const ctx = await browser.newContext({ viewport: { width: 900, height: 600 } });
+const page = await ctx.newPage();
+const logs = [];
+page.on("console", m => { if (m.text().includes("zh-patch")) logs.push(m.text()); });
+await page.goto("http://127.0.0.1:8902/", { waitUntil: "load" });
+await page.waitForTimeout(3000);
+const res = await page.evaluate(() => ({ ver: window.__zhPatchVersion, why: typeof window.__zhWhy }));
+console.log(JSON.stringify({ logs, res }).slice(0, 400));
+await browser.close();

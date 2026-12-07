@@ -1,0 +1,12 @@
+id: cleanWater
+name: Clean Water
+description: Safe for drinking or cooking.
+category: consumable
+basePrice: 2
+
+use:
+  - action: removeStatus
+    statusId: burn
+    message: "The cool, clean water soothes your burns."
+  - action: log
+    message: "You drink the clean water. Refreshing!"

@@ -1,0 +1,6 @@
+key: Wizard
+name: 巫师
+description: 有些大炮是玻璃做的。有些大炮发射毁灭性的法术。
+upgrades:
+- label: 大法师
+- label: 界法师

@@ -1,0 +1,9 @@
+id: perdition
+label: Perdition
+description: ":perdition: You freeze in repentance!"
+duration: 2
+isPositive: false
+icon: ":perdition:"
+onBeforeAction:
+  - action: cancelAction
+    log: ":perdition: You reconsider your actions and freeze in repentance."

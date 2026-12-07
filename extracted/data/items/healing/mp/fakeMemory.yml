@@ -1,0 +1,9 @@
+id: fakeMemory
+name: Fake Memory
+description: "Restores 5% MP.  This is a fabricated memory of a purchase of power."
+category: consumable
+basePrice: 5000
+
+use:
+  - action: restoreMPPercent
+    percent: 5

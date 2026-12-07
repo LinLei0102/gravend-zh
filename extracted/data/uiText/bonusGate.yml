@@ -1,0 +1,92 @@
+common:
+  eyebrow: "Entry blocked"
+  close: "Close"
+  okay: "Okay"
+  howToPass: "How to pass"
+
+mining:
+  requirementTemplate: "Mining Bonus ≥ {needed}"
+  haveTemplate: "You currently have {have}."
+  tips:
+    - "Equip gear or passives that grant Mining Bonus."
+    - "The dwarves of Mist might provide gear, but they seem to be obsessed with Death Quests lately."
+    - "A pickaxe and skill is a good start, but the mining helmet you need is being held as a bounty reward by the Carcass Stacker, you will need to defeat the Trolls of the Troll Hole fifty times."
+    - "You probably aren't strong enough to do that, and you should give up on everything."
+
+ngPlusRuns:
+  intro: "This place only yields to those who have rewritten enough timelines."
+  requirementSingularTemplate: "at least {needed} NG+ run"
+  requirementPluralTemplate: "at least {needed} NG+ runs"
+  haveTemplate: "You currently have {have}."
+  tips:
+    - "Complete more New Game+ runs."
+    - "Each completed reweaving strengthens your claim on impossible places."
+    - "Some doors do not open to power alone."
+
+selector:
+  intro: "This place recognizes only a specific path."
+  requirementTemplate: "Requires {selectorName}."
+  trueViablePath: "The True Viable Path"
+  tips:
+    - "Your prior choices must align with this area’s expectations."
+    - "The Country Club is very particular about who it considers viable."
+
+  rynnOpenHandTrial: "Rynn's Recollection"
+  rynnOpenHandTrialIntro: "These memories cannot be reached until Rynn opens the way."
+  rynnOpenHandTrialRequirement: "Rynn must remember the path to these fragments first."
+  rynnOpenHandTrialTips:
+    - "Return to Rynn and speak with her about A Paladin's Vow."
+    - "When she realizes something is missing, offer to find what she has forgotten."
+    - "Rynn will open the way to Fragments of a Vow."
+
+equippedGear:
+  requirementTemplate: "Requires {gearName} to be equipped."
+  requirementWithSlotTemplate: "Requires {gearName} to be equipped in the {slot} slot."
+  equipTemplate: "Equip {gearName}."
+  equipWithSlotTemplate: "Equip {gearName} in your {slot} slot."
+  tips:
+    - "The Country Club expects proper regalia. Standards, my dear visitor, Standards."
+
+naked:
+  requirement: "Requires no gear equipped to enter."
+  instruction: "Remove all equipment and try again."
+  tips:
+    - "Unequip every slot (weapon, armor, accessories, etc.)."
+    - "This place rejects artifacts. Flesh only."
+
+job:
+  requiredJobTemplate: "Requires job {requiredJob}."
+  allowedJobsTemplate: "Requires one of: {allowedJobs}."
+  currentJobTemplate: "You are currently {currentJob}."
+  forbiddenJobTemplate: "Your job {currentJob} cannot enter this area."
+  fallback: "Entry blocked by job requirements."
+
+combatGolems:
+  minRequirementTemplate: "at least {needed} combat golems"
+  maxRequirementTemplate: "no more than {needed} total golems"
+  commandTemplate: "You currently command {have}."
+  minTips:
+    - "Forge more golems in the Workshop."
+    - "Assign more combat specializations to your golems."
+    - "Tackle easier content first to build up your warband before marching in here."
+  maxTips:
+    - "Scrap some golems at the Workshop to reduce your numbers."
+    - "Or consider sending a smaller Officer strike team instead of your full army."
+    - "This region is unstable; large forces are more liability than asset here."
+
+quest:
+  mustComplete: "complete"
+  mustStart: "start"
+  requirementTemplate: "You must {action} the quest {questName} before entering."
+  finishIt: "finish it"
+  beginIt: "begin it"
+  tips:
+    - "Check your quest log for the required quest."
+    - "Follow the quest stages to {action}."
+    - "If you do not see the quest in your log, you may need to explore more or meet certain conditions first."
+    - "Often times, you should speak with people, sometimes they have new information."
+
+barrier:
+  requirementTemplate: "The {barrierName} is still intact. Its magic denies you passage beyond this point."
+  tips:
+    - "Cleanse all tiles bound to this barrier."

@@ -1,0 +1,6 @@
+key: Knight
+name: 骑士
+description: 骑士最显著的特征是他们的财富。
+upgrades:
+- label: 君主
+- label: 寡头

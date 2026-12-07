@@ -1,0 +1,9 @@
+id: wolfRibVestBuff
+onApply:
+- null
+- text: 你的肺部扩张，心跳如鼓。你感觉自己像是怪物的化身。
+onExpire:
+- null
+- text: 你的肺部恢复正常。那如怪物般的感觉消散了。
+label: 狼之肋
+description: 耐力提升二十倍。你感到势不可挡。

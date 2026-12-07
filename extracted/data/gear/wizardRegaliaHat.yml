@@ -1,0 +1,14 @@
+id: wizardRegaliaHat
+name: Wizard Regalia Hat
+heartWeight: 18
+slot: head
+description: This is a rather tall hat.  Some might think it was overcompensating for the size of the wand.
+allowedJobs:
+  - Wizard
+statBonus:
+  mag: 50
+  def: 2000
+setId: wizardRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

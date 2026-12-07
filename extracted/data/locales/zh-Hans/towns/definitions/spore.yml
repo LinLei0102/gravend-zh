@@ -1,0 +1,23 @@
+name: 孢子镇
+description: 一处从死亡中萃取生命的定居点。
+exits:
+  North:
+    lockedLabel: 通往梦之丘的大门（已锁）
+    unlockedLabel: 通往梦之丘的大门
+  East:
+    unlockedLabel: 前往菌丝网
+  South:
+    unlockedLabel: 前往真菌圣所
+  West:
+    unlockedLabel: 前往外层屏障
+npcs:
+- name: 红帽蘑菇
+- name: 琥珀羊肚菌
+- name: 毁灭天使
+- name: 叛徒们
+shops:
+- name: 甜汁交易所
+- name: 甲壳工坊
+propertiesForSale:
+- name: 覆盖物摊位
+  description: 新鲜木屑，满足你的分解需求。

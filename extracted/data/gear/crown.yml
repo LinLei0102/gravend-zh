@@ -1,0 +1,11 @@
+id: crown
+name: Crown
+heartWeight: 6
+slot: head
+description: Heavy is the head that wears the crown, and heavier still the one who must defend it.
+allowedJobs:
+  - Knight
+critChance: 1
+setId: knightRegalia
+cosmicEffects:
+  - vaultSetPieces

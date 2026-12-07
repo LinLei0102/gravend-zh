@@ -1,0 +1,13 @@
+header:
+  remembered: 取得回忆
+sections:
+  whyItMatters: 为何重要
+  trait: 特质
+actions:
+  unlockNow: 立即解锁
+  continue: 继续
+  close: 关闭
+accessibility:
+  jobArtAlt: '{jobName}职业插图'
+states:
+  memoryFallback: “……”

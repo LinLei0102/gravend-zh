@@ -1,0 +1,9 @@
+{
+ "UNOWNED": "未占领",
+ "OWNED": "已占领",
+ "Unowned": "未占领",
+ "Owned": "已占领",
+ "Threshold Armory": "阈限军械库",
+ "Threshold ArmoryUNOWNED": "阈限军械库 · 未占领",
+ "LOCKED": "已锁定"
+}

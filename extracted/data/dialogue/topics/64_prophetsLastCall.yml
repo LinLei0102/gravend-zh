@@ -1,0 +1,130 @@
+topics:
+  - id: questOffer:prophetsLastCall
+    label: "Can you help Rynn?"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: flagTrue
+            args: { id: home.prophetResident }
+          - name: questCompleted
+            args: { id: tearsInHeaven, type: side }
+          - name: questNotActive
+            args: { id: prophetsLastCall, type: side }
+          - name: questNotCompleted
+            args: { id: prophetsLastCall, type: side }
+
+  - id: quest:prophetsLastCall
+    label: "About the next offering"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: prophetsLastCall, type: side }
+          - name: questNotCompleted
+            args: { id: prophetsLastCall, type: side }
+          - name: or
+            args:
+              conditions:
+                - name: and
+                  args:
+                    conditions:
+                      - name: flagFalse
+                        args: { id: prophetsLastCall.scrollRoute }
+                      - name: inventoryLessThan
+                        args: { item: ethanol, count: 1 }
+                - name: and
+                  args:
+                    conditions:
+                      - name: flagTrue
+                        args: { id: prophetsLastCall.scrollRoute }
+                      - name: or
+                        args:
+                          conditions:
+                            - name: and
+                              args:
+                                conditions:
+                                  - name: questStageNotComplete
+                                    args: { id: prophetsLastCall, stageId: bringFirstEthanol }
+                                  - name: inventoryLessThan
+                                    args: { item: noncombatScroll, count: 1 }
+                            - name: and
+                              args:
+                                conditions:
+                                  - name: questStageComplete
+                                    args: { id: prophetsLastCall, stageId: bringFirstEthanol }
+                                  - name: questStageNotComplete
+                                    args: { id: prophetsLastCall, stageId: bringSecondEthanol }
+                                  - name: inventoryLessThan
+                                    args: { item: noncombatScroll, count: 100 }
+                            - name: and
+                              args:
+                                conditions:
+                                  - name: questStageComplete
+                                    args: { id: prophetsLastCall, stageId: bringSecondEthanol }
+                                  - name: questStageNotComplete
+                                    args: { id: prophetsLastCall, stageId: bringThirdEthanol }
+                                  - name: inventoryLessThan
+                                    args: { item: noncombatScroll, count: 1000000 }
+
+  - id: questTurnIn:prophetsLastCall
+    label: "I have what you asked for"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: prophetsLastCall, type: side }
+          - name: or
+            args:
+              conditions:
+                - name: and
+                  args:
+                    conditions:
+                      - name: flagFalse
+                        args: { id: prophetsLastCall.scrollRoute }
+                      - name: inventoryAtLeast
+                        args: { item: ethanol, count: 1 }
+                - name: and
+                  args:
+                    conditions:
+                      - name: flagTrue
+                        args: { id: prophetsLastCall.scrollRoute }
+                      - name: or
+                        args:
+                          conditions:
+                            - name: and
+                              args:
+                                conditions:
+                                  - name: questStageNotComplete
+                                    args: { id: prophetsLastCall, stageId: bringFirstEthanol }
+                                  - name: inventoryAtLeast
+                                    args: { item: noncombatScroll, count: 1 }
+                            - name: and
+                              args:
+                                conditions:
+                                  - name: questStageComplete
+                                    args: { id: prophetsLastCall, stageId: bringFirstEthanol }
+                                  - name: questStageNotComplete
+                                    args: { id: prophetsLastCall, stageId: bringSecondEthanol }
+                                  - name: inventoryAtLeast
+                                    args: { item: noncombatScroll, count: 100 }
+                            - name: and
+                              args:
+                                conditions:
+                                  - name: questStageComplete
+                                    args: { id: prophetsLastCall, stageId: bringSecondEthanol }
+                                  - name: questStageNotComplete
+                                    args: { id: prophetsLastCall, stageId: bringThirdEthanol }
+                                  - name: inventoryAtLeast
+                                    args: { item: noncombatScroll, count: 1000000 }

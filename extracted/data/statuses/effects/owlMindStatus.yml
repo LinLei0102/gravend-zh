@@ -1,0 +1,15 @@
+id: owlMindStatus
+label: Owl's Mind
+description: >-
+  Restores 10000 MP each second.  Hoot.
+duration: 0
+icon: ":owlMindStatus:"
+isPositive: true
+isPersistent: true
+
+onApply:
+  - action: log
+    text: "Mana flutters in your mind like silent wings."
+onTick:
+  - action: restoreMP
+    amount: 10000

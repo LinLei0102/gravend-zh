@@ -1,0 +1,6 @@
+id: bandage
+name: 绷带
+description: 止血。
+use:
+- message: 你止住了血。
+- message: 你不再流血了。

@@ -1,0 +1,14 @@
+id: feralScar
+name: Temporary Scar
+description: "A stick on tattoo, this one is a jagged scar. Doubles STR and prevents status effects.  Also applies Rage for 1 hour."
+category: consumable
+basePrice: 0
+tags:
+  - tattoo
+use:
+  - action: addStatus
+    statusId: feralScarBuff
+    duration: 3600
+  - action: addStatus
+    statusId: rage
+    duration: 3600

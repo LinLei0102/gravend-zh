@@ -1,0 +1,13 @@
+id: dirtyLeatherJacket
+name: Dirty Leather Jacket
+heartWeight: 52
+slot: body
+description: It smells like cheap cigarettes and stale beer.  At least when you get attacked you can burn them with your cigarettes, and poison them with your beer.  If you counterattack.
+statBonus:
+  sta: 12000
+  str: 140000
+cosmicEffects:
+  - vaultStats
+  - vaultSpecial
+grants:
+  - counterAttackStatuses

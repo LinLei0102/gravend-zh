@@ -1,0 +1,47 @@
+topics:
+  - id: questOffer:healerNomadWisdom
+    label: About healing?
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: -1
+              y: 1
+          - name: questCompleted
+            args:
+              id: healerTour
+              type: side
+          - name: questNotActive
+            args:
+              id: healerNomadWisdom
+              type: side
+          - name: questNotCompleted
+            args:
+              id: healerNomadWisdom
+              type: side
+  - id: quest:healerNomadWisdom
+    label: Questions of Dust
+    unlockedByDefault: false
+    condition:
+      name: questActive
+      args:
+        id: healerNomadWisdom
+        type: side
+  - id: questComplete:healerNomadWisdom
+    label: Questions of Dust
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: -1
+              y: 1
+          - name: questCompleted
+            args:
+              id: healerNomadWisdom
+              type: side

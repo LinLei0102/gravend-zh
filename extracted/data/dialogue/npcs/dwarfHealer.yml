@@ -1,0 +1,208 @@
+npcId: dwarfHealer
+entries:
+  - topicId: background
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: barrierCleared
+            args: { barrierId: outerRing }
+    text: |
+      "And they march unto their deaths, and you march unto mine."
+
+      "And you shatter the chains that bind the Questioned God, you rend the veil that reveals the Truth."
+
+      "You think that makes you real?"
+
+      "You think that revenge upon the Patterns makes you real?"
+
+      "Do you even know what 'real' means?"
+
+      "Do you even know what 'you' means?"
+
+  - topicId: background
+    condition:
+      name: questStageComplete
+      args:
+        id: firstGolemWar
+        stageId: reportToElder
+    text: |
+      The dwarf squints at you, then at his own hands.
+
+      "Some things refuse to stay broken, don't they?"
+
+  - topicId: background
+    text: |
+      "I can pound your flesh back into shape if you need it."
+
+      "Just don't go complaining about the new shape."
+
+      "Of course, one of your kind is probably used to it."
+
+  - topicId: healing
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: hpBelowMax
+          - name: questStageComplete
+            args:
+              id: firstGolemWar
+              stageId: reportToElder
+    text: "Some things break, again and again, and we rip ourselves apart trying to fix them.  Lay down."
+    acceptButtonText: "Lay on the Anvil"
+    effect:
+      - name: healToFull
+      - name: addStepLog
+        args:
+          msg: "The Body Smith rebuilds you with practiced blows. You feel... uncomfortably whole."
+
+  - topicId: healing
+    text: '"Let me bang those dents out."'
+    acceptButtonText: "Lay on the Anvil"
+    condition:
+      name: hpBelowMax
+    effect:
+      - name: healToFull
+      - name: addStepLog
+        args:
+          msg: "The dwarf hits you with a hammer. Strangely, it feels good."
+
+  - topicId: healing
+    text: |
+      "Ya look fine to me!"
+
+      "Clear out of here, and don't come back until your're bleeding."
+
+  - topicId: quest:confrontBodySmith
+    text: |
+      He looks at you with a raised eyebrow.
+
+      "Something has changed."
+
+      He sets down his hammer and studies you more carefully.
+
+      "Someone is holding your pattern together."
+
+      "Not your flesh. Not your shape."
+
+      "Your memory."
+
+      His mouth twists into something almost resembling a smile.
+
+      "You are just a caveat.  Nothing more.  Remember as much as you want."
+
+      "You are still only a pattern in the soil."
+
+      He turns back to his work, ignoring you.
+
+      You take a step closer, and he glances up again.
+
+      "Oh, very well."
+
+      "If you want to prove her right, follow me."
+
+      "Let us dance the eternal dance of the hammer and the anvil."
+    acceptButtonText: "Follow him"
+    effect:
+      - name: teleportToCoord
+        args:
+          coord: "0,0"
+      - name: startEncounter
+        args:
+          enemyId: "bodySmith"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: firstGolemWar
+              type: main
+          - name: questStageComplete
+            args:
+              id: firstGolemWar
+              stageId: reportToElder
+          - name: questStageNotComplete
+            args:
+              id: firstGolemWar
+              stageId: breakThePattern
+          - name: hasPerk
+            args:
+              id: whatWeBuildRemains
+
+  - topicId: quest:confrontBodySmith
+    text: |
+      He looks at you with a raised eyebrow.
+
+      "You really think you have what it takes? You don't even exist, you're just a pattern in the soil."
+
+      He turns back to his work, ignoring you.
+
+      You take a step closer, and he glances up again.
+
+      "Oh, very well. If you want to prove you're real, follow me. I'll cut you down in the Nevergrave."
+    acceptButtonText: "Follow him"
+    effect:
+      - name: teleportToCoord
+        args:
+          coord: "0,0"
+      - name: startEncounter
+        args:
+          enemyId: "bodySmith"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: firstGolemWar
+              type: main
+          - name: questStageComplete
+            args:
+              id: firstGolemWar
+              stageId: reportToElder
+          - name: questStageNotComplete
+            args:
+              id: firstGolemWar
+              stageId: breakThePattern
+          - name: lacksPerk
+            args:
+              id: whatWeBuildRemains
+
+  - topicId: hollowJournal:mist
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: hasNgPlusTaggedLurker
+          - name: hasHollowJournalEquipped
+    text: |
+      The Body Smith reaches for the Journal.
+
+      "But you would never give me that, would you?"
+
+      "A key with seven locks, and you don't even know what it opens."
+
+      "You know less every day.  You don't even know what you have, do you?"
+
+      {{ngPlusTaggedLurkerTierHint}}
+
+  - topicId: hollowJournal:mist
+    condition:
+      name: hasHollowJournalEquipped
+    text: |
+      The Body Smith reaches for the Journal.
+
+      "But you would never give me that, would you?"
+
+      "You know less every day.  You don't even know what you have, do you?"
+
+      "Bring it back after the world has had another chance to break you."
+  - topicId: hollowJournal:mist
+    text: |
+      The Body Smith looks at your hands.
+
+      "You have retrieved something of inconceivable value, and you keep it hidden in your bag?"
+
+      "Your cowardice is only matched by your ignorance."

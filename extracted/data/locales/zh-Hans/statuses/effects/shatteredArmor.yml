@@ -1,0 +1,8 @@
+id: shatterArmor
+description: 敌人的护甲被彻底摧毁。
+onExpire:
+- text: 敌人恢复了它的护甲。
+label: 破甲
+onApply:
+- null
+- text: ':broken_shield: 敌人的护甲碎裂了！'

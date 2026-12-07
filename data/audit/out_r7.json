@@ -1,0 +1,482 @@
+[
+  {
+    "en": "A communal apparatus for reducing enormous numbers of artificial combatants into a smaller and more convincing statement about what they were trying to be.",
+    "zh": "一台公共装置，用来把海量的人造战斗单位压缩成一句更小、更具说服力的陈述——关于它们原本想成为什么。"
+  },
+  {
+    "en": "Planck Road",
+    "zh": "普朗克路"
+  },
+  {
+    "en": "Boil Water",
+    "zh": "烧水"
+  },
+  {
+    "en": "Grind Corn",
+    "zh": "磨玉米"
+  },
+  {
+    "en": "Base Price",
+    "zh": "基础价格"
+  },
+  {
+    "en": "Origin Count",
+    "zh": "来源数量"
+  },
+  {
+    "en": "Weapon Abilities",
+    "zh": "武器能力"
+  },
+  {
+    "en": "A guard coughs into his fist. A little silver would help your memory.",
+    "zh": "守卫对着拳头咳了两声。一点银子能让你的记性好些。"
+  },
+  {
+    "en": "City emblem",
+    "zh": "城市徽记"
+  },
+  {
+    "en": "District icon",
+    "zh": "城区图标"
+  },
+  {
+    "en": "Choose a ",
+    "zh": "选择 "
+  },
+  {
+    "en": "Cancel prepared Sacrifice",
+    "zh": "取消已准备的献祭"
+  },
+  {
+    "en": "Prepare Sacrifice",
+    "zh": "准备献祭"
+  },
+  {
+    "en": "Sacrifice a friendly card",
+    "zh": "献祭一张友方卡牌"
+  },
+  {
+    "en": "Clear selection",
+    "zh": "清除选择"
+  },
+  {
+    "en": "Choose for your next Manifest",
+    "zh": "为下一次显化选择"
+  },
+  {
+    "en": "All effects",
+    "zh": "所有效果"
+  },
+  {
+    "en": "Echo targets",
+    "zh": "回响目标"
+  },
+  {
+    "en": "Sacrifice effects",
+    "zh": "献祭效果"
+  },
+  {
+    "en": "Stability recovery",
+    "zh": "稳定恢复"
+  },
+  {
+    "en": "Resolve recovery",
+    "zh": "决心恢复"
+  },
+  {
+    "en": "Requires Sacrifice",
+    "zh": "需要献祭"
+  },
+  {
+    "en": "Close card inspector",
+    "zh": "关闭卡牌查看器"
+  },
+  {
+    "en": "Opponent's Resonance",
+    "zh": "对手的共鸣"
+  },
+  {
+    "en": "Show Repress roll odds",
+    "zh": "显示压制掷骰概率"
+  },
+  {
+    "en": "Keep Resonance",
+    "zh": "保留共鸣"
+  },
+  {
+    "en": "Unknown quest",
+    "zh": "未知任务"
+  },
+  {
+    "en": "Quest updated",
+    "zh": "任务已更新"
+  },
+  {
+    "en": "Philosopher golems increases cap by",
+    "zh": "哲学家魔像使上限提高"
+  },
+  {
+    "en": "Invoke Remotely",
+    "zh": "远程唤起"
+  },
+  {
+    "en": "Already socketed",
+    "zh": "已镶嵌"
+  },
+  {
+    "en": "Officer only",
+    "zh": "仅限军官"
+  },
+  {
+    "en": "Use the Zero",
+    "zh": "使用零号"
+  },
+  {
+    "en": "License this Perk",
+    "zh": "授权此特长"
+  },
+  {
+    "en": "New Game Plus steps",
+    "zh": "新游戏+ 步数"
+  },
+  {
+    "en": "None selected",
+    "zh": "未选择"
+  },
+  {
+    "en": "Continue: Ultimate locked",
+    "zh": "继续：终极技未解锁"
+  },
+  {
+    "en": "Click again to continue",
+    "zh": "再次点击以继续"
+  },
+  {
+    "en": "Backup recommended! Click to confirm",
+    "zh": "建议备份！点击确认"
+  },
+  {
+    "en": "Next click opens backup export",
+    "zh": "下次点击将打开备份导出"
+  },
+  {
+    "en": "Click again to download a backup of this save",
+    "zh": "再次点击以下载此存档的备份"
+  },
+  {
+    "en": "Downloads a backup of this save",
+    "zh": "下载此存档的备份"
+  },
+  {
+    "en": "Tutorial Quest",
+    "zh": "教程任务"
+  },
+  {
+    "en": "Blocked north",
+    "zh": "北侧受阻"
+  },
+  {
+    "en": "Blocked south",
+    "zh": "南侧受阻"
+  },
+  {
+    "en": "Blocked west",
+    "zh": "西侧受阻"
+  },
+  {
+    "en": "Blocked east",
+    "zh": "东侧受阻"
+  },
+  {
+    "en": "In escrow",
+    "zh": "托管中"
+  },
+  {
+    "en": "Trap: Invoke countered",
+    "zh": "陷阱：唤起被反制"
+  },
+  {
+    "en": "Battle started.",
+    "zh": "战斗开始。"
+  },
+  {
+    "en": "Location card",
+    "zh": "地点卡"
+  },
+  {
+    "en": "Enemy Location",
+    "zh": "敌方地点"
+  },
+  {
+    "en": "Close Location inspector",
+    "zh": "关闭地点查看器"
+  },
+  {
+    "en": "Facedown card",
+    "zh": "背面卡牌"
+  },
+  {
+    "en": "Discarded cards",
+    "zh": "弃置的卡牌"
+  },
+  {
+    "en": "Discarded card details",
+    "zh": "弃置卡牌详情"
+  },
+  {
+    "en": "Inspect your armed Trap",
+    "zh": "查看你已布置的陷阱"
+  },
+  {
+    "en": "Opponent Trap, concealed",
+    "zh": "对手的陷阱，未揭示"
+  },
+  {
+    "en": "Unknown Resonance",
+    "zh": "未知共鸣"
+  },
+  {
+    "en": "Choose a Resonance to Sacrifice",
+    "zh": "选择一张共鸣进行献祭"
+  },
+  {
+    "en": "Empty Trap slot",
+    "zh": "空陷阱槽位"
+  },
+  {
+    "en": "Opponent has a face-down Trap",
+    "zh": "对手有一张背面朝下的陷阱"
+  },
+  {
+    "en": "ENEMY FIELD",
+    "zh": "敌方场地"
+  },
+  {
+    "en": "Your Resonance",
+    "zh": "你的共鸣"
+  },
+  {
+    "en": "Card animation in progress",
+    "zh": "卡牌动画播放中"
+  },
+  {
+    "en": "Enemy Trap triggered",
+    "zh": "敌方陷阱已触发"
+  },
+  {
+    "en": "In deck: ",
+    "zh": "牌库中："
+  },
+  {
+    "en": "Location cards",
+    "zh": "地点卡牌"
+  },
+  {
+    "en": "Resonance cards",
+    "zh": "共鸣卡牌"
+  },
+  {
+    "en": "Current deck",
+    "zh": "当前牌库"
+  },
+  {
+    "en": "Available cards",
+    "zh": "可用卡牌"
+  },
+  {
+    "en": "Available card gallery",
+    "zh": "可用卡牌图鉴"
+  },
+  {
+    "en": "Any effect",
+    "zh": "任意效果"
+  },
+  {
+    "en": "Apply status",
+    "zh": "施加状态"
+  },
+  {
+    "en": "Heal Stability",
+    "zh": "治疗稳定"
+  },
+  {
+    "en": "Heal Resolve",
+    "zh": "治疗决心"
+  },
+  {
+    "en": "Gain Trauma",
+    "zh": "获得创伤"
+  },
+  {
+    "en": "Increase Power",
+    "zh": "提升力量"
+  },
+  {
+    "en": "Mechanical card filters",
+    "zh": "卡牌机制筛选"
+  },
+  {
+    "en": "Filter by Repress value",
+    "zh": "按压制值筛选"
+  },
+  {
+    "en": "Maximum Manifest cost",
+    "zh": "最高显化费用"
+  },
+  {
+    "en": "Sort cards by mechanical value",
+    "zh": "按机制数值排序卡牌"
+  },
+  {
+    "en": "Minimum Power",
+    "zh": "最低力量"
+  },
+  {
+    "en": "Minimum Stability",
+    "zh": "最低稳定"
+  },
+  {
+    "en": "Efficiency metric",
+    "zh": "效率指标"
+  },
+  {
+    "en": "Minimum stat efficiency",
+    "zh": "最低属性效率"
+  },
+  {
+    "en": "Maximum Invoke cost",
+    "zh": "最高唤起费用"
+  },
+  {
+    "en": "Maximum Echo cost",
+    "zh": "最高回响费用"
+  },
+  {
+    "en": "Filter effect action",
+    "zh": "筛选效果动作"
+  },
+  {
+    "en": "Filter effect kind",
+    "zh": "筛选效果类型"
+  },
+  {
+    "en": "Filter inflicted status",
+    "zh": "筛选施加的状态"
+  },
+  {
+    "en": "Minimum effect amount",
+    "zh": "最低效果数值"
+  },
+  {
+    "en": "Filter Trap trigger",
+    "zh": "筛选陷阱触发"
+  },
+  {
+    "en": "Filter Trap outcome",
+    "zh": "筛选陷阱结果"
+  },
+  {
+    "en": "Minimum Trap damage",
+    "zh": "最低陷阱伤害"
+  },
+  {
+    "en": "Card type",
+    "zh": "卡牌类型"
+  },
+  {
+    "en": "Resonance family",
+    "zh": "共鸣族系"
+  },
+  {
+    "en": "Resonance effect",
+    "zh": "共鸣效果"
+  },
+  {
+    "en": "Ground spends a Resonance's action to remove one harmful stack. Cleanse effects can remove more; both remove Wound first, then Dread, then Fracture.",
+    "zh": "扎根会消耗一次共鸣的行动，移除一层有害层数。净化效果可以移除更多；两者都先移除伤口，再移除恐惧，最后移除裂痕。"
+  },
+  {
+    "en": "Guarding lasts until the start of your next turn. Each Guarding Resonance blocks once per enemy turn. Any Shield left over is removed when your turn starts.",
+    "zh": "守护持续到你下个回合开始。每个处于守护的共鸣在每个敌方回合可格挡一次。你的回合开始时，剩余的护盾将被移除。"
+  },
+  {
+    "en": "Usually below your rating",
+    "zh": "通常低于你的评级"
+  },
+  {
+    "en": "Close to your rating",
+    "zh": "接近你的评级"
+  },
+  {
+    "en": "Usually above your rating",
+    "zh": "通常高于你的评级"
+  },
+  {
+    "en": "Trauma Resonances",
+    "zh": "创伤共鸣"
+  },
+  {
+    "en": "Overlay: Both",
+    "zh": "叠加层：两者"
+  },
+  {
+    "en": "Toggle click-to-teleport",
+    "zh": "切换点击传送"
+  },
+  {
+    "en": "Fire Control",
+    "zh": "火控"
+  },
+  {
+    "en": "Cruel Artillery upgrade map",
+    "zh": "残酷炮兵升级图"
+  },
+  {
+    "en": "Recovers workforce fatigue",
+    "zh": "恢复劳动力疲劳"
+  },
+  {
+    "en": "Civic assignment",
+    "zh": "市政任务"
+  },
+  {
+    "en": "Promise fulfilled",
+    "zh": "承诺已兑现"
+  },
+  {
+    "en": "Rotate device for landscape play",
+    "zh": "请旋转设备以横屏游玩"
+  },
+  {
+    "en": "Left Shift",
+    "zh": "左 Shift"
+  },
+  {
+    "en": "Right Shift",
+    "zh": "右 Shift"
+  },
+  {
+    "en": "Left Ctrl",
+    "zh": "左 Ctrl"
+  },
+  {
+    "en": "Right Ctrl",
+    "zh": "右 Ctrl"
+  },
+  {
+    "en": "Left Alt",
+    "zh": "左 Alt"
+  },
+  {
+    "en": "Right Alt",
+    "zh": "右 Alt"
+  },
+  {
+    "en": "Left Meta",
+    "zh": "左 Meta"
+  },
+  {
+    "en": "Right Meta",
+    "zh": "右 Meta"
+  }
+]

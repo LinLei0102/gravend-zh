@@ -1,0 +1,14 @@
+id: chemistRegaliaCoat
+name: Chemist Regalia Coat
+heartWeight: 18
+slot: body
+description: How these coats stay so white is a mystery.
+allowedJobs:
+  - Chemist
+statBonus:
+  mag: 10
+  def: 2000
+setId: chemistRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

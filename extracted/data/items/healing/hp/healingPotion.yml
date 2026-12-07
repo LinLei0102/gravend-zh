@@ -1,0 +1,9 @@
+id: healingPotion
+name: Healing Potion
+description: Restores 30 HP.
+category: consumable
+basePrice: 20
+
+use:
+  - action: heal
+    amount: 30

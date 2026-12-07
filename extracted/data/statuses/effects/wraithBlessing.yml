@@ -1,0 +1,7 @@
+id: wraithBlessing
+label: Wraith’s Embrace
+description: "Your form becomes ethereal, preventing direct enemy attacks from hitting you.  Counterattacks and damage-over-time effects still affect you."
+duration: 1800
+isPositive: true
+isPersistent: false
+icon: "🕯️"

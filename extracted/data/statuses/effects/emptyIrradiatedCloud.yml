@@ -1,0 +1,13 @@
+id: emptyIrradiatedCloud
+label: Irradiated Cloud
+description: The cloud consumes 9% maximum and 15% current HP every second.
+duration: 5
+isPositive: false
+icon: ':milky_way:'
+onTick:
+  - action: percentHpDamage
+    percent: 9
+    icon: ':milky_way:'
+  - action: percentCurrentHpDamage
+    percent: 15
+    icon: ':milky_way:'

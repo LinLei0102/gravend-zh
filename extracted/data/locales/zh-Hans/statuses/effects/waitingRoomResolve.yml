@@ -1,0 +1,9 @@
+id: waitingRoomResolve
+description: 每次通关等候室，力量提升 0.5%。
+onExpire:
+- null
+- text: 你摘下耳机，专注力也随之消逝。
+onApply:
+- null
+- text: 你屏蔽噪音，握紧拳头。
+label: 等候室之毅

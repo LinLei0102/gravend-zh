@@ -1,0 +1,311 @@
+title: "A Conversation Still Happening"
+eyebrow: "The Third Page"
+
+speakers:
+  hollow: "Hollow"
+  gradStudent: "The Grad Student"
+
+actions:
+  previous: "Previous fragment"
+  next: "Listen"
+  skipToEnd: "Skip to end"
+  replay: "Listen again"
+  close: "Close"
+
+progress:
+  fragment: "Fragment {current} of {total}"
+
+scene:
+  id: "hollow-professor-academia"
+
+  completion:
+    flag: "perk.welcomeToAcademia"
+    effects:
+
+      - name: triggerScreenShatter
+        args:
+          variant: "explosive"
+          intensity: 3
+          durationMs: 1300
+      - name: addStepLog
+        args:
+          msg: "Perk unlocked: Welcome to Academia. Enemy Aura penalties now become bonuses."
+      - name: grantPerk
+        args: { id: welcomeToAcademia }
+
+  beats:
+    - id: "academia-01"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Reality Studies?
+    - id: "academia-02"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        It seems like an underexplored field.
+    - id: "academia-03"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Are you transferring to business school?
+    - id: "academia-04"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        That's the thing! I feel like it needs to be researched more, rather than just viewed as another...
+    - id: "academia-05"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Dangerous work. Will you volunteer for the Authentic Project?
+    - id: "academia-06"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        I hadn't thought of it.
+    - id: "academia-07"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Certainty in your dissertation topic might be a sensible first step.
+    - id: "academia-08"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        I'm quite certain I don't want to volunteer for that.
+    - id: "academia-09"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Oftentimes, we are told what we will volunteer for; expertise is a knife with no handle.
+    - id: "academia-10"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        I'm serious, Professor.
+    - id: "academia-11"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        You usually are, a quality I find as admirable as it is grating.
+    - id: "academia-12"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        That's rather my point. Everyone is so concerned with what Reality can do for them, or what can be done with it. Very little attention is paid to what it actually is.
+    - id: "academia-13"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        A Philosophical question.
+    - id: "academia-14"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        An empirical one, I think.
+    - id: "academia-15"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Opinion does not redefine the nature of semantics, regardless of what the linguists say.
+    - id: "academia-16"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        I hope.
+    - id: "academia-17"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        You hope to apply empirical methods to what is hastily becoming an economic cornerstone? Here? In this city?
+    - id: "academia-18"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        What would you have me study?
+    - id: "academia-19"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        That's not my decision.
+    - id: "academia-20"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        You're my advisor, though.
+    - id: "academia-21"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        On the methodology of research.
+    - id: "academia-22"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        Then advise me on it.
+    - id: "academia-23"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        You haven't proposed a methodology. You've proposed a subject with rather half-hearted enthusiasm.
+    - id: "academia-24"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        I thought I might begin with the records from the Authentic Project.
+    - id: "academia-25"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Ha! The Church is not going to—what, just hand them to you? I need a drink.
+    - id: "academia-26"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        Surely some of them could be acquired if I submitted a request and offered peer review.
+    - id: "academia-27"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Peer review! YOU need a drink.
+    - id: "academia-28"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        What about direct study, then?
+    - id: "academia-29"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Butterfly collection and theorizing. Perhaps, but who's going to collect these butterflies and bring them to you so you can pin them to a corkboard? Butterflies capable of routing a battalion and worth their weight in Silver?
+    - id: "academia-30"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        I was hoping you might have some suggestions.
+    - id: "academia-31"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        The safest approach for you would be purely mathematical. Keep yourself well away from the specimens.
+    - id: "academia-32"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        So... my dissertation will be purely theoretical, with no evidence?
+    - id: "academia-33"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Wouldn't be the first dissertation built on conjecture. Half the Physics department has made a career out of tying knots in things nobody can see.
+    - id: "academia-34"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        That's not entirely fair to the Physicists.
+    - id: "academia-35"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        No, but it is comforting to the rest of us.
+    - id: "academia-36"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        There must be a way to test a theoretical model without directly observing the subject.
+    - id: "academia-37"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Of course there is. Make a prediction.
+    - id: "academia-38"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        A prediction?
+    - id: "academia-39"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Preferably one that can be proven wrong. Otherwise, you might as well join the Church.
+    - id: "academia-40"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        I would need data.
+    - id: "academia-41"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Yes, that is generally considered useful.
+    - id: "academia-42"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        Data that I cannot acquire without conducting the field research you've advised me against.
+    - id: "academia-43"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        You have access to the public records. Transactions, production figures, consumption rates. An entire economy has sprung up around this stuff. Surely someone is keeping count.
+    - id: "academia-44"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        That's precisely the problem! Everyone is counting Reality as though it were money.
+    - id: "academia-45"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Well, for all practical purposes, it is money.
+    - id: "academia-46"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        But that doesn't tell us what it is!
+    - id: "academia-47"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        No. It tells us what people think it's worth.
+    - id: "academia-48"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        And you're suggesting I use those figures?
+    - id: "academia-49"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        I'm suggesting that you find out whether they agree with one another.
+    - id: "academia-50"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        What if they do?
+    - id: "academia-51"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Then you've wasted a perfectly respectable amount of time verifying something everyone already believes, but that verification will become a Doctorate.
+    - id: "academia-52"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        And if they don't?
+    - id: "academia-53"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Then those imbalances will become a Doctorate.
+    - id: "academia-54"
+      speaker: "gradStudent"
+      ink: "silver"
+      text: |
+        It sounds like a scam.
+    - id: "academia-55"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Welcome to academia.

@@ -1,0 +1,11 @@
+id: emptyTrapSacredNapalmAnointing
+label: 恒星耀斑
+description: 不可能的耀斑赋予每项战斗属性 1,000,000 点，但每秒烧掉 8% 当前与最大生命。
+onApply:
+- null
+- text: ':milky_way: 恒星耀斑扭曲了你周围的现实。'
+onExpire:
+- text: ':milky_way: 恒星耀斑消散于虚空。'
+onTick:
+- null
+- null

@@ -1,0 +1,368 @@
+title: "A Conversation Still Happening"
+eyebrow: "The Fourth Page"
+
+speakers:
+  attendant: "Attendant"
+  hollow: "Hollow"
+  monica: "Monica"
+
+actions:
+  previous: "Previous fragment"
+  next: "Listen"
+  skipToEnd: "Skip to end"
+  replay: "Listen again"
+  close: "Close"
+
+progress:
+  fragment: "Fragment {current} of {total}"
+
+scene:
+  id: "hollow-monica-ski-lift"
+
+  completion:
+    flag: "perk.betweenTheCovers"
+
+    effects:
+
+      - name: triggerScreenShatter
+        args:
+          variant: "explosive"
+          intensity: 3
+          durationMs: 1300
+
+      - name: addStepLog
+        args:
+          msg: "Perk unlocked: Between the Covers. Command Tower run limit increased 10,000x."
+      - name: grantPerk
+        args: { id: betweenTheCovers }
+
+  beats:
+    - id: "attendant-two-to-a-chair-please"
+      speaker: "attendant"
+      ink: "rust"
+      text: |
+        Two to a chair, please.
+
+    - id: "hollow-i-understand-the-lift-has-been-experiencing-d"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        I understand the lift has been experiencing difficulties?
+
+    - id: "monica-the-lift-is-perfectly-functional"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        The lift is perfectly functional.
+
+    - id: "hollow-then-why-the-delay"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        Then why the delay?
+
+    - id: "monica-they-re-transporting-supplies-uphill-between"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        They're transporting supplies uphill between passengers.
+
+    - id: "hollow-you-seem-remarkably-well-informed"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        You seem remarkably well-informed.
+
+    - id: "monica-you-seem-remarkably-nosy"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        You seem remarkably nosy.
+
+    - id: "hollow-i-ve-been-known-to-search-out-a-truffle"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        I've been known to search out a truffle.
+
+    - id: "monica-in-the-snow-i-d-have-brought-a-dog"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        In the snow? I'd have brought a dog.
+
+    - id: "hollow-a-pig-traditionally"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        A pig, traditionally.
+
+    - id: "monica-a-pig-on-a-ski-lift-perhaps-when-the-chair-ar"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        A pig on a ski lift? Perhaps when the chair arrives, depending on your behavior.
+
+    - id: "attendant-colonel-the-kitchen-supplies-have-reached-the"
+      speaker: "attendant"
+      ink: "rust"
+      text: |
+        Colonel, the kitchen supplies have reached the platform. The freight clerk has the coal scheduled ahead of the fish.
+
+    - id: "monica-then-the-freight-clerk-is-an-idiot"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        The freight clerk is as responsible as he is capable.
+
+    - id: "monica-send-the-fish-first-the-kitchens-have-coal-en"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        Send the fish first. The kitchens have coal enough for tomorrow. The fish won't last until tomorrow.
+
+    - id: "attendant-yes-colonel"
+      speaker: "attendant"
+      ink: "rust"
+      text: |
+        Yes, Colonel.
+
+    - id: "hollow-colonel"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        Colonel?
+
+    - id: "monica-yes"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        Yes?
+
+    - id: "hollow-i-confess-i-hadn-t-expected-to-encounter-a-mi"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        I confess I hadn't expected to encounter a military officer on the slopes.
+
+    - id: "monica-you-haven-t-encountered-much-of-anything-yet"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        You haven't encountered much of anything yet. Our chair's coming.
+
+    - id: "hollow-i-am-somewhat-out-of-practice"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        I am somewhat out of practice.
+
+    - id: "monica-skiing-or-talking-to-women"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        Skiing, or talking to women?
+
+    - id: "hollow-perhaps-both"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        Perhaps both.
+
+    - id: "monica-well-at-least-one-of-those-can-be-remedied-be"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        Well, at least one of those can be remedied before we reach the top.
+
+    - id: "hollow-i-should-be-delighted-to-discover-which"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        I should be delighted to discover which.
+
+    - id: "monica-that-depends-on-your-capacity-to-learn"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        That depends on your capacity to learn.
+
+    - id: "hollow-i-have-made-it-a-career"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        I have made it a career.
+
+    - id: "monica-talking-to-women-or-skiing-you-seem-a-bit-ine"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        Talking to women or skiing? You seem a bit inept in the former.
+
+    - id: "monica-for-the-latter-i-d-start-by-getting-your-skis"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        For the latter, I'd start by getting your skis out from under mine.
+
+    - id: "hollow-learning"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        Learning.
+
+    - id: "monica-every-day"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        Every day.
+
+    - id: "hollow-i-had-forgotten-how-abruptly-these-contraptio"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        I had forgotten how abruptly these contraptions depart.
+
+    - id: "monica-conversations-can-be-that-way"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        Conversations can be that way.
+
+    - id: "monica-better-than-how-abruptly-they-arrive"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        Better than how abruptly they arrive.
+
+    - id: "hollow-a-comforting-observation"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        A comforting observation.
+
+    - id: "monica-don-t-worry-i-haven-t-lost-anyone-this-season"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        Don't worry. I haven't lost anyone this season.
+
+    - id: "hollow-this-season"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        This season?
+
+    - id: "monica-you-re-awfully-inquisitive"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        You're awfully inquisitive.
+
+    - id: "hollow-an-occupational-hazard"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        An occupational hazard.
+
+    - id: "monica-professor"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        Professor?
+
+    - id: "hollow-i-take-it-you-know-my-work"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        I assume you are familiar with my work.
+
+    - id: "monica-an-easy-guess-you-keep-asking-questions-and-l"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        An easy guess: you keep asking questions and looking disappointed when I answer them.
+
+    - id: "hollow-the-disappointment-lies-in-the-brevity-of-our"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        The disappointment lies in the brevity of our time so closely confined.
+
+    - id: "monica-there-we-re-making-progress-again"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        There. We're making progress again.
+
+    - id: "hollow-and-what-if-i-might-be-permitted-another-ques"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        And what, if I might be permitted another question, is your particular occupation?
+
+    - id: "monica-making-things-come-and-go-when-they-should"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        Making things come and go when they should.
+
+    - id: "hollow-a-logistician"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        A logistician.
+
+    - id: "monica-oh-that-s-such-an-ugly-word"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        Oh, that's such an ugly word.
+
+    - id: "hollow-an-indispensable-profession"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        An indispensable profession.
+
+    - id: "monica-so-is-plumbing-i-don-t-introduce-myself-as-a"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        So is plumbing. I don't introduce myself as a plumber.
+
+    - id: "hollow-but-you-are-not-a-plumber-you-are-a-colonel-i"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        But you are not a plumber; you are a colonel, I gathered.
+
+    - id: "monica-i-suspect-you-overestimate-the-importance-of"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        I suspect you overestimate the importance of that title.
+
+    - id: "hollow-in-academia-titles-are-all-we-have"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        In academia, titles are all we have.
+
+    - id: "monica-there-is-usually-something-between-the-covers"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        There is usually something between the covers.
+
+    - id: "hollow-ahem"
+      speaker: "hollow"
+      ink: "silver"
+      text: |
+        Ahem.
+
+    - id: "monica-or-there-should-be"
+      speaker: "monica"
+      ink: "plain"
+      text: |
+        Or there should be?

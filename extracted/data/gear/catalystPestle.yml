@@ -1,0 +1,9 @@
+id: catalystPestle
+name: Catalyst Pestle
+heartWeight: 65
+slot: weapon
+description: >-
+  A tool that turns intent into mixture.
+
+grantsAbilities:
+  - chemistShift

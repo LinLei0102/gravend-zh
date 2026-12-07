@@ -1,0 +1,9 @@
+id: deathWarrant
+name: Death Warrant
+heartWeight: 90
+slot: weapon
+description: >
+  You're getting really tired of people sending assassins and bounty hunters after you.  You'll kill them all just to send a message.  They can't stop you.
+ignoreTileAttackIntervalClamp: true
+grantsAbilities:
+  - deathWarrantRage

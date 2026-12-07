@@ -1,0 +1,9 @@
+id: emptyAccretionDisk
+label: 吸积盘
+description: 每项战斗属性十亿点，代价是每秒 60% 的最大与当前生命。
+onApply:
+- null
+- text: ':milky_way: 吸积盘在开始吞噬你的同时赐下力量。'
+onTick:
+- null
+- null

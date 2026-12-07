@@ -1,0 +1,9 @@
+id: chainBelt
+name: 锁链腰带
+heartWeight: 5
+slot: accessory
+description: 这是一条锁链。你可以系在腰间，两端各拴上一条大狗。你可以就这样戴着它去参加葬礼。
+statBonus:
+  str: 160
+cosmicEffects:
+- vaultStats

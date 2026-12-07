@@ -1,0 +1,5 @@
+id: emptyCosmicDust
+label: 宇宙尘埃
+description: 宇宙尘埃每秒消耗 5% 最大生命。
+onTick:
+- null

@@ -1,0 +1,2212 @@
+npcId: bountyDwarf
+entries:
+  - topicId: background
+    text: |
+      Funny meeting you here.
+    condition:
+      name: emptyWorldActive
+
+  - topicId: background
+    text: |
+      Hrm. You look like you've crawled out of a pit or two.
+
+      That's good. I pay for proof of grit.
+
+  - topicId: slimePitGoals
+    text: |
+      Bring me proof from the Slime Pits. Five clears gets you paid first.
+
+      You're not there yet.
+    condition:
+      name: deathQuestClearsLessThan
+      args: { id: slimePit, clears: 5 }
+
+  - topicId: slimePitGoals
+    text: |
+      You’ve cleared the Slime Pits at least five times.
+
+      Claim your 5-clear bounty while you’re here.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: slimePit, clears: 5 }
+          - name: flagFalse
+            args: { id: bounty.slimePit.5.claimed }
+
+  - topicId: slimePitGoals
+    text: |
+      First bounty’s paid. Next mark is at one hundred clears.
+
+      Come back when the pits stop looking scary.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: slimePit, clears: 5 }
+          - name: flagTrue
+            args: { id: bounty.slimePit.5.claimed }
+          - name: deathQuestClearsLessThan
+            args: { id: slimePit, clears: 100 }
+
+  - topicId: slimePitGoals
+    text: |
+      A hundred clears. That's commitment, or a problem.
+
+      Claim your 100-clear bounty while you’re still breathing.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: slimePit, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.slimePit.100.claimed }
+
+  - topicId: slimePitGoals
+    text: |
+      You’ve taken everything I’m paying for from the Slime Pits.
+
+      If you want more, find me a nastier hole.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: slimePit, clears: 100 }
+          - name: flagTrue
+            args: { id: bounty.slimePit.100.claimed }
+
+  - topicId: bounty:slimePit5
+    text: |
+      Aye, these ought to help you out, I bought them off a pompous Paladin once upon a time.
+
+      But I was afraid to drink them.
+    acceptButtonText: "Claim 10× Giga Potion"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: slimePit, clears: 5 }
+          - name: flagFalse
+            args: { id: bounty.slimePit.5.claimed }
+    effect:
+      - name: giveItem
+        args: { item: gigaPotion, count: 10 }
+      - name: setFlag
+        args: { id: bounty.slimePit.5.claimed }
+      - name: addStepLog
+        args: { msg: "You received 10 × Giga Potion from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:slimePit5
+    text: |
+      Paid you for that mark already. Bring me a new tally.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: slimePit, clears: 5 }
+          - name: flagTrue
+            args: { id: bounty.slimePit.5.claimed }
+
+  - topicId: bounty:slimePit100
+    text: |
+      That's a lot of slimes you killed.  I made you a helmet out of their eggs.
+
+      What do you mean they don't lay eggs?  What is this helmet made of then?
+    acceptButtonText: "Claim Slime Egg Helmet"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: slimePit, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.slimePit.100.claimed }
+    effect:
+      - name: giveGear
+        args: { gearId: slimeEggHelmet }
+      - name: setFlag
+        args: { id: bounty.slimePit.100.claimed }
+      - name: addStepLog
+        args: { msg: "You received the Slime Egg Helmet from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:slimePit100
+    text: |
+      How's that helmet working out for you?
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: slimePit, clears: 100 }
+          - name: flagTrue
+            args: { id: bounty.slimePit.100.claimed }
+
+  - topicId: trollHoleGoals
+    text: |
+      You have to pay the Troll toll. 
+
+      Fifty times. You're not there yet.
+    condition:
+      name: deathQuestClearsLessThan
+      args: { id: trollHole, clears: 50 }
+  - topicId: trollHoleGoals
+    text: |
+      You’ve cleared the Troll Hole at least fifty times.
+
+      Claim your 50-clear bounty while you’re here.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: trollHole, clears: 50 }
+          - name: flagFalse
+            args: { id: bounty.trollHole.50.claimed }
+
+  - topicId: trollHoleGoals
+    text: |
+      First bounty’s paid. If you want more, find me a nastier hole.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: trollHole, clears: 50 }
+          - name: flagTrue
+            args: { id: bounty.trollHole.50.claimed }
+
+  - topicId: bounty:trollHole50
+    text: |
+      Here, take this helmet. It’s got a light on it so you can see in dark places.
+
+      Don’t look too silly wearing it.
+    acceptButtonText: "Claim Miner's Helmet"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: trollHole, clears: 50 }
+          - name: flagFalse
+            args: { id: bounty.trollHole.50.claimed }
+    effect:
+      - name: giveGear
+        args: { gearId: miningHelmet }
+      - name: setFlag
+        args: { id: bounty.trollHole.50.claimed }
+      - name: addStepLog
+        args: { msg: "You received the Miner's Helmet from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: waitingRoomGoals
+    text: |
+      There’s a room out past Midfield. No door, no windows, no clocks.
+
+      Clear that Waiting Room ten times and I’ll start paying attention.
+    condition:
+      name: deathQuestClearsLessThan
+      args: { id: waitingRoomDQD, clears: 10 }
+
+  - topicId: waitingRoomGoals
+    text: |
+      Ten clears in that cursed Waiting Room. You’re starting to understand boredom as a weapon.
+
+      Claim your first Waiting Room bounty while you’re here.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 10 }
+          - name: flagFalse
+            args: { id: bounty.waitingRoom.10.claimed }
+
+  - topicId: waitingRoomGoals
+    text: |
+      First Waiting Room bounty’s paid.
+
+      Next mark is twenty-five clears. That’s when the pacing starts to get to you.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 10 }
+          - name: flagTrue
+            args: { id: bounty.waitingRoom.10.claimed }
+          - name: deathQuestClearsLessThan
+            args: { id: waitingRoomDQD, clears: 25 }
+
+  - topicId: waitingRoomGoals
+    text: |
+      Twenty-five clears. You’re not just waiting, you’re rehearsing eternity.
+
+      Claim your twenty-five mark bounty before you forget why you went in.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 25 }
+          - name: flagFalse
+            args: { id: bounty.waitingRoom.25.claimed }
+
+  - topicId: waitingRoomGoals
+    text: |
+      You’ve taken the second Waiting Room bounty.
+
+      Next is fifty clears. That’s when most folk crack. Or don’t come back.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 25 }
+          - name: flagTrue
+            args: { id: bounty.waitingRoom.25.claimed }
+          - name: deathQuestClearsLessThan
+            args: { id: waitingRoomDQD, clears: 50 }
+
+  - topicId: waitingRoomGoals
+    text: |
+      Fifty clears in the Waiting Room. That’s not patience, that’s edging toward obsession.
+
+      Claim your fifty mark bounty before you wander back in.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 50 }
+          - name: flagFalse
+            args: { id: bounty.waitingRoom.50.claimed }
+
+  - topicId: waitingRoomGoals
+    text: |
+      Third Waiting Room bounty’s paid.
+
+      A hundred clears next. Past that, you’re not waiting, you’re living there.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 50 }
+          - name: flagTrue
+            args: { id: bounty.waitingRoom.50.claimed }
+          - name: deathQuestClearsLessThan
+            args: { id: waitingRoomDQD, clears: 100 }
+
+  - topicId: waitingRoomGoals
+    text: |
+      A hundred clears. Hells. That room’s in your bones now, or would be except your kind don't have bones, do you?
+
+      Take your hundred mark bounty before you start counting the tiles.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.waitingRoom.100.claimed }
+
+  - topicId: waitingRoomGoals
+    text: |
+      Fourth Waiting Room bounty’s paid.
+
+      Next mark’s at five hundred clears. I don’t expect many to see it.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 100 }
+          - name: flagTrue
+            args: { id: bounty.waitingRoom.100.claimed }
+          - name: deathQuestClearsLessThan
+            args: { id: waitingRoomDQD, clears: 500 }
+
+  - topicId: waitingRoomGoals
+    text: |
+      Fifth Waiting Room bounty’s paid.
+
+      Next mark’s at one thousand clears. If you hit it, I’ll believe you can outwait death.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 500 }
+          - name: flagTrue
+            args: { id: bounty.waitingRoom.500.claimed }
+          - name: deathQuestClearsLessThan
+            args: { id: waitingRoomDQD, clears: 1000 }
+
+  - topicId: waitingRoomGoals
+    text: |
+      Five hundred clears.
+
+      I don’t know if I should be impressed or worried.  You definitely should be wearing these. Claim your last Waiting Room bounty.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 500 }
+          - name: flagFalse
+            args: { id: bounty.waitingRoom.500.claimed }
+
+  - topicId: waitingRoomGoals
+    text: |
+      One thousand clears.
+
+      You’re not waiting anymore. You’re haunting the place.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 1000 }
+          - name: flagFalse
+            args: { id: bounty.waitingRoom.1000.claimed }
+
+  - topicId: waitingRoomGoals
+    text: |
+      You’ve taken everything I’m paying for in the Waiting Room.
+
+      If you’re still going back in there, it’s not for me.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 1000 }
+          - name: flagTrue
+            args: { id: bounty.waitingRoom.1000.claimed }
+  - topicId: bounty:waitingRoom10
+    text: |
+      Ten clears in that cursed Waiting Room.
+
+      You lasted long enough to earn something softer than stone. Try this on.
+    acceptButtonText: "Claim Waiting Room Robe"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 10 }
+          - name: flagFalse
+            args: { id: bounty.waitingRoom.10.claimed }
+    effect:
+      - name: giveGear
+        args: { gearId: waitingRoomRobe }
+      - name: setFlag
+        args: { id: bounty.waitingRoom.10.claimed }
+      - name: addStepLog
+        args: { msg: "You received the Waiting Room Robe from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:waitingRoom10
+    text: |
+      Paid you for that one already.
+
+      Go wait some more if you want the next mark.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 10 }
+          - name: flagTrue
+            args: { id: bounty.waitingRoom.10.claimed }
+  - topicId: bounty:waitingRoom25
+    text: |
+      Twenty-five clears.
+
+      At that point, you start pacing more than fighting. These should help.
+    acceptButtonText: "Claim Waiting Room Sweatpants"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 25 }
+          - name: flagFalse
+            args: { id: bounty.waitingRoom.25.claimed }
+    effect:
+      - name: giveGear
+        args: { gearId: waitingRoomSweatpants }
+      - name: setFlag
+        args: { id: bounty.waitingRoom.25.claimed }
+      - name: addStepLog
+        args: { msg: "You received the Waiting Room Sweatpants from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:waitingRoom25
+    text: |
+      Got your pacing pants already.
+
+      Next mark’s further in.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 25 }
+          - name: flagTrue
+            args: { id: bounty.waitingRoom.25.claimed }
+  - topicId: bounty:waitingRoom50
+    text: |
+      Fifty clears in the Waiting Room.
+
+      At that point you’re mostly reading the walls. Try reading this instead.
+    acceptButtonText: "Claim Waiting Room Magazine"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 50 }
+          - name: flagFalse
+            args: { id: bounty.waitingRoom.50.claimed }
+    effect:
+      - name: giveGear
+        args: { gearId: waitingRoomMagazine }
+      - name: setFlag
+        args: { id: bounty.waitingRoom.50.claimed }
+      - name: addStepLog
+        args: { msg: "You received the Waiting Room Magazine from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:waitingRoom50
+    text: |
+      Reading material’s already paid for.
+
+      If you’re still going back, that’s on you.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 50 }
+          - name: flagTrue
+            args: { id: bounty.waitingRoom.50.claimed }
+  - topicId: bounty:waitingRoom100
+    text: |
+      A hundred clears.
+
+      That room’s sat on your mind long enough. Here, something to keep the pressure in.
+    acceptButtonText: "Claim Waiting Room Headphones"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.waitingRoom.100.claimed }
+    effect:
+      - name: giveGear
+        args: { gearId: waitingRoomHeadphones }
+      - name: setFlag
+        args: { id: bounty.waitingRoom.100.claimed }
+      - name: addStepLog
+        args: { msg: "You received the Waiting Room Headphones from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:waitingRoom100
+    text: |
+      Hopefully those help a bit.  Give you something to listen to, at least.
+
+      If you’re still going back in, I can’t help you.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 100 }
+          - name: flagTrue
+            args: { id: bounty.waitingRoom.100.claimed }
+  - topicId: bounty:waitingRoom500
+    text: |
+      Five hundred clears.
+
+      I'm going to go ahead and give you these socks.  Someone was bound to.  You can call them slippers if that makes you feel better.
+    acceptButtonText: 'Claim Waiting Room "Slippers"'
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 500 }
+          - name: flagFalse
+            args: { id: bounty.waitingRoom.500.claimed }
+    effect:
+      - name: giveGear
+        args: { gearId: waitingRoomSlippers }
+      - name: setFlag
+        args: { id: bounty.waitingRoom.500.claimed }
+      - name: addStepLog
+        args: { msg: "You received the Waiting Room Slippers from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:waitingRoom500
+    text: |
+      Last bounty’s paid.
+
+      If you’re still going back in there, it’s not for the money.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 500 }
+          - name: flagTrue
+            args: { id: bounty.waitingRoom.500.claimed }
+
+  - topicId: bounty:waitingRoom1000
+    text: |
+      One thousand clears.
+
+      I don’t have a joke for that. Just this.
+
+      You earned it the hard way.
+    acceptButtonText: "Claim Potato Seed"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 1000 }
+          - name: flagFalse
+            args: { id: bounty.waitingRoom.1000.claimed }
+    effect:
+      - name: giveItem
+        args: { item: potatoSeed, count: 1 }
+      - name: setFlag
+        args: { id: bounty.waitingRoom.1000.claimed }
+      - name: addStepLog
+        args: { msg: "You received 1 × Potato Seed from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:waitingRoom1000
+    text: |
+      That’s it. That’s the payout.
+
+      Maybe you can find some use for it.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: waitingRoomDQD, clears: 1000 }
+          - name: flagTrue
+            args: { id: bounty.waitingRoom.1000.claimed }
+
+  - topicId: dreamHillGoals
+    text: |
+      Dream Hill, eh? Inverted mound full of ants.
+
+      Five clears gets you paid first. You're not there yet.
+    condition:
+      name: deathQuestClearsLessThan
+      args: { id: dreamHill, clears: 5 }
+
+  - topicId: dreamHillGoals
+    text: |
+      You’ve cleared Dream Hill at least five times.
+
+      Claim your 5-clear bounty while you’re here.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: dreamHill, clears: 5 }
+          - name: flagFalse
+            args: { id: bounty.dreamHill.5.claimed }
+
+  - topicId: dreamHillGoals
+    text: |
+      First bounty’s paid. Next mark is twenty-five clears.
+
+      Past that, you start dreaming in mandibles.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: dreamHill, clears: 5 }
+          - name: flagTrue
+            args: { id: bounty.dreamHill.5.claimed }
+          - name: deathQuestClearsLessThan
+            args: { id: dreamHill, clears: 25 }
+
+  - topicId: dreamHillGoals
+    text: |
+      Twenty-five clears. Ants don’t scare you anymore.
+
+      Claim your 25-clear bounty while you’re still you.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: dreamHill, clears: 25 }
+          - name: flagFalse
+            args: { id: bounty.dreamHill.25.claimed }
+
+  - topicId: dreamHillGoals
+    text: |
+      Second bounty’s paid. Next mark is one hundred clears.
+
+      Don’t ask what I think that says about you.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: dreamHill, clears: 25 }
+          - name: flagTrue
+            args: { id: bounty.dreamHill.25.claimed }
+          - name: deathQuestClearsLessThan
+            args: { id: dreamHill, clears: 100 }
+
+  - topicId: dreamHillGoals
+    text: |
+      A hundred clears. You’re either unstoppable or infected.
+
+      Claim your 100-clear bounty. Then get away from me.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: dreamHill, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.dreamHill.100.claimed }
+
+  - topicId: dreamHillGoals
+    text: |
+      You’ve taken everything I’m paying for from Dream Hill.
+
+      If you’re still going back in, it’s not for me, is it?
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: dreamHill, clears: 100 }
+          - name: flagTrue
+            args: { id: bounty.dreamHill.100.claimed }
+
+  - topicId: bounty:dreamHill5
+    text: |
+      Five clears through a nest like that?
+
+      Here. Something to keep your blood where it belongs.
+    acceptButtonText: "Claim Ant Cap"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: dreamHill, clears: 5 }
+          - name: flagFalse
+            args: { id: bounty.dreamHill.5.claimed }
+    effect:
+      - name: giveGear
+        args: { gearId: antCap }
+      - name: setFlag
+        args: { id: bounty.dreamHill.5.claimed }
+      - name: addStepLog
+        args: { msg: "You received the Ant Cap from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:dreamHill5
+    text: |
+      Paid you for that mark already.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: dreamHill, clears: 5 }
+          - name: flagTrue
+            args: { id: bounty.dreamHill.5.claimed }
+
+  - topicId: bounty:dreamHill25
+    text: |
+      Twenty-five clears.
+
+      If the ants didn't get you, maybe this will.
+    acceptButtonText: "Claim Ant Strap"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: dreamHill, clears: 25 }
+          - name: flagFalse
+            args: { id: bounty.dreamHill.25.claimed }
+    effect:
+      - name: giveGear
+        args: { gearId: antStrap }
+      - name: setFlag
+        args: { id: bounty.dreamHill.25.claimed }
+      - name: addStepLog
+        args: { msg: "You received the Ant Strap from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:dreamHill25
+    text: |
+      That payout’s already yours.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: dreamHill, clears: 25 }
+          - name: flagTrue
+            args: { id: bounty.dreamHill.25.claimed }
+
+  - topicId: bounty:dreamHill100
+    text: |
+      A hundred clears.
+
+      Fine. I had this made special. Don’t bring it back crawling with spores.
+    acceptButtonText: "Claim Ant Wrap"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: dreamHill, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.dreamHill.100.claimed }
+    effect:
+      - name: giveGear
+        args: { gearId: antWrap }
+      - name: setFlag
+        args: { id: bounty.dreamHill.100.claimed }
+      - name: addStepLog
+        args: { msg: "You received the Ant Wrap from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:dreamHill100
+    text: |
+      How’s that gear treating you?
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: dreamHill, clears: 100 }
+          - name: flagTrue
+            args: { id: bounty.dreamHill.100.claimed }
+
+  - topicId: museumGoals
+    text: |
+      The Museum, eh?
+
+      Ya know, some people think you shouldn't smash statues.  
+
+      I'm not one of those people. Five clears gets you paid first. You're not there yet.
+    condition:
+      name: deathQuestClearsLessThan
+      args: { id: stoneQuarry, clears: 5 }
+
+  - topicId: museumGoals
+    text: |
+      Five clears through the Museum.
+
+      Dust on your hands.  I like that. Claim your 5-clear bounty while you’re here.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: stoneQuarry, clears: 5 }
+          - name: flagFalse
+            args: { id: bounty.museum.5.claimed }
+
+  - topicId: museumGoals
+    text: |
+      First Museum bounty’s paid.
+
+      Next mark is twenty-five clears. That’s when the exhibits start recognizing you.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: stoneQuarry, clears: 5 }
+          - name: flagTrue
+            args: { id: bounty.museum.5.claimed }
+          - name: deathQuestClearsLessThan
+            args: { id: stoneQuarry, clears: 25 }
+
+  - topicId: museumGoals
+    text: |
+      Twenty-five clears in the Museum.
+
+      Claim your 25-clear bounty while you’re still made of the same material you entered with.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: stoneQuarry, clears: 25 }
+          - name: flagFalse
+            args: { id: bounty.museum.25.claimed }
+
+  - topicId: museumGoals
+    text: |
+      Second Museum bounty’s paid.
+
+      Next mark is one hundred clears.
+
+      If you hit it, you’re not visiting. You’re curating.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: stoneQuarry, clears: 25 }
+          - name: flagTrue
+            args: { id: bounty.museum.25.claimed }
+          - name: deathQuestClearsLessThan
+            args: { id: stoneQuarry, clears: 100 }
+
+  - topicId: museumGoals
+    text: |
+      A hundred clears.
+
+      That’s not bravery. That’s a display case with your name on it.
+
+      Claim your 100-clear bounty.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: stoneQuarry, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.museum.100.claimed }
+
+  - topicId: museumGoals
+    text: |
+      You’ve taken everything I’m paying for from the Museum.
+
+      If you’re still going back in, it’s not for me.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: stoneQuarry, clears: 100 }
+          - name: flagTrue
+            args: { id: bounty.museum.100.claimed }
+
+  - topicId: bounty:museum5
+    text: |
+      Five clears.
+
+      Here. A little something for your head.  People usually wear these tilted to one side, but you're almost always tilted anyway.
+
+      It suits you.
+    acceptButtonText: "Claim Stone Beret"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: stoneQuarry, clears: 5 }
+          - name: flagFalse
+            args: { id: bounty.museum.5.claimed }
+    effect:
+      - name: giveGear
+        args: { gearId: stoneHelmet }
+      - name: setFlag
+        args: { id: bounty.museum.5.claimed }
+      - name: addStepLog
+        args: { msg: "You received the Stone Beret from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:museum5
+    text: |
+      Paid you for that mark already.
+
+      Try not to chip it.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: stoneQuarry, clears: 5 }
+          - name: flagTrue
+            args: { id: bounty.museum.5.claimed }
+
+  - topicId: bounty:museum25
+    text: |
+      Twenty-five clears.
+
+      The Museum’s got you strutting.
+
+      You'll stop traffic in these.
+    acceptButtonText: "Claim Stone Leggings"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: stoneQuarry, clears: 25 }
+          - name: flagFalse
+            args: { id: bounty.museum.25.claimed }
+    effect:
+      - name: giveGear
+        args: { gearId: stoneLeggings }
+      - name: setFlag
+        args: { id: bounty.museum.25.claimed }
+      - name: addStepLog
+        args: { msg: "You received the Stone Leggings from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:museum25
+    text: |
+      You’ve already got the stone pants.
+
+      I’m not saying “yoga” out loud.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: stoneQuarry, clears: 25 }
+          - name: flagTrue
+            args: { id: bounty.museum.25.claimed }
+
+  - topicId: bounty:museum100
+    text: |
+      A hundred clears.
+
+      Alright. Fine.
+
+      They insisted you get the whole outfit. Don’t glare at me like I designed it.
+    acceptButtonText: "Claim Stone Shirt"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: stoneQuarry, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.museum.100.claimed }
+    effect:
+      - name: giveGear
+        args: { gearId: stoneShirt }
+      - name: setFlag
+        args: { id: bounty.museum.100.claimed }
+      - name: addStepLog
+        args: { msg: "You received the Stone Shirt from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:museum100
+    text: |
+      How’s the outfit treating you?
+
+      Try not to start charging admission.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: stoneQuarry, clears: 100 }
+          - name: flagTrue
+            args: { id: bounty.museum.100.claimed }
+
+  - topicId: backAlleyGoals
+    text: |
+      Back Alley. Tight turns. Cheap knives. Bad smells.
+
+      Fifty clears gets you paid first. You're not there yet.
+    condition:
+      name: deathQuestClearsLessThan
+      args: { id: backAlley, clears: 50 }
+
+  - topicId: backAlleyGoals
+    text: |
+      You’ve cleared the Back Alley at least fifty times.
+
+      Claim your 50-clear bounty while you’re here.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: backAlley, clears: 50 }
+          - name: flagFalse
+            args: { id: bounty.backAlley.50.claimed }
+
+  - topicId: backAlleyGoals
+    text: |
+      First Back Alley bounty’s paid.
+
+      Next mark is one hundred clears. That’s when the Alley starts remembering your footsteps.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: backAlley, clears: 50 }
+          - name: flagTrue
+            args: { id: bounty.backAlley.50.claimed }
+          - name: deathQuestClearsLessThan
+            args: { id: backAlley, clears: 100 }
+
+  - topicId: backAlleyGoals
+    text: |
+      A hundred clears.
+
+      That’s not “getting lucky.” That’s making a habit out of violence.
+
+      Claim your 100-clear bounty.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: backAlley, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.backAlley.100.claimed }
+
+  - topicId: backAlleyGoals
+    text: |
+      Second bounty’s paid.
+
+      Next mark is two hundred clears.
+
+      If you hit it, you don’t “run” the Back Alley. You haunt it.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: backAlley, clears: 100 }
+          - name: flagTrue
+            args: { id: bounty.backAlley.100.claimed }
+          - name: deathQuestClearsLessThan
+            args: { id: backAlley, clears: 200 }
+
+  - topicId: backAlleyGoals
+    text: |
+      Two hundred clears.
+
+      I’ve seen people live their whole lives and leave a smaller mark than that.
+
+      Claim your 200-clear bounty. Then… try somewhere with sunlight.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: backAlley, clears: 200 }
+          - name: flagFalse
+            args: { id: bounty.backAlley.200.claimed }
+
+  - topicId: backAlleyGoals
+    text: |
+      You’ve taken everything I’m paying for from the Back Alley.
+
+      Must think you've cleaned up the city by now.  Or at least made it a little worse.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: backAlley, clears: 200 }
+          - name: flagTrue
+            args: { id: bounty.backAlley.200.claimed }
+
+  - topicId: bounty:backAlley50
+    text: |
+      Fifty clears.
+
+      Alley fights are messy. So here, something to put between you and the mess.
+    acceptButtonText: "Claim Riot Shield"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: backAlley, clears: 50 }
+          - name: flagFalse
+            args: { id: bounty.backAlley.50.claimed }
+    effect:
+      - name: giveGear
+        args: { gearId: riotShield }
+      - name: setFlag
+        args: { id: bounty.backAlley.50.claimed }
+      - name: addStepLog
+        args: { msg: "You received the Riot Shield from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:backAlley50
+    text: |
+      Paid you for that mark already.
+
+      Don’t go getting sentimental on me.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: backAlley, clears: 50 }
+          - name: flagTrue
+            args: { id: bounty.backAlley.50.claimed }
+
+  - topicId: bounty:backAlley100
+    text: |
+      A hundred clears.
+
+      Alright. You’ve earned something with a bit more finality to it.
+
+      Try not to shoot your own foot. I’ve seen it.
+
+      And don't go putting on your dress uniform and loading one in the chamber.
+
+      You still have work to do.
+    acceptButtonText: "Claim Service Revolver"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: backAlley, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.backAlley.100.claimed }
+    effect:
+      - name: giveGear
+        args: { gearId: serviceRevolver }
+      - name: setFlag
+        args: { id: bounty.backAlley.100.claimed }
+      - name: addStepLog
+        args: { msg: "You received the Service Revolver from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:backAlley100
+    text: |
+      How’s that revolver treating you?
+
+      Don’t answer that. I don’t want details.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: backAlley, clears: 100 }
+          - name: flagTrue
+            args: { id: bounty.backAlley.100.claimed }
+
+  - topicId: bounty:backAlley200
+    text: |
+      Two hundred clears.
+
+      You don’t survive that by being loud.
+
+      Here. Something small. Something close. Something you can sneak in places you shouldn’t be.
+    acceptButtonText: "Claim Holdout"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: backAlley, clears: 200 }
+          - name: flagFalse
+            args: { id: bounty.backAlley.200.claimed }
+    effect:
+      - name: giveGear
+        args: { gearId: holdout }
+      - name: setFlag
+        args: { id: bounty.backAlley.200.claimed }
+      - name: addStepLog
+        args: { msg: "You received the Holdout from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:backAlley200
+    text: |
+      That’s the last Back Alley payout.
+
+      If you’re still clearing it, you’re doing it for the good of the city. Not for me.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: backAlley, clears: 200 }
+          - name: flagTrue
+            args: { id: bounty.backAlley.200.claimed }
+
+  - topicId: examRoomGoals
+    text: |
+      Exam Room.
+
+      Don't worry about the needles. Just get in and get out.
+
+      A hundred clears gets you paid. You’re not there yet.
+    condition:
+      name: deathQuestClearsLessThan
+      args: { id: examRoomDQD, clears: 100 }
+
+  - topicId: examRoomGoals
+    text: |
+      A hundred clears in the Exam Room.
+
+      I’ve got one payout for that. One.
+
+      Claim it while you’re still breathing.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: examRoomDQD, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.examRoom.100.claimed }
+
+  - topicId: examRoomGoals
+    text: |
+      That’s the only Exam Room payout I offer.
+
+      If you’re still going back in there… that’s between you and whatever you are.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: examRoomDQD, clears: 100 }
+          - name: flagTrue
+            args: { id: bounty.examRoom.100.claimed }
+
+  - topicId: bounty:examRoom100
+    text: |
+      A hundred clears.
+
+      Alright.
+
+      You’ve learned something most folk never do: sometimes the body just… refuses.
+
+      From now on, half the sickness in the world slides right off you.
+    acceptButtonText: "Claim Vaccinations Perk"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: examRoomDQD, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.examRoom.100.claimed }
+    effect:
+      - name: setFlag
+        args: { id: bounty.examRoom.100.claimed }
+      - name: setFlag
+        args: { id: perk.statusShrug50 }
+      - name: addStepLog
+        args: { msg: "You gained Vaccinations: 50% chance to shrug off any status effect." }
+      - name: closeDialogue
+      - name: grantPerk
+        args: { id: statusShrug50 }
+
+  - topicId: bounty:examRoom100
+    text: |
+      You’ve already got what I’m paying for from the Exam Room.
+
+      And you’re still going back in? Hells.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: examRoomDQD, clears: 100 }
+          - name: flagTrue
+            args: { id: bounty.examRoom.100.claimed }
+
+  - topicId: planckSpaceGoals
+    text: |
+      Planck Space?  I'm not even sure that exists.
+    condition:
+      name: deathQuestClearsLessThan
+      args: { id: planckSpaceDQD, clears: 10 }
+
+  - topicId: planckSpaceGoals
+    text: |
+      Ten clears in Planck Space.
+
+      So it does exist.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: planckSpaceDQD, clears: 10 }
+          - name: flagFalse
+            args: { id: bounty.planckSpace.10.claimed }
+
+  - topicId: planckSpaceGoals
+    text: |
+      First bounty’s paid.
+
+      Next mark is twenty clears. Don’t blink in there.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: planckSpaceDQD, clears: 10 }
+          - name: flagTrue
+            args: { id: bounty.planckSpace.10.claimed }
+          - name: deathQuestClearsLessThan
+            args: { id: planckSpaceDQD, clears: 20 }
+
+  - topicId: planckSpaceGoals
+    text: |
+      Twenty clears.
+
+      So it does exist, and you're living there.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: planckSpaceDQD, clears: 20 }
+          - name: flagFalse
+            args: { id: bounty.planckSpace.20.claimed }
+
+  - topicId: planckSpaceGoals
+    text: |
+      Second bounty’s paid.
+
+      Next mark is fifty clears.
+
+      If you hit it, you’re not walking space, you’re measuring it.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: planckSpaceDQD, clears: 20 }
+          - name: flagTrue
+            args: { id: bounty.planckSpace.20.claimed }
+          - name: deathQuestClearsLessThan
+            args: { id: planckSpaceDQD, clears: 50 }
+
+  - topicId: planckSpaceGoals
+    text: |
+      Fifty clears.
+
+      That’s enough proof for me. Claim your 50-clear bounty.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: planckSpaceDQD, clears: 50 }
+          - name: flagFalse
+            args: { id: bounty.planckSpace.50.claimed }
+
+  - topicId: planckSpaceGoals
+    text: |
+      You’ve taken everything I’m paying for from Planck Space.
+
+      If you’re still going back in, it’s not for anything I have right now.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: planckSpaceDQD, clears: 50 }
+          - name: flagTrue
+            args: { id: bounty.planckSpace.50.claimed }
+
+  - topicId: bounty:planckSpace10
+    text: |
+      Ten clears.
+
+      Here.
+    acceptButtonText: "Claim 100× Length"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: planckSpaceDQD, clears: 10 }
+          - name: flagFalse
+            args: { id: bounty.planckSpace.10.claimed }
+    effect:
+      - name: giveItem
+        args: { item: length, count: 100 }
+      - name: setFlag
+        args: { id: bounty.planckSpace.10.claimed }
+      - name: addStepLog
+        args: { msg: "You received 100 × Length from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:planckSpace10
+    text: |
+      Paid you for that mark already.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: planckSpaceDQD, clears: 10 }
+          - name: flagTrue
+            args: { id: bounty.planckSpace.10.claimed }
+
+  - topicId: bounty:planckSpace20
+    text: |
+      Twenty clears.
+
+      Two hundred Length.
+    acceptButtonText: "Claim 200× Length"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: planckSpaceDQD, clears: 20 }
+          - name: flagFalse
+            args: { id: bounty.planckSpace.20.claimed }
+    effect:
+      - name: giveItem
+        args: { item: length, count: 200 }
+      - name: setFlag
+        args: { id: bounty.planckSpace.20.claimed }
+      - name: addStepLog
+        args: { msg: "You received 200 × Length from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:planckSpace20
+    text: |
+      That payout’s already yours.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: planckSpaceDQD, clears: 20 }
+          - name: flagTrue
+            args: { id: bounty.planckSpace.20.claimed }
+
+  - topicId: bounty:planckSpace50
+    text: |
+      Fifty clears.
+
+      Five hundred Length.
+    acceptButtonText: "Claim 500× Length"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: planckSpaceDQD, clears: 50 }
+          - name: flagFalse
+            args: { id: bounty.planckSpace.50.claimed }
+    effect:
+      - name: giveItem
+        args: { item: length, count: 500 }
+      - name: setFlag
+        args: { id: bounty.planckSpace.50.claimed }
+      - name: addStepLog
+        args: { msg: "You received 500 × Length from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:planckSpace50
+    text: |
+      That’s the last Planck Space payout.  At least for now.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: planckSpaceDQD, clears: 50 }
+          - name: flagTrue
+            args: { id: bounty.planckSpace.50.claimed }
+
+  - topicId: deadStationGoals
+    text: |
+      The Dead Station, huh?
+
+      I'm not even sure that place still exists, but if you can clear it a hundred times...
+    condition:
+      name: deathQuestClearsLessThan
+      args: { id: deadStationDQD, clears: 100 }
+
+  - topicId: deadStationGoals
+    text: |
+      A hundred clears in the Dead Station.
+
+      Good. Take these and stop pretending luck is a plan.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: deadStationDQD, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.deadStation.100.claimed }
+
+  - topicId: deadStationGoals
+    text: |
+      That’s the only Dead Station payout I offer.
+
+      If you’re still going back in there it's for the glowing rocks.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: deadStationDQD, clears: 100 }
+          - name: flagTrue
+            args: { id: bounty.deadStation.100.claimed }
+
+  - topicId: bounty:deadStation100
+    text: |
+      Here. A hundred coolant cells.  Actually, let's make it hundred and ten, since you're going to want some for yourself.
+
+      They're pretty rare, but they really help with the heat of combat.
+
+      If you want more you're going to have to go back in there and get them from the Nuclear Trolls.
+
+      But you earned these, so take them and stop pretending you got lucky, and actually go get lucky if you want more.
+    acceptButtonText: "Claim 110× Coolant Cell"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: deadStationDQD, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.deadStation.100.claimed }
+    effect:
+      - name: giveItem
+        args: { item: coolantCell, count: 110 }
+      - name: setFlag
+        args: { id: bounty.deadStation.100.claimed }
+      - name: addStepLog
+        args: { msg: "You received 110 × Coolant Cell from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: tenacityRewards
+    text: |
+      The dwarf squints at the Tenacity.
+
+      "That didn't come out of a hole."
+
+
+      "You can pick a piece of armor, made out of the Stacks.  Take your pick."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: inventoryAtLeast
+            args: { item: tenacity, count: 1 }
+          - name: flagFalse
+            args: { id: bountyDwarf.tenacityRewards.rewardClaimed }
+    choices:
+      - label: "Take the Monster Platemail"
+        effect:
+          - name: removeItem
+            args: { item: tenacity, count: 1 }
+          - name: giveGear
+            args: { gearId: dwarfPlatemail }
+          - name: setFlag
+            args: { id: bountyDwarf.tenacityRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You traded Tenacity to the bounty dwarf for Monster Platemail." }
+          - name: closeDialogue
+
+      - label: "Take the Monster Helmet"
+        effect:
+          - name: removeItem
+            args: { item: tenacity, count: 1 }
+          - name: giveGear
+            args: { gearId: dwarfHelmet }
+          - name: setFlag
+            args: { id: bountyDwarf.tenacityRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You traded Tenacity to the bounty dwarf for Monster Helmet." }
+          - name: closeDialogue
+
+      - label: "Take the Monster Greaves"
+        effect:
+          - name: removeItem
+            args: { item: tenacity, count: 1 }
+          - name: giveGear
+            args: { gearId: dwarfGreaves }
+          - name: setFlag
+            args: { id: bountyDwarf.tenacityRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You traded Tenacity to the bounty dwarf for Monster Greaves." }
+          - name: closeDialogue
+
+  - topicId: tenacityRewards
+    text: |
+      Already paid out on that.
+
+      If you want more, earn it the old way: keep clearing.
+    condition:
+      name: flagTrue
+      args: { id: bountyDwarf.tenacityRewards.rewardClaimed }
+
+  - topicId: cosmicPostGoals
+    text: |
+      You shouldn't even know about that, that place is a nightmare.
+
+      Such long lines.
+
+      I suppose if you get in and out seven times, I might have something for a philatelist like you.
+    condition:
+      name: deathQuestClearsLessThan
+      args: { id: cosmicPost, clears: 7 }
+
+  - topicId: cosmicPostGoals
+    text: |
+      Seven clears in the Cosmic Post.
+
+      That’s enough for me. Claim your bounty while you’re here.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: cosmicPost, clears: 7 }
+          - name: flagFalse
+            args: { id: bounty.cosmicPost.7.claimed }
+
+  - topicId: cosmicPostGoals
+    text: |
+      I don't have anything else for that place, mail yourself something nice.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: cosmicPost, clears: 7 }
+          - name: flagTrue
+            args: { id: bounty.cosmicPost.7.claimed }
+
+  - topicId: bounty:cosmicPost7
+    text: |
+      Here we are, my grandpa collected these.
+
+      You can use it to mail yourself something nice. Or just keep it. I don’t care.
+    acceptButtonText: "Claim Cosmic Stamp"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: cosmicPost, clears: 7 }
+          - name: flagFalse
+            args: { id: bounty.cosmicPost.7.claimed }
+    effect:
+      - name: giveItem
+        args: { item: cosmicStamp, count: 1 }
+      - name: setFlag
+        args: { id: bounty.cosmicPost.7.claimed }
+      - name: addStepLog
+        args: { msg: "You received 1 × Cosmic Stamp from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:cosmicPost7
+    text: |
+      Already paid you for that stamp.
+
+      Don’t lick it.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: cosmicPost, clears: 7 }
+          - name: flagTrue
+            args: { id: bounty.cosmicPost.7.claimed }
+
+  - topicId: dmvGoals
+    text: |
+      I've never been, but a friend of mine went completely insane just looking for the washroom in that place.
+    condition:
+      name: deathQuestClearsLessThan
+      args: { id: dmv, clears: 1 }
+
+  - topicId: dmvGoals
+    text: |
+      Lotta paperwork done, hope it was worth it.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: dmv, clears: 1 }
+          - name: flagFalse
+            args: { id: bounty.dmv.1.claimed }
+
+  - topicId: dmvGoals
+    text: |
+      What would you need two Licenses for?
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: dmv, clears: 1 }
+          - name: flagTrue
+            args: { id: bounty.dmv.1.claimed }
+
+  - topicId: bounty:dmv1
+    text: |
+      Normally you'd have to wait two to three weeks for this, but I pulled some strings.
+    acceptButtonText: "Claim License"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: dmv, clears: 1 }
+          - name: flagFalse
+            args: { id: bounty.dmv.1.claimed }
+    effect:
+      - name: giveItem
+        args: { item: license, count: 1 }
+      - name: setFlag
+        args: { id: bounty.dmv.1.claimed }
+      - name: addStepLog
+        args: { msg: "You received 1 × License from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:dmv1
+    text: |
+      What do you think you need two Licenses for?  Some sort of identity theft, can't be having any truck with that.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: dmv, clears: 1 }
+          - name: flagTrue
+            args: { id: bounty.dmv.1.claimed }
+
+  - topicId: westOfOperationsGoals
+    text: |
+      West of Operations is a funny one.
+
+      I don't pay for that place. It pays you later.
+
+      I can't in good conscience tell you to go there, but if you want to, I won't stop you.
+
+      Every clear, the past gets a little less lonely.  Up to a hundred anyway.
+
+      After that, you'd have to be a masochist to keep going.
+
+      Honestly, probably a masochist to clear it once.
+
+  - topicId: operatingRoomGoals
+    text: |
+      Operating Room.
+
+      I'm not going to judge you for body modification, except that I guess I am.
+
+      Every ten successful surgeries, you might understand Reality a little better. A hundred, well come back to me then in whatever condition you're in and we'll talk.
+    condition:
+      name: deathQuestClearsLessThan
+      args: { id: operatingRoomDQD, clears: 100 }
+
+  - topicId: operatingRoomGoals
+    text: |
+      A hundred successful surgeries.
+
+      And you still look basically the same, I guess they're just chopping up your insides.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: operatingRoomDQD, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.operatingRoom.100.claimed }
+
+  - topicId: operatingRoomGoals
+    text: |
+      First Operating Room bounty's paid.
+
+      Next mark is one thousand clears. If you get there, I'll stop asking whether any of this is legal.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: operatingRoomDQD, clears: 100 }
+          - name: flagTrue
+            args: { id: bounty.operatingRoom.100.claimed }
+          - name: deathQuestClearsLessThan
+            args: { id: operatingRoomDQD, clears: 1000 }
+
+  - topicId: operatingRoomGoals
+    text: |
+      One thousand successful surgeries.
+
+      At this point, the forms sign themselves.
+
+      Claim your final Operating Room bounty.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: operatingRoomDQD, clears: 1000 }
+          - name: flagFalse
+            args: { id: bounty.operatingRoom.1000.claimed }
+
+  - topicId: operatingRoomGoals
+    text: |
+      You've taken everything I'm paying for from the Operating Room.
+
+      If you're still going back in there, don't tell me what you're fixing.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: operatingRoomDQD, clears: 1000 }
+          - name: flagTrue
+            args: { id: bounty.operatingRoom.1000.claimed }
+
+  - topicId: bounty:operatingRoom100
+    text: |
+      A hundred surgeries.
+
+      You might as well just get a zipper at this point.
+    acceptButtonText: "Claim Surgical Authorization"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: operatingRoomDQD, clears: 100 }
+          - name: flagFalse
+            args: { id: bounty.operatingRoom.100.claimed }
+    effect:
+      - name: setGlobalRealityGateMaxSpendPerAward
+        args:
+          max: 50000
+          log: "Reality Gate expanded: Reality Gate set to 50k."
+      - name: setFlag
+        args: { id: bounty.operatingRoom.100.claimed }
+      - name: closeDialogue
+      - name: grantPerk
+        args: { id: realityGate50k }
+
+  - topicId: bounty:operatingRoom100
+    text: |
+      Paid you for that authorization already.
+
+      Try not to abuse it. Actually, don't tell me.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: operatingRoomDQD, clears: 100 }
+          - name: flagTrue
+            args: { id: bounty.operatingRoom.100.claimed }
+
+  - topicId: bounty:operatingRoom1000
+    text: |
+      One thousand surgeries.
+
+      That's, that's really something.
+    acceptButtonText: "Claim Master Surgical Authorization"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: operatingRoomDQD, clears: 1000 }
+          - name: flagFalse
+            args: { id: bounty.operatingRoom.1000.claimed }
+    effect:
+      - name: setGlobalRealityGateMaxSpendPerAward
+        args:
+          max: 500000
+          log: "Reality Gate expanded: Reality Gate set to 500k."
+      - name: setFlag
+        args: { id: bounty.operatingRoom.1000.claimed }
+      - name: closeDialogue
+      - name: grantPerk
+        args: { id: realityGate500k }
+
+  - topicId: bounty:operatingRoom1000
+    text: |
+      That's the last authorization.
+
+      If Reality still won't move fast enough for you, that's between you and the wound.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: operatingRoomDQD, clears: 1000 }
+          - name: flagTrue
+            args: { id: bounty.operatingRoom.1000.claimed }
+
+  - topicId: ecclesialCompanyTownGoals
+    text: |
+      Ecclesial Company Town, eh?
+
+      Sounds like the kind of place that charges you rent for your own suffering.
+
+      First payout’s at fifty clears. You’re not there yet.
+    condition:
+      name: deathQuestClearsLessThan
+      args: { id: ecclesialCompanyTownDQD, clears: 50 }
+
+  - topicId: ecclesialCompanyTownGoals
+    text: |
+      Fifty clears in Ecclesial Company Town.
+
+      That’s enough for your first payout. Claim it while you’re here.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: ecclesialCompanyTownDQD, clears: 50 }
+          - name: flagFalse
+            args: { id: bounty.ecclesialCompanyTown.50.claimed }
+
+  - topicId: ecclesialCompanyTownGoals
+    text: |
+      First bounty’s paid.
+
+      Next mark is one hundred fifty clears. That ought to be enough company town for anyone.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: ecclesialCompanyTownDQD, clears: 50 }
+          - name: flagTrue
+            args: { id: bounty.ecclesialCompanyTown.50.claimed }
+          - name: deathQuestClearsLessThan
+            args: { id: ecclesialCompanyTownDQD, clears: 150 }
+
+  - topicId: ecclesialCompanyTownGoals
+    text: |
+      One hundred fifty clears.
+
+      That’s more than enough proof for me. Claim your last Ecclesial Company Town bounty.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: ecclesialCompanyTownDQD, clears: 150 }
+          - name: flagFalse
+            args: { id: bounty.ecclesialCompanyTown.150.claimed }
+
+  - topicId: ecclesialCompanyTownGoals
+    text: |
+      You’ve taken everything I’m paying for from Ecclesial Company Town.
+
+      If you're still going back in there, maybe you're trying to save someone.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: ecclesialCompanyTownDQD, clears: 150 }
+          - name: flagTrue
+            args: { id: bounty.ecclesialCompanyTown.150.claimed }
+
+  - topicId: bounty:ecclesialCompanyTown50
+    text: |
+      Fifty clears.
+
+      I don't know what these are.  You take 'em.
+    acceptButtonText: "Claim 16× Martyr Fragment"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: ecclesialCompanyTownDQD, clears: 50 }
+          - name: flagFalse
+            args: { id: bounty.ecclesialCompanyTown.50.claimed }
+    effect:
+      - name: giveItem
+        args: { item: martyrFragment, count: 16 }
+      - name: setFlag
+        args: { id: bounty.ecclesialCompanyTown.50.claimed }
+      - name: addStepLog
+        args: { msg: "You received 16 × Martyr Fragment from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:ecclesialCompanyTown50
+    text: |
+      Paid you for that mark already.
+
+      Bring me a bigger tally.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: ecclesialCompanyTownDQD, clears: 50 }
+          - name: flagTrue
+            args: { id: bounty.ecclesialCompanyTown.50.claimed }
+
+  - topicId: bounty:ecclesialCompanyTown150
+    text: |
+      One hundred fifty clears.
+
+      Alright. You’ve earned this.
+
+      You're never going to be able to retire, do your kind even retire?  Or just keep marchin' unto something.
+    acceptButtonText: "Claim Time Card"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: ecclesialCompanyTownDQD, clears: 150 }
+          - name: flagFalse
+            args: { id: bounty.ecclesialCompanyTown.150.claimed }
+    effect:
+      - name: giveGear
+        args: { gearId: timeCard }
+      - name: setFlag
+        args: { id: bounty.ecclesialCompanyTown.150.claimed }
+      - name: addStepLog
+        args: { msg: "You received the Time Card from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:ecclesialCompanyTown150
+    text: |
+      That’s the last Ecclesial Company Town payout.
+
+      Don’t let them clock you twice.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: ecclesialCompanyTownDQD, clears: 150 }
+          - name: flagTrue
+            args: { id: bounty.ecclesialCompanyTown.150.claimed }
+
+  - topicId: westOfWiseGoals
+    text: |
+      West of Wise, sounds like you're going to fit right in.
+
+      First payout’s at seventy-seven clears.
+
+      Trouble is, you will not be able to use the reward.
+
+      You are still too heartless and oppressed a creature of the world to be able to use it.
+
+      Just ignore it.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsLessThan
+            args: { id: westOfWiseDQD, clears: 77 }
+          - name: numberLessThan
+            args: { key: ngPlusRunsCompleted, value: 5 }
+
+  - topicId: westOfWiseGoals
+    text: |
+      West of Wise, sounds like you're going to fit right in.
+
+      First payout’s at seventy-seven clears, but I'll be honest, I don't think you can do it. I don't think anyone can.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsLessThan
+            args: { id: westOfWiseDQD, clears: 77 }
+          - name: numberAtLeast
+            args: { key: ngPlusRunsCompleted, value: 5 }
+
+  - topicId: westOfWiseGoals
+    text: |
+      You are a masochist, I'll give you that.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: westOfWiseDQD, clears: 77 }
+          - name: flagFalse
+            args: { id: bounty.westOfWise.77.claimed }
+
+  - topicId: westOfWiseGoals
+    text: |
+      That’s the only West of Wise payout I offer, at least this timeline.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: westOfWiseDQD, clears: 77 }
+          - name: flagTrue
+            args: { id: bounty.westOfWise.77.claimed }
+
+  - topicId: bounty:westOfWise77
+    text: |
+      Seventy-seven clears.
+
+      I don’t even know what to say about that.
+
+      Since you seem to love war, to live for violence, here. Here, this will hold the idea of a weapon.
+
+      You won't be able to install that just anywhere though.
+    acceptButtonText: "Claim Weapon Rack"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: westOfWiseDQD, clears: 77 }
+          - name: flagFalse
+            args: { id: bounty.westOfWise.77.claimed }
+    effect:
+      - name: giveItem
+        args: { item: templeWeaponRack, count: 1 }
+      - name: setFlag
+        args: { id: bounty.westOfWise.77.claimed }
+      - name: addStepLog
+        args: { msg: "You received 1 × Weapon Rack from the bounty dwarf." }
+      - name: closeDialogue
+
+  - topicId: bounty:westOfWise77
+    text: |
+      Already paid you for that rack.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: deathQuestClearsAtLeast
+            args: { id: westOfWiseDQD, clears: 77 }
+          - name: flagTrue
+            args: { id: bounty.westOfWise.77.claimed }

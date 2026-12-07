@@ -1,0 +1,13 @@
+id: emptyTrapPermafrost
+label: Event Horizon Frost
+description: Frozen spacetime consumes 5% of current and maximum HP each second.
+duration: 5
+isPositive: true
+icon: ':milky_way:'
+onTick:
+  - action: percentHpDamage
+    percent: 5
+    icon: ':milky_way:'
+  - action: percentCurrentHpDamage
+    percent: 5
+    icon: ':milky_way:'

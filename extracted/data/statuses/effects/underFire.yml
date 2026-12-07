@@ -1,0 +1,23 @@
+id: underFire
+label: Under Fire
+description: >
+  You are being shot at by unseen snipers. You take 20 million damage per second.
+duration: 0
+isPositive: false
+icon: ":underFire:"
+isPersistent: true
+
+onApply:
+  - action: log
+    text: "You hear the whizzing of bullets, where are they coming from?"
+
+onTick:
+  - action: adjustResources
+    deltas:
+      currentHP: -20000000
+  - action: log
+    text: "Bullets tear through you. -20M HP"
+
+onExpire:
+  - action: log
+    text: "The gunfire stops."

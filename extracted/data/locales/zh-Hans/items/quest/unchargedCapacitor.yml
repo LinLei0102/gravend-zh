@@ -1,0 +1,5 @@
+id: unchargedCapacitor
+name: 未充能电容器
+description: 一个来自阿尼的奇特装置。它需要能量。
+use:
+- message: ⚡ 你稳住电容器，感觉到它在汲取你的能量……

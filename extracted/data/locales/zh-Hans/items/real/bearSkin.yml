@@ -1,0 +1,5 @@
+id: bearSkin
+name: 熊皮
+description: 这是一只真熊的皮。真正的熊。不知为何，仅仅握着它就让你感到虚弱。
+use:
+- message: 现实渗入你体内。（+1 现实）

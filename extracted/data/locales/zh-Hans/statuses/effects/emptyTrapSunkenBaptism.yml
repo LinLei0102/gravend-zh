@@ -1,0 +1,5 @@
+id: emptyTrapSunkenBaptism
+label: 引力洗礼
+description: 遥远的潮汐力每秒索取 5% 当前生命。
+onTick:
+- null

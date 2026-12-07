@@ -1,0 +1,10 @@
+id: dmvApplication
+paperworkTemplate: application
+name: 表格 {code} 的申请书
+description: 一份表格 {code} 的申请书。
+category: paperwork
+basePrice: 0
+use:
+- action: openPaperworkNote
+  title: 这是一份表格的申请书
+  note: '{enemy}'

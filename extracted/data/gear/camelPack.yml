@@ -1,0 +1,11 @@
+id: camelPack
+name: Camel Pack
+heartWeight: 6
+slot: shield
+description: >
+  You think this would work better wearing it on your back, but it's basically a bag of water that you're carrying like a purse.
+grantsImmunities:
+  - thirstTrap
+  - burn
+cosmicEffects:
+  - vaultImmunities

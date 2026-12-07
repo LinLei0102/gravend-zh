@@ -1,0 +1,78 @@
+topics:
+  - id: questOffer:previousTenantTutorial
+    label: "The Previous Tenant"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 0, y: 1 }
+          - name: questCompleted
+            args: { id: cleanseTemple, type: main }
+          - name: questNotActive
+            args: { id: previousTenantTutorial, type: main }
+          - name: questNotCompleted
+            args: { id: previousTenantTutorial, type: main }
+
+  - id: quest:previousTenantTutorial_intro
+    label: "The Previous Tenant"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: previousTenantTutorial, type: main }
+          - name: questStageNotComplete
+            args: { id: previousTenantTutorial, stageId: talkToScarecrow }
+
+  - id: quest:previousTenantTutorial_return
+    label: "About the Temple"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: previousTenantTutorial, type: main }
+          - name: questStageComplete
+            args: { id: previousTenantTutorial, stageId: stepOnTempleGrounds }
+          - name: questStageNotComplete
+            args: { id: previousTenantTutorial, stageId: returnToScarecrow }
+
+  - id: quest:previousTenantTutorial_arena
+    label: "Test Myself"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: previousTenantTutorial, type: main }
+          - name: questStageComplete
+            args: { id: previousTenantTutorial, stageId: returnToScarecrow }
+          - name: questStageNotComplete
+            args: { id: previousTenantTutorial, stageId: fightScarecrow }
+
+  - id: quest:previousTenantTutorial_afterFight
+    label: "About the Fight"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: questActive
+            args: { id: previousTenantTutorial, type: main }
+          - name: questStageComplete
+            args: { id: previousTenantTutorial, stageId: fightScarecrow }
+          - name: questStageNotComplete
+            args: { id: previousTenantTutorial, stageId: talkAfterFight }

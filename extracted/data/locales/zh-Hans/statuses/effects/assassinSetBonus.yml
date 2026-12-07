@@ -1,0 +1,9 @@
+id: assassinSetBonus
+onApply:
+- null
+- text: 你滑入了刹那的间隙之中。
+description: 穿戴全套刺客盛装时，闪避率提升三倍。
+onExpire:
+- null
+- text: 世界记起了你在哪里。
+label: 无声斩杀

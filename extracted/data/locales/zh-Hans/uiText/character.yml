@@ -1,0 +1,320 @@
+shared:
+  total: 总计
+  open: 打开
+  sourceUnknown: 来源未知
+  cleared: ✓ 已清理
+  portraitAltTemplate: '{jobName} 肖像'
+tabs:
+  overview: 概览
+  characteristics: 特质
+  stats: 属性
+  jobs: 职业
+  status: 状态
+  combat: 上一场战斗
+  progress: 进度
+  resonance: 共鸣
+realityGate:
+  title: 现实之门
+  requireIntro: 此职业需要跨越现实之门（需要）。
+  consumeIntro: 此职业在获得经验值/技能点时消耗现实。
+  xpBlocked: • 除非你有足够的现实，否则经验值获取被阻止。
+  combatApBlocked: • 除非你有足够的现实，否则战斗技能点获取被阻止。
+  noncombatApBlocked: • 除非你有足够的现实，否则非战斗技能点获取被阻止。
+  xpCostTemplate: • 每获得 1 点经验值消耗 {amount} 现实。
+  apCostTemplate: • 每获得 1 点技能点消耗 {amount} 现实。
+  spendCapTemplate: • 每次奖励的消耗上限：{amount} 现实。
+  xpGainBlockedLog: 你缺少现实。无法在此职业获得经验值。
+  realityBurnsAwayLogTemplate: 现实燃烧殆尽（{amount}）。
+combat:
+  lastBattleTab: 上一场战斗
+  lastBattleTitle: 上一场战斗：
+status:
+  title: 状态
+  activeEffects: 生效状态
+  openWidget: 开启状态组件
+  hideWidget: 隐藏状态组件
+  immunities: 免疫
+  noImmunities: 无免疫的异常状态。
+stats:
+  title: 属性
+  openWidget: 开启属性组件
+  hideWidget: 隐藏属性组件
+  noDescriptionAvailable: 暂无描述。
+  breakdownTitle: 为什么我的属性这么高/低？
+  prestigeBonusTemplate: 永久（声望）加成：+{amount} × {multiplier} = +{total} {stat}
+  contractRewardsTemplate: 契约奖励：+{amount} {stat}（永久加成；不随威望等级调整）
+attackSpeed:
+  heading: 攻击速度：
+  secondsPerAttackAria: 攻击间隔（秒）
+  minimumSecondsPerAttackAria: 最低攻击间隔（秒）
+  agiHelpTemplate: 每点敏捷大约提升 {percent} 的攻击速度。
+  minimumHelp: 在此敏捷值下，只有盗贼、银表使用者，或拥有“急速”的军官能才能更快。
+  capped: 已达上限
+  baseToMinimumTemplate: 基础：{baseSeconds} 秒 → 最低：{minimumSeconds} 秒
+info:
+  level: 等级
+  xp: 经验值
+  levelCap: 等级上限：
+  locked: 已锁定
+  baseRecollectionTemplate: 基础回忆为 {base}，每击败一个潜伏者增加 {levelsPerLurker}（已击败 {defeatedCount} 个）。
+  levelCapAria: 等级上限
+  lowLurkerCap: 潜伏者下限
+  levelsPerLurkerAria: 每个潜伏者所得等级
+  lurkersDefeatedAria: 已击败的潜伏者
+  defeatedLurkerInlineTemplate: 每个击败的潜伏者（已击败 {count} 个）。
+  showLevelLockPopups: 显示等级锁定弹窗
+  currentXpAria: 当前经验值
+  xpToNextLevelAria: 升级所需经验值
+  levelUpTitle: 升级！
+  levelUpLevelTemplate: 等级 {fromLevel} → {toLevel}
+  levelUpStatGainTemplate: +{amount} {stat}
+  xpGainedTemplate: 你获得了 {amount} 经验值。
+  xpGainedStoredTemplate: 你获得了 {amount} 经验值（已储存）。
+  corruptionXpAbsorbedTemplate: 过往的罪孽吞噬了 {amount} 经验值。有效腐化降至 {remaining}。
+  corruptionXpClearedTemplate: 过往的罪孽吞噬了 {amount} 经验值，随后终于松开了束缚。
+  xpPurchaseBlockedByCorruption: 过往的罪孽尚未消散时，金币买不来知识。
+  xpPurchaseRealityRefused: 现实拒绝了你的供奉。无法购买经验值。
+  xpPurchaseRealityLimitedTemplate: 现实限制了此次奉献：花费了 {allowed} 金币（原本请求 {requested}）。
+characteristics:
+  heading: 特质
+  realModeBanner: ¿ 你是真实的 ¿
+  pathLabel: 路径：
+  fromPathTemplate: （来自 {path}）
+  confirmed: （已确认）
+  perksHeading: 增益
+  enabled: 已启用
+  crueltyLabel: 残忍
+  mercyLabel: 慈悲
+  unchosenLabel: 未选择
+  firstCrueltyDescription: 你第一次选择了残忍。
+  firstMercyDescription: 你第一次选择了慈悲。
+  unchosenDescription: 你的命运尚未确定。一个重要的选择仍在等待着你。
+  viablePathLabel: 可行之路
+  viablePathDescription: 你拒绝了最终的承诺。
+  trulyViableLabel: 真正可行
+  trulyViableDescription: 梅夫在承诺被要求之前就切断了它。
+  cruelSecondHeartAmieLabel: 残忍的第二颗心：艾米
+  cruelSecondHeartAmieDescription: 所有职业达到最大攻击速度。有 20% 的概率在致命伤害中以 1 点生命存活，但你无法逃脱你的罪孽。
+  cruelSecondHeartArnieLabel: 残忍的第二颗心：阿尼
+  cruelSecondHeartArnieDescription: 所有职业达到最大攻击速度。有 10% 的概率在致命伤害中以 1 点生命存活，但你无法逃脱你的罪孽。
+  vowedSecondHeartAmieLabel: 誓约的第二颗心：艾米
+  vowedSecondHeartArnieLabel: 誓约的第二颗心：阿尼
+  vowedSecondHeartDescription: 有别的东西在你体内跳动。
+  secondHeartAmieLabel: 第二颗心：艾米
+  secondHeartAmieDescription: 有 90% 的概率在致命伤害中以 1 点生命值存活。你能感觉到微弱的第二心跳。
+  secondHeartArnieLabel: 第二颗心：阿尼
+  secondHeartArnieDescription: 有 75% 的概率在致命伤害中以 1 点生命值存活。你能感觉到微弱的第二心跳。
+  vaccinationsLabel: 疫苗接种
+  vaccinationsDescription: 有 50% 的概率免疫负面状态（可叠骰，每个负面效果单独判定）。
+  nobleLeaderLabel: 贵族领袖
+  nobleLeaderDescription: 所有魔像属性加成翻倍。
+  paladinMusketsLabel: 圣骑士火枪
+  paladinMusketsDescription: 圣骑士魔像也提供额外的力量与敏捷加成。
+  herbalistsLabel: 草药师
+  herbalistsDescription: 有 50% 的概率免疫负面状态（可叠骰，每个负面效果单独判定）。
+  nameKeptLabel: 留名
+  nameKeptDescription: 免疫所有反击。
+  companionBaseLabel: 同伴
+  companionBaseDescription: 罗杰的宠物与你同行。
+  aNewFaceLabel: 新面孔
+  aNewFaceDescription: 你戴着一张拼凑而成的面孔，隐藏了部分身份。
+  supplyLinesLabel: 补给线
+  supplyLinesDescription: 每 100 个会计魔像，指挥塔战利品 +5%，最高 +1000%。
+  rynnsBreathLabel: 琳恩的气息
+  rynnsBreathDescription: 受现实之门限制的职业，每次可获取最多 10,000 技能点与经验值。
+  surgicalAuthorizationLabel: 手术授权
+  surgicalAuthorizationDescription: 受现实之门限制的职业，每次可获取最多 50,000 技能点与经验值。
+  masterSurgicalAuthorizationLabel: 高级手术授权
+  masterSurgicalAuthorizationDescription: 受现实之门限制的职业，每次可获取最多 500,000 技能点与经验值。
+  secondHeartBaseLabel: 残忍的第二颗心
+  secondHeartBaseDescription: 有别的东西在你体内跳动。
+  dog: 狗
+  cat: 猫
+  bird: 鸟
+  companionLabelTemplate: 同伴：{petLabel}
+  triplesStr: 力量三倍。
+  triplesAgi: 敏捷三倍。
+  triplesMag: 魔法三倍。
+  anotherChoiceRemainsTemplate: '{description} 但还有另一个抉择在等着你。'
+  commitmentProvedTemplate: 你证明了你对 {path} 的承诺。
+progress:
+  openIndex: 打开索引
+  defeatLurkerToUnlockIndex: 击败一个潜伏者以解锁此索引
+  openDefeatedLurkerIndex: 打开已击败潜伏者索引
+  areaProgress: 区域进度
+  permanentExplorationProgress: 永久探索进度
+  visitedTilesCountAria: 已访问的地块数
+  tilesVisited: 已访问的地块
+  noAreasCleansedYet: 尚未净化任何区域。
+  youHaveCleansedTilesTemplate: 你已净化了 {count} 个{tileWord}。
+  tileSingular: 地块
+  tilePlural: 地块
+  cleansedTileTotalAria: 已净化地块总数
+  totalKills: 总击杀数：
+  totalKillsAria: 总击杀数
+  runRecords: 本轮记录
+  currentLifeProgressMarkers: 本次生涯的进度标记
+  deaths: 死亡
+  deathsThisRunAria: 本轮死亡次数
+  jobSwitches: 职业切换
+  jobSwitchesThisRunAria: 本轮职业切换次数
+  deeperDeaths: 更深之死
+  deeperDeathsThisRunAria: 本轮更深之死次数
+  deathsReconsidered: 重审之死
+  deathsReconsideredThisRunAria: 本轮重审之死次数
+  defeatedLurkers: 已击败的潜伏者
+  defeatedLurkersCountAria: 已击败的潜伏者数量
+  lastKnownSources: 最后已知来源
+  noLurkersDefeatedYet: 尚未击败任何潜伏者。
+  sourceFromTemplate: 来自 {sourceName}（{coord}）
+  sourceUnknown: 来源未知
+  cleared: ✓ 已清理
+  deathQuestClears: 死亡任务通关
+  totalDeathQuestClearsAria: 死亡任务总通关次数
+  deathQuestClearsAria: 死亡任务通关
+  permanentRecords: 永久记录
+  clearSingular: 清理
+  clearPlural: 清理
+  noDeathQuestClearsYet: 尚无死亡任务通关。
+  youHaveCleansed: 你已净化
+  from: 从
+resonance:
+  capturedTemplate: 已捕获 {count} 个
+  description: 从击败的敌人身上捕获的回响。
+  title: 共鸣
+jobs:
+  none: 无
+  currentJobAbilities: 当前职业技能
+  noUpgrade: 无升级
+  combatJobs: 战斗职业
+  noncombatJobs: 非战斗职业
+  combatJobsSortHighestGrowth: 按成长值高低排序战斗职业
+  monkTraitGranting: 武僧特性当前赋予
+  wandererEffectiveFlatBonusAria: 旅者生效的固定伤害加成
+  nextOneIn: （下次 +1 在
+  stepsToNextBonusAria: 距下次加成
+  gainOneStackEvery: 叠层 +1 每
+  stepsPerBonusAria: 步数加成
+  atCurrentLevel: 在你当前等级。
+  flatDamage: 固定伤害。
+  stepsTowardsNextBonus: 距离下次加成所需步数：
+  totalWandererStepsAria: 旅者总步数
+  nextStack: 下一叠层）
+  bardInstrumentGranting: 你的乐器承载着你的成长，赋予
+  noInstrumentEquipped: 未装备乐器——吟游诗人加成未激活。
+  equipInstrumentHint: 装备任意乐器以启用精通增益。
+  cookingBonus: 烹饪加成：
+  cookingBonusAria: 烹饪加成
+  burnChanceReductionAria: 烧焦概率降低
+  cookingBonusDescription: 此加成可降低烹饪时烧焦食物的概率。
+  cookingNeverBurns: 达到 100 时，食物永远不会烧焦。
+  woodcuttingBonusAria: 伐木加成
+  treeHuggerBonusAria: 林语者加成
+  woodcuttingDescription: 缩短砍伐间隔。
+  woodcuttingHigherBonus: 更高的加成意味着更快的砍伐速度。
+  woodcuttingMaxSpeed: 达到 100% 时，砍伐达到最高速度。
+  miningBonusAria: 采矿加成
+  miningDescription: 此加成增加每次挥镐对矿脉造成的伤害量。更高的采矿加成意味着更快、更高效的采矿。
+  knightGoldBonus: 骑士金币加成：
+  goldAria: 金币
+  withCurrentHoard: 根据你当前囤积的
+  goldSuffix: 金
+  knightTraitGranting: 你的骑士特性当前赋予
+  damageCapTemplate: 伤害（上限：× {cap}）。
+  knightFormulaTemplate: 公式：1 +（金币 / {ref}）^ {exponent}，受上限约束。
+  monkVitalityBonus: 武僧活力加成：
+  maxHpAria: 最大生命值
+  withCurrentMaxHp: 根据你当前的最大生命值
+  monkFormulaTemplate: 公式：1 + ({cap} − 1) ×（生命值 /（生命值 + {scaling}）），受上限约束。
+  wandererBonus: 旅者加成：
+  characterLevelAria: 角色等级
+  stackSingular: 叠层
+  stackPlural: 叠层
+  levelAbbrev: 级
+  steps: 步
+  to: 至
+  eachStackAdds: 每叠层增加
+  totalLabel: 总计：
+  bardMasteryBonus: 吟游诗人精通加成：
+  damage: 伤害
+  bardFormula: 公式：取最大值(1, (Δ力量 + Δ魔法 + Δ敏捷) / 20)
+  currentSumTemplate: 当前总和 = {sum}
+  burnChance: 烧焦概率
+  woodcuttingBonus: 伐木加成：
+  miningBonus: 采矿加成：
+  chipPowerPerSwing: 每次挥镐的碎片力量
+jobUpgrade:
+  available: ':mushroom: 职业升级可用'
+  description: 你可以现在决定，也可以稍后。关闭窗口不会消耗此机会。
+  path: 路径
+  noUpgrade: 无升级
+  reviewAndConfirm: 检查 & 确认
+  preview: 预览：
+  previewTemplate: '{fromJob} → {toJob}'
+  finalConfirmationHint: （最终确认将在下一步进行）
+prestige:
+  scaling: 声望比例加成
+  description: 永久声望的属性增益在加入最终属性之前，会先乘以倍率。
+  currentMultiplierTemplate: 当前倍率：×{multiplier}
+  temples: 圣殿
+  templeClearsAria: 圣殿清理数
+  altars: 祭坛
+  altarUpgradesAria: 祭坛升级
+  cap: 上限
+  multiplierCapAria: 声望倍率上限
+  masteredResonances: 已精通共鸣
+  masteredResonancesAria: 达到二十级的已精通共鸣
+  masteryStars: 精通星数
+  masteryStarsAria: 按品质计算的共鸣精通星数
+  masteryTitle: 共鸣精通
+  masteryDescriptionTemplate: '{mastered} 个已精通共鸣共提供 {stars} 颗精通星。宇宙属性被强制设定后，会恢复已应用声望倍率的真实记忆回溯属性的 {percent}%，并使声望倍率及其上限提高 {percent}%。'
+  masteryEmptyDescription: 达到 20 级的共鸣会恢复宇宙属性，并强化声望倍率及其上限。每颗品质星提供 1%。
+  altarPowerDescription: 每座祭坛使你的圣殿效果翻倍，直至达到倍率上限。
+breakdown:
+  title: 为什么我的属性这么高/低？
+  realModeSuppressed: 真实模式：声望、魔像和状态被压制。
+  base: 基础：
+  permanent: 永久：
+  suppressed: （已压制）
+  disabled: （已禁用）
+  contractRewards: 契约奖励：
+  golem: 魔像
+  suppressedByRealMode: （被真实模式压制）
+  gear: 装备
+  passive: 被动
+  status: 状态
+  netIfAlone: '孤身状态下的增益:'
+  zero: '0'
+  jobMastery: 职业精通
+  enemyAura: 敌人光环
+  companion: 同伴
+  fortification: 防御工事
+  tileRule: 地块规则
+  viableLand: 可开发土地
+tickCount:
+  revealTitle: 点击翻找
+  played: 已翻找：
+  clickToView: 点击查看
+  clickAgain: 再次点击
+  timeTemplate: '{days}天 {hours}小时 {minutes}分'
+unlockedJobs:
+  upgradedLabel: 已升级：
+  abilitiesLabel: 技能：
+  growth: 成长增幅
+  sortName: 名称
+  noJobsUnlockedYet: 尚未解锁任何职业。
+  description: 只有在升级时才能获得属性。你可以通过在圣殿奉献经验值来重置角色等级。
+  realGateRequireIntro: 此职业需要跨过现实之门。
+  realGateConsumeIntro: 此职业在获得经验值/技能点时消耗现实。
+  xpBlocked: • 除非你有足够的现实，否则经验值获取被阻止。
+  combatApBlocked: • 除非你有足够的现实，否则战斗技能点获取被阻止。
+  noncombatApBlocked: • 除非你有足够的现实，否则非战斗技能点获取被阻止。
+  portraitAltTemplate: '{jobName} 肖像'
+  orderCombatJobsByHighestGrowth: 按最高成长排序战斗职业
+  resetCharacterLevelByDonatingXpTemplate: 通过在 {location} 奉献经验值来重置你的角色等级
+  combatJobs: 战斗职业
+  noncombatJobs: 非战斗职业
+  resonance:
+    title: 敌人共鸣
+    capturedTemplate: 已捕获 {count} 个
+    description: 从击败的敌人身上捕获的回响。

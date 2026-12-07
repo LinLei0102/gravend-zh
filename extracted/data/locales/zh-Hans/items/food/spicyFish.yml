@@ -1,0 +1,9 @@
+id: spicyFish
+name: 辣鱼
+description: 这条鱼太辣了。吃下去会把你的袜子都辣掉。字面意义上。你的装备被吞掉大概不是好事吧？
+category: consumable
+basePrice: 2000
+use:
+- action: addStatus
+  statusId: devoured
+  message: 辣鱼在你吃它的同时吞噬了你的装备！

@@ -1,0 +1,5 @@
+id: emptyTrapCleansingFire
+label: 无菌真空
+description: 真空立即剥除所有现有状态效果。
+onApply:
+- text: ':milky_way: 无菌真空不留痕迹地抹除了所有状态。'

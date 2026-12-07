@@ -1,0 +1,143 @@
+title: 操作
+tagKeyboardGamepad: Keyboard + Gamepad
+tagChordCapable: Chord-capable
+intro: Rebind any action to a single input or a multi-input chord. Gameplay hotkeys are disabled while this screen is open.
+controllerInput:
+  label: 手柄输入
+  description: 若另一个游戏也在接收手柄输入，请关闭此项。
+controllerHint: If your controller is not detected, press any controller button once, then try changing a binding again.
+resetAll: Reset all
+searchLabel: Search controls
+searchPlaceholder: Search actions, keys, gamepad buttons, unassigned, disabled...
+clear: Clear
+cancel: Cancel
+saveChord: Save chord
+nothingYet: nothing yet
+counts:
+  bindings: '{count} bindings'
+  chordOne: '{count} chord'
+  chordMany: '{count} chords'
+  custom: '{count} custom'
+  unassigned: '{count} unassigned'
+  disabled: '{count} disabled'
+capture:
+  capturingChord: Capturing chord…
+  listeningForInput: Listening for input…
+  listening: Listening…
+  chordHelp: Press each key or gamepad button for the chord, then save. Press Esc to cancel.
+  singleHelp: Press a key or gamepad button. Press Esc to cancel.
+  captured: 'Captured:'
+  rowChordHelp: 'Press each input for the chord. Current capture:'
+status:
+  disabled: Disabled
+  unassigned: Unassigned
+  custom: Custom
+  default: Default
+tags:
+  chord: Chord
+  conflict: Conflict
+  overlap: Overlap
+row:
+  defaultIs: 'Default: {label}'
+  disabledNote: This binding is disabled. Change it or reset it to enable it again.
+  sameInputAs: 'Same input as: {actions}'
+  sharesInputWith: 'Shares input with: {actions}'
+  assignSingle: Assign Single
+  single: Single
+  assignChord: Assign Chord
+  chord: Chord
+  reset: Reset
+  disable: Disable
+reserved:
+  title: 保留按键
+  description: 这些按键仅供查看，不可编辑。
+  disabled: Disabled
+searchWords:
+  disabled: disabled
+  unassigned: unassigned unbound empty
+  custom: overridden custom changed
+  default: default
+groups:
+  movement:
+    label: 移动
+    description: 赶路、方向移动与移动暂停。
+  quickslots:
+    label: 快捷栏
+    description: 按常规或最大数量使用已装备的快捷栏物品。
+  abilities:
+    label: 能力
+    description: 武器主动效果与主动技能快捷栏。
+  map-global:
+    label: 地图／全局
+    description: 导航、狩猎、全图、传送与潜伏者快捷键。
+  gear:
+    label: 常用装备
+    description: 为当前职业应用或保存常用装备套装。
+  safety:
+    label: 安全组合键
+    description: 威力强大或有风险、应当刻意操作的动作。
+  screens:
+    label: 界面
+    description: 直接打开主界面各屏。
+  ui:
+    label: 界面
+    description: 清除通知并切换界面面板。
+  loadouts:
+    label: 配装方案
+    description: 载入已保存的主动与被动技能配装。
+  progression:
+    label: 成长
+    description: 切换 XP 与 AP 的获取方式。
+  stats-golems:
+    label: 属性与魔像加成
+    description: 开启或关闭可选的属性来源。
+  owned-tile:
+    label: 自有地块
+    description: 在当前地块上使用所有者权限。
+directions:
+  North: North
+  South: South
+  East: East
+  West: West
+actions:
+  move: Move {direction}
+  pauseMovement: Pause movement
+  useQuickSlot: Use quick slot {slot}
+  useMaxQuickSlot: Use max quick slot {slot}
+  useWeaponActive: Use weapon active
+  useWeaponActiveAndQuickSlot: Use weapon active + quick slot {slot}
+  useActiveAbility: Use active ability {slot}
+  back: Back / close
+  loadActiveLoadout: Load active loadout {slot}
+  loadPassiveLoadout: Load passive loadout {slot}
+  clearToasts: Clear Toasts
+  toggleTopStatusBar: Toggle Top Status Bar
+  toggleLeftSidebar: Toggle Left Sidebar
+  toggleRightSidebar: Toggle Right Sidebar
+  cleanseOwnedTile: Cleanse Current Owned Tile
+  toggleVaultedStats: Toggle Vaulted Gear Stats
+  toggleXpGain: Toggle XP Gain
+  toggleApGain: Toggle AP Gain
+  toggleGolemStats: Toggle {golem} Golem Stats
+  dispatchWorkCrew: 'Dispatch Work Crew: {project}'
+  toggleHunt: Toggle hunt mode
+  confrontLurker: Confront Current Tile Lurker
+  toggleFullMap: Toggle full map
+  openTeleportMap: Open teleport map
+  applyFavoriteGear: Apply favorite gear
+  setFavoriteGear: Set favorite gear
+  applyAuxFavoriteGear: Apply auxiliary favorite gear
+  setAuxFavoriteGear: Set auxiliary favorite gear
+  planckSkip: Skip {ticks} ticks with Plancks
+  openScreen:
+    map: Open Map Screen
+    character: Open Character
+    magic: Open Magic
+    unlockAbilities: Open Abilities
+    inventory: Open Inventory
+    gear: Open Gear
+    quest: Open Quests
+    settings: Open Settings
+    indexes: Open Indexes
+    golems: Open Golems
+    widgets: Open HUD Widgets

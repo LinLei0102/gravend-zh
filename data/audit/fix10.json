@@ -1,0 +1,23 @@
+{
+ "Only {a} can build": "只有{a}能建造",
+ "Only {a} can build this desk": "只有{a}能建造这张工作台",
+ "Only {a} can build this": "只有{a}能建造这个",
+ "Only {a} can work Special Leather into custom gear.": "只有{a}能把特殊皮革加工成定制装备。",
+ "Construct new structures and manage what you've built. Leaving {a} will stop construction progress, but changing {b} will not.": "建造新结构并管理你已建成的东西。离开{a}会中断建造进度，但更换{b}不会。",
+ "Hint: unlocking {a} is one way to start making Blank {b}.": "提示：解锁{a}是开始制作空白{b}的途径之一。",
+ "You haven't unlocked {a} yet. Later you'll be able to build generators, store power, and run powered devices.": "你还没有解锁{a}。之后你可以建造发电机、储存电力，并驱动用电设备。",
+ "{a} at your Home Site to unlock respawning here.": "在你的家园建造{a}，即可在此重生。",
+ "Check the Defeated Lurker Index for missing special drop rewards. Click the {a} to check any missing rewards for that enemy.": "在「已击败潜伏者索引」中查看缺失的特殊掉落奖励。点击{a}即可检查该敌人是否有未领取的奖励。",
+ "No lurkers available.": "没有可用的潜伏者。",
+ "Fight!": "战斗！",
+ "Power Off": "已断电",
+ "Required": "必需",
+ "Boost": "加速",
+ "Effective:": "实际：",
+ "{a}% · {b} left": "{a}% · 剩余 {b}",
+ "Open Index": "打开索引",
+ "Auto-battle": "自动战斗",
+ "Automatically start the next fight after winning.": "胜利后自动开始下一场战斗。",
+ "Crafting": "制作",
+ "Choose a discipline to craft items and structures.": "选择一门技艺来制作物品与建筑。"
+}

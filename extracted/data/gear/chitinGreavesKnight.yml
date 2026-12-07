@@ -1,0 +1,13 @@
+id: chitinGreavesKnight
+name: Chitin Greaves
+heartWeight: 8
+slot: legs
+description: The seller claimed they were “Knight-exclusive” and raised the price every time you nodded.
+allowedJobs:
+  - Knight
+statBonus:
+  def: 1000
+setId: mycelialSeizureSet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

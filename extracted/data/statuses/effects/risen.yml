@@ -1,0 +1,6 @@
+id: risen
+label: Risen
+description: "And they rose again.  Retain all status effects after death."
+duration: 1800
+isPositive: true
+icon: "🧟"

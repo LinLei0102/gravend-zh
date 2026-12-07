@@ -1,0 +1,522 @@
+[
+{
+"i": 0,
+"en": "Two occupants must be checked out."
+},
+{
+"i": 1,
+"en": "Three occupants must be checked out."
+},
+{
+"i": 2,
+"en": "Five occupants must be checked out."
+},
+{
+"i": 3,
+"en": "Dear brother, though you may think yourself secure in this life, in the past you are as vulnerable as I am."
+},
+{
+"i": 4,
+"en": "This should not happen: Alias anchor was not resolved?"
+},
+{
+"i": 5,
+"en": "This should not happen, please report a bug."
+},
+{
+"i": 6,
+"en": "My brother won't even flinch, seek your vengeance with the zealot in the Mountains."
+},
+{
+"i": 7,
+"en": "Me or my sister, we are one and the same, the earth will be watered."
+},
+{
+"i": 8,
+"en": "But let it be watered with her blood, not mine."
+},
+{
+"i": 9,
+"en": "Only an Ontologist can remain coherent enough to enter."
+},
+{
+"i": 10,
+"en": "Only Landed Gentry can harden their hearts enough to enter this place.  The weak fall to charity."
+},
+{
+"i": 11,
+"en": "Those that associate with riffraff need not apply. Only those that have chosen The True Viable Path may enter the Country Club."
+},
+{
+"i": 12,
+"en": "And I ask, and I ask, and I ask again!"
+},
+{
+"i": 13,
+"en": "And we answer, and we answer, and we answer again!"
+},
+{
+"i": 14,
+"en": "And who do I ask, and who do I ask!?"
+},
+{
+"i": 15,
+"en": "And on this day we see a stranger!"
+},
+{
+"i": 16,
+"en": "Usually you probably shouldn't be in places you are, but I mean what can you do.  You can't just run around without a identification."
+},
+{
+"i": 17,
+"en": "Priest: unlock right earned."
+},
+{
+"i": 18,
+"en": "An electric shock courses through you as you enter the dungeon.  Your nerves are severed.  Your AGI is reduced to 1."
+},
+{
+"i": 19,
+"en": "A powerful force rips through you as you enter the dungeon.  Your skin is torn away.  Your DEF is reduced to 1."
+},
+{
+"i": 20,
+"en": "Something rips at your soul as you step into the First Pass. Your MEVA is reduced to 1."
+},
+{
+"i": 21,
+"en": "Only a skilled Wizard can maintain flight at this altitude."
+},
+{
+"i": 22,
+"en": "Rynn has not remembered the way here yet."
+},
+{
+"i": 23,
+"en": "Where every smile costs extra."
+},
+{
+"i": 24,
+"en": "Where the women scrub their porches, to prove they have no valuables."
+},
+{
+"i": 25,
+"en": "Ever notice how wealth only ever moves in one direction?"
+},
+{
+"i": 26,
+"en": "Faith is free everywhere else, so why not here?"
+},
+{
+"i": 27,
+"en": "A mute guard bars your way. He shakes his head. A sign around his neck makes you realize you won't be able to bribe him."
+},
+{
+"i": 28,
+"en": "The voice in your head draws a thin red line to the enemy, and you follow it."
+},
+{
+"i": 29,
+"en": "New jobs unlocked: Diplomat, Accountant, Flesh Merchant, Knight."
+},
+{
+"i": 30,
+"en": "Another Cosmic Postman arrives, as if your nonexistence required a signature."
+},
+{
+"i": 31,
+"en": "A thunderous chant freezes you in place!"
+},
+{
+"i": 32,
+"en": "Terror grips your soul!"
+},
+{
+"i": 33,
+"en": "Pure Anchor learned: Spore Anchor respawns no longer require Mycelium."
+},
+{
+"i": 34,
+"en": "The Destroying Angel kills you."
+},
+{
+"i": 35,
+"en": "Someone in the waiting room bites you. You have rabies."
+},
+{
+"i": 36,
+"en": "New jobs unlocked: Witch Hunter, Fleshsmith, Miner, Blacksmith."
+},
+{
+"i": 37,
+"en": "The Ecclesial Loyalist's attack scratches your soul. A burning fever takes hold, making you feel more and more feral."
+},
+{
+"i": 38,
+"en": "The Ecclesial Loyalist delivers the company's 'Early Retirement Plan.' It feels warm, but when the warmth fades, so do you."
+},
+{
+"i": 39,
+"en": "The Ecclesial Scientist sedates you with whatever they are keeping the Giants sedated with.  The dose might have been a little high."
+},
+{
+"i": 40,
+"en": "The Surgeon sedates you thoroughly.  Perhaps too thoroughly..."
+},
+{
+"i": 41,
+"en": "The Pontifical Practitioner sedates you thoroughly.  Perhaps too thoroughly..."
+},
+{
+"i": 42,
+"en": "One can always find a battlefield if one looks hard enough."
+},
+{
+"i": 43,
+"en": "A shrill neigh echoes!  Your blood runs cold as fear takes hold!"
+},
+{
+"i": 44,
+"en": "Northfield is calm once more."
+},
+{
+"i": 45,
+"en": "Stillness returns to the desolate field."
+},
+{
+"i": 46,
+"en": "Death's Shadow dissolves into a smear of darkness on the air."
+},
+{
+"i": 47,
+"en": "Birdsong returns. Somewhere, a squirrel weeps with relief."
+},
+{
+"i": 48,
+"en": "A sharp report rings out, the bounty hunter DISARMS you! Your gear hits the dirt."
+},
+{
+"i": 49,
+"en": "A sharp report rings out, the strike team DISARMS you! Your gear hits the dirt."
+},
+{
+"i": 50,
+"en": "That was a pretty serious situation."
+},
+{
+"i": 51,
+"en": "The Cruel Magi traces a sigil on your skin. You ignite from within."
+},
+{
+"i": 52,
+"en": "Reality tilts. Your thoughts skid sideways into confusion."
+},
+{
+"i": 53,
+"en": "A crown of flies settles on you. Your body starts to feel… disposable."
+},
+{
+"i": 54,
+"en": "Cruel Magi smiles and grants you a “blessing.” It feels warm, but when the warmth fades, so do you."
+},
+{
+"i": 55,
+"en": "She looks at you like an insect pinned to velvet. Your muscles lock up."
+},
+{
+"i": 56,
+"en": "Cruel Magi tugs an invisible red thread inside you. Something tears open."
+},
+{
+"i": 57,
+"en": "A hush around you. Your golems fall silent, cut off from you."
+},
+{
+"i": 58,
+"en": "She hums a green note. Your blood answers by turning against you."
+},
+{
+"i": 59,
+"en": "Foam gathers at the edge of your control. Rage and fever bloom."
+},
+{
+"i": 60,
+"en": "Your sense of balance is edited."
+},
+{
+"i": 61,
+"en": "A song of serpents coils in your veins. Your body rebels against you."
+},
+{
+"i": 62,
+"en": "Flowers die in your shadow. Your strength withers like a cut stem."
+},
+{
+"i": 63,
+"en": "Cruelty Embodied traces a sigil on your skin. You ignite from within."
+},
+{
+"i": 64,
+"en": "Cruelty Embodied smiles and grants you a “blessing.” It feels warm, but when the warmth fades, so do you."
+},
+{
+"i": 65,
+"en": "Cruelty Embodied tugs an invisible red thread inside you. Something tears open."
+},
+{
+"i": 66,
+"en": "But I need more than myself this time."
+},
+{
+"i": 67,
+"en": "You recall a recipe whispered by the Drowned Patriarch beneath the lake..."
+},
+{
+"i": 68,
+"en": "A suppressed crack, your hands go numb. The hitman CLEANLY DISARMS you. Your gear hits the dirt."
+},
+{
+"i": 69,
+"en": "A muffled crack, your grip fails. The cleanup crew SURGICALLY DISARMS you. Your gear sinks into the muck."
+},
+{
+"i": 70,
+"en": "They withdraw without a word. The contract dissolves in the swamp water."
+},
+{
+"i": 71,
+"en": "Precision fails. Payment denied. The swamp keeps its dead."
+},
+{
+"i": 72,
+"en": "A stamped writ tears through the air! NULL-SEAL! Your golems go silent."
+},
+{
+"i": 73,
+"en": "And unto the legion we march with our legion, and unto their deaths we die together."
+},
+{
+"i": 74,
+"en": "They keep forgetting who you are.  You'll have to remind them again and again."
+},
+{
+"i": 75,
+"en": "Merciful Magi lays a glowing hand on you. The warmth seeps deep, burning away everything she deems unclean."
+},
+{
+"i": 76,
+"en": "She softly corrects your thinking. Too softly. Your thoughts lose their footing."
+},
+{
+"i": 77,
+"en": "Merciful Magi whispers prayers meant for the dying. Your body begins to believe them."
+},
+{
+"i": 78,
+"en": "She urges you to confront every failing, all at once, so you can heal properly."
+},
+{
+"i": 79,
+"en": "Your body fights the cure as she watches, taking notes."
+},
+{
+"i": 80,
+"en": "The Embodiment of Mercy lays a glowing hand on you. The warmth seeps deep, burning away everything she deems unclean."
+},
+{
+"i": 81,
+"en": "The Embodiment of Mercy whispers prayers meant for the dying. Your body begins to believe them."
+},
+{
+"i": 82,
+"en": "A black seal snaps onto you.  NO CONTACT. Your golems lose the signal."
+},
+{
+"i": 83,
+"en": "They vanish in practiced silence. A torn contract flutters to the ground, canceled."
+},
+{
+"i": 84,
+"en": "They retreat in practiced silence. The warrant flutters to the ground, voided."
+},
+{
+"i": 85,
+"en": "Something inside you refuses to collapse."
+},
+{
+"i": 86,
+"en": "You inhale without meaning to. Something starts working through your blood."
+},
+{
+"i": 87,
+"en": "A dark cap unfurls behind your eyes."
+},
+{
+"i": 88,
+"en": "You understand, briefly, how small you are in the dark soil."
+},
+{
+"i": 89,
+"en": "It stops being not quite a thing and becomes a thing you survived."
+},
+{
+"i": 90,
+"en": "Usable only out of combat."
+},
+{
+"i": 91,
+"en": "Invalid Reality cap boost amount."
+},
+{
+"i": 92,
+"en": "Invalid Reality cap boost duration."
+},
+{
+"i": 93,
+"en": "Invalid tile kill quantity."
+},
+{
+"i": 94,
+"en": "Invalid movement step count."
+},
+{
+"i": 95,
+"en": "Invalid chance percent."
+},
+{
+"i": 96,
+"en": "There is no current tile."
+},
+{
+"i": 97,
+"en": "Invalid Martyris death count."
+},
+{
+"i": 98,
+"en": "Invalid Martyris kill count."
+},
+{
+"i": 99,
+"en": "Invalid healing amount."
+},
+{
+"i": 100,
+"en": "Indisposed has already been used. No one sings like you anymore."
+},
+{
+"i": 101,
+"en": "Indisposed could not complete its respawn."
+},
+{
+"i": 102,
+"en": "Indisposed could not credit all tile kills."
+},
+{
+"i": 103,
+"en": "Till you all just disappear."
+},
+{
+"i": 104,
+"en": "Invalid combo hit count."
+},
+{
+"i": 105,
+"en": "Invalid combo visible hit count."
+},
+{
+"i": 106,
+"en": "Invalid combo roll multiplier."
+},
+{
+"i": 107,
+"en": "Stats too low for combo damage!"
+},
+{
+"i": 108,
+"en": "Invalid combo minimum damage."
+},
+{
+"i": 109,
+"en": "Invalid combo chain configuration."
+},
+{
+"i": 110,
+"en": "Invalid Influence value."
+},
+{
+"i": 111,
+"en": "Invalid telemetry damage."
+},
+{
+"i": 112,
+"en": "Not enough XP."
+},
+{
+"i": 113,
+"en": "Not enough HP."
+},
+{
+"i": 114,
+"en": "Missing required items."
+},
+{
+"i": 115,
+"en": "Invalid MP cost."
+},
+{
+"i": 116,
+"en": "Invalid treasure quantity."
+},
+{
+"i": 117,
+"en": "Invalid steal quantity."
+},
+{
+"i": 118,
+"en": "Not usable in dungeons."
+},
+{
+"i": 119,
+"en": "This ability cannot be used on Lurkers."
+},
+{
+"i": 120,
+"en": "This tile is not cleansed."
+},
+{
+"i": 121,
+"en": "Not enough MP."
+},
+{
+"i": 122,
+"en": "Not usable in Officer mode."
+},
+{
+"i": 123,
+"en": "Cruelty refuses to share credit with golems."
+},
+{
+"i": 124,
+"en": "Quiet Work cannot be used on Lurkers."
+},
+{
+"i": 125,
+"en": "Brewed 1 Mega Potion from lake water. Poisoned."
+},
+{
+"i": 126,
+"en": "Brewed 1 Mega Potion."
+},
+{
+"i": 127,
+"en": "Brewed 1 Mega Potion. Poisoned."
+},
+{
+"i": 128,
+"en": "Distilled 1 Memory Fragment."
+},
+{
+"i": 129,
+"en": "Time is already flowing."
+}
+]

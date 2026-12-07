@@ -1,0 +1,518 @@
+[
+{
+"i": 0,
+"en": "Build this generator to start producing power."
+},
+{
+"i": 1,
+"en": "Offer items to tame pets. Each pet can be petted for a short buff, then needs some time to rest."
+},
+{
+"i": 2,
+"en": "This arena chooses a random enemy for you. It continues chaining fights while your effective corruption is above 0."
+},
+{
+"i": 3,
+"en": "Crafting failed. Check the job requirement and required items."
+},
+{
+"i": 4,
+"en": "The apparatus is complete, but the Professor has not supplied a usable definition yet."
+},
+{
+"i": 5,
+"en": "Spend 10 Nutrition per golem to double that specialization's stat bonuses. Additional feasts extend the morale duration."
+},
+{
+"i": 6,
+"en": "Nice! Puzzle complete."
+},
+{
+"i": 7,
+"en": "Oops! Try again?"
+},
+{
+"i": 8,
+"en": "Weapons infused here retain their infusion across future lives and return with that level when claimed through Cosmic Mail."
+},
+{
+"i": 9,
+"en": "You don't have any quests yet. Talk to people in town or explore the world to find some."
+},
+{
+"i": 10,
+"en": "Area map. Drag to pan. Tap a tile to center on it."
+},
+{
+"i": 11,
+"en": "A fighting pit carved from living maple. Only Tier 3 enemies and previously defeated Tier 3 lurkers may be challenged here."
+},
+{
+"i": 12,
+"en": "A fighting pit carved from living oak. Only Tier 1 enemies and previously defeated Tier 1 lurkers may be challenged here."
+},
+{
+"i": 13,
+"en": "Allows basic cooking."
+},
+{
+"i": 14,
+"en": "Converts unlocked item-crafting active abilities into direct batch recipes at home."
+},
+{
+"i": 15,
+"en": "Cut Dry Paper into Blank Scrolls."
+},
+{
+"i": 16,
+"en": "Write scrolls, essential for Scribes."
+},
+{
+"i": 17,
+"en": "A well-lit writing desk that speeds up scribing by consuming power."
+},
+{
+"i": 18,
+"en": "Provides shelter and light storage."
+},
+{
+"i": 19,
+"en": "Pave this tile with oak planks to speed travel.  Movement Cost 80."
+},
+{
+"i": 20,
+"en": "A sturdy stand with shelves for storing Combat Scrolls (and more)."
+},
+{
+"i": 21,
+"en": "A nursery for Golems, made with the Heart of the Western Forest.  Animating Blanks creates 100 instead of 1.  The nursery is a quiet place."
+},
+{
+"i": 22,
+"en": "An industrial mixer that produces Reinforced Concrete. Requires a steady power supply to operate."
+},
+{
+"i": 23,
+"en": "A powered processing line that ferments and distills Corn Cobs into Ethanol. Requires a steady power supply to operate."
+},
+{
+"i": 24,
+"en": "A heavy rolling mill that turns steel ingots into steel plates. Requires a steady power supply to operate."
+},
+{
+"i": 25,
+"en": "Burns Coal to produce Power for your home. Can draw fuel from your golem stash automatically."
+},
+{
+"i": 26,
+"en": "Burns Ethanol to produce Power for your home. Can draw fuel from your golem stash automatically."
+},
+{
+"i": 27,
+"en": "Allows the Fleshsmith to drain their vital juices ten times faster. Greatly increases power consumption."
+},
+{
+"i": 28,
+"en": "A compact fission reactor for your home. Runs on Uranium Fuel Rods. Produces enormous power."
+},
+{
+"i": 29,
+"en": "Lay down rail tracks to enable faster travel. Movement Cost 20."
+},
+{
+"i": 30,
+"en": "Burns Firewood to produce Power for your home. Can draw fuel from your golem stash automatically."
+},
+{
+"i": 31,
+"en": "Use harvested mycelium to rebuild the fertile layer here."
+},
+{
+"i": 32,
+"en": "Restore the Altar of the temple to its former glory with skilled masonry."
+},
+{
+"i": 33,
+"en": "A fighting pit carved from solid stone. Only Tier 2 enemies and previously defeated Tier 2 lurkers may be challenged here."
+},
+{
+"i": 34,
+"en": "Some power their forges with fire... You prefer a more... visceral approach."
+},
+{
+"i": 35,
+"en": "A river-dwarf minting rig. Stubborn metallurgy and ugly math."
+},
+{
+"i": 36,
+"en": "Compresses steel into a sealed memory, crack it open to spill more steel than you deserve."
+},
+{
+"i": 37,
+"en": "A hotter, tighter forge for alloy work. Combine iron and coal to produce steel."
+},
+{
+"i": 38,
+"en": "Home is where the Fungal Heart is.  Allows you to regrow yourself from the fungus at your Home Site, instead of the Nevergrave."
+},
+{
+"i": 39,
+"en": "Pave this tile with cobblestones to speed travel.  Movement Cost 40."
+},
+{
+"i": 40,
+"en": "Directs your golem legion, allowing them to clear scouted Death Quest Dungeons for you."
+},
+{
+"i": 41,
+"en": "Pave this tile with gravel to speed travel.  Movement Cost 60."
+},
+{
+"i": 42,
+"en": "A sacred space for reflection and worship, built with care and devotion ."
+},
+{
+"i": 43,
+"en": "Only consequences occur here."
+},
+{
+"i": 44,
+"en": "Fold objects into smaller statements about themselves."
+},
+{
+"i": 45,
+"en": "Pave this tile with Planck length segments to enable near-instant travel. Movement Cost 1."
+},
+{
+"i": 46,
+"en": "That would hardly be an Authentic way to kill."
+},
+{
+"i": 47,
+"en": "The guards eye you up. No papers? No entry, unless you grease a palm."
+},
+{
+"i": 48,
+"en": "Not available yet."
+},
+{
+"i": 49,
+"en": "Select to browse shops and services."
+},
+{
+"i": 50,
+"en": "Not accessible yet."
+},
+{
+"i": 51,
+"en": "When the opponent Invokes, counter that Invoke."
+},
+{
+"i": 52,
+"en": "Battle has ended."
+},
+{
+"i": 53,
+"en": "Main hand action already used this turn."
+},
+{
+"i": 54,
+"en": "This card requires a Sacrifice. Choose Manifest with Sacrifice."
+},
+{
+"i": 55,
+"en": "Choose a friendly Resonance to Sacrifice. Save 1 Trauma and trigger its Sacrifice effect (except Echoes)."
+},
+{
+"i": 56,
+"en": "Manifest this Assault using Threshold's bonus. Your normal hand action remains available."
+},
+{
+"i": 57,
+"en": "This card requires a prepared Sacrifice."
+},
+{
+"i": 58,
+"en": "Already Set a Trap this turn."
+},
+{
+"i": 59,
+"en": "This Resonance has already acted this round."
+},
+{
+"i": 60,
+"en": "Newly Manifested Resonances must wait until next round."
+},
+{
+"i": 61,
+"en": "Echoes cannot Focus, Guard, or create another Echo."
+},
+{
+"i": 62,
+"en": "Main hand action already used; you cannot Manifest again this turn."
+},
+{
+"i": 63,
+"en": "Spend this Resonance's action to Guard and gain 1 Shield. Guards can intercept enemy Strikes."
+},
+{
+"i": 64,
+"en": "Spend this Resonance's action to remove 1 harmful stack (Wound first, then Dread, then Fracture)."
+},
+{
+"i": 65,
+"en": "This Resonance has no harmful status stacks."
+},
+{
+"i": 66,
+"en": "Echoes do not trigger Sacrifice effects."
+},
+{
+"i": 67,
+"en": "Select an action or tap ? to learn more."
+},
+{
+"i": 68,
+"en": "This capture is no longer available to Release."
+},
+{
+"i": 69,
+"en": "Could not Release this Resonance. It remains in your collection."
+},
+{
+"i": 70,
+"en": "Maximum Repress roll!"
+},
+{
+"i": 71,
+"en": "This capture is no longer in your collection."
+},
+{
+"i": 72,
+"en": "Cannot use Plancks while time is stopped."
+},
+{
+"i": 73,
+"en": "Currently catching up."
+},
+{
+"i": 74,
+"en": "Socket medals into your uniform."
+},
+{
+"i": 75,
+"en": "For the first time, the room does not answer."
+},
+{
+"i": 76,
+"en": "Nothing selected. You will enter the next timeline without adding new gear to the Vault."
+},
+{
+"i": 77,
+"en": "When this life ends, access to your inheritance returns. The Sixth Gate stays open permanently."
+},
+{
+"i": 78,
+"en": "The Church remains, and with it, all of your enemies. The Event may or may not have still happened."
+},
+{
+"i": 79,
+"en": "Starting this run permanently opens the Third Gate. The only way out of this life is A Way Out."
+},
+{
+"i": 80,
+"en": "Couldn't create a backup, so the run didn't start."
+},
+{
+"i": 81,
+"en": "Hopefully you exported a backup!"
+},
+{
+"i": 82,
+"en": "Continue: Ultimate not locked, are you sure you don't want to lock it?"
+},
+{
+"i": 83,
+"en": "Select at least one golem type to auto-balance."
+},
+{
+"i": 84,
+"en": "Choose a mission target for your Officer."
+},
+{
+"i": 85,
+"en": "All tiles in this barrier ring are already cleansed."
+},
+{
+"i": 86,
+"en": "You have no combat golems in your hoard yet."
+},
+{
+"i": 87,
+"en": "Black Hole Sun must still be equipped."
+},
+{
+"i": 88,
+"en": "Each turn you may Manifest one additional Assault Resonance (normal Trauma cost)."
+},
+{
+"i": 89,
+"en": "Strikes blocked by your non-Echo Bulwarks cannot overflow into Resolve or trigger Breach."
+},
+{
+"i": 90,
+"en": "Then the opponent loses Resolve equal to the total Dread on their non-Echo Resonances."
+},
+{
+"i": 91,
+"en": "Resonance battlefield. Click any card to inspect its art, stats, and available actions."
+},
+{
+"i": 92,
+"en": "Resolve Location upkeep first."
+},
+{
+"i": 93,
+"en": "Already Established a Location this turn."
+},
+{
+"i": 94,
+"en": "Not enough Trauma."
+},
+{
+"i": 95,
+"en": "Participating Resonances gained two levels."
+},
+{
+"i": 96,
+"en": "Participating Resonances gained five levels."
+},
+{
+"i": 97,
+"en": "No cards collected yet. Capture Resonances or win a Location to start your collection."
+},
+{
+"i": 98,
+"en": "Status values appear on Resonances during battle. Harmful afflictions cap at 20 stacks; protective effects can build higher."
+},
+{
+"i": 99,
+"en": "Click a hand card, then choose Set Trap. Setting a Trap is free and does not use Repress, your main action, or a Resonance action."
+},
+{
+"i": 100,
+"en": "Pay its Manifest cost to put it on your field as a Resonance."
+},
+{
+"i": 101,
+"en": "Pay its Invoke cost and discard it to use its effect right away."
+},
+{
+"i": 102,
+"en": "Start Guarding and gain 1 Shield. Guarding Resonances block enemy Strikes."
+},
+{
+"i": 103,
+"en": "Every Resonance that blocked deals its Power back to the attacker, all together."
+},
+{
+"i": 104,
+"en": "Each side can have one active Location. You can Establish once per turn."
+},
+{
+"i": 105,
+"en": "A Location is free on the turn you Establish it."
+},
+{
+"i": 106,
+"en": "Build a field, create Echoes, and break the enemy Resolve."
+},
+{
+"i": 107,
+"en": "Opponents are matched to the strength of this equipped deck. Pick how far above or below your rating the search may reach."
+},
+{
+"i": 108,
+"en": "Every distinct Resonance in the equipped deck gains the listed levels, even if it was not drawn. Duplicate copies do not stack."
+},
+{
+"i": 109,
+"en": "Can't teleport from inside a dungeon."
+},
+{
+"i": 110,
+"en": "Piercing, explosive, and spread-fire behavior."
+},
+{
+"i": 111,
+"en": "Reticle control and lock forgiveness."
+},
+{
+"i": 112,
+"en": "Longer runs before the signal collapses."
+},
+{
+"i": 113,
+"en": "More shards from each finished breach."
+},
+{
+"i": 114,
+"en": "Late apparatus mutations with larger consequences."
+},
+{
+"i": 115,
+"en": "Disable this upgrade without refunding it. Requirements and purchased levels stay intact."
+},
+{
+"i": 116,
+"en": "Dismantle the current upgrade network and convert this cycle's best depth into permanent power. Deeper recalibrations grant more power."
+},
+{
+"i": 117,
+"en": "Spend shards recovered from breaches. Drag the map, then tap an upgrade node to inspect or purchase it."
+},
+{
+"i": 118,
+"en": "Raise this town to 500,000 golems. It will repay you in Length."
+},
+{
+"i": 119,
+"en": "Vaulted gear stats disabled."
+},
+{
+"i": 120,
+"en": "Vaulted gear stats enabled."
+},
+{
+"i": 121,
+"en": "XP gain disabled."
+},
+{
+"i": 122,
+"en": "XP gain enabled."
+},
+{
+"i": 123,
+"en": "AP gain disabled."
+},
+{
+"i": 124,
+"en": "AP gain enabled."
+},
+{
+"i": 125,
+"en": "There is no Lurker to confront here."
+},
+{
+"i": 126,
+"en": "Cleanse this tile before confronting its Lurker."
+},
+{
+"i": 127,
+"en": "This tile's Lurker has already been defeated."
+},
+{
+"i": 128,
+"en": "That Lurker could not be found."
+}
+]

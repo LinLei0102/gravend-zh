@@ -1,0 +1,52 @@
+id: paladinRegaliaCache
+name: Paladin Regalia Cache
+description: >
+  A radiant chest sealed with sanctified wax. It hums with lawful smugness.
+   [Loot Possible: Stone [50-200], Coal [25-500], Oak Wood [25-100], Ear Plugs or Paladin Regalia pieces (Odds ~1/100)]
+category: loot
+basePrice: 0
+use:
+  - action: rollLoot
+    rolls: 1
+    dryProtection: true
+    maxRerollsPerPick: 20
+    banner: ":sparkles: Holy light bursts from the chest!"
+    table:
+      - kind: item
+        id: stone
+        weight: 165
+        qty: { min: 50, max: 200 }
+
+      - kind: item
+        id: coal
+        weight: 165
+        qty: { min: 25, max: 500 }
+
+      - kind: item
+        id: oakWood
+        weight: 165
+        qty: { min: 25, max: 100 }
+
+      - kind: gear
+        id: paladinRegaliaHelm
+        weight: 1
+
+      - kind: gear
+        id: paladinRegaliaArmor
+        weight: 1
+
+      - kind: gear
+        id: paladinRegaliaGreaves
+        weight: 1
+
+      - kind: gear
+        id: paladinRegaliaCharm
+        weight: 1
+
+      - kind: gear
+        id: paladinRegaliaShield
+        weight: 1
+
+      - kind: gear
+        id: earPlugs
+        weight: 1

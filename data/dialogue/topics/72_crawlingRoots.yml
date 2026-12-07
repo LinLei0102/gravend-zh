@@ -1,0 +1,79 @@
+topics:
+  - id: questOffer:crawlingRoots
+    label: I have a job for you
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 0
+              y: 1
+          - name: questCompleted
+            args:
+              id: slimeBallHunt
+              type: side
+          - name: questNotActive
+            args:
+              id: crawlingRoots
+              type: side
+          - name: questNotCompleted
+            args:
+              id: crawlingRoots
+              type: side
+  - id: quest:crawlingRoots
+    label: Defeat the Walking Roots
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 0
+              y: 1
+          - name: questActive
+            args:
+              id: crawlingRoots
+              type: side
+          - name: lurkerNotDefeated
+            args:
+              id: roots
+  - id: questTurnIn:crawlingRoots
+    label: Defeat the Walking Roots
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 0
+              y: 1
+          - name: questActive
+            args:
+              id: crawlingRoots
+              type: side
+          - name: questNotCompleted
+            args:
+              id: crawlingRoots
+              type: side
+          - name: lurkerDefeated
+            args:
+              id: roots
+  - id: questComplete:crawlingRoots
+    label: Defeat the Walking Roots
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args:
+              x: 0
+              y: 1
+          - name: questCompleted
+            args:
+              id: crawlingRoots
+              type: side

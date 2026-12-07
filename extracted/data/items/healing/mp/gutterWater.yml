@@ -1,0 +1,9 @@
+id: gutterWater
+name: Gutter Water
+description: "You know, drinking this won't make your life feel any better.  Restores 50% MP"
+category: consumable
+basePrice: 50000
+
+use:
+  - action: restoreMPPercent
+    percent: 50

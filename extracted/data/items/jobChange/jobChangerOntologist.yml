@@ -1,0 +1,11 @@
+id: jobChangerOntologist
+name: Ontologist's Mind
+description: A memory that reminds you to be an Ontologist.
+category: consumable
+basePrice: 0
+use:
+  - action: switchJob
+    job: Ontologist
+    requireUnlocked: false
+    message: "You become an Ontologist."
+    lockedMessage: "You don't yet understand the sigil's meaning."

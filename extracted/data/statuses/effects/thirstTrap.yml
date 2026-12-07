@@ -1,0 +1,23 @@
+id: thirstTrap
+label: Thirst Trap
+description: >
+  You are so thirsty, which is odd as you've never felt thirst before. You take 200 damage per second until you leave the area.
+duration: 0
+isPositive: false
+icon: ":thirstTrap:"
+isPersistent: true
+
+onApply:
+  - action: log
+    text: "You feel an overwhelming thirst, unlike anything you've experienced before."
+
+onTick:
+  - action: adjustResources
+    deltas:
+      currentHP: -200
+  - action: log
+    text: ":thirstTrap: Your throat burns with thirst. -200 HP"
+
+onExpire:
+  - action: log
+    text: ":thirstTrap: The overwhelming thirst subsides, and you feel relief."

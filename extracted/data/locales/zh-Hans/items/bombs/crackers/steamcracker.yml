@@ -1,0 +1,18 @@
+id: steamcracker
+name: 蒸汽爆竹
+description: '一枚装满净水的爆竹。它会爆发出灼热的蒸汽。
+
+  造成 5 点基础伤害。每点魔法额外增加 15 点伤害。
+
+  正常情况下的最大伤害为 5M。
+
+  灼烧敌人，持续 5 秒。
+
+  以蒸汽帷幕遮蔽自身，持续 10 秒。
+
+  仅限化学家使用。'
+use:
+- message: 🌫️🧨 蒸汽爆竹嘶啸，造成 {damageCompact} 点伤害。
+  killMessage: :burn:🧨 蒸汽爆竹炸裂。{enemyName} 消失在灼热的雾气之中。（{damageCompact} 伤害）
+- message: ':burn: 灼热蒸汽灼烧着敌人。'
+- message: 🌫️ 灼热蒸汽在你周围翻腾。

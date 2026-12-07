@@ -1,0 +1,15 @@
+id: gryphonTreat
+name: Gryphon Treat
+tags:
+  - petTreat
+description: >
+  Fish and Chips, wrapped in the weather section of the newspaper.  Reduces Storm Gull Gryphon cooldown by 15 minutes.
+category: consumable
+basePrice: 0
+use:
+  - action: petCooldown
+    petId: gryphon
+    mode: reduce
+    reduceByTicks: 9000
+    message: "Wind stirs. The gryphon circles impatiently."
+    failMessage: "They’re already ready."

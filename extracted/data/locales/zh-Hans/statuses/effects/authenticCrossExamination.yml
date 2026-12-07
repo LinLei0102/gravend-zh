@@ -1,0 +1,5 @@
+id: authenticCrossExamination
+label: 交叉质询
+description: 你一半的行动会转而针对你自己，但真相当然会让你自由。
+onBeforeAction:
+- null

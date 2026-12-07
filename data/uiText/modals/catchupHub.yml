@@ -1,0 +1,46 @@
+header:
+  eyebrow: "Offline Summary"
+  title: "While You Were Away"
+
+summary:
+  awayFor: "You were away for {duration}"
+  tickDetail: "({ticks} ticks, capped at {tickCap} ticks)."
+
+stats:
+  resonance: "Resonance"
+  kills: "Kills"
+  xp: "XP"
+  ap: "AP"
+
+sections:
+  newResonanceSingular: "New Resonance"
+  newResonancePlural: "New Resonances"
+  golems: "Golems"
+  blankGolems: "Blank golems"
+  workerStash: "Worker stash"
+  items: "Items"
+
+labels:
+  typesPrefix: "Types:"
+
+actions:
+  close: "Close"
+  acknowledge: "Nice!"
+
+duration:
+  hours: "{count}h"
+  minutes: "{count}m"
+  seconds: "{count}s"
+  zero: "0s"
+
+accessibility:
+  ticks: "Ticks"
+  tickCap: "Tick cap"
+  resonancesCaptured: "Resonances captured"
+  killsGained: "Kills gained"
+  xpGained: "XP gained"
+  apGained: "AP gained"
+  blanksGained: "Blanks gained"
+  stashItemTypes: "Stash item types"
+  itemTypes: "Item types"
+  quantity: "Quantity"

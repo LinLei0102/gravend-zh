@@ -1,0 +1,8 @@
+id: crackedFlask
+name: Cracked Flask
+heartWeight: 99
+slot: shield
+description: A flask containing a volatile, magical liquid. It spills flames that damage enemies over time.
+
+grantsStatuses:
+  - crackedFire

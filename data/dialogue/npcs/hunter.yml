@@ -1,0 +1,743 @@
+npcId: hunter
+entries:
+  - topicId: quest:slimeHunt
+    text: |
+      "Those slimes are getting bold."
+
+      "Bring me 10 slime balls, you'll be doing us all a favor."
+
+      "And I might have a reward for you to help with the wraiths."
+    acceptButtonText: "Accept Quest"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questNotActive
+            args:
+              id: slimeBallHunt
+              type: side
+          - name: questNotCompleted
+            args:
+              id: slimeBallHunt
+              type: side
+    effect:
+      - name: addQuest
+        args:
+          id: slimeBallHunt
+      - name: addStepLog
+        args:
+          msg: "Accepted quest: Slime Hunt"
+      - name: unlockHuntMode
+
+  - topicId: quest:slimeHunt
+    text: |
+      "You’ve done your part." 
+
+      "Town’s a little safer now."
+    condition:
+      name: questCompleted
+      args:
+        id: slimeBallHunt
+        type: side
+
+  - topicId: quest:slimeHunt
+    text: |
+      "Back already?" 
+
+      "Let’s see… yep, that’s 10 slime balls." 
+
+      "Good work."
+    acceptButtonText: "Turn In Items"
+    condition:
+      name: inventoryAtLeast
+      args:
+        item: slimeBall
+        count: 10
+    effect:
+      - name: consumeItem
+        args:
+          item: slimeBall
+          count: 10
+      - name: completeQuest
+        args:
+          id: slimeBallHunt
+
+  - topicId: quest:slimeHunt
+    text: |
+      "Still working on it?" 
+
+      "Slimes won't run off on their own."
+    condition:
+      name: inventoryLessThan
+      args:
+        item: slimeBall
+        count: 10
+
+  - topicId: background
+    text: |
+      "I’ve been hunting in these parts longer than most of the slimes have been slimes."
+
+  - topicId: rumors
+    text: |
+      "Heard some chemist’s figured out how to turn slime and dirty water into gold." 
+
+      "Don’t ask how."
+
+  - topicId: lore:lurkers
+    text: |
+      "The old beasts don’t just guard their dens, they judge you by which you you happen to be at the moment."
+
+      "Come with purpose to the forest, or wander there."  
+
+      "The lake listens, and you might spend a lot of time fishing there, but you might also be the kind to spend a lot of time drinking swamp sludge."  
+
+      "I don't judge."  
+
+      "Some people are a lot like ghosts, you know."  
+
+      "Sometimes all I need to clear the ghosts is a good meal."
+  - topicId: corpseFlies
+    text: |
+      "I can't tell you much about the Corpse Flies."
+
+      "They make corpses, I've heard that the Mushrooms know how to ward them off."
+
+      "If I knew, I would have done it myself, but those fields to the north are crawling with them."
+
+  - topicId: tentacles
+    text: |
+      "You’ve done your part. Eight arms, eight proofs."
+      "The river’s quieter now."
+
+      "Keep your charm close, things like that remember blood."
+    condition:
+      name: questCompleted
+      args:
+        id: tentacleHunt
+        type: side
+
+  - topicId: tentacles
+    text: |
+      "Well I'll be. You wrestled one of those river limbs off the beast."
+
+      "Think you can bring me eight of them? I've got a trophy that belongs with someone who earns it."
+    acceptButtonText: "Accept Quest"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: inventoryAtLeast
+            args: { item: tentacle, count: 1 }
+          - name: questNotActive
+            args: { id: tentacleHunt, type: side }
+          - name: questNotCompleted
+            args: { id: tentacleHunt, type: side }
+    effect:
+      - name: addQuest
+        args: { id: tentacleHunt }
+      - name: addStepLog
+        args: { msg: "Accepted quest: Eight Arms" }
+
+  - topicId: tentacles
+    text: |
+      "Eight slimy arms. Disgusting, and impressive."
+
+      "This belongs to you, and you keep those and cook em up for a meal, you’ll have my respect for a long time."
+    acceptButtonText: "Turn In Tentacles"
+    condition:
+      name: inventoryAtLeast
+      args: { item: tentacle, count: 8 }
+    effect:
+      - name: completeQuest
+        args: { id: tentacleHunt }
+      - name: addStepLog
+        args: { msg: "Turned in 8 Tentacles to the Hunter." }
+
+  - topicId: tentacles
+    text: |
+      "Keep at it. Those limbs don’t come quiet. Bring me eight in total.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: tentacleHunt, type: side }
+          - name: inventoryLessThan
+            args: { item: tentacle, count: 8 }
+
+  - topicId: tentacles
+    text: |
+      "You’ve proved your mettle. If more arms show up, don’t be shy about cutting them down."
+    condition:
+      name: questCompleted
+      args: { id: tentacleHunt, type: side }
+
+  - topicId: bounty:slimePit5
+    text: |
+      "You've proven yourself against those slimes."
+
+      "There's a bounty hunter in Mist who pays well for folks who can handle the Death Quests."
+
+      "Talk to them if you're interested."
+    condition:
+      name: deathQuestClearsAtLeast
+      args:
+        id: slimePit
+        clears: 5
+
+  - topicId: realRabbitDiscussion
+    text: |
+      "You know, I've heard rumors about things like this before."
+
+      "Things that are quite what they seem."
+
+      "It's beyond me and my abilities as a hunter, but maybe if you made it to the Silver City."
+
+      "The Silver City?  It's far to the Northeast."
+
+      "Allegedly, there are people there who understand everything."
+
+  - topicId: patienceRewards
+    text: |
+      The old Hunter nods slowly as you present the Patience from the West.
+
+      "Beautiful trophy," he says.
+
+      "You've come a long way from hunting slimes."
+
+      He shuffles through a small pile of gear beside him that you never noticed before.
+
+      "I have some old junk here from when I used to hunt, take your pick."
+
+      He gestures to three items laid out on a cloth.
+
+      "Only one though, I couldn't stand to part with more than that for sentimental reasons."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: inventoryAtLeast
+            args: { item: patience, count: 1 }
+          - name: flagFalse
+            args: { id: hunter.patienceRewards.rewardClaimed }
+    choices:
+      - label: "Take the Cloak"
+        effect:
+          - name: removeItem
+            args: { item: patience, count: 1 }
+          - name: giveGear
+            args: { gearId: huntersCloak }
+          - name: setFlag
+            args: { id: hunter.patienceRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You traded Patience to the hunter for a cloak." }
+          - name: closeDialogue
+
+      - label: "Take the Hunter's Hat"
+        effect:
+          - name: removeItem
+            args: { item: patience, count: 1 }
+          - name: giveGear
+            args: { gearId: huntersHat }
+          - name: setFlag
+            args: { id: hunter.patienceRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You traded Patience to the hunter for a hat." }
+          - name: closeDialogue
+
+      - label: "Take the Boots"
+        effect:
+          - name: removeItem
+            args: { item: patience, count: 1 }
+          - name: giveGear
+            args: { gearId: huntersBoots }
+          - name: setFlag
+            args: { id: hunter.patienceRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You traded Patience to the hunter for a pair of boots." }
+          - name: closeDialogue
+
+  - topicId: patienceRewards
+    text: |
+      "We already made that trade."
+
+      He doesn’t look up.
+
+      "Try the woods instead of my patience."
+    condition:
+      name: flagTrue
+      args: { id: hunter.patienceRewards.rewardClaimed }
+
+  - topicId: questOffer:biggerFungalFishHunt
+    text: |
+      "You smell like fungal lake water."
+
+      "And dead fish."
+
+      "Let me guess. The big one?"
+
+      "I had this whole speech prepared about respecting the fish."
+
+      "I hope you did it the sporting way, as an Angler."
+
+      "Here, take this harpoon. It’s not much, but it’s all I have that’s worthy of the deed."
+    acceptButtonText: "Take the Harpoon"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: jobUnlocked
+            args: { job: Angler }
+          - name: lurkerDefeated
+            args: { id: biggerFungalFishEnemy }
+          - name: questNotActive
+            args: { id: biggerFungalFishHunt, type: side }
+          - name: questNotCompleted
+            args: { id: biggerFungalFishHunt, type: side }
+    effect:
+      - name: addQuest
+        args: { id: biggerFungalFishHunt, suppressModal: true }
+      - name: revealQuestStage
+        args: { id: biggerFungalFishHunt, stageId: defeatBiggerFungalFish }
+      - name: completeQuestStage
+        args: { id: biggerFungalFishHunt, stageId: defeatBiggerFungalFish }
+      - name: revealQuestStage
+        args: { id: biggerFungalFishHunt, stageId: returnToHunter }
+      - name: completeQuestStage
+        args: { id: biggerFungalFishHunt, stageId: returnToHunter }
+      - name: giveGear
+        args: { gearId: harpoon }
+      - name: completeQuest
+        args: { id: biggerFungalFishHunt }
+      - name: addStepLog
+        args:
+          msg: "The Hunter rewarded you with a Harpoon for killing the Bigger Fungal Fish."
+
+  - topicId: questOffer:biggerFungalFishHunt
+    text: |
+      "Fishing is a lot different than hunting, but there are still big things in the water that need taking care of."
+
+      "Seems like you might have remembered that, so I’ve got a job for you if you’re interested."
+
+      "There’s something big in the fungal lake."
+
+      "Now, you could kill it any old way, but to respect the fish as though he were your brother, you'd kill it as an Angler."
+    acceptButtonText: "I’ll hunt it."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: jobUnlocked
+            args: { job: Angler }
+          - name: questNotActive
+            args: { id: biggerFungalFishHunt, type: side }
+          - name: questNotCompleted
+            args: { id: biggerFungalFishHunt, type: side }
+          - name: lurkerNotDefeated
+            args: { id: biggerFungalFishEnemy }
+    effect:
+      - name: addQuest
+        args: { id: biggerFungalFishHunt }
+      - name: revealQuestStage
+        args: { id: biggerFungalFishHunt, stageId: defeatBiggerFungalFish }
+      - name: addStepLog
+        args:
+          msg: "The Hunter asked you to kill the Bigger Fungal Fish."
+
+  - topicId: quest:biggerFungalFishHunt
+    text: |
+      "Still alive?"
+
+      "Then the Fish is too."
+
+      "It’s in the fungal lake, near Spore, where the MycoFolk are. You can find it lurking around there."
+
+      "Use Angler if you’ve got respect for the fish, but I’m sure you can find your own way if you don’t."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: biggerFungalFishHunt, type: side }
+          - name: lurkerNotDefeated
+            args: { id: biggerFungalFishEnemy }
+
+  - topicId: questTurnIn:biggerFungalFishHunt
+    text: |
+      "I can tell by the smell that you’ve done it."
+
+      "Good work."
+
+      "Take this harpoon. Seems fitting."
+    acceptButtonText: "Take the Harpoon"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: biggerFungalFishHunt, type: side }
+          - name: questNotCompleted
+            args: { id: biggerFungalFishHunt, type: side }
+          - name: lurkerDefeated
+            args: { id: biggerFungalFishEnemy }
+    effect:
+      - name: completeQuestStage
+        args: { id: biggerFungalFishHunt, stageId: defeatBiggerFungalFish }
+      - name: revealQuestStage
+        args: { id: biggerFungalFishHunt, stageId: returnToHunter }
+      - name: completeQuestStage
+        args: { id: biggerFungalFishHunt, stageId: returnToHunter }
+      - name: giveGear
+        args: { gearId: harpoon }
+      - name: completeQuest
+        args: { id: biggerFungalFishHunt }
+      - name: addStepLog
+        args:
+          msg: "The Hunter rewarded you with a Harpoon for killing the Bigger Fungal Fish."
+
+  - topicId: questComplete:biggerFungalFishHunt
+    text: |
+      "Bigger fish are funny things."
+
+      "There is ALWAYS a bigger fish."
+
+      "Try not to find that out too quickly."
+    condition:
+      name: questCompleted
+      args: { id: biggerFungalFishHunt, type: side }
+
+  - topicId: questOffer:crawlingRoots
+    text: '"You already killed the Walking Roots?  You might be going places.  I have something for you."'
+    acceptButtonText: Complete Quest
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args:
+              id: slimeBallHunt
+              type: side
+          - name: questNotActive
+            args:
+              id: crawlingRoots
+              type: side
+          - name: questNotCompleted
+            args:
+              id: crawlingRoots
+              type: side
+          - name: lurkerDefeated
+            args:
+              id: roots
+    effect:
+      - name: addQuest
+        args:
+          id: crawlingRoots
+          suppressModal: true
+      - name: revealQuestStage
+        args:
+          id: crawlingRoots
+          stageId: completeObjective
+      - name: completeQuestStage
+        args:
+          id: crawlingRoots
+          stageId: completeObjective
+      - name: revealQuestStage
+        args:
+          id: crawlingRoots
+          stageId: returnToGiver
+      - name: completeQuestStage
+        args:
+          id: crawlingRoots
+          stageId: returnToGiver
+      - name: completeQuest
+        args:
+          id: crawlingRoots
+      - name: closeDialogue
+  - topicId: questOffer:crawlingRoots
+    text: >-
+      "There's a nasty tree thing just south of here, you might have seen it."
+
+
+      "But I doubt it, lurkers are often hard to find, you need to draw them out by making them feel safe and secure."
+
+
+      "Then I think you'll know what to do.  Just south of here, it'd make the town a lot safer."
+    acceptButtonText: Accept Quest
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args:
+              id: slimeBallHunt
+              type: side
+          - name: questNotActive
+            args:
+              id: crawlingRoots
+              type: side
+          - name: questNotCompleted
+            args:
+              id: crawlingRoots
+              type: side
+          - name: lurkerNotDefeated
+            args:
+              id: roots
+    effect:
+      - name: addQuest
+        args:
+          id: crawlingRoots
+      - name: revealQuestStage
+        args:
+          id: crawlingRoots
+          stageId: completeObjective
+      - name: closeDialogue
+  - topicId: quest:crawlingRoots
+    text: >-
+      "Just south of here, there's something crawling beneath the surface.  You might have to kill ALL the slimes first to find it though."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: crawlingRoots
+              type: side
+          - name: lurkerNotDefeated
+            args:
+              id: roots
+  - topicId: questTurnIn:crawlingRoots
+    text: >-
+      "I knew you had the right stuff, you're a good person.  Don't stray from that path.  Sometimes killing needs to be done, but it's never right."
+    acceptButtonText: Take the Wooden Sword
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: crawlingRoots
+              type: side
+          - name: questNotCompleted
+            args:
+              id: crawlingRoots
+              type: side
+          - name: lurkerDefeated
+            args:
+              id: roots
+    effect:
+      - name: completeQuestStage
+        args:
+          id: crawlingRoots
+          stageId: completeObjective
+      - name: revealQuestStage
+        args:
+          id: crawlingRoots
+          stageId: returnToGiver
+      - name: completeQuestStage
+        args:
+          id: crawlingRoots
+          stageId: returnToGiver
+      - name: completeQuest
+        args:
+          id: crawlingRoots
+      - name: closeDialogue
+  - topicId: questComplete:crawlingRoots
+    text: '"Keep fighting the good fights."'
+    condition:
+      name: questCompleted
+      args:
+        id: crawlingRoots
+        type: side
+
+  - topicId: questOffer:coldCompany
+    text: |-
+      "I was going to ask you about that crab thing that was lurking in the Blighted Expanse." 
+
+      "But you already dealt with it." 
+
+      "I hope you learned to cook something special."
+
+      "Seems like the sort of thing a Chef would've taken an interest in."
+
+      "Either way, remember the importance of good food. Take this blueprint."
+    acceptButtonText: Take the Mess Hall Blueprint
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args:
+              id: crawlingRoots
+              type: side
+          - name: questNotActive
+            args:
+              id: coldCompany
+              type: side
+          - name: questNotCompleted
+            args:
+              id: coldCompany
+              type: side
+          - name: lurkerDefeated
+            args:
+              id: phantom
+    effect:
+      - name: addQuest
+        args:
+          id: coldCompany
+          suppressModal: true
+      - name: revealQuestStage
+        args:
+          id: coldCompany
+          stageId: completeObjective
+      - name: completeQuestStage
+        args:
+          id: coldCompany
+          stageId: completeObjective
+      - name: revealQuestStage
+        args:
+          id: coldCompany
+          stageId: returnToGiver
+      - name: completeQuestStage
+        args:
+          id: coldCompany
+          stageId: returnToGiver
+      - name: setFlag
+        args:
+          id: construction.messHall.unlocked
+          value: true
+      - name: completeQuest
+        args:
+          id: coldCompany
+      - name: closeDialogue
+  - topicId: questOffer:coldCompany
+    text: >-
+      "There's a ghost crab thing wandering a little too close to town here." 
+
+
+      "Not close enough that Maeve cares yet." 
+
+
+      "These days, Maeve doesn't care about much."
+
+
+      "Not my business, but someone needs to care." 
+
+
+      "Go find it and deal with it." 
+
+
+      "Bring that ward I gave you. Some things don't respect ordinary violence as much as they ought." 
+
+
+      "You might want to think about what kind of person you are when you do it." 
+
+
+      "A thief knows what the dead forgot to put down." 
+
+
+      "And a good cook can make a meal out of nearly anything."
+    acceptButtonText: Accept Quest
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args:
+              id: crawlingRoots
+              type: side
+          - name: questNotActive
+            args:
+              id: coldCompany
+              type: side
+          - name: questNotCompleted
+            args:
+              id: coldCompany
+              type: side
+          - name: lurkerNotDefeated
+            args:
+              id: phantom
+    effect:
+      - name: addQuest
+        args:
+          id: coldCompany
+      - name: revealQuestStage
+        args:
+          id: coldCompany
+          stageId: completeObjective
+      - name: closeDialogue
+  - topicId: quest:coldCompany
+    text: |-
+      "Still seeing ghosts?" 
+
+      "The Phantom's out there somewhere." 
+
+      "Keep the ward close." 
+
+      "And remember, sometimes the way you kill a thing matters more than killing it."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: coldCompany
+              type: side
+          - name: lurkerNotDefeated
+            args:
+              id: phantom
+  - topicId: questTurnIn:coldCompany
+    text: |-
+      "You look a little less haunted than before." 
+
+      "I hope you learned something from that.  Maybe a recipe." 
+
+      "Food is important, but having somewhere to share it is important too."
+
+      "Take this Blueprint.  In case you ever have anyone to share meals with."
+    acceptButtonText: Take the Mess Hall Blueprint
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: coldCompany
+              type: side
+          - name: questNotCompleted
+            args:
+              id: coldCompany
+              type: side
+          - name: lurkerDefeated
+            args:
+              id: phantom
+    effect:
+      - name: completeQuestStage
+        args:
+          id: coldCompany
+          stageId: completeObjective
+      - name: revealQuestStage
+        args:
+          id: coldCompany
+          stageId: returnToGiver
+      - name: completeQuestStage
+        args:
+          id: coldCompany
+          stageId: returnToGiver
+      - name: setFlag
+        args:
+          id: construction.messHall.unlocked
+          value: true
+      - name: completeQuest
+        args:
+          id: coldCompany
+      - name: closeDialogue
+  - topicId: questComplete:coldCompany
+    text: |-
+      "Ghosts are easier to deal with once they're gone." 
+
+      "People aren't."
+    condition:
+      name: questCompleted
+      args:
+        id: coldCompany
+        type: side

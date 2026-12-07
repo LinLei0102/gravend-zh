@@ -1,0 +1,9 @@
+id: strangerMallBomb
+name: 商场抹除券
+description: '一张你从未进行过的购买的收据。总额显示：一切。
+
+  这将摧毁商场。'
+use:
+- wrongPlaceMessage: '纸张依然空白。也许这只在商场力量最强的地方才有效。 '
+  message: 商场无声地呼出一口气，然后向内塌陷……
+- message: 你知道吧，他原本应该给那东西装个计时器的。

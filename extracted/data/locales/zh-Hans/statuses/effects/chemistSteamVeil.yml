@@ -1,0 +1,7 @@
+id: chemistSteamVeil
+onExpire:
+- text: 蒸汽帷幕消散了。
+label: 蒸汽帷幕
+onApply:
+- text: 一片嘶嘶作响的蒸汽帷幕笼罩了你。
+description: 一股蒸汽遮蔽了你，大幅提升你闪避敌人攻击的几率。仅限化学家。

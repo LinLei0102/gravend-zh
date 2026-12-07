@@ -1,0 +1,24 @@
+id: frithsBlessing
+name: Frith's Blessing
+description: >
+  A strange bundle touched by warmth and old fear. Something in it was meant to help small things survive. [Loot Possible: Thousand-Enemy Ears, Thousand-Enemy Legs, Thousand-Enemy Tail]
+category: loot
+basePrice: 0
+use:
+  - action: rollLoot
+    rolls: 1
+    dryProtection: true
+    maxRerollsPerPick: 20
+    banner: "Warmth spills out of the bundle!"
+    table:
+      - kind: gear
+        id: thousandEnemyEars
+        weight: 1
+
+      - kind: gear
+        id: thousandEnemyLegs
+        weight: 1
+
+      - kind: gear
+        id: thousandEnemyTail
+        weight: 1

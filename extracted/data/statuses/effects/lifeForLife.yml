@@ -1,0 +1,17 @@
+id: lifeForLife
+label: Life for Life
+description: "Trees regrow instantly and chopping becomes nearly instant, but it drains your life."
+duration: 8
+isPositive: true
+icon: "🩸"
+
+tags:
+  - instantForestRegen
+  - rapidChopping
+  - invertHealing
+
+onTick:
+  - action: percentHpDamage
+    percent: 5
+  - action: percentCurrentHpDamage
+    percent: 25

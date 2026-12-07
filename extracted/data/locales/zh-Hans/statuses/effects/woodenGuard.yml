@@ -1,0 +1,9 @@
+id: woodenGuard
+label: 木卫架势
+description: 你的架势变快，敏捷 +100。
+onApply:
+- null
+- text: ':ironGuard: 你以铁一般的架势稳住自己。'
+onExpire:
+- null
+- text: ':ironGuard: 你放松了防备。'

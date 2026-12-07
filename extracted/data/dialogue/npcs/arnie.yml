@@ -1,0 +1,816 @@
+npcId: arnie
+entries:
+  - topicId: background
+    text: |
+      Arnie goes still when he sees you.
+
+      His eyes flick toward an empty space on the bench beside him.
+
+      "It was here," he says at last, voice rough.
+
+      His mandibles tighten.
+
+      "I turned away for one second."
+
+      His smile returns, but only in shape.
+
+      "You're probably just here for fuel rods or something, right? I can do that for you, not that it matters anymore."
+    condition:
+      name: flagTrue
+      args: { id: perk.secondHeart.cruelArnieClaimed }
+
+  - topicId: background
+    text: |
+      "Hi, I'm Arnie. Welcome to Kern!"
+
+  - topicId: steel:rumors
+    text: |
+      Arnie’s smile is friendly in a mechanical sort of way.
+
+      "Weapons are what we make here in Kern," he says, like it’s a simple fact.
+
+      The town feels eerily quiet.
+
+      "What we used to make," he adds, quieter, "for the war."
+
+      His antennae twitch toward the silent parts of town.
+
+      "We had an unlimited supply of steel and power before the barrier went down."
+
+      He exhales through his mandibles.
+
+      "The River Queen controls what steel is remembered."
+
+  - topicId: questOffer:steelWorksKern
+    text: |
+      Arnie’s smile doesn’t change.
+
+      "If you’ve already paid tribute to the River Queen," he says, "then you know where to aim your questions."
+
+      "Bring steel back into the world, and Kern will do the rest."
+    acceptButtonText: "Ask about steel"
+    effect:
+      - name: addQuest
+        args: { id: steelWorks }
+      - name: revealQuestStage
+        args: { id: steelWorks, stageId: speakToQueen }
+      - name: addStepLog
+        args:
+          msg: "Arnie told you steel is a matter of memory and tribute."
+      - name: closeDialogue
+
+  - topicId: quest:steelWorks
+    text: |
+      Arnie gestures toward shuttered workhouses.
+
+      "Steel first. Then we talk about the rest of the world remembering how to breathe."
+
+  - topicId: questTurnIn:steelWorksKern
+    text: |
+      Arnie listens without interrupting.
+
+      When you finish, he nods once.
+
+      "Steel," he says. "Good."
+
+      "But steel alone doesn’t make weapons."
+
+      He gestures toward the dead workhouses.
+
+      "We still need power."
+
+      His smile returns, thin as wire.
+
+      "Steel is only half the throat."
+    acceptButtonText: "Report back"
+    effect:
+      - name: completeQuestStage
+        args: { id: steelWorks, stageId: returnToTowns }
+      - name: completeQuest
+        args: { id: steelWorks }
+      - name: closeDialogue
+
+  - topicId: powerPlant:fuelRodsPlaceholder
+    text: |
+      Arnie squints at you like you’re an input he didn’t expect.
+
+      "Fuel rods?" he repeats, voice rough.
+
+      "Yes, I can make them for you, just bring me uranium."
+
+      His antennae twitch.
+
+      "The thing is though, if I’m going to do that for you, I need a favor first."
+
+      He shifts uncomfortably.
+
+      "I've been working on a letter to Amie in Kem.  I want her to understand why I can't always be... present."
+
+      "But I can't seem to get it right. Could you help me find someone to write it for me?"
+
+      "I've drafted something, but it's... rough."
+
+      He glances down, clearly embarrassed.
+
+      "If you can get that letter written and delivered, I'll make you those fuel rods."
+    acceptButtonText: "Take the draft letter"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: 5 }
+          - name: flagTrue
+            args: { id: construction.powerPlant.unlocked }
+          - name: questNotActive
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questNotCompleted
+            args: { id: powerPlantFuelRods, type: side }
+          - name: inventoryLessThan
+            args: { item: arnieLetter_draft, count: 1 }
+    effect:
+      - name: addQuest
+        args: { id: powerPlantFuelRods }
+      - name: revealQuestStage
+        args: { id: powerPlantFuelRods, stageId: getLetterWritten }
+      - name: giveItem
+        args: { item: arnieLetter_draft, count: 1 }
+      - name: addStepLog
+        args: { msg: "Arnie handed you a draft letter addressed to Amie." }
+      - name: closeDialogue
+
+  - topicId: powerPlant:returnReply_vow
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: powerPlantFuelRods.replyHandedIn.vow }
+          - name: inventoryAtLeast
+            args: { item: amieReplyLetter, count: 1 }
+
+    text: |
+      "Did she... understand?" Arnie’s voice is barely a rasp.
+
+      He stares at the envelope like it’s a live wire.
+
+      "Give it here."
+    acceptButtonText: "Hand him Amie’s reply"
+    effect:
+      - name: removeItem
+        args: { item: amieReplyLetter, count: 1 }
+
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.replyHandedIn.mall }
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.replyHandedIn.plain }
+      - name: setFlag
+        args: { id: powerPlantFuelRods.replyHandedIn.vow, value: true }
+
+      - name: addStepLog
+        args: { msg: "You handed Amie’s reply to Arnie." }
+  - topicId: powerPlant:returnReply_vow
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: powerPlantFuelRods.replyHandedIn.vow }
+
+          - name: questActive
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questStageNotComplete
+            args: { id: powerPlantFuelRods, stageId: returnReplyToArnie }
+
+    text: |
+      Arnie reads the reply like it’s a diagnosis.
+
+      His jaw tightens once.
+      Twice.
+
+      "She still believes in vows," he says, and it comes out quieter than he meant.
+
+      "Thank you, that's more than I could have hoped for."
+
+      His antennae twitch slightly, and they almost look like they're standing a bit taller.
+
+      "I'll make you those fuel rods."
+
+      He looks up at you, and there is a flicker of something new in his eyes.
+
+      "While we're at it... maybe we can find a way to make the world a little less broken, yeah?"
+
+      He points to a distant part of Kern, a warehouse with a faded sign.
+
+      "We don't get any orders for muskets anymore, if you have an army that needs equipping... they're yours for the taking."
+
+      He makes the sign of the Questioned God over his thorax.
+
+      "Of course, only those with faith in better days can wield them properly."
+    acceptButtonText: "Salute the Vow (Your Paladins will be armed with Muskets!)"
+    effect:
+      - name: setFlag
+        args: { id: powerPlantFuelRods.fuelRodCraftingUnlocked, value: true }
+
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.replyStyle.mall }
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.replyStyle.plain }
+      - name: setFlag
+        args: { id: powerPlantFuelRods.replyStyle.vow, value: true }
+
+      - name: setFlag
+        args: { id: powerPlantFuelRods.paladinMusketsUnlocked, value: true }
+
+      - name: completeQuestStage
+        args: { id: powerPlantFuelRods, stageId: returnReplyToArnie }
+      - name: completeQuest
+        args: { id: powerPlantFuelRods }
+
+      - name: addStepLog
+        args: { msg: "Unlocked: Fuel Rod Refinement (Arnie can now press uranium into fuel rods)." }
+      - name: closeDialogue
+      - name: grantPerk
+        args: { id: paladinMuskets }
+
+  - topicId: powerPlant:returnReply_mall
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: powerPlantFuelRods.replyHandedIn.mall }
+
+          - name: inventoryAtLeast
+            args: { item: amieReplyLetter, count: 1 }
+
+    text: |
+      "Did she respond?" Arnie asks, too quickly.
+
+      His eyes flick to the envelope, then away again.
+
+      "I don’t need poetry," he says. "I just need to know where I stand."
+
+      He holds out a hand, mechanical calm stretched thin.
+
+      "Let me see it."
+    acceptButtonText: "Hand him Amie’s reply"
+    effect:
+      - name: removeItem
+        args: { item: amieReplyLetter, count: 1 }
+
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.replyHandedIn.vow }
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.replyHandedIn.plain }
+      - name: setFlag
+        args: { id: powerPlantFuelRods.replyHandedIn.mall, value: true }
+
+      - name: addStepLog
+        args: { msg: "You handed Amie’s reply to Arnie." }
+  - topicId: powerPlant:returnReply_mall
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: powerPlantFuelRods.replyHandedIn.mall }
+
+          - name: questActive
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questStageNotComplete
+            args: { id: powerPlantFuelRods, stageId: returnReplyToArnie }
+
+    text: |
+      Arnie reads the reply once.
+
+      He lets the letter fall into a nearby tray without a word.
+
+      "Bring me uranium."
+
+      He reaches for something from beneath the counter, a straight razor, polished to a mirror shine.
+
+      "You should take this," he says, handing it to you. "I don't trust myself with it anymore."
+    acceptButtonText: "Sweet!  Free razor!"
+    effect:
+      - name: setFlag
+        args: { id: powerPlantFuelRods.fuelRodCraftingUnlocked, value: true }
+
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.replyStyle.vow }
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.replyStyle.plain }
+      - name: setFlag
+        args: { id: powerPlantFuelRods.replyStyle.mall, value: true }
+
+      - name: giveGear
+        args: { gearId: straightRazor }
+
+      - name: completeQuestStage
+        args: { id: powerPlantFuelRods, stageId: returnReplyToArnie }
+      - name: completeQuest
+        args: { id: powerPlantFuelRods }
+
+      - name: addStepLog
+        args: { msg: "Unlocked: Fuel Rod Refinement (Arnie can now press uranium into fuel rods)." }
+      - name: closeDialogue
+
+  - topicId: powerPlant:returnReply_plain
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: powerPlantFuelRods.replyHandedIn.plain }
+          - name: inventoryAtLeast
+            args: { item: amieReplyLetter, count: 1 }
+
+    text: |
+      Arnie doesn’t speak at first.
+
+      His eyes fix on the envelope like it might judge him back.
+
+      "So," he says finally, voice rough, "she wrote."
+
+      He extends his hand.
+
+      "Alright. Give it here."
+    acceptButtonText: "Hand him Amie’s reply"
+    effect:
+      - name: removeItem
+        args: { item: amieReplyLetter, count: 1 }
+
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.replyHandedIn.vow }
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.replyHandedIn.mall }
+      - name: setFlag
+        args: { id: powerPlantFuelRods.replyHandedIn.plain, value: true }
+
+      - name: addStepLog
+        args: { msg: "You handed Amie’s reply to Arnie." }
+  - topicId: powerPlant:returnReply_plain
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: powerPlantFuelRods.replyHandedIn.plain }
+
+          - name: questActive
+            args: { id: powerPlantFuelRods, type: side }
+          - name: questStageNotComplete
+            args: { id: powerPlantFuelRods, stageId: returnReplyToArnie }
+
+    text: |
+      Arnie reads the reply slowly.
+
+      He doesn’t flinch.
+      Doesn’t smile.
+
+      He just… keeps reading, like the words have weight and he’s deciding where to set them.
+
+      When he finishes, he folds the paper carefully.
+
+      "Okay," he says, and it’s the closest thing to relief you’ve heard from him.
+
+      He clears his throat once.
+
+      "Bring me uranium. I’ll make it behave."
+    acceptButtonText: "Tell him you will"
+    effect:
+      - name: setFlag
+        args: { id: powerPlantFuelRods.fuelRodCraftingUnlocked, value: true }
+
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.replyStyle.vow }
+      - name: clearFlag
+        args: { id: powerPlantFuelRods.replyStyle.mall }
+      - name: setFlag
+        args: { id: powerPlantFuelRods.replyStyle.plain, value: true }
+
+      - name: completeQuestStage
+        args: { id: powerPlantFuelRods, stageId: returnReplyToArnie }
+      - name: completeQuest
+        args: { id: powerPlantFuelRods }
+
+      - name: addStepLog
+        args: { msg: "Unlocked: Fuel Rod Refinement (Arnie can now press uranium into fuel rods)." }
+      - name: closeDialogue
+
+  - topicId: powerPlant:fuelRodsCrafting
+    text: |
+      Arnie gestures toward a quiet press in the corner.
+
+      "Uranium is heavy," he says. "It fights being useful."
+
+      He taps the casing mold with one knuckle.
+
+      "But I can make it behave."
+
+      "One unit in."
+
+      "One hundred rods out."
+
+      His smile is thin as wire.
+
+      "Don’t drop them."
+
+      "Bring them over to my Press, and we can get to work."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: 5 }
+          - name: flagTrue
+            args: { id: construction.powerPlant.unlocked }
+          - name: flagTrue
+            args: { id: powerPlantFuelRods.fuelRodCraftingUnlocked }
+
+  - topicId: powerPlant:capacitorOffer
+    text: |
+      "Please, while you are here," Arnie says. His voice is rough.
+
+      He hesitates, then looks away from you.
+
+      "I shouldn’t have taken it. Not from her. Not from her."
+
+      He rubs at his mandible, mumbling more to himself than to you.
+
+      "But she wouldn’t listen. Never does."
+
+      He paces once behind the counter, restless.
+
+      "There was only one left. The Barrier went down so long ago… we were both Larvae."
+
+      He finally looks at you again, as if realizing you stayed.
+
+      "Amie thinks armor solves everything."
+
+      He reaches beneath the counter and produces a squat metal cylinder.
+
+      "Weapons end arguments."
+
+      He sets it down, then adds quickly:
+
+      "It’s uncharged."
+    acceptButtonText: "Go on…"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: arnie.capacitorIntroSeen }
+    effect:
+      - name: setFlag
+        args: { id: arnie.capacitorIntroSeen, value: true }
+  - topicId: powerPlant:capacitorOffer
+    text: |
+      "This is an uncharged capacitor," Arnie says, voice rough.
+
+      He taps the metal cylinder on the counter.
+
+      "I can, we can, the factories here, if we can get it charged."
+
+      He waves his antennae frantically.
+
+      "I've been helping you, offering to anyway, making fuel rods and all that."
+
+      He leans in closer, eyes bright.
+
+      "Charge this capacitor, and I'll make you a weapon that hums with power."
+
+      He straightens up, trying to look casual.
+
+      "Just bring it straight back to me if you can manage to get it charged, don't tell Amie about it."
+    acceptButtonText: "Take the capacitor"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: arnie.capacitorIntroSeen }
+          - name: questNotActive
+            args: { id: powerPlantCapacitor, type: side }
+          - name: questNotCompleted
+            args: { id: powerPlantCapacitor, type: side }
+          - name: inventoryLessThan
+            args: { item: unchargedCapacitor, count: 1 }
+          - name: inventoryLessThan
+            args: { item: chargedCapacitor, count: 1 }
+    effect:
+      - name: addQuest
+        args: { id: powerPlantCapacitor }
+      - name: revealQuestStage
+        args: { id: powerPlantCapacitor, stageId: getCapacitor }
+      - name: completeQuestStage
+        args: { id: powerPlantCapacitor, stageId: getCapacitor }
+      - name: revealQuestStage
+        args: { id: powerPlantCapacitor, stageId: chargeCapacitor }
+      - name: giveItem
+        args: { item: unchargedCapacitor, count: 1 }
+      - name: addStepLog
+        args: { msg: "Arnie gave you an Uncharged Capacitor. It wants Power." }
+      - name: closeDialogue
+
+  - topicId: powerPlant:capacitorTurnIn_arnie
+    text: |
+      Arnie sees the charged capacitor and goes still.
+
+      "Is it actually charged?" His voice is rough, hopeful.
+
+      He glances around to make sure no one is watching.
+
+      "If you need to more time to try and get it charged that's fine," he adds quickly.
+
+      "Just make sure to give it to me when it is ready. Please."
+    acceptButtonText: "Hand it to Arnie"
+    effect:
+      - name: removeItem
+        args: { item: chargedCapacitor, count: 1 }
+
+      - name: setFlag
+        args: { id: powerPlantCapacitor.turnedIn.arnie, value: true }
+      - name: clearFlag
+        args: { id: powerPlantCapacitor.turnedIn.amie }
+
+      - name: setFlag
+        args: { id: powerPlantCapacitor.outcome.arnie, value: true }
+      - name: clearFlag
+        args: { id: powerPlantCapacitor.outcome.amie }
+
+      - name: giveGear
+        args: { gearId: fusionCannon }
+
+      - name: completeQuestStage
+        args: { id: powerPlantCapacitor, stageId: chargeCapacitor }
+      - name: completeQuestStage
+        args: { id: powerPlantCapacitor, stageId: deliverCapacitor }
+      - name: completeQuest
+        args: { id: powerPlantCapacitor }
+
+      - name: addStepLog
+        args: { msg: "You gave the charged capacitor to Arnie. Unlocked reward: Fusion Cannon." }
+      - name: closeDialogue
+
+  - topicId: powerPlant:cruelSecondHeart_arnie
+    text: |
+      Arnie is bent over his workbench, utterly absorbed.
+
+      The charged capacitor has been taken apart and reborn across the table in pieces: a split housing, a coil like a metal nerve, a small chamber shaped almost like an organ.
+
+      "No, no," he mutters, voice rough with concentration. "Too much bleed. It needs to kick harder than that."
+
+      His antennae twitch sharply as he adjusts a tiny tool in one trembling hand.
+
+      The tool in his hand clatters to the table.  He doesn’t even look down at it, but reaches for a bottle of something and takes a quick sip.
+
+      "I couldn't go myself, she knows that," there is a slur to his words, and you ease yourself into a darker shadow.
+
+      "But I tried, I said what I could, and I thought."
+
+      You move closer.
+
+      He still doesn’t notice.
+
+      "She always wanted to protect people," he murmurs. "But she didn't want to protect what we had."
+
+      The thing on the bench gives off a faint pulse.
+
+      It is ugly.
+
+      It is ingenious.
+
+      It is yours.
+
+      The power in the capacitor was yours, and you could have given it to Amie, but you gave it to him instead.
+
+      You chose him.
+
+      Arnie suddenly freezes.
+
+      "Damn it," he says. "I need a narrower bit."
+
+      He moves quickly toward a shelf in the back, reaching for another tool, but his hand is shaking too much.  The tool slips and crashes to the floor.
+
+      As he bends down to retrieve it, his antennae droop, and you see the weight of everything in his shoulders, but he doesn't see you.
+
+      The prototype heart sits alone on the bench, still warm.
+
+      Why shouldn’t you take it?
+    acceptButtonText: "Take the prototype heart"
+    effect:
+      - name: setSecondHeartVariant
+        args: { variant: cruel_arnie }
+      - name: setFlag
+        args: { id: perk.secondHeart.claimed, value: true }
+      - name: setFlag
+        args: { id: perk.secondHeart.cruelArnieClaimed, value: true }
+      - name: addStepLog
+        args: { msg: "Perk unlocked: Cruel Second Heart (Arnie)." }
+      - name: closeDialogue
+
+  - topicId: powerPlant:plainSecondHeart_arnie
+    text: |
+      "Infinite power."
+
+      Arnie’s voice is rough, but there’s a flicker of something like hope in it.
+
+      "I know it can be done, it has been done before."
+
+      "That's all you need, that's all you ever need, if a thing has been done, then it can be done again."
+
+      He turns away from the bench.
+
+      "Not boiling water, not splitting atoms, not bending light, but power.  Infinite power.  That's what I need to close the distance to her."
+
+      He looks back at you, and there’s a desperate intensity in his eyes.
+
+      "But I can’t do it. I have the tools, I have the knowledge, but I can’t do it.  I need help."
+
+      He stands and paces.
+
+      "I heard there is an Onology Professor in the city, one of the last Scholars left honestly, but maybe my only shot at this."
+
+      "I need an Impossible Material, something dense enough to survive the pulse."
+
+      "You've done so much for me already, but I have to ask you to do this one last thing for me.  Please, will you ask the Professor if he can help me find a material like that?"
+    acceptButtonText: "Of course, I'll go."
+    effect:
+      - name: addQuest
+        args: { id: plainSecondHeart }
+      - name: revealQuestStage
+        args: { id: plainSecondHeart, stageId: speakToCaterpillar }
+      - name: completeQuestStage
+        args: { id: plainSecondHeart, stageId: speakToCaterpillar }
+      - name: revealQuestStage
+        args: { id: plainSecondHeart, stageId: speakToProfessor }
+      - name: setFlag
+        args: { id: plainSecondHeart.target.arnie, value: true }
+      - name: clearFlag
+        args: { id: plainSecondHeart.target.amie }
+      - name: addStepLog
+        args:
+          msg: "Arnie thinks he can build a second heart, if the Professor can identify a material dense enough to survive the pulse."
+      - name: closeDialogue
+
+  - topicId: powerPlant:plainSecondHeartTurnIn_arnie
+    text: |
+      Arnie stares at the Neutron Lattice for a long second.
+
+      "Huh," he says.
+
+      Then again, quieter:
+
+      "Huh."
+
+      He reaches for it, then stops himself.
+
+      "That's not supposed to be a real thing," he mutters.
+
+      His smile flickers, thin and unbelieving.
+
+      "Alright."
+
+      He nods toward a cart.
+
+      "If you would part with that, I can get to work on it right away."
+    acceptButtonText: "Set the lattice on the cart"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: inventoryAtLeast
+            args: { item: neutronLattice, count: 1 }
+          - name: flagFalse
+            args: { id: arnie.secondHeartLatticeGiven }
+          - name: flagFalse
+            args: { id: arnie.secondHeartReadyToAttempt }
+    effect:
+      - name: removeItem
+        args: { item: neutronLattice, count: 1 }
+      - name: setFlag
+        args: { id: arnie.secondHeartLatticeGiven, value: true }
+
+  - topicId: powerPlant:plainSecondHeartTurnIn_arnie
+    text: |
+      He wheels the cart to a second room, pausing only for a moment for ask that you follow him in.
+
+      "It's not done, I mean maybe it is, just the last ten percent, but of course the last ten percent is the hardest part."
+
+      He gestures toward a chair, it is the only space in the room not occupied by machinery.
+
+      "If you want to watch, I could use the emotional support."
+
+      He works in absolute silence for a long time.  The Lattice is transferred to the center of the grotesque assembly.
+
+      Not a single word spoken, but the tension in his eyes is palpable.
+
+      You drift in and out of focus watching him, it's a quiet, tense, intimate moment.
+
+      The finally he steps back.
+
+      "I can't do it.  For a lot of reasons."
+
+      He is hovering near an ominous control panel, but he doesn't even look at it.
+
+      "Please, just press the button for me.  If this fails, well nothing lost I suppose, nothing but potential futures."
+    acceptButtonText: "Press the button"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: arnie.secondHeartLatticeGiven }
+          - name: flagFalse
+            args: { id: arnie.secondHeartReadyToAttempt }
+    effect:
+      - name: setFlag
+        args: { id: arnie.secondHeartReadyToAttempt, value: true }
+      - name: triggerScreenShatter
+        args: { variant: implosive, intensity: 3, durationMs: 1200 }
+
+  - topicId: powerPlant:plainSecondHeartTurnIn_arnie
+    text: |
+      For one sickening instant, the room becomes all noise.
+
+      Pressure. Light. The taste of metal.
+
+      You see a world split along old stress lines.
+
+      The war. The Barrier. The theft of power. Towns built to feed a machine that outlived its makers. Two people reaching across the wreck of it all and never quite closing the distance.
+
+      Then the room is only the room again.
+
+      Arnie is standing exactly where you left him.
+
+      The machine is still intact.
+
+      He is laughing once under his breath, like the sound got dragged out of him by force.
+
+      "Alright," he says.
+
+      "Well. That answered a few questions."
+
+      He wipes one hand across his face and looks down into the center of the assembly.
+
+      "Field held longer than it had any right to. Housing didn't crack. Lattice stayed coherent. Pulse didn't blow the chamber apart."
+
+      His smile comes back, crooked and tired.
+
+      "So I was right about the heart."
+
+      He looks toward the dead air in front of the machine.
+
+      "And wrong about the rest."
+
+      He taps the side of the assembly with one knuckle.
+
+      "Could make the force. Could make the opening. Couldn't make it lead anywhere."
+
+      His antennae twitch once.
+
+      "That's the trouble with miracles. They need aim."
+
+      He reaches into the machine and lifts out the finished device.
+
+      It is not beautiful.
+
+      It is compact. Dense. Certain.
+
+      He presses it into your hands.
+
+      "Couldn't make the impossible behave," he says. "But I made this."
+
+      His smile is thin as wire.
+
+      "No one else in the world could hold this for long without it tearing them apart, but I think you can do it.  I think you and I both know why."
+    acceptButtonText: "Take the heart"
+    condition:
+      name: flagTrue
+      args: { id: arnie.secondHeartReadyToAttempt }
+    effect:
+      - name: clearFlag
+        args: { id: arnie.secondHeartLatticeGiven }
+      - name: clearFlag
+        args: { id: arnie.secondHeartReadyToAttempt }
+      - name: completeQuestStage
+        args: { id: plainSecondHeart, stageId: speakToProfessor }
+      - name: revealQuestStage
+        args: { id: plainSecondHeart, stageId: gatherNeutronLattice }
+      - name: completeQuestStage
+        args: { id: plainSecondHeart, stageId: gatherNeutronLattice }
+      - name: revealQuestStage
+        args: { id: plainSecondHeart, stageId: returnToCaterpillar }
+      - name: completeQuestStage
+        args: { id: plainSecondHeart, stageId: returnToCaterpillar }
+      - name: setSecondHeartVariant
+        args: { variant: plain_arnie }
+      - name: setFlag
+        args: { id: perk.secondHeart.claimed, value: true }
+      - name: completeQuest
+        args: { id: plainSecondHeart }
+      - name: addStepLog
+        args: { msg: "Perk unlocked: Second Heart (Arnie)." }
+      - name: closeDialogue

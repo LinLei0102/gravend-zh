@@ -1,0 +1,19 @@
+id: handWraps
+name: Hand Wraps
+heartWeight: 4
+slot: weapon
+description: Simple wraps that let you strike fast.
+allowedJobs:
+  - Monk
+statBonus:
+  str: 10
+  agi: 3
+grantsAbilities:
+  - wrapsFlurry
+combatMods:
+  extraAttacks:
+    count: 1
+    damageMult: 0.5
+    label: Left Jab
+cosmicEffects:
+  - vaultStats

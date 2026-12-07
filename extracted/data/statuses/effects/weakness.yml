@@ -1,0 +1,20 @@
+id: weakness
+label: Weakened
+description: "Your STR and DEF are reduced by 30%."
+icon: "🌀"
+duration: 4
+isPositive: false
+
+onApply:
+  - action: scaleStats
+    stat: str
+    factor: 0.7
+  - action: scaleStats
+    stat: def
+    factor: 0.7
+  - action: log
+    text: "You feel weaker..."
+
+onExpire:
+  - action: log
+    text: "Your strength returns."

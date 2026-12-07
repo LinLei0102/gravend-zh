@@ -1,0 +1,9 @@
+id: dazed
+description: 你的闪避降低 80%。
+onExpire:
+- null
+- text: 你的速度恢复了。
+label: 晕眩
+onApply:
+- null
+- text: ':slow: 你头晕目眩。你的闪避大幅降低。'

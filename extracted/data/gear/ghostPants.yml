@@ -1,0 +1,11 @@
+id: ghostPants
+name: Ghost Pants
+heartWeight: 52
+slot: legs
+description: The Stranger said to wear these and remember who you belong to.  At least they're comfortable.
+statBonus:
+  eva: 400000000
+setId: assassinRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

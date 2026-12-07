@@ -1,0 +1,18 @@
+id: rageDynamite
+name: Rage Dynamite
+description: >
+  Dynamite packed with unlucky rabbit feet. Grants Rage for 4 seconds. Rage negates direct enemy attacks, prevents spellcasting, and kills you when it ends. Chemists only.
+category: consumable
+basePrice: 100000
+
+allowedJobs:
+  - Chemist
+
+tags:
+  - bomb
+
+use:
+  - action: addStatus
+    statusId: rage
+    duration: 4
+    message: ":rage: The rage dynamite detonates somewhere behind your eyes."

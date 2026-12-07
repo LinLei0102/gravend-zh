@@ -1,0 +1,36 @@
+id: hollowPage2
+name: Hollow Page II
+description: The date at the top of the page is crossed out.
+category: quest
+basePrice: 0
+consumeOnUse: false
+use:
+  - action: openItemNote
+    message: "You unfold the page."
+    title: "Hollow Page II"
+    note: |
+      Raucous dinner party tonight. I lit up the room, shining my brilliant flame over the dull, dreary, world-weary devout. I spun tales and claimed they were scripture. Who is to say where the questions begin again? When does the answer start?
+
+      They nose about and ask each other for reassurance, It does not surprise. There is no laughter in it, but a deep well of need. I would cry for them, but I find it is kinder to make them dance.
+
+      Dance away their troubles.
+
+      Nell, my liaison, is a fawning fool of a girl. She is a mother herself. You would not think it to look at her. She trails after me like the undergrads back at the university. I cannot make her understand that, while I might have more formal training, her mind is more attuned to the issues at hand. There is much she will have to teach me. I shall attend well to my lessons.
+
+      Her husband is a quiet sort, and despises me for a vile reason that would be obvious if I were not beyond the age of competing, and the wrong species to boot.
+
+      Still, the work will be easy enough.
+
+      To simply solve impossible logistical and manufacturing nightmares with panache.
+
+      The way they have proposed to deliver these miracles is through the feat of modern engineering. Large scale, beating engines, drilling into my skull through these meetings. Long live the fiery dragon in the forge. May the Questioned God bless our undertakings.
+
+      They ask and ask and I answer the best I can. I thank the stars that I am not the Questioned one, with all the needs of all the world on their shoulders. I have enough already.
+
+      I cannot give them what they want. Move Heaven and Earth on my account? Theirs? The future's? All this accounting does not balance up to my liking.
+
+      They question me, but when I return the favor, they falter and cringe. They putter and offer me water and tea. I feel I am being cast to play a part with a script they were given ahead of time. I was not.
+
+      I improvise as well as I can.
+
+      Yes, and?

@@ -1,0 +1,18 @@
+key: Diplomat
+name: Diplomat
+type: administration
+description: |
+  Skilled in negotiation and cultural understanding, Diplomats unlock special interactions with Town Leaders.
+abilities:
+  - id: "checksInTheMail"
+    type: "Active"
+    cost: 100000000
+statGrowth:
+  str: 0
+  mag: 0
+  sta: 0
+  agi: 0
+  def: 0
+  mdef: 0
+  eva: 0
+  meva: 0

@@ -1,0 +1,5 @@
+id: circuitBoard
+name: Circuit Board
+description: A board used to connect electronic components in a circuit.
+category: material
+basePrice: 250000

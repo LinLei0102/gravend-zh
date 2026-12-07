@@ -1,0 +1,9 @@
+id: shadySetBonus
+onExpire:
+- null
+- text: 你看到了光。
+onApply:
+- null
+- text: 你躲入阴影中。
+label: 隐于暗影
+description: 魔法闪避翻倍。你行事狡黠不羁。

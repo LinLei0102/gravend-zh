@@ -1,0 +1,20 @@
+id: steelCache
+name: Steel Memories
+description: >
+  A heavy bundle that clinks when you tilt it. Whoever packed this wanted the world to move faster.
+category: loot
+basePrice: 0
+use:
+  - action: rollLoot
+    rolls: 1
+    dryProtection: true
+    maxRerollsPerPick: 20
+    banner: ":hammer: The cache breaks open!"
+    table:
+      - kind: item
+        id: steelIngot
+        weight: 1000
+        qty: { min: 100, max: 1000 }
+      - kind: gear
+        id: steelWatch
+        weight: 1

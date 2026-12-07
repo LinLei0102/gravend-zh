@@ -1,0 +1,6 @@
+id: emptyTrapBlackwaterBenediction
+label: 黑洞祝祷
+description: 黑洞每秒索取 5% 当前与最大生命。
+onTick:
+- null
+- null

@@ -1,0 +1,8 @@
+id: stolenDEFAura
+name: Aura of Defense
+description: An aura of defense.  Stolen or farmed, it doesn't matter.  It just makes you more resistant to physical attacks.
+category: aura
+basePrice: 2
+
+ownedStatBonus:
+  def: 1000000

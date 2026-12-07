@@ -1,0 +1,9 @@
+id: mountainPants
+name: Mountain Pants
+heartWeight: 12
+slot: legs
+description: Durable and warm, perfect for high altitudes.
+grantsImmunities:
+  - exposureCold
+cosmicEffects:
+  - vaultImmunities

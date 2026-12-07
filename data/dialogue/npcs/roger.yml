@@ -1,0 +1,370 @@
+npcId: roger
+entries:
+  - topicId: background
+    text: |
+      He looks like he's seen better days, but there's a spark of determination in his eyes.
+
+      He keeps muttering something about one song, and glory?
+
+      The melody he's strumming on the guitar is hauntingly familiar, yet elusive.
+
+      It's hard to tell if he's dangerous, he seems a bit out of it.
+
+  - topicId: quest:songOfWitnesses
+    text: |
+      "One song, one glory..."
+
+      He glances at you, a flicker of recognition in his eyes.
+
+      "Do you believe the Questioned God created some of us just to suffer?"
+
+      "Rynn?  Yes, I remember the song.  I remember the orphanage."
+
+      "But I can't just give it away."
+
+      "I have so little, and nostalgia is not going to pay my rent."
+
+      "I don't care where you get it, beg, steal, or borrow."
+
+      "I need silver."
+
+      "You probably know why better than I do."
+    acceptButtonText: "Tell him you'll find silver"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args:
+              id: songOfWitnesses
+              type: side
+          - name: questStageNotComplete
+            args:
+              id: songOfWitnesses
+              stageId: talkToRoger
+    effect:
+      - name: completeQuestStage
+        args:
+          id: songOfWitnesses
+          stageId: talkToRoger
+      - name: revealQuestStage
+        args:
+          id: songOfWitnesses
+          stageId: talkToElder
+      - name: addStepLog
+        args:
+          msg: "Roger recognized Rynn’s song and told you to ask the Elder where to find silver that still spends."
+      - name: closeDialogue
+
+  - topicId: quest:songOfWitnesses
+    text: |
+      He doesn't look up as you approach.
+
+      But the melody he's playing stops you in your tracks. It's Rynn's song, the one she was humming.
+
+      "One song, glory... the rest is paid for in silver," he murmurs.
+
+      You pat your pockets, realizing you don't have any silver on you.  That you have, in fact, no idea where to find any.
+
+      "Tough luck, but it's tough luck being asked to pay an entire year's rent on a loft your friend said you could live in for free." he says, finally looking at you.
+
+      "You can hear the rest of the song if you bring me the coin.  Maybe someone you know, will know how to get it."
+
+      He strums a few more notes, then looks at you expectantly.
+    acceptButtonText: "Tell him you'll find silver"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: songOfWitnesses
+              type: side
+          - name: questStageNotComplete
+            args:
+              id: songOfWitnesses
+              stageId: talkToRoger
+    effect:
+      - name: completeQuestStage
+        args:
+          id: songOfWitnesses
+          stageId: talkToRoger
+      - name: revealQuestStage
+        args:
+          id: songOfWitnesses
+          stageId: talkToElder
+      - name: addStepLog
+        args:
+          msg: "Roger recognized Rynn’s song and told you to ask the Elder where to find silver that still spends."
+      - name: closeDialogue
+
+  - topicId: quest:songOfWitnesses
+    text: |
+      "You think I'm cold-hearted, but I'm just trying to survive."
+
+      "Some of us were created to live on the edge of despair."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args:
+              id: songOfWitnesses
+              type: side
+          - name: questStageComplete
+            args:
+              id: songOfWitnesses
+              stageId: talkToRoger
+          - name: questStageNotComplete
+            args:
+              id: songOfWitnesses
+              stageId: talkToElder
+
+  - topicId: quest:songOfWitnesses
+    text: |
+      "I told you, the rest of the tune is paid for in silver."
+
+      "Find the Elder, find the coin. Then we can see how the chorus ends."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: songOfWitnesses
+              type: side
+          - name: questStageComplete
+            args:
+              id: songOfWitnesses
+              stageId: talkToRoger
+          - name: questStageNotComplete
+            args:
+              id: songOfWitnesses
+              stageId: talkToElder
+
+  - topicId: quest:songOfWitnesses
+    text: |
+      "One song, he had the world at his feet, glory"
+      "In the eyes of a young girl"
+      "A young girl"
+      "Find glory beyond the cheap colored lights"
+      "One song before the sun sets, glory"
+      "On another empty life"
+
+      He stops playing and looks at you expectantly.
+
+      "You have my rent money?"
+
+      "I guess I can scrape by in squallor for now."
+    acceptButtonText: "Pay his rent in silver"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args:
+              id: songOfWitnesses
+              type: side
+          - name: questStageComplete
+            args:
+              id: songOfWitnesses
+              stageId: talkToNightOwl
+          - name: questStageNotComplete
+            args:
+              id: songOfWitnesses
+              stageId: payRoger
+          - name: silverAtLeast
+            args: { amount: 30 }
+
+    effect:
+      - name: spendSilver
+        args:
+          amount: 30
+          failMsg: "You don't have enough silver to cover Roger's rent."
+      - name: completeQuestStage
+        args:
+          id: songOfWitnesses
+          stageId: payRoger
+      - name: revealQuestStage
+        args:
+          id: songOfWitnesses
+          stageId: returnToRynn
+      - name: addStepLog
+        args:
+          msg: "You paid Roger's rent in silver. He played you the rest of the song.  What good it will do you remains to be seen."
+      - name: closeDialogue
+
+  - topicId: quest:songOfWitnesses
+    text: |
+      "And so, the rich get richer, and the pockets of the poor are picked clean."
+
+      "How we gonna pay, how we gonna pay..."
+
+    acceptButtonText: "Pay his rent in silver"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: songOfWitnesses
+              type: side
+          - name: questStageComplete
+            args:
+              id: songOfWitnesses
+              stageId: talkToNightOwl
+          - name: questStageNotComplete
+            args:
+              id: songOfWitnesses
+              stageId: payRoger
+          - name: silverAtLeast
+            args: { amount: 30 }
+
+    effect:
+      - name: spendSilver
+        args:
+          amount: 30
+          failMsg: "You don't have enough silver to cover Roger's rent."
+      - name: completeQuestStage
+        args:
+          id: songOfWitnesses
+          stageId: payRoger
+      - name: revealQuestStage
+        args:
+          id: songOfWitnesses
+          stageId: returnToRynn
+      - name: addStepLog
+        args:
+          msg: "You paid Roger's rent in silver. He played you the rest of the song and told you where Rynn's sister was headed."
+      - name: closeDialogue
+
+  - topicId: quest:songOfWitnesses
+    text: |
+      "Find glory in a song that reigns true"
+      "Truth like a blazing fire"
+      "An eternal flame"
+      "Find one song"
+      "A song about love, glory"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: rynnRepairStepComplete
+            args: { stepId: paladinVowOpenHand }
+          - name: questActive
+            args:
+              id: songOfWitnesses
+              type: side
+          - name: questStageComplete
+            args:
+              id: songOfWitnesses
+              stageId: payRoger
+          - name: questStageNotComplete
+            args:
+              id: songOfWitnesses
+              stageId: returnToRynn
+
+  - topicId: quest:songOfWitnesses
+    text: |
+      "I told you what I know."
+
+      "If she’s still out there, she’s walking toward a city that might not exist."
+
+      "I used to shiver like that.  I used to sweat."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: songOfWitnesses
+              type: side
+          - name: questStageComplete
+            args:
+              id: songOfWitnesses
+              stageId: payRoger
+          - name: questStageNotComplete
+            args:
+              id: songOfWitnesses
+              stageId: returnToRynn
+
+  - topicId: precarityRewards
+    text: |
+      Roger stops playing mid-note.
+
+      "Precarity," he says softly. "Yeah. That’s the one.  I have to take it."
+
+      He nods toward a battered carrier, a tied shoebox with airholes, and a leash that looks like it’s been repaired too many times.
+
+      "Landlord says I can't keep 'em."
+
+      He laughs once, without humor.
+
+      "Misery is a pet policy."
+
+      "So. If I'm gonna carry the instability around for you..."
+
+      "You might as well carry part of me."
+
+      "Pick one. I can’t look.  And promise me you’ll take good care of them."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: 5, y: 5 }
+          - name: inventoryAtLeast
+            args: { item: precarity, count: 1 }
+          - name: flagFalse
+            args: { id: roger.precarityRewards.rewardClaimed }
+    choices:
+      - label: "Take the cat"
+        effect:
+          - name: removeItem
+            args: { item: precarity, count: 1 }
+          - name: setFlag
+            args: { id: roger.pets.cat, value: true }
+          - name: setFlag
+            args: { id: roger.precarityRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args:
+              msg: "You gave Precarity to Roger and took his cat."
+          - name: closeDialogue
+          - name: grantPerk
+            args: { id: rogerPetCat }
+
+      - label: "Take the dog"
+        effect:
+          - name: removeItem
+            args: { item: precarity, count: 1 }
+          - name: setFlag
+            args: { id: roger.pets.dog, value: true }
+          - name: setFlag
+            args: { id: roger.precarityRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args:
+              msg: "You gave Precarity to Roger and took his dog."
+          - name: closeDialogue
+          - name: grantPerk
+            args: { id: rogerPetDog }
+
+      - label: "Take the bird"
+        effect:
+          - name: removeItem
+            args: { item: precarity, count: 1 }
+          - name: setFlag
+            args: { id: roger.pets.bird, value: true }
+          - name: setFlag
+            args: { id: roger.precarityRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args:
+              msg: "You gave Precarity to Roger and took his bird."
+          - name: closeDialogue
+          - name: grantPerk
+            args: { id: rogerPetBird }

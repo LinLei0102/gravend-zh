@@ -1,0 +1,14 @@
+id: staff
+name: Wizard's Staff
+heartWeight: 64
+slot: weapon
+description: The Wizard's Staff has a knob on the end.
+allowedJobs:
+  - Wizard
+statBonus:
+  mag: 500
+  str: 100
+grantsAbilities:
+  - tileIndifference
+cosmicEffects:
+  - vaultStats

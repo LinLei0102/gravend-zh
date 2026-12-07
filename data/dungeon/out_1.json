@@ -1,0 +1,470 @@
+[
+  {
+    "en": "The air stops resisting you. Something in the dark lets go.",
+    "zh": "空气不再与你相抗。黑暗中的某样东西松开了手。"
+  },
+  {
+    "en": "The West exhales. The lie loosens.",
+    "zh": "西方吐出一口气。那道谎言松动了。"
+  },
+  {
+    "en": "No eligible pet found.",
+    "zh": "未找到符合条件的宠物。"
+  },
+  {
+    "en": "You're not currently in combat.",
+    "zh": "你当前不在战斗中。"
+  },
+  {
+    "en": "You reach for the seam, but you have no tailored gear to rip apart.",
+    "zh": "你伸手去撕那道缝线，却没有任何定制装备可供拆解。"
+  },
+  {
+    "en": "You rip at the seams, but your tailored gear was already bare.",
+    "zh": "你撕开缝线，可你的定制装备早已被剥得精光。"
+  },
+  {
+    "en": "No towns currently have upkeep enabled.",
+    "zh": "当前没有任何城镇开启维护费。"
+  },
+  {
+    "en": "You haven't visited any tiles yet.",
+    "zh": "你还不曾踏足任何地块。"
+  },
+  {
+    "en": "There are no traps to unmake.",
+    "zh": "此处没有可供拆解的陷阱。"
+  },
+  {
+    "en": "You have not made the required decision.",
+    "zh": "你尚未作出所要求的选择。"
+  },
+  {
+    "en": "You lack the required capability.",
+    "zh": "你缺少所需的能力。"
+  },
+  {
+    "en": "You cut the thread and respawn.",
+    "zh": "你割断丝线，重新生成。"
+  },
+  {
+    "en": "You can't anchor spores inside a dungeon!",
+    "zh": "你无法在地牢内锚定孢子！"
+  },
+  {
+    "en": "You draw the lancet free and disperse your Spore Anchor.",
+    "zh": "你抽出刺刀，散去了自己的孢子锚点。"
+  },
+  {
+    "en": "The Church’s power prevents the spores from taking root here.",
+    "zh": "教会的力量使孢子无法在此扎根。"
+  },
+  {
+    "en": "The lancet’s spores are not welcome here.",
+    "zh": "刺刀的孢子在此不受欢迎。"
+  },
+  {
+    "en": "The Deathcap Lancet binds your respawn to this tile.",
+    "zh": "毒伞刺刀将你的重生绑定于这块地块。"
+  },
+  {
+    "en": "The Flexible Scythe cannot reap Lurkers.",
+    "zh": "柔性镰刀无法收割潜伏者。"
+  },
+  {
+    "en": "The Fusion Cannon cannot be used on Lurkers.",
+    "zh": "聚变炮无法对潜伏者使用。"
+  },
+  {
+    "en": "You need 1K Power to fire the Fusion Cannon.",
+    "zh": "你需要 1K 能量才能发射聚变炮。"
+  },
+  {
+    "en": "You don't have enough Reality and Plancks to pay the troll toll.",
+    "zh": "你的现实与普朗克不足以支付巨魔的通行费。"
+  },
+  {
+    "en": "You pay the troll toll (-100 Reality, -100 Plancks) and receive 100 Lengths.",
+    "zh": "你付清巨魔的通行费（-100 现实，-100 普朗克），换得 100 长度。"
+  },
+  {
+    "en": "You need 100M gold to use Regal Judgment.",
+    "zh": "你需要 100M 金币才能使用王者裁决。"
+  },
+  {
+    "en": "The world tallies +250 on {tileCoord}.",
+    "zh": "世界在 {tileCoord} 上记下 +250。"
+  },
+  {
+    "en": "The staff hums once, indifferent. The world tallies +250. (+10 Corruption)",
+    "zh": "法杖漠然地嗡鸣一声。世界记下 +250。（+10 腐化）"
+  },
+  {
+    "en": "You must first prove your Cruelty.",
+    "zh": "你必须先证明你的残酷。"
+  },
+  {
+    "en": "You can't use Smoke Bomb in a dungeon!",
+    "zh": "你无法在地牢内使用烟雾弹！"
+  },
+  {
+    "en": "You flee from the priest and stumble all the way back to the Nevergrave.",
+    "zh": "你从祭司面前逃开，一路踉跄退回 Nevergrave。"
+  },
+  {
+    "en": "You escape the encounter.",
+    "zh": "你脱离了这场遭遇。"
+  },
+  {
+    "en": "You need to be inside a dungeon to use this.",
+    "zh": "你必须身处地牢之中才能使用此物。"
+  },
+  {
+    "en": "You must be at exactly 1 HP to use this.",
+    "zh": "你必须恰好处于 1 点生命值才能使用此物。"
+  },
+  {
+    "en": "You enter a berserk rage, but beware: you will die when it ends.",
+    "zh": "你陷入狂暴，但当心：它结束时你将会死去。"
+  },
+  {
+    "en": "You raise a structure so stubborn that death itself has trouble clearing it away. (-10k Noncombat Scrolls, -100M Real Wood, -100M Oak Logs, -100M Maple Logs)",
+    "zh": "你立起一座顽固到连死亡都难以将其清除的建筑。（-10k 非战斗卷轴，-100M 实木，-100M 橡木原木，-100M 枫木原木）"
+  },
+  {
+    "en": "You need a steady hand to mix explosives.",
+    "zh": "混合炸药需要一双稳手。"
+  },
+  {
+    "en": "You need a steady hand to pack explosives into fish.",
+    "zh": "要把炸药塞进鱼腹，你需要一双稳手。"
+  },
+  {
+    "en": "You need a steady hand to mix memory into explosives.",
+    "zh": "要把记忆掺进炸药，你需要一双稳手。"
+  },
+  {
+    "en": "You need a steady hand to bottle pressure into explosives.",
+    "zh": "要把压力灌瓶封入炸药，你需要一双稳手。"
+  },
+  {
+    "en": "You need a steady hand to tie feathers to dynamite.",
+    "zh": "要把羽毛绑上炸药，你需要一双稳手。"
+  },
+  {
+    "en": "You need a steady hand to pack maple into dynamite.",
+    "zh": "要把枫木塞进炸药，你需要一双稳手。"
+  },
+  {
+    "en": "You need a steady hand to pack panic into dynamite.",
+    "zh": "要把恐慌塞进炸药，你需要一双稳手。"
+  },
+  {
+    "en": "You need a steady hand to pack iron into dynamite.",
+    "zh": "要把铁塞进炸药，你需要一双稳手。"
+  },
+  {
+    "en": "You need a steady hand to pack fungus into dynamite.",
+    "zh": "要把真菌塞进炸药，你需要一双稳手。"
+  },
+  {
+    "en": "You need a steady hand to wrap grenades in weaponized indifference.",
+    "zh": "要用武器化的漠然裹住手雷，你需要一双稳手。"
+  },
+  {
+    "en": "You need a steady hand to crack a Planck Egg into a grenade.",
+    "zh": "要把一枚普朗克蛋磕进手雷，你需要一双稳手。"
+  },
+  {
+    "en": "You need a very steady hand to build around a live explosive.",
+    "zh": "要在未爆的炸药旁施工，你需要一双极稳的手。"
+  },
+  {
+    "en": "You need a steady hand to reinforce a grenade with steel.",
+    "zh": "要用钢加固手雷，你需要一双稳手。"
+  },
+  {
+    "en": "You flush your system with a burning clarity. All effects removed.",
+    "zh": "你以灼人的清明冲刷全身。所有效果已移除。"
+  },
+  {
+    "en": "You need Clean Water, Dirty Water, or a lake nearby.",
+    "zh": "你需要净水、浊水，或附近有一片湖。"
+  },
+  {
+    "en": "You distill 2× Wraith Essence into a Memory Fragment.",
+    "zh": "你将 2× 幽魂精华蒸馏成一枚记忆碎片。"
+  },
+  {
+    "en": "You revise the causal chain. The traps vanish.",
+    "zh": "你改写了因果链。陷阱随之消失。"
+  },
+  {
+    "en": "You release your hold on the world. Time begins again.",
+    "zh": "你松开对世界的攥握。时间重新开始流动。"
+  },
+  {
+    "en": "You need 10 Reality.",
+    "zh": "你需要 10 现实。"
+  },
+  {
+    "en": "You stop time for {timeStopSeconds}s. (-10 Reality)",
+    "zh": "你令时间停滞 {timeStopSeconds} 秒。（-10 现实）"
+  },
+  {
+    "en": "You move funds, promises, and paperwork through the proper channels. {townCount} towns set to {influenceValue} Influence. (-1 Diamond, -1 Noncombat Scroll)",
+    "zh": "你让资金、承诺与文书沿着正当渠道流转。{townCount} 座城镇被设为 {influenceValue} 影响力。（-1 钻石，-1 非战斗卷轴）"
+  },
+  {
+    "en": "You move funds, promises, and paperwork through the proper channels. 1 town set to {influenceValue} Influence. (-1 Diamond, -1 Noncombat Scroll)",
+    "zh": "你让资金、承诺与文书沿着正当渠道流转。1 座城镇被设为 {influenceValue} 影响力。（-1 钻石，-1 非战斗卷轴）"
+  },
+  {
+    "en": "You don't have 100M gold to move through these channels.",
+    "zh": "你没有 100M 金币可供这些渠道运转。"
+  },
+  {
+    "en": "You send an unthinkable sum of gold to a very discreet contact. A crate arrives, heavy and disturbingly damp; inside is a fresh Blank Golem.",
+    "zh": "你把一笔难以想象的金币送给一位极为沉默的联系人。一只木箱送到，沉重，湿得令人不安；里面是一具崭新的空白魔像。"
+  },
+  {
+    "en": "You strike a bargain with the forest. It gives freely and takes the same.",
+    "zh": "你与森林立下契约。它慷慨予取，也索回同等的份量。"
+  },
+  {
+    "en": "You are already at full health. Your retainers look offended at the wasted paperwork.",
+    "zh": "你已处于满血。你的随从为这浪费的文书面露不悦。"
+  },
+  {
+    "en": "You don't have 100M gold to mobilize your personal physicians.",
+    "zh": "你没有 100M 金币来调动你的私人医师。"
+  },
+  {
+    "en": "You are restored to full health.",
+    "zh": "你恢复至满血。"
+  },
+  {
+    "en": "You sign a single order and a retinue of healers descends on you. {lastMessage}",
+    "zh": "你签署一道命令，一队医师随即涌到你身边。{lastMessage}"
+  },
+  {
+    "en": "You burn 100M gold to walk away without a scratch.",
+    "zh": "你烧掉 100M 金币，毫发无伤地走开。"
+  },
+  {
+    "en": "You set yourself against dissolution. (-100k Noncombat Scrolls, -1 Cornerstone)",
+    "zh": "你横下心来抗拒消解。（-100k 非战斗卷轴，-1 基石）"
+  },
+  {
+    "en": "You still your breath. Time opens for {timeStopSeconds} seconds.",
+    "zh": "你屏住呼吸。时间为你在 {timeStopSeconds} 秒内敞开。"
+  },
+  {
+    "en": "You don't have enough HP to use Pressure Point.",
+    "zh": "你的生命值不足以使用穴击。"
+  },
+  {
+    "en": "You don't have enough HP to use Ten Thousand Steps.",
+    "zh": "你的生命值不足以使用万步。"
+  },
+  {
+    "en": "You disperse your Spore Anchor.",
+    "zh": "你散去了自己的孢子锚点。"
+  },
+  {
+    "en": "The Church’s power prevents you from placing spores here.",
+    "zh": "教会的力量使你无法在此放置孢子。"
+  },
+  {
+    "en": "Your spores are not welcome here.",
+    "zh": "你的孢子在此不受欢迎。"
+  },
+  {
+    "en": "Your spores bind your respawn to this tile.",
+    "zh": "你的孢子将你的重生绑定于这块地块。"
+  },
+  {
+    "en": "Your Spore Anchor is now active.",
+    "zh": "你的孢子锚点已激活。"
+  },
+  {
+    "en": "You need 2,000,000 AP, 1,000 Blank Scrolls, and 10 Special Leather to commission an AP Manual.",
+    "zh": "你需要 2,000,000 AP、1,000 空白卷轴与 10 特制皮革，才能委托制作一本 AP 手册。"
+  },
+  {
+    "en": "You bind 2,000,000 AP into an AP Manual, banking 200,000 AP for later use.",
+    "zh": "你将 2,000,000 AP 装订成一本 AP 手册，留存 200,000 AP 备用。"
+  },
+  {
+    "en": "You commission an AP Manual, storing a portion of your mastery within its pages.",
+    "zh": "你委托制作了一本 AP 手册，将一部分造诣封存于书页之中。"
+  },
+  {
+    "en": "You need 2,000,000 XP, 1,000 Blank Scrolls, and 10 Special Leather to commission an XP Manual.",
+    "zh": "你需要 2,000,000 XP、1,000 空白卷轴与 10 特制皮革，才能委托制作一本 XP 手册。"
+  },
+  {
+    "en": "You do not have enough XP to commission this manual.",
+    "zh": "你的 XP 不足以委托制作这本手册。"
+  },
+  {
+    "en": "You bind 2,000,000 XP into a heavy XP Manual, saving 200,000 XP for later.",
+    "zh": "你将 2,000,000 XP 装订成一册沉重的 XP 手册，留存 200,000 XP 备用。"
+  },
+  {
+    "en": "You commission an XP Manual, bottling a portion of your experience for future use.",
+    "zh": "你委托制作了一本 XP 手册，把一部分经历封瓶留待来日。"
+  },
+  {
+    "en": "You can only issue Officer orders while in Main mode.",
+    "zh": "你只能在主模式中下达军官命令。"
+  },
+  {
+    "en": "You cannot issue Officer orders from inside a dungeon.",
+    "zh": "你无法从地牢内下达军官命令。"
+  },
+  {
+    "en": "You open the Officer Mission console.",
+    "zh": "你打开了军官任务终端。"
+  },
+  {
+    "en": "You need 1 combat golem to give that order.",
+    "zh": "你需要 1 具战斗魔像才能下达那条命令。"
+  },
+  {
+    "en": "You need {combatGolemsSpent} combat golems to give that order.",
+    "zh": "你需要 {combatGolemsSpent} 具战斗魔像才能下达那条命令。"
+  },
+  {
+    "en": "You anchor your nature in a permanent-seeming truth. (-100k Noncombat Scrolls, -27k Immutable Slabs)",
+    "zh": "你把自身的本性锚定在一则看似永恒的真理之上。（-100k 非战斗卷轴，-27k 不移石板）"
+  },
+  {
+    "en": "You must first prove your faith.",
+    "zh": "你必须先证明你的信仰。"
+  },
+  {
+    "en": "You anoint your flesh with ordered life. Every wound remembers how to close.",
+    "zh": "你以有序的生命涂膏肉身。每一道伤口都记起了如何闭合。"
+  },
+  {
+    "en": "You distill the ingredients into a Giga Potion!",
+    "zh": "你把材料蒸馏成一瓶超大型药水！"
+  },
+  {
+    "en": "You consume 1M Blank Scrolls and become a Paper Tiger.",
+    "zh": "你消耗 1M 空白卷轴，化作纸老虎。"
+  },
+  {
+    "en": "You need at least 100 Philosopher golems.",
+    "zh": "你至少需要 100 具哲人魔像。"
+  },
+  {
+    "en": "You bind a tome: Metaphysics of Materialism. It is, unavoidably, about you.",
+    "zh": "你装订成书：《唯物主义的形而上学》。无可避免地，它写的是你。"
+  },
+  {
+    "en": "You bind 1 Metaphysical Tome.",
+    "zh": "你装订了 1 卷形而上学典籍。"
+  },
+  {
+    "en": "You cannot Cleanse Temple during combat.",
+    "zh": "你无法在战斗中净化神殿。"
+  },
+  {
+    "en": "There is nothing here to cleanse.",
+    "zh": "此处没有可供净化之物。"
+  },
+  {
+    "en": "The temple cannot be cleansed until its Priest is defeated.",
+    "zh": "在其祭司被击败之前，神殿无法被净化。"
+  },
+  {
+    "en": "You need 1,000 Reality.",
+    "zh": "你需要 1,000 现实。"
+  },
+  {
+    "en": "You perform the final rite. The temple is cleansed, and the corruption loses its hold.",
+    "zh": "你行完最后的仪式。神殿得以净化，腐化失去了依凭。"
+  },
+  {
+    "en": "You cannot Consecrate Ground during combat.",
+    "zh": "你无法在战斗中祝圣土地。"
+  },
+  {
+    "en": "There is nothing here to consecrate.",
+    "zh": "此处没有可供祝圣之物。"
+  },
+  {
+    "en": "The rite finds no purchase here.",
+    "zh": "仪式在此无处落脚。"
+  },
+  {
+    "en": "You pour yourself into the ground, consecrating this place against corruption. The earth feels lighter beneath your feet.",
+    "zh": "你将自身倾注于大地，祝圣此地以抗腐化。脚下的土地似乎轻了一些。"
+  },
+  {
+    "en": "You cannot Worship Self during combat.",
+    "zh": "你无法在战斗中崇拜自我。"
+  },
+  {
+    "en": "There is nothing here to sanctify.",
+    "zh": "此处没有可供圣化之物。"
+  },
+  {
+    "en": "You need 1 Reality.",
+    "zh": "你需要 1 现实。"
+  },
+  {
+    "en": "You turn inward. The Barrier is cleansed here.",
+    "zh": "你向内转去。此处的屏障已被净化。"
+  },
+  {
+    "en": "You draft a flawless paper trail. (-1 Noncombat Scroll, -50M MP)",
+    "zh": "你起草了一条无懈可击的文书链。（-1 非战斗卷轴，-50M MP）"
+  },
+  {
+    "en": "You seamrip the false shape from your gear. {tailoredGearCount} tailored pieces stripped of all tailored stats. (-{mpSpent} MP)",
+    "zh": "你从装备上拆去虚妄的形态。{tailoredGearCount} 件定制部件被剥除所有定制属性。（-{mpSpent} MP）"
+  },
+  {
+    "en": "There's nothing here worth lifting.",
+    "zh": "此处没有值得顺手带走的东西。"
+  },
+  {
+    "en": "You cannot Burn the Path while in combat.",
+    "zh": "你无法在战斗中焚烧道路。"
+  },
+  {
+    "en": "There is nowhere left to run.",
+    "zh": "已无处可逃。"
+  },
+  {
+    "en": "You burn your lifeforce and tear forward through the world.",
+    "zh": "你焚烧生命，撕裂世界向前突进。"
+  },
+  {
+    "en": "You stride like a true Nomad, blazing forward without spending HP.",
+    "zh": "你如真正的游牧者般迈步，未损耗生命值便疾行向前。"
+  },
+  {
+    "en": "You need a forest to get lost in.",
+    "zh": "你需要一片可供迷失的森林。"
+  },
+  {
+    "en": "You brace yourself and expand your limits.",
+    "zh": "你绷紧自身，撑开了极限。"
+  },
+  {
+    "en": "You need a scrounger tile to search through.",
+    "zh": "你需要一块可供翻找的拾荒地块。"
+  },
+  {
+    "en": "There's nothing here worth turning over.",
+    "zh": "此处没有值得翻动的东西。"
+  },
+  {
+    "en": "You need a mining tile to find the right rock.",
+    "zh": "你需要一块可供开采的地块，才能找到那块合适的岩石。"
+  }
+]

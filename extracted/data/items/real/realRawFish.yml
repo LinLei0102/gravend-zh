@@ -1,0 +1,12 @@
+id: realRawFish
+name: Real Raw Fish
+description: Raw fish, ya know, nothing weird about this fish. Just a regular fish from a real lake.  Nothing weird here.
+category: consumable
+basePrice: 10000
+tags:
+  - real
+
+use:
+  - action: gainReality
+    amount: 1
+    message: "Reality seeps into you. (+1 Reality)"

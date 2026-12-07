@@ -1,0 +1,12 @@
+id: foodPoison
+label: Food Poisoning
+description: "You ate a bad sandwich, but you probably had a good reason, right?"
+duration: 8
+isPositive: false
+icon: ":poison:"
+
+onTick:
+  - action: percentHpDamage
+    percent: 50
+  - action: percentCurrentHpDamage
+    percent: 50

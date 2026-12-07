@@ -1,0 +1,254 @@
+title: "A Conversation Still Happening"
+eyebrow: "The Seventh Page"
+
+speakers:
+  hollow: "Hollow"
+  riverQueen: "River Queen"
+  smith: "Smith"
+
+actions:
+  previous: "Previous fragment"
+  next: "Listen"
+  skipToEnd: "Skip to end"
+  replay: "Listen again"
+  close: "Close"
+
+progress:
+  fragment: "Fragment {current} of {total}"
+
+scene:
+  id: "hollow-river-queen-knife"
+
+  completion:
+    flag: "dwarfQueen.hollowConversationHeard"
+
+    effects:
+
+      - name: triggerScreenShatter
+        args:
+          variant: "explosive"
+          intensity: 3
+          durationMs: 1300
+
+      - name: addStepLog
+        args:
+          msg: "You can now infuse gear in the Cosmic Vault."
+      - name: grantPerk
+        args: { id: myLaborIsMyOwn }
+
+  beats:
+    - id: "hollow-greeting"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        I hope Your Excellency is well this afternoon.
+
+    - id: "queen-asks-why"
+      speaker: "riverQueen"
+      ink: "silver"
+      text: |
+        Why are you here?
+
+    - id: "hollow-follows-up"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        I am following up on my request for the knife.
+
+        If there is anything that can be done to expedite its acquisition, I am at your service.
+
+    - id: "queen-did-not-request"
+      speaker: "riverQueen"
+      ink: "silver"
+      text: |
+        Neither your service nor your presence was requested.
+
+    - id: "smith-mentions-ethan"
+      speaker: "smith"
+      ink: "rust"
+      text: |
+        You don't resemble Ethan.
+
+    - id: "hollow-ethan-regards"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Ethan sends his regards.
+
+        And the payment.
+
+        He is, once again, indisposed.
+
+    - id: "queen-asks-contract"
+      speaker: "riverQueen"
+      ink: "silver"
+      text: |
+        With whom did you treat?
+
+    - id: "smith-personal-matter"
+      speaker: "smith"
+      ink: "rust"
+      text: |
+        This is a personal matter... Majesty.
+
+    - id: "queen-no-personal-matters"
+      speaker: "riverQueen"
+      ink: "silver"
+      text: |
+        There are no personal matters within the Union.
+
+        Or do you forget your oath?
+
+    - id: "hollow-work-completed"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        I am to understand the work has been completed?
+
+    - id: "queen-silences-hollow"
+      speaker: "riverQueen"
+      ink: "silver"
+      text: |
+        Silence, supplicant.
+
+        Answer me, Smith.
+
+        Extraneous contracts represent malfeasance.
+
+    - id: "smith-labor-own"
+      speaker: "smith"
+      ink: "rust"
+      text: |
+        My labor is my own.
+
+    - id: "queen-hammer-not-own"
+      speaker: "riverQueen"
+      ink: "silver"
+      text: |
+        Your hammer is not your own.
+
+        Your anvil rests in the Union hall.
+
+        Your bed, your meals.
+
+    - id: "smith-fealty-boundaries"
+      speaker: "smith"
+      ink: "rust"
+      text: |
+        The boundaries of my fealty seem to shift by the day.
+
+        Is my work not my own?
+
+    - id: "queen-agrees"
+      speaker: "riverQueen"
+      ink: "silver"
+      text: |
+        No.
+
+    - id: "hollow-offers-percentage"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        If I am to understand that a percentage is required, I am in complete agreement to recompense.
+
+    - id: "queen-loyalty"
+      speaker: "riverQueen"
+      ink: "silver"
+      text: |
+        This is not a question of compensation.
+
+        This is a question of loyalty.
+
+    - id: "smith-loyalty-to-what"
+      speaker: "smith"
+      ink: "rust"
+      text: |
+        Loyalty to what!
+
+    - id: "queen-station"
+      speaker: "riverQueen"
+      ink: "silver"
+      text: |
+        Smith, you forget your station.
+
+    - id: "smith-queen-station"
+      speaker: "smith"
+      ink: "rust"
+      text: |
+        And you forgot yours.
+
+        If I set my hammer down, it will not lift on its own.
+
+        Who knows how many hammers will rest alongside it?
+
+    - id: "queen-treason"
+      speaker: "riverQueen"
+      ink: "silver"
+      text: |
+        You speak treason.
+
+    - id: "smith-relic"
+      speaker: "smith"
+      ink: "rust"
+      text: |
+        You are a relic.
+
+        The Silver Union agrees.
+
+    - id: "queen-claims-silver"
+      speaker: "riverQueen"
+      ink: "silver"
+      text: |
+        I am not bound by Silver.
+
+    - id: "hollow-material-desires"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        My desires are material.
+
+        Is the object extant?
+
+    - id: "smith-confirms"
+      speaker: "smith"
+      ink: "rust"
+      text: |
+        Yes.
+
+    - id: "queen-demands-knife"
+      speaker: "riverQueen"
+      ink: "silver"
+      text: |
+        Smith, surrender it to me.
+
+    - id: "smith-location-arbitrary"
+      speaker: "smith"
+      ink: "rust"
+      text: |
+        Its location is arbitrary.
+
+    - id: "queen-suspends-smith"
+      speaker: "riverQueen"
+      ink: "silver"
+      text: |
+        You are suspended. Active immediately.
+
+    - id: "smith-leaves"
+      speaker: "smith"
+      ink: "rust"
+      text: |
+        I will take my leave.
+
+    - id: "hollow-asks-dismissed"
+      speaker: "hollow"
+      ink: "shadow"
+      text: |
+        Am I dismissed?
+
+    - id: "queen-never-requested"
+      speaker: "riverQueen"
+      ink: "silver"
+      text: |
+        Your presence was never desired, Scholar.
+
+        Your hands are as soft and empty as your words.

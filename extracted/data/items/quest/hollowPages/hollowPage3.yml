@@ -1,0 +1,22 @@
+id: hollowPage3
+name: Hollow Page III
+description: Most of a page, but the top is torn off and missing.
+category: quest
+basePrice: 0
+consumeOnUse: false
+use:
+  - action: openItemNote
+    message: "You unfold the page."
+    title: "Hollow Page III"
+    note: |
+      None of this math makes sense. It's simply impossible.
+
+      Input and output don't add up. I pressed Nell on it, and got nowhere. The power demands for the factories alone outscale anything Kem is capable of producing.
+
+      I sought a moment alone with her husband, Neil. As the foreman on one of the mainlines, he is privy to privileged information. I thought he might be more inclined to let slip some of the secrets about the power needs than Nell had been, but he stonewalled me.  He still seems rather bitter.
+
+      Three weeks I've been here and I haven't been able to make any substantial progress. Other than a few minor improvements to efficiency. They would have been obvious to anyone. But no one has a single moment to breathe or slow down and take a look at what they are really doing here.
+
+      I don't care. It's not my war. The Church isn't even sending an inspector. As far as I can intuit, I am now the inspector.
+
+      The math puzzles me. I can't relax knowing that I sleep in a bed of ignorance. My brain razes me for dozing in the light of this conundrum.

@@ -1,0 +1,6 @@
+id: suspiciousGumbo
+name: 可疑秋葵汤
+description: 美味的鱼。恢复 5,000 点生命值，并施加厚重的“饱足”增益。
+use:
+- null
+- message: 吃了秋葵汤后，你感到非常饱足。可疑地饱足……

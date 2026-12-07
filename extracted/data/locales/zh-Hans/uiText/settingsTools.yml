@@ -1,0 +1,89 @@
+importSave:
+  importWithSettings: 导入 + 使用其设置
+exportSave:
+  eyebrow: 存档管理
+  title: 导出存档
+  slotPrefix: 槽位
+  slotSuffix: 。复制代码或下载文件以备份 / 迁移。
+  close: 关闭
+  done: 完成
+  codeTitle: 导出代码
+  chars: '{count} 字符'
+  pressPrefix: 按
+  copyKey: Ctrl+C
+  pressSuffix: 复制。
+  keepSafe: 妥善保存，这是你的存档。
+  download: 下载存档文件
+  emptyTitle: 没有可导出的内容
+  emptyBody: 此槽位没有可导出的存档数据。
+damageSandbox:
+  title: 伤害沙盒
+  openButton: 伤害沙盒
+  close: 关闭
+  introPrefix: 确定性预览：
+  introHighlight: 基础攻击
+  introSuffix: 。真实战斗还取决于命中率、敌人特质与法术。
+  job: 职业
+  enemyDef: 敌人 DEF（原始）
+  defUsed: 扣除 DEF/10 → {def}
+  attackStat: '{stat}（攻击属性）'
+  sta: 体力
+  maxHp: 最大 HP {hp}
+  currentHp: 当前 HP
+  thiefCombo: 盗贼连击层数
+  knightGold: 金币
+  wandererSteps: 流浪者步数
+  contractTarget: 敌人是你的契约目标
+  baseHit: 基础（{stat} × 1.5）
+  afterDef: 扣除 DEF 后
+  armorPierced: 护甲被击穿
+  bonuses: 加成
+  wandererFlat: '{job} 步数'
+  officerTrait: '军官：{job}'
+  contract: 契约
+  noBonuses: 无
+  hit: 命中
+  crit: 暴击
+  critDetail: '{chance} 几率'
+  zeroAfterDef: 职业加成在护甲之后结算。若扣除 DEF 后伤害为 0，加成便无意义。
+  suppressed: '{status}：不适用任何倍率。'
+apCostSandbox:
+  title: AP 消耗沙盒
+  openButton: 消耗计算器
+  close: 关闭
+  introPrefix: '按同一阶缩放规则预览铭印 AP 消耗：'
+  introRule: 每 10 点 +10%
+  introSuffix: （按专精）。
+  spec: 专精
+  specNotePrefix: （专精仅影响你输入的
+  specNoteOwned: 已拥有
+  specNoteSuffix: 数——计算按专精进行。）
+  baseCostPrefix: '基础消耗：'
+  baseCostSuffix: AP
+  owned: 此专精已拥有数
+  tierPrefix: 阶
+  nextTierPrefix: （下一阶为
+  nextTierSuffix: ）
+  addQuantity: 增加数量
+  availableAp: 可用 AP（可选）
+  blanks: 空白魔像（可选）
+  quick: '快捷：+{amount}'
+  costThisTier: 每枚铭印消耗（本阶）
+  costNextTier: 每枚铭印消耗（下一阶）
+  totalFor: +{quantity} 的总 AP 消耗
+  maxImprint: 最多可铭印数（AP + 空白）
+  costOf: （消耗 {cost}）
+  none: —
+killScoreboard:
+  title: 击杀排行
+  close: 关闭
+  empty: 还没有击杀记录。去敲点什么，再回来看看！
+  totalKills: 总击杀数
+  note: 大量伤亡可能招来不必要的注意
+  intro: 本存档中按累计击杀敌人数排行的地块。
+  rank: '#'
+  location: 位置
+  coord: 坐标
+  kills: 击杀
+  youAreHere: 你在这里
+  openTitle: 打开击杀排行

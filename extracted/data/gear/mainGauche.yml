@@ -1,0 +1,18 @@
+id: mainGauche
+name: Main Gauche
+heartWeight: 4
+slot: shield
+description: Smells vaguely of coffee.  Not a shield, but it sure helps stabbing people in the back.
+allowedJobs:
+  - Assassin
+statBonus:
+  str: 5
+  agi: 7
+  eva: 5
+combatMods:
+  extraAttacks:
+    count: 1
+    damageMult: 0.35
+    label: Off-hand strike
+cosmicEffects:
+  - vaultStats

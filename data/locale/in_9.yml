@@ -1,0 +1,57 @@
+tabs:
+  weaponActive: Weapon Active
+  equipped: Equipped
+  all: All
+search:
+  placeholder: Search gear...
+  clear: Clear
+filters:
+  onlyEquippable: Show only gear you can equip
+sort:
+  label: 排序：
+  name: 名称
+visibility:
+  label: 可见性：
+  all: all
+  visible: visible
+  hidden: hidden
+  hiddenCount: 'Hidden: {count}'
+widget:
+  open: Open Gear Widget
+  hide: Hide Gear Widget
+weaponActive:
+  empty: No Weapon Active
+empty:
+  noGear: You don’t own any gear.
+  noMatches: No matching gear.
+row:
+  tag: '[{slot}]'
+  tagWithJobs: '[{slot} | {jobs}]'
+  jobSeparator: ', '
+  grants: 'Grants:'
+  grantedBy: Granted by gear.
+  diamondOverride: 💎 Diamond overrides job restrictions.
+  equip: Equip
+  unequip: Unequip
+  hideFromQuickEquip: Hide from quick equip panel
+  equippedNote: (equipped)
+layout:
+  allSlots: All
+  listHeading: '{slot} · {count}'
+  allHeading: All gear · {count}
+compare:
+  title: 对比
+  hint: 悬停或点按一件装备，与身上所穿的作对比。点击可固定。
+  pinned: Pinned
+  nothingWorn: Nothing worn
+  versus: vs {name}
+  worn: Worn
+  this: This
+  change: Change
+  noStatChange: —
+  setName: '{set}'
+  setLine: '{now} of {slots} worn now · {after} of {slots} after'
+  cantEquip: Your current job can't equip this.
+  close: Close
+  critChance: Crit%
+  critMultBonus: Crit×

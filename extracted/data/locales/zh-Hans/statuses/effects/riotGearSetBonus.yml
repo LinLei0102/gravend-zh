@@ -1,0 +1,9 @@
+id: riotGearSetBonus
+onApply:
+- null
+- text: 你的行迹极为可疑。
+onExpire:
+- null
+- text: 你的敏捷恢复了正常，你的良心也是。
+label: 防暴套装加成
+description: +20% 敏捷，腐败的警察向来深谙享乐之道。

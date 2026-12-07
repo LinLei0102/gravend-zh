@@ -1,0 +1,9 @@
+id: sterilize
+label: Sterilized
+description: "All effects have been removed. You are ready for examination."
+duration: 1
+isPositive: false
+icon: ":sterilize:"
+onApply:
+  - action: clearAllStatuses
+    text: "You are sterilized. All effects have been removed."

@@ -1,0 +1,69 @@
+combatLog:
+  playerStrikeEnemy: "You strike the {enemyName}"
+  extraAttackHitsEnemy: "{label} hits the {enemyName}"
+  offhandStrike: "Off-hand strike"
+
+  statusAfflictsEnemy: "{prefix} {statusId} afflicts the {enemyName}."
+  statusSurges: "{prefix} {statusLabel} surges."
+
+  procTearsThroughEnemy: "{prefix} {label} tears through the {enemyName} for {damage}."
+  procHitsEnemy: "{prefix} {label} hits the {enemyName} for {damage}."
+
+  confiscateNotEnoughDamage: "{prefix} You can't get close enough to confiscate anything (need {requiredDamage} damage this turn)."
+  confiscateNothingWorthTaking: "{prefix} You find nothing worth taking."
+  confiscateSwipeItem: "{prefix} You swipe {itemName}."
+  confiscateSwipeItemQuantity: "{prefix} You swipe {itemName} ×{quantity}."
+
+  enemyEvades: "The {enemyNameNoThe} evades your attack! ({dodgeChancePercent}% chance)"
+  physicalImmune: "Your attack clangs harmlessly off the {enemyName}."
+
+  soulHarvest: "💀 Your Soul Harvest reaps the {enemyName} instantly!"
+  enemyDefeated: "You defeated the {enemyName}!"
+  playerDefeated: "You were defeated by the {enemyName}..."
+
+  criticalPrefix: ":mushroom: CRITICAL! {label}"
+  criticalDetails: " (x{critMultiplier}, {critChancePercent}% chance)"
+
+  strikeCannotPenetrateDefense: "Your strike can't penetrate the {enemyName}'s defenses ({rawBase} before armor, 0 after)."
+  blowFizzlesAfterDefense: "Your blow fizzles against the {enemyName} ({afterDefense} before bonuses, 0 after)."
+  jobBonusDidNotTrigger: "Your {job} damage bonus applies after armor. Since you dealt 0 damage after defense, it didn't trigger."
+
+  wandererBonusLabel: "Wanderer bonus"
+
+  enemyCounterattacks: "{enemyName} counterattacks for {counterDamage} (raw {rawPower} - {mitigationLabel} reduction {reduction})"
+
+  rynnDeniesCounter: "Rynn's Name denies a counterattack."
+
+  tooEnragedToCast: "You are too enraged to concentrate on spellcasting!"
+  witchFireDirectsRage: "🔥 Witch Fire directs your rage! You find the will to cast magic!"
+  spellFizzlesImmune: "Your spell fizzles against the {enemyName}. It is immune to spells."
+  redactedBookFreeSpell: "📕 REDACTED makes the spell cost nothing!"
+  wizardManaSurge: "Your mana surges through the incantation (Wizard ×{multiplier})."
+
+  longWayHomeAddsHour: "Long Way Home adds an hour to {statusLabel}."
+
+  enemyAdaptsToLegend: "{enemyName} adapts to your legend. (+{kills} kills)"
+  enemyHesitatesNewFace: "{enemyName} hesitates. Your new face dulls recognition."
+  enemyGrowthSlows: "{enemyName}'s growth slows as legends blur together."
+  enemyRejectsAffliction: "{enemyName} rejects affliction."
+  enemyRejectsSorcery: "{enemyName} rejects sorcery."
+
+  enemyMovesWrong: "{enemyName} moves wrong. (Speed set to 100)"
+  enemyFeelsSolid: "{enemyName} feels disturbingly solid. (×{multiplier} UnReal Power)"
+  enemyAttacksDistortReality: "{enemyName}'s attacks distort reality itself."
+
+  enemyEnforcesLegendLaw: "{enemyName} enforces the law of your legend."
+  enemyIgnoresTricks: "{enemyName} ignores your tricks."
+  enemyIgnoresSorcery: "{enemyName} ignores your sorcery."
+
+  removedMissingGear: "Removed missing gear from {slot}."
+  removedUnknownGear: "Removed unknown gear ({gearId}) from {slot}."
+  gearRemovedJobRestriction: "{gearName} removed (job restriction)."
+
+  procFallbackLabel: "Proc"
+
+  hitLine: "{label} for {damage} damage."
+  hitLineReduced: "{label} for {damage} damage (reduced from {rawBase})."
+  hitLineIncreased: "{label} for {damage} damage (increased from {rawBase})."
+
+  enemyAppears: "{enemyName} appears!"

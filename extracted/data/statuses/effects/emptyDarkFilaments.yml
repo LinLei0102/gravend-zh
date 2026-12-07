@@ -1,0 +1,17 @@
+id: emptyDarkFilaments
+label: Dark Filaments
+description: Invisible filaments erode your attributes and consume 4% maximum HP every second.
+duration: 5
+isPositive: false
+icon: ':milky_way:'
+onTick:
+  - action: bleedTick
+    statusId: emptyDarkFilaments
+    args:
+      power: 80
+  - action: percentHpDamage
+    percent: 4
+    icon: ':milky_way:'
+onExpire:
+  - action: restoreBleedStats
+    statusId: emptyDarkFilaments

@@ -1,0 +1,16 @@
+id: judged
+label: Judged
+description: "Judged by divine authority, reducing physical DEF. (30% reduction)"
+icon: ":judged:"
+duration: 4
+isPositive: false
+
+onApply:
+  - action: scaleEnemyDefense
+    factor: 0.7
+  - action: log
+    text: ":judged: Divine judgment weighs heavily upon the foe."
+
+onExpire:
+  - action: log
+    text: ":judged: The weight of judgment lifts."

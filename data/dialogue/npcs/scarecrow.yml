@@ -1,0 +1,1641 @@
+npcId: scarecrow
+entries:
+  - topicId: background
+    text: |
+      "Who're you then?"
+
+      "Wait. You actually own this land? Properly?"
+
+      "This land I've tended for years."
+
+      "Oh I suppose you think you're a right proper lord of the manor, then?"
+
+      "You must bleed capitalism and rainbows from your pores."
+
+      "Le petit bourgeois, landed gentry, be charging me rent for the broken post I'm tied to."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: tileOwned
+            args: { coord: "-1,1" }
+          - name: questStageNotComplete
+            args: { id: previousTenantMaple, stageId: installPost }
+          - name: questNotCompleted
+            args: { id: emptyEngineeringIntro, type: main }
+
+  - topicId: background
+    text: |
+      "Who're you then?"
+
+      "Oh, the Elder?  The Elder said you own this land?"
+
+      "This land I've tended for years."
+
+      "I see how it is, typical colonizer mentality."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: tileNotOwned
+            args: { coord: "-1,1" }
+          - name: questStageNotComplete
+            args: { id: previousTenantMaple, stageId: installPost }
+          - name: questNotCompleted
+            args: { id: emptyEngineeringIntro, type: main }
+
+  - topicId: background
+    text: |
+      "You know, I used to get around a lot more."
+
+      "These days I'm a bit of a homebody."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questStageComplete
+            args: { id: previousTenantMaple, stageId: installPost }
+          - name: questNotCompleted
+            args: { id: emptyEngineeringIntro, type: main }
+
+  - topicId: background
+    text: |
+      "I used to be pious, you know."
+
+      "Devoutly religious."
+
+      "It's hard to stay pious when the world is the way it is now, though."
+
+      "I guess I just don't see the point anymore."
+
+      "Sometimes, I miss having skin, it's a weird thing to say."
+
+      "But I am grateful for what you're doing."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questStageComplete
+            args: { id: previousTenantMaple, stageId: installPost }
+          - name: questCompleted
+            args: { id: emptyEngineeringIntro, type: main }
+  - topicId: scarecrow:hints
+    text: |
+      "Oh, that's not good at all."
+
+      "You broke through the barriers?"
+
+      "They're going to be hunting you."
+
+      "Don't bring them here!" 
+
+      "Seek them out in tight places, like Canyons."
+
+      "Or in dark places, like Bayous."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: lurkerDefeated
+            args: { id: desertedPriest }
+          - name: lurkerDefeated
+            args: { id: mycelialGuardian }
+          - name: lurkerDefeated
+            args: { id: drownedPriest }
+          - name: lurkerDefeated
+            args: { id: atrophicPriest }
+          - name: lurkerDefeated
+            args: { id: emptyPriest }
+          - name: lurkerDefeated
+            args: { id: authenticPriest }
+
+  - topicId: scarecrow:hints
+    text: |
+      "I suppose I should offer you some advice, maybe it'll get you killed."
+
+      "To the East, a Ski Town wound up in the Desert."
+
+      "See if you can figure out what's going on there."
+
+      "You might need to fight your way in through the Mountain Pass, just past the Foothills, though there may be another way."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: lurkerNotDefeated
+            args: { id: desertedPriest }
+
+  - topicId: scarecrow:hints
+    text: |
+      "The MycoFolk might be able to offer you some help next."
+
+      "They're super accommodating.  You'll have to figure out how to get to them though."
+
+      "You could slip through Suffield, just west and south of here, but watch out for poison."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: lurkerNotDefeated
+            args: { id: mycelialGuardian }
+
+  - topicId: scarecrow:hints
+    text: |
+      "There used to be a temple Across the river."
+
+      "And the river used to flow in one direction."
+
+      "Of course, now everything is the way it is, but maybe you can still find some clues there."
+
+      "If you're having trouble breathing, you might want to bring something to help with that."
+
+      "A fish might be an odd place to search for lungs but who knows these days.  If you know about fish, that is."
+
+      "And you know how to look at something rotting from the right ANGLE."
+
+      "Of course, you could always try just holding your breath."
+
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: lurkerNotDefeated
+            args: { id: drownedPriest }
+
+  - topicId: scarecrow:hints
+    text: |
+      "South east of, well, most everything, there was a temple once upon a time."
+
+      "I say a temple, but it was really more of an office building for some of the church staff."
+
+      "It's hard to say exactly where it is now because of things being the way they are."
+
+      "But it's down there somewhere."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: lurkerNotDefeated
+            args: { id: atrophicPriest }
+
+  - topicId: scarecrow:hints
+    text: |
+      "There's a temple somewhere up north, I think."
+
+      "It used to be in a big city, but now it's just... somewhere."
+
+      "You might have to explore a bit to find it."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: lurkerNotDefeated
+            args: { id: emptyPriest }
+
+  - topicId: scarecrow:hints
+    text: |
+      "If there are any more temples, they're not inside."  
+
+      "Therefore, you should probably ignore them, right?"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: lurkerNotDefeated
+            args: { id: authenticPriest }
+
+  - topicId: scarecrow:hints
+    text: |
+      "I don't have any more advice for you right now."
+
+      "You've done all I can suggest."
+    condition:
+      name: atPosition
+      args: { x: -1, y: 1 }
+
+  - topicId: scarecrow:rewards
+    text: |
+      "I found some of my old clothes the other day."
+
+      "You can have them if you like."
+    acceptButtonText: "Take the Pumpkin Set"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: lurkerDefeated
+            args: { id: corruptedPriest }
+          - name: lurkerDefeated
+            args: { id: desertedPriest }
+          - name: lurkerDefeated
+            args: { id: mycelialGuardian }
+    effect:
+      - name: closeDialogue
+      - name: addStepLog
+        args: { msg: "You claimed the scarecrow's pumpkin set reward." }
+      - name: giveGearBundle
+        args:
+          gearIds:
+            - pumpkinHelmet
+            - pumpkinVest
+            - pumpkinPants
+          flagId: scarecrow.pumpkinSet.claimed
+
+  - topicId: scarecrow:hints-teleport
+    text: |
+      "You know, the thing about the Temples, is you can Teleport back to them from any other Temple."
+
+      "You don't have to make it inside first, either.  Just being on the grounds is enough."
+
+      "That might come in handy if someone kills you when you try to get inside of one of them."
+
+  - topicId: scarecrow:hints-combat-healing
+    text: |
+      "You fight ok, for a self-righteous colonizer."
+
+      "Word to the wise: if you get hurt in a fight, you can use Healing Items to patch yourself up."
+
+      "But there's a trick to it, you want to make sure you use them AFTER you land an attack, not before."
+
+      "Otherwise, you'll just be wasting your time while the enemy gets in more hits on you and you won't be doing much damage back."
+
+  - topicId: scarecrow:hints-lurker-fighting
+    text: |
+      "Those Lurkers you're facing off against?"
+
+      "A lot of the time they have a special reward, if you're the right you when you fight them."
+
+      "But if you don't get it the first time, you can always try again."
+
+      "Here, in the Arena.  Of course, you might need to build a higher quality arena first."
+
+  - topicId: scarecrow:hints-seeds
+    text: |
+      "There only seem to be two seeds left... at least on the Inside."
+
+      "The inside of what, you ask?"
+
+      "Don't worry about it, but the Corn Seeds those are easy To Find."
+
+      "Maple Seeds though, well the MycoFolk have a bit of a monopoly on those."
+
+      "Luckily for you, the MycoFolk never seem to know how much to sell things for."
+
+  - topicId: scarecrow:hints-farming-ap
+    text: |
+      "You know, farming is a pretty relaxing way to spend your time."
+
+      "Except, here's the thing."
+
+      "The people that plant the crops have to put in the work first, even if that's you."
+
+      "Then, after the crops grow, anyone can come along and harvest them."
+
+      "Any you." 
+
+      "And strangely, the profits and knowledge go to the one who harvested, not the one who planted."
+
+      "Says a lot about how the world works, huh?"
+
+      "Also, pretty handy for a colonizer like you."
+
+  - topicId: scarecrow:hints-burden
+    text: |
+      "You know, carrying all that power around is a heavy burden."
+
+      "Funny thing, though."
+
+      "When you restrict your capacity to hold something..."
+
+      You feel he's trying to explain something incredibly important...
+
+      "Magic...Stamina...Breath..."
+
+      "It doesn’t get rid of what you already have."
+
+      "Makes you wonder if that could be used for anything creative."
+
+      He waggles his burlap sack in a suggestive manner.
+
+  - topicId: discordRewards
+    text: |
+      The scarecrow’s stitched smile seems to widen as you present the Discord.
+
+      "Ahhh.  Yes."
+
+      "Conflict.  Noise.  The good stuff."
+
+      He digs around in the straw at his feet and produces three battered instruments.
+
+      "Pick one."
+
+      "Only one.  I’m not running a charity, colonizer."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }
+          - name: inventoryAtLeast
+            args: { item: discord, count: 1 }
+          - name: flagFalse
+            args: { id: scarecrow.discordRewards.rewardClaimed }
+    choices:
+      - label: "Take the Flute"
+        effect:
+          - name: removeItem
+            args: { item: discord, count: 1 }
+          - name: giveGear
+            args: { gearId: fluteInstrument }
+          - name: setFlag
+            args: { id: scarecrow.discordRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You traded Discord to the scarecrow for a flute." }
+          - name: closeDialogue
+
+      - label: "Take the Trumpet"
+        effect:
+          - name: removeItem
+            args: { item: discord, count: 1 }
+          - name: giveGear
+            args: { gearId: trumpetInstrument }
+          - name: setFlag
+            args: { id: scarecrow.discordRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You traded Discord to the scarecrow for a trumpet." }
+          - name: closeDialogue
+
+      - label: "Take the Violin"
+        effect:
+          - name: removeItem
+            args: { item: discord, count: 1 }
+          - name: giveGear
+            args: { gearId: violinInstrument }
+          - name: setFlag
+            args: { id: scarecrow.discordRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args: { msg: "You traded Discord to the scarecrow for a violin." }
+          - name: closeDialogue
+
+  - topicId: discordRewards
+    text: |
+      "No refunds."
+
+      "No second instruments."
+
+      He stares straight ahead, like you’re not even here.
+
+      "Go cause problems somewhere else."
+    condition:
+      name: flagTrue
+      args: { id: scarecrow.discordRewards.rewardClaimed }
+
+  - topicId: quest:previousTenantTutorial_intro
+    text: |
+      "So you really do own this land?"
+
+      He looks you up and down, taking in your gear, your posture, your expression.
+
+      Then he looks around at the property.
+
+      "...Right."
+
+      "Fair enough."
+    acceptButtonText: "That's what I thought, Anthony."
+    condition:
+      name: tileOwned
+      args: { coord: "-1,1" }
+    effect:
+      - name: completeQuestStage
+        args: { id: previousTenantTutorial, stageId: talkToScarecrow }
+
+      - name: revealQuestStage
+        args: { id: previousTenantTutorial, stageId: stepOnTempleGrounds }
+      - name: completeQuestStage
+        args:
+          id: previousTenantTutorial
+          stageId: stepOnTempleGrounds
+          suppressModal: true
+
+      - name: revealQuestStage
+        args: { id: previousTenantTutorial, stageId: returnToScarecrow }
+      - name: completeQuestStage
+        args: { id: previousTenantTutorial, stageId: returnToScarecrow }
+
+      - name: revealQuestStage
+        args: { id: previousTenantTutorial, stageId: fightScarecrow }
+      - name: completeQuestStage
+        args: { id: previousTenantTutorial, stageId: fightScarecrow }
+
+      - name: revealQuestStage
+        args: { id: previousTenantTutorial, stageId: talkAfterFight }
+      - name: completeQuestStage
+        args: { id: previousTenantTutorial, stageId: talkAfterFight }
+
+      - name: completeQuest
+        args: { id: previousTenantTutorial }
+
+      - name: giveGear
+        args: { gearId: woodenStick }
+      - name: giveGear
+        args: { gearId: tatteredShirt }
+
+      - name: addStepLog
+        args:
+          msg: "The Scarecrow decided you clearly didn't need the introductory lesson."
+      - name: addStepLog
+        args:
+          msg: "You take his shirt, and part of his post comes away with it."
+
+      - name: closeDialogue
+
+  - topicId: quest:previousTenantTutorial_intro
+    text: |
+      "You think you own this land?"
+
+      He looks you up and down, taking in your gear, your posture, your expression.
+
+      "I'll wipe the smirk off your face, and draw a new one in its place."
+
+      "But I feel bad beating up a weakling, so word of advice: go back to the Cracked Temple, and reconsider your life choices."
+
+      He points to the South East, to the Temple you cleansed.
+
+      "If you donate all your life experiences to the temple, and switch yourself into a new body, you might be able to get stronger."
+
+      "Thieves are faster, monks are sturdier.  Maybe consider one of those."
+
+      "Then come back and talk to me again.  I'll be ready to fight you."
+
+      "Here, take these so you don't have to walk, don't ask how I made them, they're not that special."
+    acceptButtonText: "Fine. I'll go."
+    condition:
+      name: tileNotOwned
+      args: { coord: "-1,1" }
+    effect:
+      - name: giveItem
+        args: { item: crackedTempleSlip, count: 3 }
+
+      - name: completeQuestStage
+        args: { id: previousTenantTutorial, stageId: talkToScarecrow }
+      - name: revealQuestStage
+        args: { id: previousTenantTutorial, stageId: stepOnTempleGrounds }
+
+      - name: addStepLog
+        args:
+          msg: "The scarecrow told you to return to the Temple."
+      - name: closeDialogue
+
+  - topicId: quest:previousTenantTutorial_return
+    text: |
+      "Well all right, look at you!"
+
+      He pogos up and down on his post, clearly impressed.
+
+      "Maybe you’re not completely useless after all."
+
+      "Now, let's see if you can actually fight.  Meet me in my Arena and we'll have a little sparring match."
+
+      "You look like you could use the practice."
+
+      "Here take this, I don't want to hurt you too much."
+    acceptButtonText: "I'll take you on!"
+    effect:
+      - name: giveGear
+        args: { gearId: woodenStick }
+      - name: giveGear
+        args: { gearId: tatteredShirt }
+
+      - name: completeQuestStage
+        args: { id: previousTenantTutorial, stageId: returnToScarecrow }
+      - name: revealQuestStage
+        args: { id: previousTenantTutorial, stageId: fightScarecrow }
+
+      - name: addStepLog
+        args:
+          msg: "The scarecrow handed you some starter gear for the Arena."
+      - name: addStepLog
+        args:
+          msg: "The scarecrow told you to test yourself in the Arena."
+      - name: closeDialogue
+
+  - topicId: quest:previousTenantTutorial_arena
+    text: |
+      "You should be in the Arena right now, testing yourself against me."
+
+      "If you're not, you should be."
+
+      "I understand if you're a little scared, I am rather intimidating after all."
+
+  - topicId: quest:previousTenantTutorial_afterFight
+    text: |
+      The scarecrow slumps back into its post.
+
+      "Fine. You're pretty strong."
+
+      "I mean, to be fair you're not tied to the post, or made out of straw, but still."
+
+      "I'll train with you as much as you want, but you should probably be fighting stronger enemies than me at this point."
+
+      "If you knew anything about Carpentry or Masonry, you could build a higher quality Arena and fight tougher enemies."
+    acceptButtonText: "Thanks for the advice."
+    effect:
+      - name: completeQuestStage
+        args: { id: previousTenantTutorial, stageId: talkAfterFight }
+      - name: completeQuest
+        args: { id: previousTenantTutorial }
+      - name: addStepLog
+        args:
+          msg: "The scarecrow says Arena fights are repeatable, use them to refine your skills."
+      - name: closeDialogue
+
+  - topicId: questOffer:previousTenantDebt
+    text: |
+      "You’re heading east anyway, right?"
+
+      He tilts his head, straw creaking.
+
+      "There’s a woman in the Mirage who owes me money."
+
+      "Monica."
+
+      "I never agreed to pay for that dinner, when you see her, get my money!"
+    acceptButtonText: "I’ll collect."
+    effect:
+      - name: addQuest
+        args: { id: previousTenantDebt }
+
+      - name: completeQuestStage
+        args: { id: previousTenantDebt, stageId: talkToScarecrow }
+      - name: revealQuestStage
+        args: { id: previousTenantDebt, stageId: collectFromMonica }
+
+      - name: addStepLog
+        args:
+          msg: "The Scarecrow sent you to Monica in Mirage to collect a debt."
+      - name: closeDialogue
+
+  - topicId: quest:previousTenantDebt_reminder
+    text: |
+      "Why are you still here?"
+
+      "Go to Mirage! Find Monica. Get my money."
+
+      "Try not to get distracted by capitalism. I know it’s tempting."
+
+  - topicId: quest:previousTenantDebt_return
+    text: |
+      He extends a stitched palm without moving from his post.
+
+      "Hand it over."
+
+      "You didn't do anything weird with it did you?"
+
+      His burlap forms a frown.
+
+      "Like investing into a capitalistic scheme like real estate."
+
+      He holds out a hand.
+    acceptButtonText: "Give him his Gold"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: previousTenantDebt, type: main }
+          - name: questStageComplete
+            args: { id: previousTenantDebt, stageId: collectFromMonica }
+          - name: questStageNotComplete
+            args: { id: previousTenantDebt, stageId: returnToScarecrow }
+          - name: goldAtLeast
+            args: { amount: 100000 }
+    effect:
+      - name: spendGold
+        args: { amount: 100000, failMsg: "You don't have enough gold." }
+
+      - name: completeQuestStage
+        args: { id: previousTenantDebt, stageId: returnToScarecrow }
+      - name: completeQuest
+        args: { id: previousTenantDebt }
+
+      - name: addStepLog
+        args:
+          msg: "You paid the Scarecrow 100,000 gold."
+      - name: closeDialogue
+
+  - topicId: quest:previousTenantDebt_return
+    text: |
+      He holds out his hand.
+
+      "Don’t tell me you came back empty."
+
+      "Or that you spent my Hundred Thousand Gold?"
+
+      "You wouldn't have done that, right?"
+
+      "Go. Get the money."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: previousTenantDebt, type: main }
+          - name: questStageComplete
+            args: { id: previousTenantDebt, stageId: collectFromMonica }
+          - name: questStageNotComplete
+            args: { id: previousTenantDebt, stageId: returnToScarecrow }
+          - name: goldLessThan
+            args: { amount: 100000 }
+
+  - topicId: questOffer:previousTenantMaple
+    text: |
+      “All right, colonizer.”
+
+      He slumps down and springs back up.
+
+      "Here's the deal, I need a new post."
+
+      "And before you ask, no Oak won't do, it has to be Maple."
+
+      "But there are no Maple Forests, now are there?"
+
+      "You're going to need to grow some fresh from seeds, the MycoFolk sell them."
+
+      He shakes his arms and straw falls out.
+
+      "Don't worry they're pretty cheap, the hard part is going to be Farming."
+
+      "Just maybe before you head south buy some Antidotes in Threshold, I hear that Suffield has gotten nasty with Hogweed."
+    acceptButtonText: "Fine. One log."
+    effect:
+      - name: addQuest
+        args: { id: previousTenantMaple }
+
+      - name: completeQuestStage
+        args: { id: previousTenantMaple, stageId: talkToScarecrow }
+      - name: revealQuestStage
+        args: { id: previousTenantMaple, stageId: acquireMapleWood }
+
+      - name: addStepLog
+        args:
+          msg: "The scarecrow asked for 1 Maple Log."
+      - name: closeDialogue
+
+  - topicId: quest:previousTenantMaple_inProgress
+    text: |
+      “Still no Maple?”
+
+      He makes a disappointed little “tch” sound, like you’ve offended agriculture.
+
+      “Spore. The MycoFolk.”
+
+      “Buy the seeds.”
+
+      “Plant them as a Farmer.”
+
+      "Ahh, I see that might be the trouble, the fields west of here are a bit overrun aren't they?"
+
+      "Cleanse the field, use Mycellium to restore the soil quality, plant the seeds."
+
+      He pauses, then adds, almost casually:
+
+      “When the crop comes in… It doesn't matter who you are when you Harvest it.”
+
+      “You’ll see what I mean.”
+
+  - topicId: quest:previousTenantMaple_install
+    text: |
+      He hops off the old post with a wet crunch of straw.
+
+      “Finally.”
+
+      He gestures at the ground.
+
+      “Hold it straight. If it leans, I swear to whatever shape the Questioned God is in now I'll slap you.”
+    acceptButtonText: "Set the Maple Post"
+    effect:
+      - name: removeItem
+        args: { item: mapleWood, count: 1 }
+
+      - name: completeQuestStage
+        args: { id: previousTenantMaple, stageId: acquireMapleWood }
+
+      - name: completeQuestStage
+        args: { id: previousTenantMaple, stageId: installPost }
+
+      - name: revealQuestStage
+        args: { id: previousTenantMaple, stageId: returnToScarecrow }
+
+      - name: addStepLog
+        args:
+          msg: "You helped the scarecrow install a new Maple post."
+      - name: closeDialogue
+
+  - topicId: quest:previousTenantMaple_turnIn
+    text: |
+      "Took you long enough."
+
+      He pulls a book out of his pants and offers it to you.
+    acceptButtonText: "Take the Book."
+    effect:
+      - name: completeQuestStage
+        args: { id: previousTenantMaple, stageId: returnToScarecrow }
+      - name: completeQuest
+        args: { id: previousTenantMaple }
+
+      - name: addStepLog
+        args:
+          msg: "You gave the scarecrow a Maple Log. He gave you a Forbidden Manual."
+      - name: closeDialogue
+
+  - topicId: questOffer:scarecrowBuzzing
+    text: |
+      "You get stuff done before I even ask you to do it, huh?"
+
+      "I guess I have no choice but to reward that kind of initiative."
+
+      "Thanks for taking care of that buzzing nest so close to our... I mean MY land."
+
+      He offers you a small, ugly item he pulled from the straw at his feet.
+    acceptButtonText: "Take the reward."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: previousTenantMaple, type: main }
+          - name: lurkerDefeated
+            args: { id: westFlyNest }
+          - name: questNotActive
+            args: { id: scarecrowBuzzing, type: main }
+          - name: questNotCompleted
+            args: { id: scarecrowBuzzing, type: main }
+    effect:
+      - name: addQuest
+        args: { id: scarecrowBuzzing, suppressModal: true }
+
+      - name: revealQuestStage
+        args: { id: scarecrowBuzzing, stageId: defeatWestFlyNest }
+      - name: completeQuestStage
+        args: { id: scarecrowBuzzing, stageId: defeatWestFlyNest }
+
+      - name: revealQuestStage
+        args: { id: scarecrowBuzzing, stageId: reportBack }
+      - name: completeQuestStage
+        args: { id: scarecrowBuzzing, stageId: reportBack }
+
+      - name: giveGear
+        args: { gearId: scarecrowApron }
+
+      - name: completeQuest
+        args: { id: scarecrowBuzzing }
+
+      - name: addStepLog
+        args:
+          msg: "You silenced the buzzing nest north of your land."
+
+      - name: closeDialogue
+
+  - topicId: questOffer:scarecrowBuzzing
+    text: |
+      “Hey.”
+
+      He doesn’t say it like an insult this time.
+
+      “So I don't know how much you know about Corpse Flies.”
+
+      “Not really flies, some say they are the idea of death made incarnate.”
+
+      He taps the new maple post with a knuckle.
+
+      “They make Corpses.”
+
+      He pauses, listening.
+
+      “Ever since my accident, I'm safe from that sort of thing, but the buzzing.”
+
+      “So close to our... I mean MY land.”
+
+      “It’s driving me crazy.”
+    acceptButtonText: "I’ll take care of it."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: previousTenantMaple, type: main }
+          - name: questNotActive
+            args: { id: scarecrowBuzzing, type: main }
+          - name: questNotCompleted
+            args: { id: scarecrowBuzzing, type: main }
+          - name: lurkerNotDefeated
+            args: { id: westFlyNest }
+    effect:
+      - name: addQuest
+        args: { id: scarecrowBuzzing }
+
+      - name: revealQuestStage
+        args: { id: scarecrowBuzzing, stageId: defeatWestFlyNest }
+
+      - name: addStepLog
+        args:
+          msg: "The scarecrow warned you about buzzing north of your land."
+
+      - name: closeDialogue
+
+  - topicId: quest:scarecrowBuzzing
+    text: |
+      “Why are you still here?”
+
+      “North.”
+
+      “Corpse Field.”
+
+      “You know what you have to do.”
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: scarecrowBuzzing, type: main }
+          - name: lurkerNotDefeated
+            args: { id: westFlyNest }
+          - name: questStageNotComplete
+            args: { id: scarecrowBuzzing, stageId: defeatWestFlyNest }
+
+  - topicId: quest:scarecrowBuzzing
+    text: |
+      He tilts his head.
+
+      “...Quiet.”
+
+      “So you did it.”
+
+      “Good.”
+
+      “Now report it properly so I can pretend I’m in charge.”
+    acceptButtonText: "Report back."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: scarecrowBuzzing, type: main }
+          - name: lurkerDefeated
+            args: { id: westFlyNest }
+          - name: questStageNotComplete
+            args: { id: scarecrowBuzzing, stageId: defeatWestFlyNest }
+    effect:
+      - name: completeQuestStage
+        args: { id: scarecrowBuzzing, stageId: defeatWestFlyNest }
+      - name: revealQuestStage
+        args: { id: scarecrowBuzzing, stageId: reportBack }
+      - name: closeDialogue
+
+  - topicId: questTurnIn:scarecrowBuzzing
+    text: |
+      The Scarecrow is silent for a moment, then nods.
+
+      “I guess you took care of it.”
+
+      "That Life Memory, it might be useful if you had a couple more of them, the Church uses stolen memories for..."
+
+      "Well it doesn't matter."
+
+      "Here, take this old apron I found in the straw."
+    acceptButtonText: "Take it."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: scarecrowBuzzing, type: main }
+          - name: questNotCompleted
+            args: { id: scarecrowBuzzing, type: main }
+          - name: or
+            args:
+              conditions:
+                - name: questStageComplete
+                  args: { id: scarecrowBuzzing, stageId: defeatWestFlyNest }
+                - name: lurkerDefeated
+                  args: { id: westFlyNest }
+    effect:
+      - name: completeQuestStage
+        args: { id: scarecrowBuzzing, stageId: defeatWestFlyNest }
+      - name: revealQuestStage
+        args: { id: scarecrowBuzzing, stageId: reportBack }
+      - name: completeQuestStage
+        args: { id: scarecrowBuzzing, stageId: reportBack }
+
+      - name: giveGear
+        args: { gearId: scarecrowApron }
+
+      - name: completeQuest
+        args: { id: scarecrowBuzzing }
+
+      - name: addStepLog
+        args:
+          msg: "You silenced the buzzing nest north of your land. The scarecrow seemed... almost relieved."
+
+      - name: closeDialogue
+
+  - topicId: questOffer:scarecrowFavors
+    text: |
+      “You did a good job taking care of that buzzing.”
+
+      He pauses for a moment, and kicks the dirt.
+
+      "So, Monica..."
+
+      "She sent word that she needs help with something, but news travels slow."
+
+      He hesitates, like he's not sure how much to say.
+
+      "I still care about her, even if she is a capitalist."
+
+      "I mean, that body..."
+
+      If burlap could blush, he would be blushing.
+
+      "Anyway, can you do me a favor and check in on her?"
+    acceptButtonText: "You softie, I'll check in on her."
+    effect:
+      - name: addQuest
+        args: { id: scarecrowFavors }
+
+      - name: completeQuestStage
+        args: { id: scarecrowFavors, stageId: hearScarecrow }
+      - name: revealQuestStage
+        args: { id: scarecrowFavors, stageId: travelToMirage }
+
+      - name: addStepLog
+        args:
+          msg: "The Scarecrow told you to find Monica in Mirage."
+      - name: closeDialogue
+
+  - topicId: questOffer:drownedSanctumIntro_fast
+    text: |
+      "I was going to send you chasing after Mining..."
+
+      "But I guess you already took care of that."
+
+      "Which is good because I want to give you my old Knife."
+
+      "The trouble is, I loaned it to the Night Owl a while back."
+
+      "You can have these books though."
+    acceptButtonText: "Take the Books."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: lurkerDefeated
+            args: { id: drownedPriest }
+          - name: questNotActive
+            args: { id: drownedSanctumIntro, type: main }
+          - name: questNotCompleted
+            args: { id: drownedSanctumIntro, type: main }
+    effect:
+      - name: addQuest
+        args: { id: drownedSanctumIntro, suppressModal: true }
+
+      - name: revealQuestStage
+        args: { id: drownedSanctumIntro, stageId: defeatDrownedPriest }
+      - name: completeQuestStage
+        args: { id: drownedSanctumIntro, stageId: defeatDrownedPriest }
+
+      - name: revealQuestStage
+        args: { id: drownedSanctumIntro, stageId: reportBack }
+      - name: completeQuestStage
+        args: { id: drownedSanctumIntro, stageId: reportBack }
+
+      - name: completeQuest
+        args: { id: drownedSanctumIntro }
+
+      - name: addStepLog
+        args:
+          msg: "You retroactively completed ‘Across the River.’"
+
+      - name: closeDialogue
+
+  - topicId: questOffer:drownedSanctumIntro
+    text: |
+      “I appreciate you checking in on Monica."
+
+      "I'd have gone myself but regardless of what she says, she doesn't look at me the same way anymore..."
+
+      "I want to give you my old Knife."
+
+      He pauses and looks around conspiratorially.
+
+      "The thing is, I loaned it to the Night Owl a while back."
+
+      "And he never leaves Dreams anymore."
+
+      The holes in his burlap shift around nervously, like he's trying to avoid saying something.
+
+      The rest is a whisper.
+
+      "He's on the run you know, and it's not going to be easy for you to get into Dreams."
+    acceptButtonText: "Dreams?"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: lurkerNotDefeated
+            args: { id: drownedPriest }
+
+          - name: questNotActive
+            args: { id: drownedSanctumIntro, type: main }
+          - name: questNotCompleted
+            args: { id: drownedSanctumIntro, type: main }
+    effect:
+      - name: addQuest
+        args: { id: drownedSanctumIntro }
+      - name: revealQuestStage
+        args: { id: drownedSanctumIntro, stageId: defeatDrownedPriest }
+
+  - topicId: questOffer:drownedSanctumIntro
+    text: |
+      "The thing about Dreams, is you'll need to tunnel in."
+
+      "Mining is a bit of a lost art, but I think that some of the old Miners were used when they built the Temple on the River."
+
+      "Except these days, it's more under the river than on it."
+
+      "Go check it out, and see what you can Remember."
+    acceptButtonText: "Got it."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: drownedSanctumIntro, type: main }
+          - name: questStageNotComplete
+            args: { id: drownedSanctumIntro, stageId: defeatDrownedPriest }
+    effect:
+      - name: addStepLog
+        args:
+          msg: "The scarecrow sent you to the Drowned Sanctum to remember Mining."
+      - name: closeDialogue
+
+  - topicId: questTurnIn:drownedSanctumIntro
+    text: |
+      "I'm sure that didn't give you much trouble at all."
+
+      "You can have these old books, then we should probably talk about what's next."
+    acceptButtonText: "Take the Books."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: drownedSanctumIntro, type: main }
+          - name: questNotCompleted
+            args: { id: drownedSanctumIntro, type: main }
+          - name: questStageComplete
+            args: { id: drownedSanctumIntro, stageId: defeatDrownedPriest }
+    effect:
+      - name: revealQuestStage
+        args: { id: drownedSanctumIntro, stageId: reportBack }
+      - name: completeQuestStage
+        args: { id: drownedSanctumIntro, stageId: reportBack }
+
+      - name: completeQuest
+        args: { id: drownedSanctumIntro }
+
+      - name: addStepLog
+        args:
+          msg: "You reported back to the scarecrow about the Drowned Sanctum."
+
+      - name: closeDialogue
+
+  - topicId: questOffer:scarecrowKnife_fast
+    text: |
+      "Dreams is a tricky place to get into, first you're going to need to..."
+    acceptButtonText: "I already found the way in."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questNotActive
+            args: { id: scarecrowKnife, type: main }
+          - name: questNotCompleted
+            args: { id: scarecrowKnife, type: main }
+    effect:
+      - name: addQuest
+        args: { id: scarecrowKnife }
+
+      - name: revealQuestStage
+        args: { id: scarecrowKnife, stageId: visitMist }
+      - name: completeQuestStage
+        args: { id: scarecrowKnife, stageId: visitMist, suppressModal: true }
+
+      - name: revealQuestStage
+        args: { id: scarecrowKnife, stageId: findTrollHole }
+      - name: completeQuestStage
+        args: { id: scarecrowKnife, stageId: findTrollHole, suppressModal: true }
+
+      - name: revealQuestStage
+        args: { id: scarecrowKnife, stageId: talkToNightOwl }
+
+      - name: addStepLog
+        args:
+          msg: "Since you’ve already reached Collapsed Dreams once, the Scarecrow skips Mist and sends you straight back to the Night Owl."
+
+  - topicId: questOffer:scarecrowKnife_fast
+    text: |
+      "Well, aren't you a clever self starting colonizer?"
+
+      "Fine, go get my knife back then."
+    acceptButtonText: "On it."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: scarecrowKnife, type: main }
+          - name: questStageNotComplete
+            args: { id: scarecrowKnife, stageId: talkToNightOwl }
+    effect:
+      - name: closeDialogue
+
+  - topicId: questOffer:scarecrowKnife
+    text: |
+      "This knife I want to give you, it's not just any knife."
+
+      "That being said, first you'll need to get into Dreams to get it."
+
+      "You'll need to be a better Miner than you are now, but I think you can do it."
+
+      "Go sniff around in Mist, see if you can find any tools that might be useful for Mining."
+
+      "There's a strange person there that trades only for Corpses, but I ain't judging, maybe they can help you out."
+    acceptButtonText: "Fine. I'll go."
+    effect:
+      - name: addQuest
+        args: { id: scarecrowKnife }
+
+      - name: revealQuestStage
+        args: { id: scarecrowKnife, stageId: visitMist }
+
+      - name: addStepLog
+        args:
+          msg: "The Scarecrow sent you to Mist to prepare for Mining into Collapsed Dreams."
+      - name: closeDialogue
+
+  - topicId: quest:scarecrowKnife
+    text: |
+      "Why are you still here?"
+
+      "Mist, then Dreams, get that Knife back."
+
+  - topicId: questTurnIn:scarecrowKnife
+    text: |
+      "No, I don't want to touch it, that thing is dangerous."
+
+      "Here, just take another one these books, and be careful with the Knife, it's not a toy."
+    acceptButtonText: "Take the Book and put away the Knife."
+    effect:
+      - name: completeQuestStage
+        args: { id: scarecrowKnife, stageId: reportBack }
+      - name: completeQuest
+        args: { id: scarecrowKnife }
+      - name: closeDialogue
+
+  - topicId: questOffer:atrophicDiplomacyIntro
+    text: |
+      "I've talked to you a lot about the trouble with capitalism, but now I think I'm sending you into the heart of it."
+
+      "The Elder sent word, you have accidentally become important."
+
+      He looks you up and down, like he's trying to figure out how to break the news.
+
+      "It's a terminal condition, I'm afraid."
+
+      "Go talk to Maeve, I'm sorry to be the one to give you the diagnosis, but I think it's best if you hear it from me."
+    acceptButtonText: "Fine. I’ll go."
+    effect:
+      - name: addQuest
+        args: { id: atrophicDiplomacyIntro }
+      - name: revealQuestStage
+        args: { id: atrophicDiplomacyIntro, stageId: talkToElder }
+      - name: addStepLog
+        args:
+          msg: "The Scarecrow told you to speak with the Elder about Diplomacy."
+      - name: closeDialogue
+
+  - topicId: questOffer:emptyEngineeringIntro_fast
+    text: |
+      "I had a whole speech prepared about the coming War, and the Fortifications."
+
+      "I guess you already know about Engineering though, huh?"
+
+      "This should help you, we're going to need all the help we can get."
+
+      He rummages in the straw at his feet and pulls out a ratty apron.
+    acceptButtonText: "Take it."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: lurkerDefeated
+            args: { id: emptyPriest }
+          - name: questNotActive
+            args: { id: emptyEngineeringIntro, type: main }
+          - name: questNotCompleted
+            args: { id: emptyEngineeringIntro, type: main }
+    effect:
+      - name: addQuest
+        args: { id: emptyEngineeringIntro, suppressModal: true }
+
+      - name: revealQuestStage
+        args: { id: emptyEngineeringIntro, stageId: defeatEmptyPriest }
+      - name: completeQuestStage
+        args: { id: emptyEngineeringIntro, stageId: defeatEmptyPriest }
+
+      - name: revealQuestStage
+        args: { id: emptyEngineeringIntro, stageId: reportBack }
+      - name: completeQuestStage
+        args: { id: emptyEngineeringIntro, stageId: reportBack }
+
+      - name: completeQuest
+        args: { id: emptyEngineeringIntro }
+
+      - name: addStepLog
+        args:
+          msg: "You retroactively completed ‘Measure Twice.’"
+
+      - name: closeDialogue
+
+  - topicId: questOffer:emptyEngineeringIntro
+    text: |
+      "The Night Owl sent word that there is War coming."
+
+      He makes as if to spit, but only a bit of straw comes loose from his mouth.
+
+      "Our efforts have apparently been in vain."
+
+      He looks a little shifty.
+
+      "Not your efforts, and mine.  I have other friends you know."
+
+      "In any case, if War is really coming, you're going to need Industry to build Fortifications, and other useful things."
+
+      "They tore out the Memories of great Engineers to build a Temple that they thought could transport people to space."
+
+      "Head over there and see what you can remember about Engineering, maybe there's something useful left in there."
+    acceptButtonText: "Sounds perfectly safe. I'll go check it out."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: lurkerNotDefeated
+            args: { id: emptyPriest }
+
+          - name: questNotActive
+            args: { id: emptyEngineeringIntro, type: main }
+          - name: questNotCompleted
+            args: { id: emptyEngineeringIntro, type: main }
+    effect:
+      - name: addQuest
+        args: { id: emptyEngineeringIntro }
+      - name: revealQuestStage
+        args: { id: emptyEngineeringIntro, stageId: defeatEmptyPriest }
+
+  - topicId: questOffer:emptyEngineeringIntro
+    text: |
+      "One more thing, there's some nasty things to the North East."
+
+      "You might want to try and sneak into the old Temple, though there might be something nasty in there too."
+
+      "You just need to get inside once though, remember, and you'll be able to Teleport back."
+
+      "Good luck... my friend."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: emptyEngineeringIntro, type: main }
+          - name: questStageNotComplete
+            args: { id: emptyEngineeringIntro, stageId: defeatEmptyPriest }
+
+  - topicId: questTurnIn:emptyEngineeringIntro
+    text: |
+      "I see, well you survived, that's all that matters."
+
+      "But then again, you always survive in one shape or another, don't you?"
+
+      "Here, take this old apron I found in the straw, it might be useful for... something."
+
+      He pauses for a moment as if deciding how much to say next, then continues.
+
+      "I don't know what's right or wrong in this world, I've had my share of mistakes and bad luck."
+
+      "I guess, bad decisions, really."
+
+      "The Night Owl... nevermind, we'll talk about that later."
+    acceptButtonText: "Take the Apron."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: emptyEngineeringIntro, type: main }
+          - name: questNotCompleted
+            args: { id: emptyEngineeringIntro, type: main }
+          - name: questStageComplete
+            args: { id: emptyEngineeringIntro, stageId: defeatEmptyPriest }
+    effect:
+      - name: revealQuestStage
+        args: { id: emptyEngineeringIntro, stageId: reportBack }
+      - name: completeQuestStage
+        args: { id: emptyEngineeringIntro, stageId: reportBack }
+
+      - name: completeQuest
+        args: { id: emptyEngineeringIntro }
+
+      - name: addStepLog
+        args:
+          msg: "You reported back to the scarecrow about the Empty Sanctum."
+
+      - name: closeDialogue
+
+  - topicId: questOffer:scarecrowArmyIntro
+    text: |
+      "I guess there is one more thing you need to understand."
+
+      Straw seems to be leaking from his eyeholes, like dry tears.
+
+      "What the three of us did, what we TRIED to do, it obviously didn't work."
+
+      "I'm losing the thread of my own story here."
+
+      He coughs, and a cloud of straw dust puffs out.
+
+      "The only thing needed for evil to triumph is for good people to fail miserably."
+
+      "But we tried!  We really did."
+
+      "If you're going to survive what's coming next, I think you need to understand why we failed."
+
+      "Go talk to the Night Owl, tell him, 'Anthony remembers his birthday.'"
+    acceptButtonText: "Is that some secret code or something?"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questNotActive
+            args: { id: scarecrowArmyIntro, type: main }
+          - name: questNotCompleted
+            args: { id: scarecrowArmyIntro, type: main }
+    effect:
+      - name: addQuest
+        args: { id: scarecrowArmyIntro }
+      - name: revealQuestStage
+        args: { id: scarecrowArmyIntro, stageId: talkToNightOwl }
+
+  - topicId: questOffer:scarecrowArmyIntro
+    text: |
+      "I guess you could call it a code, he'll know what it means."
+
+      "I'm not sorry for what we tried to do, but I am sorry that it didn't work out."
+    acceptButtonText: "Fine. I'll go."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: scarecrowArmyIntro, type: main }
+          - name: questStageNotComplete
+            args: { id: scarecrowArmyIntro, stageId: talkToNightOwl }
+    effect:
+      - name: addStepLog
+        args:
+          msg: "The Scarecrow sent you back to the Night Owl for one last lesson."
+      - name: closeDialogue
+
+  - topicId: questTurnIn:scarecrowArmyIntro
+    text: |
+      "Don't say it."
+
+      He pushes his hand over your mouth as if to stem the tide of whatever words Monica had for him.
+
+      You taste regret in the dust.
+
+      "Whatever she and I had, it's turned to straw and burlap now."
+
+      "It belonged to another man."
+
+      "I knew what I was staking, and she told us not to do it, but without principles, we were just two idiots with good intentions, weren't we?"
+
+      "Hopefully she taught you what you needed to know, hopefully it's enough to matter this time."
+    acceptButtonText: "I'm sorry for you, Anthony."
+    effect:
+      - name: completeQuestStage
+        args: { id: scarecrowArmyIntro, stageId: returnToScarecrow }
+      - name: completeQuest
+        args: { id: scarecrowArmyIntro }
+      - name: addStepLog
+        args:
+          msg: "Anthony seems to be at peace with his failures, but you have your own problems to deal with now."
+      - name: closeDialogue
+
+  - topicId: questOffer:scarecrowLonelyWorkers
+    text: |
+      He looks you up and down for an uncomfortably long time.
+
+      "You know, half the time you seem almost tolerable."
+
+      "You plant things.  Chop things.  Haul things."
+
+      "Get dirt under your fingernails without acting like you've been personally wronged by labor."
+
+      He tilts his head.
+
+      "And then the other half, you’ve got this look about you."
+
+      "Like you were born to flatten grass with your backside and call it contribution."
+
+      "No offense."
+
+      He pauses.
+
+      "Actually, yes.  Offense."
+
+      Straw slips from one sleeve as he gestures vaguely at the land around him.
+
+      "Still."
+
+      "Monica told me something once, back when the world was only mostly rotten."
+
+      "You get enough hands making useful things, and sooner or later somebody starts organizing the useful things."
+
+      "Counting them.  Pricing them.  Turning them into more work."
+
+      "That’s supposed to be progress."
+
+      He glances away.
+
+      "So put on your little green visor, and count the beans, or whatever it is you do."
+
+      "But reinvest some of that work into making more work, more bean counters."
+
+      "And then reinvest their work into making actual decent folk who do the work."
+
+      "Build me a proper little economy."
+
+      "That would make me feel a little better about all this."
+    acceptButtonText: "Fine. I'll build your strange little workforce."
+    effect:
+      - name: addQuest
+        args: { id: scarecrowLonelyWorkers }
+      - name: revealQuestStage
+        args: { id: scarecrowLonelyWorkers, stageId: buildTheCrowd }
+      - name: addStepLog
+        args:
+          msg: "The Scarecrow asked you to build 30 of each basic worker golem, including Accountants."
+      - name: closeDialogue
+
+  - topicId: quest:scarecrowLonelyWorkers
+    text: |
+      "Still too quiet."
+
+      "You're making this harder than it is, probably."
+
+      "Put some hands to work."
+
+      "Let them fish, chop, farm, cook, dig, forge, whatever it is they do."
+
+      "Count what they do, and reinvest it into more work, more workers, more counting, more reinvesting."
+
+      "Then turn the numbers back into labor."
+
+      He gives a dry little shrug.
+
+      "It's a stupid system."
+
+      "But that's capitalism for you, isn't it?"
+
+  - topicId: questTurnIn:scarecrowLonelyWorkers
+    text: |
+      The scarecrow surveys the crowd for a long while.
+
+      "Huh."
+
+      "Look at that."
+
+      "They're not a chatty bunch, but it's better than nothing I guess."
+
+      "I've given you a lot of books, this one is special though."
+    acceptButtonText: "Happy to help."
+    effect:
+      - name: completeQuestStage
+        args: { id: scarecrowLonelyWorkers, stageId: buildTheCrowd }
+      - name: revealQuestStage
+        args: { id: scarecrowLonelyWorkers, stageId: returnToScarecrow }
+      - name: completeQuestStage
+        args: { id: scarecrowLonelyWorkers, stageId: returnToScarecrow }
+      - name: completeQuest
+        args: { id: scarecrowLonelyWorkers }
+      - name: closeDialogue
+
+  - topicId: questOffer:shadyNoteIntro
+    text: |
+      "You should go talk to Maeve in Threshold."
+
+      He looks uncomfortable, more uncomfortable than usual.
+
+      "It's probably nothing too important, but I think you should check it out."
+    acceptButtonText: "I'll go."
+    effect:
+      - name: addQuest
+        args: { id: shadyNoteIntro }
+
+      - name: completeQuestStage
+        args: { id: shadyNoteIntro, stageId: talkToScarecrow }
+
+      - name: revealQuestStage
+        args: { id: shadyNoteIntro, stageId: talkToElder }
+
+      - name: addStepLog
+        args:
+          msg: "The Scarecrow told you to speak to Maeve in Threshold."
+      - name: closeDialogue
+
+  - topicId: hollowPage6:scarecrow
+    text: |
+      The sixth Hollow page shifts in your hand.
+    acceptButtonText: "Eavesdrop through the page"
+    hollowConversationId: "hollow-anthony-convictions"
+
+  - topicId: quorum:dayDream_anthony
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: flagTrue
+            args: { id: quorum.dayDream.monica }
+          - name: flagTrue
+            args: { id: quorum.dayDream.maeve }
+    text: |
+      Anthony starts to speak, but he seems to think better of it and reaches for the Day Dream.
+
+      "I suppose we do. I'll be there."
+    acceptButtonText: "Give the Day Dream"
+    effect:
+      - name: removeItem
+        args: { item: dayDream, count: 1 }
+      - name: setFlag
+        args: { id: quorum.dayDream.anthony, value: true }
+      - name: addStepLog
+        args:
+          msg: "You gave Anthony a Day Dream."
+      - name: addQuest
+        args: { id: theQuorum }
+      - name: closeDialogue
+
+  - topicId: quorum:dayDream_anthony
+    condition:
+      name: or
+      args:
+        conditions:
+          - name: flagFalse
+            args: { id: quorum.dayDream.monica }
+          - name: flagFalse
+            args: { id: quorum.dayDream.maeve }
+    text: |
+      Anthony starts to speak, but he seems to think better of it and reaches for the Day Dream.
+
+      "I suppose we do. I'll be there."
+    acceptButtonText: "Give the Day Dream"
+    effect:
+      - name: removeItem
+        args: { item: dayDream, count: 1 }
+      - name: setFlag
+        args: { id: quorum.dayDream.anthony, value: true }
+      - name: addStepLog
+        args:
+          msg: "You gave Anthony a Day Dream."
+      - name: closeDialogue
+
+  - topicId: quorum:waiting
+    text: |
+      Anthony glances at Monica and just shakes his burlap sack.

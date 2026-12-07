@@ -1,0 +1,9 @@
+id: exposureCold
+description: 你的四肢在寒冷中僵硬。你的闪避近乎瓦解。
+onExpire:
+- null
+- text: 温暖回到了你的四肢。
+label: 严寒侵袭
+onApply:
+- null
+- text: ❄️ 寒冷刺骨。你的反应变慢了。

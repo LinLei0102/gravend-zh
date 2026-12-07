@@ -1,0 +1,51 @@
+topics:
+  - id: questOffer:powerPlantBlueprint
+    label: "Power for the Town"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: -5 }
+          - name: questNotActive
+            args: { id: powerPlantBlueprint, type: side }
+          - name: questNotCompleted
+            args: { id: powerPlantBlueprint, type: side }
+
+  - id: quest:powerPlantBlueprint
+    label: "About the Power Plant"
+    unlockedByDefault: false
+    condition:
+      name: questActive
+      args: { id: powerPlantBlueprint, type: side }
+
+  - id: questTurnIn:powerPlantBlueprint
+    label: "Deliver Materials"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: -5 }
+          - name: questActive
+            args: { id: powerPlantBlueprint, type: side }
+
+  - id: powerPlant:reactorFuel
+    label: "About Reactor Fuel"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: -5 }
+          - name: flagTrue
+            args: { id: construction.powerPlant.unlocked }
+
+          - name: questNotCompleted
+            args: { id: powerPlantFuelRods, type: side }
+
+          - name: questStageNotComplete
+            args: { id: powerPlantFuelRods, stageId: getLetterWritten }

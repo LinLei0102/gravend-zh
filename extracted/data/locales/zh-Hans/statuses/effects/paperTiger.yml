@@ -1,0 +1,23 @@
+id: paperTiger
+onApply:
+- null
+- null
+- null
+- null
+- null
+- null
+- null
+- null
+- text: 你化身为纸老虎，属性虽被削弱，但你的威名令敌人胆寒。
+description: 你是纸老虎，你的属性被削弱。敌人每秒受到相当于其当前生命值 15% 的伤害，源于你的威名。
+onExpire:
+- null
+- null
+- null
+- null
+- null
+- null
+- null
+- null
+- text: 纸老虎效果消退了。你的属性恢复正常。
+label: 纸老虎

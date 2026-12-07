@@ -1,0 +1,30 @@
+id: steamcracker
+name: Steamcracker
+description: >
+  A firecracker packed with cleaner water. It erupts into scalding steam. Deals 5 base damage. Each MAG adds 15 damage. Max damage 5M under normal circumstances. Burns the enemy for 5 seconds. Obscures you with Steam Veil for 10 seconds. Chemists only.
+category: consumable
+basePrice: 120
+allowedJobs:
+  - Chemist
+tags:
+  - bomb
+use:
+  - action: damageEnemy
+    amount: 5
+    ignoreDef: true
+    statScaling:
+      stat: mag
+      scalingPerStat: 3
+      onlyJobs:
+        - Chemist
+    message: "🌫️🧨 The steamcracker hisses for {damageCompact} damage."
+    killMessage: ":burn:🧨 The steamcracker bursts. The {enemyName} vanishes into the scalding mist. ({damageCompact} damage)"
+
+  - action: addEnemyStatus
+    statusId: burnEnemy
+    duration: 5
+    message: ":burn: Scalding steam burns the enemy."
+  - action: addStatus
+    statusId: chemistSteamVeil
+    duration: 10
+    message: "🌫️ Scalding steam billows around you."

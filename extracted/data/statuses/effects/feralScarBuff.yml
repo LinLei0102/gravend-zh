@@ -1,0 +1,22 @@
+id: feralScarBuff
+label: Feral Scars
+description: "STR is doubled, and you ignore negative status effects."
+duration: 600
+isPositive: true
+icon: ":berserker_rage2:"
+
+tags:
+  - statusImmunity
+
+onApply:
+  - action: scaleStats
+    stat: str
+    factor: 2
+  - action: log
+    text: "You lick the tattoo, and stick it on. STR x2."
+
+onExpire:
+  - action: restoreStats
+    stat: str
+  - action: log
+    text: "Your rage ebbs, leaving you merely strong."

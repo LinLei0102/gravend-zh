@@ -1,0 +1,65 @@
+key: "Knight"
+name: "Knight"
+type: "combat"
+description: |
+  The most distinguishing characteristic of a knight is their wealth.
+abilities:
+  - id: "shieldBash"
+    type: "Active"
+    cost: 10
+  - id: "overkillDividend"
+    type: "Passive"
+    cost: 100
+  - id: "royalPrivilege"
+    type: "Passive"
+    cost: 25000
+  - id: "glutton"
+    type: "Passive"
+    cost: 500
+  - id: "martialDiscipline"
+    type: "Passive"
+    cost: 1000
+  - id: "landlordsPrivilege"
+    type: "Passive"
+    cost: 10000
+  - id: "knightPatronage"
+    type: "Active"
+    cost: 200000
+statGrowth:
+  str: 10
+  mag: 0
+  sta: 5
+  agi: 0
+  def: 12
+  mdef: 0
+  eva: 0
+  meva: 0
+
+upgrades:
+  - to: Monarch
+    label: Monarch
+    statGrowthDelta:
+      def: 50188
+    grantsAbility: "monarchUltimate"
+    realityGateOverride:
+      mode: "consume"
+      blocksXP: true
+      blocksCombatAP: false
+      blocksNoncombatAP: false
+      spendPerXP: 1
+      maxSpendPerAward: 2000
+      logKey: "knightMonarchGate"
+
+  - to: Magnate
+    label: Magnate
+    statGrowthDelta:
+      str: 19790
+    grantsAbility: "magnateUltimate"
+    realityGateOverride:
+      mode: "consume"
+      blocksXP: true
+      blocksCombatAP: false
+      blocksNoncombatAP: false
+      spendPerXP: 1
+      maxSpendPerAward: 2000
+      logKey: "knightMagnateGate"

@@ -1,0 +1,94 @@
+header:
+  title: "Contract Ledger"
+  subtitle: "Completed contracts tracked by tier"
+  location: "Den of Leaves"
+
+summary:
+  totalCompleted: "Total completed"
+  allTiers: "All tiers"
+  wallet: "Wallet"
+  gold: "Gold"
+
+units:
+  contracts: "contracts"
+  goldShort: "g"
+
+activeContract:
+  title: "Active Contract"
+  tier: "Tier {tier}"
+  none: "None"
+
+  emptyTitle: "You have no active contract."
+  emptyBody: "You can name your own target, for a fee of course."
+
+  tierLabel: "Tier"
+  namedTarget: "Named target"
+  noEligibleEnemiesOption: "No eligible enemies"
+
+  targetingFee: "Targeting fee"
+  targetEnemy: "Target Enemy ({cost})"
+  confirmTarget: "Confirm Target ({cost})"
+
+  noEligibleEnemiesForTier: "No eligible enemies found for this tier."
+  chooseEnemy: "Choose an enemy to name the contract."
+  insufficientGoldTarget: "You need {cost} to name this target."
+  targetConfirmation: "This spends {cost} and seals a contract for the selected enemy."
+  premiumService: "Naming a target is a premium ledger service."
+
+  targetLabel: "Target"
+  targetProgress: "Tier {tier} • {kills}/{required} defeats"
+
+  abandon: "Abandon"
+  confirmAbandon: "Confirm Abandon"
+  reroll: "Reroll ({cost})"
+  confirmReroll: "Confirm Reroll ({cost})"
+
+  progress: "Progress"
+  abandonLabel: "Abandon:"
+  abandonPenalty: "Cost: -1 completed Tier {tier}"
+  free: "Free"
+  rerollCostLabel: "Reroll cost:"
+  rerollCostForTier: "{cost} for Tier {tier}."
+
+  abandonConfirmationWithLoss: "This tears up your active contract. You will also lose 1 completed contract in Tier {tier}."
+  abandonConfirmationFree: "This tears up your active contract. You have no Tier {tier} completions to lose, so it’s free."
+  rerollConfirmation: "This spends {cost} and replaces your target with another enemy from the same tier. Your progress resets."
+  insufficientGoldReroll: "You need {cost} to reroll."
+  rerollHint: "Reroll blocks only the current enemy for that roll."
+
+ledger:
+  title: "Completed by Tier"
+  showingTierSingular: "Showing {count} tier"
+  showingTierPlural: "Showing {count} tiers"
+
+  emptyTitle: "No completed contracts yet."
+  emptyBody: "Finish a contract to start populating your ledger."
+
+  tierTitle: "Tier {tier}"
+  completedContracts: "Completed contracts"
+  done: "done"
+  progress: "Progress"
+  hiddenRewardHint: "The ink is still drying."
+
+  claim: "Claim"
+  confirmClaim: "Confirm: +{amount} {stat}"
+
+  ritePerformed: "Den of Leaves rite performed: +{amount} {stat} permanently"
+  claimed: "Claimed"
+
+  rewardUnlocked: "Reward unlocked: +{amount} to a permanent stat"
+  tierMilestone: "Tier milestone"
+  choose: "Choose:"
+
+  permanentArmed: "Permanent choice. This carving cannot be changed later."
+  permanentUnarmed: "Choosing a stat is permanent. You will confirm on the next click."
+  claimRequirement: "Complete 10 contracts in this tier to claim."
+  carvingHint: "The Den offers a single carving per tier."
+
+actions:
+  close: "Close"
+
+accessibility:
+  contractTier: "Contract tier"
+  increaseContractTier: "Increase contract tier"
+  decreaseContractTier: "Decrease contract tier"

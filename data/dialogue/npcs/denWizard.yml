@@ -1,0 +1,326 @@
+npcId: denWizard
+entries:
+  - topicId: background
+    text: |-
+      The Carpenter takes a long look at you.
+
+      "You ever think it's unfair that people like us are the only ones who can think?  I mean really think, you know.  Like, yeah other people might have thoughts, but are they really sewing them together?"
+    condition:
+      name: jobIs
+      args: { job: Wizard }
+
+  - topicId: background
+    text: |-
+      "Just glad to be here."
+
+  - topicId: questOffer:denWizardMachine
+    text: |-
+      "It's not exactly fair.  Some people can hardly understand anything.  I open a circuit board, and I can see what needs to go where.  Just born that way I guess."
+
+      He waves a circuit board under your nose.
+
+      "Like obviously, you can see where I need to solder this to fix it.  Plain as day right?  I mean a blind man, riding a galloping horse on a dark night wouldn't miss it."
+
+      He pulls the circuit board back.
+
+      "Fabrication is tricky, I don't have what I need to do it, and a CPU... that's an order of magnitude more complex."
+
+      "My shoulder, it's not what it used to be.  I'm not here to tell you what to do, if you happen upon some CPUs, while you're out and about.  I'd be happy to take them off your hands, I'm working on something that will help a lot of people."
+    acceptButtonText: "I'll see what I can do, man"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: jobIs
+            args: { job: Wizard }
+          - name: questNotActive
+            args: { id: denWizardMachine, type: side }
+          - name: questNotCompleted
+            args: { id: denWizardMachine, type: side }
+    effect:
+      - name: addQuest
+        args:
+          id: denWizardMachine
+      - name: revealQuestStage
+        args:
+          id: denWizardMachine
+          stageId: bringCpus
+      - name: closeDialogue
+
+  - topicId: quest:denWizardMachine
+    text: |-
+      "It's not a big deal if you don't want to get the CPUs.  I have some other work to keep me busy, all good man."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: denWizardMachine, type: side }
+          - name: questStageNotComplete
+            args: { id: denWizardMachine, stageId: bringCpus }
+          - name: inventoryLessThan
+            args: { item: cpu, count: 10 }
+
+  - topicId: quest:denWizardMachine
+    text: |-
+      "Damn thing is getting so hot, do you have some CLEAN water, we can't use the stuff around here, it'll gunk up the heat sink."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: denWizardMachine, type: side }
+          - name: questStageComplete
+            args: { id: denWizardMachine, stageId: bringCpus }
+          - name: inventoryLessThan
+            args: { item: cleanWater, count: 50000 }
+
+  - topicId: questTurnIn:denWizardMachine
+    text: |-
+      "All right, cool, mind if I take those and get to work?"
+
+      "Hopefully that wasn't much trouble."
+    acceptButtonText: Toss him ten CPUs
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: denWizardMachine, type: side }
+          - name: questStageNotComplete
+            args: { id: denWizardMachine, stageId: bringCpus }
+          - name: inventoryAtLeast
+            args: { item: cpu, count: 10 }
+    effect:
+      - name: removeItems
+        args:
+          items:
+            - item: cpu
+              count: 10
+      - name: completeQuestStage
+        args:
+          id: denWizardMachine
+          stageId: bringCpus
+      - name: revealQuestStage
+        args:
+          id: denWizardMachine
+          stageId: bringCleanWater
+      - name: closeDialogue
+
+  - topicId: questTurnIn:denWizardMachine
+    text: |-
+      "That ought to be enough water if I build a closed loop system, should be easy.  Radiator, pump fans.  Simple stuff really."
+    acceptButtonText: Hand him the water
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: denWizardMachine, type: side }
+          - name: questNotCompleted
+            args: { id: denWizardMachine, type: side }
+          - name: questStageComplete
+            args: { id: denWizardMachine, stageId: bringCpus }
+          - name: inventoryAtLeast
+            args: { item: cleanWater, count: 50000 }
+    effect:
+      - name: removeItems
+        args:
+          items:
+            - item: cleanWater
+              count: 50000
+      - name: completeQuestStage
+        args:
+          id: denWizardMachine
+          stageId: bringCleanWater
+      - name: setFlag
+        args:
+          id: perk.zeroDay
+          value: true
+      - name: completeQuest
+        args:
+          id: denWizardMachine
+      - name: closeDialogue
+      - name: grantPerk
+        args: { id: zeroDay }
+
+  - topicId: questComplete:denWizardMachine
+    text: |-
+      "I'm not sure that worked out the way I wanted it to, but it's nothing that can't be fixed.  Probably just need more compute."
+    condition:
+      name: questCompleted
+      args: { id: denWizardMachine, type: side }
+
+  - topicId: questOffer:denWizardLaser
+    text: |-
+      "Compute?  What?"
+
+      The Carpenter is working on a small metal object on his desk.
+
+      "I mean, I'll get back to that when I can, but this... this is going to change the world."
+
+      "For the better!  For everyone, really.  Imagine what we'll be able to do with this."
+
+      He waves a metal aperture under your nose.
+
+      "See, light's all over the place, man.  Every little wave doing its own thing, bumping into each other.  Total chaos.  And it's not like it WANTS to be that way, no, it wants to get its life together."
+
+      "Get them all marching to the same beat!"
+
+      He makes a slow whooshing noise.
+
+      "Coherent.  That's the word.  You bounce it back and forth between two mirrors until it's so together it just has to get out."
+
+      "Problem is, I need something to focus it through.  I think a gem might work, like a ruby or something."
+
+      "If you stumble on a spare one you don't need, you'd really be helping me out."
+    acceptButtonText: "I'll keep an eye out, man"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: jobIs
+            args: { job: Wizard }
+          - name: questCompleted
+            args: { id: denWizardMachine, type: side }
+          - name: questNotActive
+            args: { id: denWizardLaser, type: side }
+          - name: questNotCompleted
+            args: { id: denWizardLaser, type: side }
+    effect:
+      - name: addQuest
+        args:
+          id: denWizardLaser
+      - name: revealQuestStage
+        args:
+          id: denWizardLaser
+          stageId: showRuby
+      - name: closeDialogue
+
+  - topicId: quest:denWizardLaser
+    text: |-
+      "It's no problem if you can't find a ruby, I have a lot of other stuff going on."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: denWizardLaser, type: side }
+          - name: questStageNotComplete
+            args: { id: denWizardLaser, stageId: showRuby }
+          - name: inventoryLessThan
+            args: { item: ruby, count: 1 }
+
+  - topicId: quest:denWizardLaser
+    text: |-
+      "Any luck with the University? No rush, man. Light's been waiting a few billion years, it can wait a little longer."
+
+      "Hell, I'm not even sure it's possible to get out there, with all the Barriers, mental, physical, metaphysical."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: denWizardLaser, type: side }
+          - name: questStageComplete
+            args: { id: denWizardLaser, stageId: showRuby }
+          - name: questStageNotComplete
+            args: { id: denWizardLaser, stageId: cutRubies }
+
+  - topicId: quest:denWizardLaser
+    text: |-
+      "They cut it? Oh, man. Bring it here, I gotta see it."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: denWizardLaser, type: side }
+          - name: questStageComplete
+            args: { id: denWizardLaser, stageId: cutRubies }
+          - name: inventoryLessThan
+            args: { item: rubyCylinder, count: 1 }
+
+  - topicId: questTurnIn:denWizardLaser
+    text: |-
+      He takes the ruby and holds it up to the light, turning it slowly.  One eye squints shut.
+
+      "Oh, it's beautiful, man.  Really.  Wrong shape though."
+
+      He hands it back.
+
+      "The light needs a straight shot.  In one end, bounce around, out the other.  This thing's all angles, it'd just scatter everywhere.  Total chaos again.  It needs to be a tube.  A little rod, nice and smooth, flat on both ends."
+
+      He rubs his shoulder.
+
+      "I'd cut it myself, but... yeah.  You'd want someone with real tools.  Precise, academic types.  Somebody at the University, maybe."
+    acceptButtonText: "I'll find someone to cut it, man"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: denWizardLaser, type: side }
+          - name: questStageNotComplete
+            args: { id: denWizardLaser, stageId: showRuby }
+          - name: inventoryAtLeast
+            args: { item: ruby, count: 1 }
+    effect:
+      - name: completeQuestStage
+        args:
+          id: denWizardLaser
+          stageId: showRuby
+      - name: revealQuestStage
+        args:
+          id: denWizardLaser
+          stageId: askProfessor
+      - name: closeDialogue
+
+  - topicId: questTurnIn:denWizardLaser
+    text: |-
+      He takes the rod and slides it into the aperture. It fits perfectly. He doesn't seem surprised.
+
+      "Coherent," he whispers.
+
+      He flips a switch. For a moment nothing happens.
+
+      Then a thin red line appears, perfectly straight, ending in a tiny point on the far wall.
+
+      The voice in your head is back. It isn't faint anymore. It's very, very clear.
+
+      It shows you exactly where to strike, and how.
+
+      "Huh," says the Carpenter. "Did you hear something?"
+    acceptButtonText: "Thanks for the light show, man"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: denWizardLaser, type: side }
+          - name: questNotCompleted
+            args: { id: denWizardLaser, type: side }
+          - name: questStageComplete
+            args: { id: denWizardLaser, stageId: cutRubies }
+          - name: inventoryAtLeast
+            args: { item: rubyCylinder, count: 1 }
+    effect:
+      - name: removeItems
+        args:
+          items:
+            - item: rubyCylinder
+              count: 1
+      - name: completeQuestStage
+        args:
+          id: denWizardLaser
+          stageId: bringCylinder
+      - name: setFlag
+        args:
+          id: perk.firstStrikeSureHit
+          value: true
+      - name: completeQuest
+        args:
+          id: denWizardLaser
+      - name: closeDialogue
+      - name: grantPerk
+        args: { id: sureHit }

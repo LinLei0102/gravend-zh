@@ -1,0 +1,12 @@
+name: 乡村俱乐部
+description: 哼。
+exits:
+  South:
+    unlockedLabel: 前往营地
+  East:
+    unlockedLabel: 前往山区屏障
+  West:
+    unlockedLabel: 前往智者以西
+npcs:
+- name: 先生
+- name: 太太

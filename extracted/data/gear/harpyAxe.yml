@@ -1,0 +1,14 @@
+id: harpyAxe
+name: Harpy Axe
+heartWeight: 48
+slot: weapon
+description: >-
+  So, the Harpy Queen, is still alive?  And you strapped her to a stick to make... you know I can't with you.
+allowedJobs:
+  - Berserker
+statBonus:
+  str: 10000
+grantsAbilities:
+  - seriously
+cosmicEffects:
+  - vaultStats

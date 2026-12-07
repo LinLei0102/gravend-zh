@@ -1,0 +1,8 @@
+id: painDampener
+name: "Pain Dampener"
+heartWeight: 48
+slot: shield
+description: >
+  Prevents physical attacks from killing you instantly if you have full health, they will leave you with 1 percent HP instead.
+grants:
+  - surviveHitsFromFullHp

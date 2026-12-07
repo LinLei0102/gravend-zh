@@ -1,0 +1,52 @@
+id: monkRegaliaCache
+name: Monk Regalia Cache
+description: >
+  A simple crate wrapped in rough linen. It's oddly calming to touch.
+   [Loot Possible: Stone [50-200], Coal [25-500], Oak Wood [25-100], Ear Plugs or Monk Regalia pieces (Odds ~1/100)]
+category: loot
+basePrice: 0
+use:
+  - action: rollLoot
+    rolls: 1
+    dryProtection: true
+    maxRerollsPerPick: 20
+    banner: ":sparkles: A soft breeze flows from the box!"
+    table:
+      - kind: item
+        id: stone
+        weight: 165
+        qty: { min: 50, max: 200 }
+
+      - kind: item
+        id: coal
+        weight: 165
+        qty: { min: 25, max: 500 }
+
+      - kind: item
+        id: oakWood
+        weight: 165
+        qty: { min: 25, max: 100 }
+
+      - kind: gear
+        id: monkRegaliaHeadband
+        weight: 1
+
+      - kind: gear
+        id: monkRegaliaGi
+        weight: 1
+
+      - kind: gear
+        id: monkRegaliaSash
+        weight: 1
+
+      - kind: gear
+        id: monkRegaliaSandals
+        weight: 1
+
+      - kind: gear
+        id: monkRegaliaPrayerWheel
+        weight: 1
+
+      - kind: gear
+        id: earPlugs
+        weight: 1

@@ -1,0 +1,8 @@
+id: violinInstrument
+name: 小提琴
+description: 据说拉小提琴能帮你思考——有些侦探对此深信不疑。
+combatMods:
+  procs:
+  - label: 完美节奏
+    effect:
+      label: 共鸣打击

@@ -1,0 +1,8 @@
+id: misalignedCompass
+name: 失准指南针
+description: 据说这枚指南针指向一个人真正的渴望——但它似乎有点……偏。每次移动的步数按 1000 步计入旅者步数统计。未穿透的攻击（擦伤）造成 100 倍旅者步数加成伤害。
+combatMods:
+  procs:
+  - label: 错误方向
+    effect:
+      label: 指南针噬咬

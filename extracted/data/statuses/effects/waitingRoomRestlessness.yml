@@ -1,0 +1,21 @@
+id: waitingRoomRestlessness
+label: Waiting Room Restlessness
+description: "Your AGI increases by 0.5% for every Waiting Room clear."
+icon: ":waitingRoomRestlessness:"
+duration: 0
+isPositive: true
+isPersistent: true
+
+onApply:
+  - action: scaleStatsByDeathQuestClears
+    stat: agi
+    perClearPercent: 0.5
+    deathQuestId: waitingRoomDQD
+  - action: log
+    text: "You can't sit still. Your legs are ready to move."
+
+onExpire:
+  - action: restoreStats
+    stat: agi
+  - action: log
+    text: "You finally sit down. The restless energy fades."

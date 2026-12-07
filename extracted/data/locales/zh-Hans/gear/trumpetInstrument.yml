@@ -1,0 +1,8 @@
+id: trumpetInstrument
+name: 小号
+description: 一种能在短时间内制造大量噪音的绝佳工具。
+combatMods:
+  procs:
+  - label: 爆发音符
+    effect:
+      label: 震荡共鸣

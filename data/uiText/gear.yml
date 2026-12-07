@@ -1,0 +1,7 @@
+slots:
+  head: "Head"
+  body: "Body"
+  legs: "Legs"
+  weapon: "Weapon"
+  shield: "Shield"
+  accessory: "Accessory"

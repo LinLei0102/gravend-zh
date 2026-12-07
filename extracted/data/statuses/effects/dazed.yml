@@ -1,0 +1,21 @@
+id: dazed
+label: Dazed
+description: "Your evasion is reduced by 80%."
+icon: ":slow:"
+duration: 8
+isPositive: false
+
+onApply:
+  - action: scaleStats
+    statusId: dazed
+    stat: eva
+    factor: 0.2
+  - action: log
+    text: ":slow: You are dizzy.  Your evasion is greatly reduced."
+
+onExpire:
+  - action: restoreStats
+    statusId: dazed
+    stat: eva
+  - action: log
+    text: "You regain your speed."

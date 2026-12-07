@@ -1,0 +1,5 @@
+id: anesthetization
+onApply:
+- text: 💉 你已被麻醉！
+description: 你被麻醉了。你死了。
+label: 麻醉

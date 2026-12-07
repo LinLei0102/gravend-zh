@@ -1,0 +1,10 @@
+topics:
+  - id: petTricks
+    label: "Do you know any tricks?"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -1, y: 1 }

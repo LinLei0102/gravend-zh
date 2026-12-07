@@ -1,0 +1,15 @@
+id: assassinRegaliaHood
+name: Assassin Regalia Hood
+heartWeight: 18
+slot: head
+description: A hood that hides your face and your intentions.
+allowedJobs:
+  - Assassin
+statBonus:
+  def: 2000
+setId: assassinRegalia
+critChance: 0.01
+critMultBonus: 20
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

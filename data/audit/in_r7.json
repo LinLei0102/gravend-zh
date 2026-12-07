@@ -1,0 +1,482 @@
+[
+{
+"i": 0,
+"en": "A communal apparatus for reducing enormous numbers of artificial combatants into a smaller and more convincing statement about what they were trying to be."
+},
+{
+"i": 1,
+"en": "Planck Road"
+},
+{
+"i": 2,
+"en": "Boil Water"
+},
+{
+"i": 3,
+"en": "Grind Corn"
+},
+{
+"i": 4,
+"en": "Base Price"
+},
+{
+"i": 5,
+"en": "Origin Count"
+},
+{
+"i": 6,
+"en": "Weapon Abilities"
+},
+{
+"i": 7,
+"en": "A guard coughs into his fist. A little silver would help your memory."
+},
+{
+"i": 8,
+"en": "City emblem"
+},
+{
+"i": 9,
+"en": "District icon"
+},
+{
+"i": 10,
+"en": "Choose a "
+},
+{
+"i": 11,
+"en": "Cancel prepared Sacrifice"
+},
+{
+"i": 12,
+"en": "Prepare Sacrifice"
+},
+{
+"i": 13,
+"en": "Sacrifice a friendly card"
+},
+{
+"i": 14,
+"en": "Clear selection"
+},
+{
+"i": 15,
+"en": "Choose for your next Manifest"
+},
+{
+"i": 16,
+"en": "All effects"
+},
+{
+"i": 17,
+"en": "Echo targets"
+},
+{
+"i": 18,
+"en": "Sacrifice effects"
+},
+{
+"i": 19,
+"en": "Stability recovery"
+},
+{
+"i": 20,
+"en": "Resolve recovery"
+},
+{
+"i": 21,
+"en": "Requires Sacrifice"
+},
+{
+"i": 22,
+"en": "Close card inspector"
+},
+{
+"i": 23,
+"en": "Opponent's Resonance"
+},
+{
+"i": 24,
+"en": "Show Repress roll odds"
+},
+{
+"i": 25,
+"en": "Keep Resonance"
+},
+{
+"i": 26,
+"en": "Unknown quest"
+},
+{
+"i": 27,
+"en": "Quest updated"
+},
+{
+"i": 28,
+"en": "Philosopher golems increases cap by"
+},
+{
+"i": 29,
+"en": "Invoke Remotely"
+},
+{
+"i": 30,
+"en": "Already socketed"
+},
+{
+"i": 31,
+"en": "Officer only"
+},
+{
+"i": 32,
+"en": "Use the Zero"
+},
+{
+"i": 33,
+"en": "License this Perk"
+},
+{
+"i": 34,
+"en": "New Game Plus steps"
+},
+{
+"i": 35,
+"en": "None selected"
+},
+{
+"i": 36,
+"en": "Continue: Ultimate locked"
+},
+{
+"i": 37,
+"en": "Click again to continue"
+},
+{
+"i": 38,
+"en": "Backup recommended! Click to confirm"
+},
+{
+"i": 39,
+"en": "Next click opens backup export"
+},
+{
+"i": 40,
+"en": "Click again to download a backup of this save"
+},
+{
+"i": 41,
+"en": "Downloads a backup of this save"
+},
+{
+"i": 42,
+"en": "Tutorial Quest"
+},
+{
+"i": 43,
+"en": "Blocked north"
+},
+{
+"i": 44,
+"en": "Blocked south"
+},
+{
+"i": 45,
+"en": "Blocked west"
+},
+{
+"i": 46,
+"en": "Blocked east"
+},
+{
+"i": 47,
+"en": "In escrow"
+},
+{
+"i": 48,
+"en": "Trap: Invoke countered"
+},
+{
+"i": 49,
+"en": "Battle started."
+},
+{
+"i": 50,
+"en": "Location card"
+},
+{
+"i": 51,
+"en": "Enemy Location"
+},
+{
+"i": 52,
+"en": "Close Location inspector"
+},
+{
+"i": 53,
+"en": "Facedown card"
+},
+{
+"i": 54,
+"en": "Discarded cards"
+},
+{
+"i": 55,
+"en": "Discarded card details"
+},
+{
+"i": 56,
+"en": "Inspect your armed Trap"
+},
+{
+"i": 57,
+"en": "Opponent Trap, concealed"
+},
+{
+"i": 58,
+"en": "Unknown Resonance"
+},
+{
+"i": 59,
+"en": "Choose a Resonance to Sacrifice"
+},
+{
+"i": 60,
+"en": "Empty Trap slot"
+},
+{
+"i": 61,
+"en": "Opponent has a face-down Trap"
+},
+{
+"i": 62,
+"en": "ENEMY FIELD"
+},
+{
+"i": 63,
+"en": "Your Resonance"
+},
+{
+"i": 64,
+"en": "Card animation in progress"
+},
+{
+"i": 65,
+"en": "Enemy Trap triggered"
+},
+{
+"i": 66,
+"en": "In deck: "
+},
+{
+"i": 67,
+"en": "Location cards"
+},
+{
+"i": 68,
+"en": "Resonance cards"
+},
+{
+"i": 69,
+"en": "Current deck"
+},
+{
+"i": 70,
+"en": "Available cards"
+},
+{
+"i": 71,
+"en": "Available card gallery"
+},
+{
+"i": 72,
+"en": "Any effect"
+},
+{
+"i": 73,
+"en": "Apply status"
+},
+{
+"i": 74,
+"en": "Heal Stability"
+},
+{
+"i": 75,
+"en": "Heal Resolve"
+},
+{
+"i": 76,
+"en": "Gain Trauma"
+},
+{
+"i": 77,
+"en": "Increase Power"
+},
+{
+"i": 78,
+"en": "Mechanical card filters"
+},
+{
+"i": 79,
+"en": "Filter by Repress value"
+},
+{
+"i": 80,
+"en": "Maximum Manifest cost"
+},
+{
+"i": 81,
+"en": "Sort cards by mechanical value"
+},
+{
+"i": 82,
+"en": "Minimum Power"
+},
+{
+"i": 83,
+"en": "Minimum Stability"
+},
+{
+"i": 84,
+"en": "Efficiency metric"
+},
+{
+"i": 85,
+"en": "Minimum stat efficiency"
+},
+{
+"i": 86,
+"en": "Maximum Invoke cost"
+},
+{
+"i": 87,
+"en": "Maximum Echo cost"
+},
+{
+"i": 88,
+"en": "Filter effect action"
+},
+{
+"i": 89,
+"en": "Filter effect kind"
+},
+{
+"i": 90,
+"en": "Filter inflicted status"
+},
+{
+"i": 91,
+"en": "Minimum effect amount"
+},
+{
+"i": 92,
+"en": "Filter Trap trigger"
+},
+{
+"i": 93,
+"en": "Filter Trap outcome"
+},
+{
+"i": 94,
+"en": "Minimum Trap damage"
+},
+{
+"i": 95,
+"en": "Card type"
+},
+{
+"i": 96,
+"en": "Resonance family"
+},
+{
+"i": 97,
+"en": "Resonance effect"
+},
+{
+"i": 98,
+"en": "Ground spends a Resonance's action to remove one harmful stack. Cleanse effects can remove more; both remove Wound first, then Dread, then Fracture."
+},
+{
+"i": 99,
+"en": "Guarding lasts until the start of your next turn. Each Guarding Resonance blocks once per enemy turn. Any Shield left over is removed when your turn starts."
+},
+{
+"i": 100,
+"en": "Usually below your rating"
+},
+{
+"i": 101,
+"en": "Close to your rating"
+},
+{
+"i": 102,
+"en": "Usually above your rating"
+},
+{
+"i": 103,
+"en": "Trauma Resonances"
+},
+{
+"i": 104,
+"en": "Overlay: Both"
+},
+{
+"i": 105,
+"en": "Toggle click-to-teleport"
+},
+{
+"i": 106,
+"en": "Fire Control"
+},
+{
+"i": 107,
+"en": "Cruel Artillery upgrade map"
+},
+{
+"i": 108,
+"en": "Recovers workforce fatigue"
+},
+{
+"i": 109,
+"en": "Civic assignment"
+},
+{
+"i": 110,
+"en": "Promise fulfilled"
+},
+{
+"i": 111,
+"en": "Rotate device for landscape play"
+},
+{
+"i": 112,
+"en": "Left Shift"
+},
+{
+"i": 113,
+"en": "Right Shift"
+},
+{
+"i": 114,
+"en": "Left Ctrl"
+},
+{
+"i": 115,
+"en": "Right Ctrl"
+},
+{
+"i": 116,
+"en": "Left Alt"
+},
+{
+"i": 117,
+"en": "Right Alt"
+},
+{
+"i": 118,
+"en": "Left Meta"
+},
+{
+"i": 119,
+"en": "Right Meta"
+}
+]

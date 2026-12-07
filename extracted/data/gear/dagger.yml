@@ -1,0 +1,30 @@
+id: dagger
+name: Dagger
+heartWeight: 2
+slot: weapon
+description: A lightweight blade.
+allowedJobs:
+  - Thief
+  - Assassin
+statBonus:
+  str: 5
+  agi: 7
+  eva: 5
+critChance: 0.05
+critMultBonus: 2
+grantsAbilities:
+  - backstab
+combatMods:
+  procs:
+    - trigger: onCrit
+      chance: 0.5
+      label: Dagger's
+      effect:
+        kind: dealScaledDamage
+        stat: agi
+        mult: 5
+        flat: 0
+        min: 1
+        label: Extra Stab
+cosmicEffects:
+  - vaultStats

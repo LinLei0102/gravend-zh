@@ -1,0 +1,6 @@
+id: jobChangerMason
+name: 石之记忆
+description: 一段让你回忆起历经时间而不朽的纪念碑的记忆。它似乎能帮助你成为石匠，无论你是否已解锁该职业。
+use:
+- message: 你成为了石匠。
+  lockedMessage: 你还无法理解那道符印的含义。

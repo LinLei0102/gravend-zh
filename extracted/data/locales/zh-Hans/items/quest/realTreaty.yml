@@ -1,0 +1,9 @@
+id: realTreaty
+name: 真·条约
+description: 一份几乎难以想象的稀有协议，由外交官魔像从裂隙的另一侧带回。
+category: consumable
+basePrice: 0
+tags:
+- teleport
+use:
+- action: enterAbsoluteTruths

@@ -1,0 +1,230 @@
+title: "A Conversation Still Happening"
+eyebrow: "The First Page"
+
+speakers:
+  rose: "Rose"
+  maeve: "Maeve"
+  healer: "Healer"
+
+actions:
+  previous: "Previous fragment"
+  next: "Listen"
+  skipToEnd: "Skip to end"
+  replay: "Listen again"
+  close: "Close"
+
+progress:
+  fragment: "Fragment {current} of {total}"
+
+scene:
+  id: "hollow-maeve-rose-shadow"
+
+  completion:
+    flag: "perk.poshAccent"
+
+    effects:
+
+      - name: triggerScreenShatter
+        args:
+          variant: "explosive"
+          intensity: 3
+          durationMs: 1300
+
+      - name: addStepLog
+        args:
+          msg: "Perk unlocked: Posh Accent. You may negotiate terms without being a Diplomat."
+      - name: grantPerk
+        args: { id: poshAccent }
+
+  beats:
+    - id: "rose-always-questioning"
+      speaker: "rose"
+      ink: "silver"
+      text: |
+        I was not always pious, but I was always questioning.
+
+    - id: "maeve-offers-drink"
+      speaker: "maeve"
+      ink: "rust"
+      text: |
+        I know my love, please drink this.
+
+    - id: "healer-weaker-yesterday"
+      speaker: "healer"
+      ink: "plain"
+      text: |
+        She's weaker than she was yesterday.
+
+    - id: "rose-children"
+      speaker: "rose"
+      ink: "silver"
+      text: |
+        I am sorry I could not give you children, Maeve.
+
+    - id: "maeve-please-a-sip"
+      speaker: "maeve"
+      ink: "rust"
+      text: |
+        My love, please, a sip.
+
+    - id: "healer-stays-again"
+      speaker: "healer"
+      ink: "plain"
+      text: |
+        I'll stay again tonight.
+
+    - id: "healer-maeve-sleep"
+      speaker: "healer"
+      ink: "plain"
+      text: |
+        Maeve, you need to sleep.
+
+    - id: "maeve-just-sips"
+      speaker: "maeve"
+      ink: "rust"
+      text: |
+        There you go, just sips.
+
+    - id: "rose-the-shadow"
+      speaker: "rose"
+      ink: "silver"
+      text: |
+        The shadow...
+
+    - id: "maeve-beautiful"
+      speaker: "maeve"
+      ink: "rust"
+      text: |
+        I know, I know, please finish it. Beautiful.
+
+    - id: "healer-arrangements"
+      speaker: "healer"
+      ink: "plain"
+      text: |
+        You should begin making arrangements, the rites...
+
+    - id: "maeve-getting-stronger-first"
+      speaker: "maeve"
+      ink: "rust"
+      text: |
+        We don't need them, she is getting stronger.
+
+    - id: "rose-my-shadow"
+      speaker: "rose"
+      ink: "silver"
+      text: |
+        My shadow...
+
+    - id: "maeve-save-strength"
+      speaker: "maeve"
+      ink: "rust"
+      text: |
+        Hush my love, save your strength.
+
+    - id: "rose-mother-apology"
+      speaker: "rose"
+      ink: "silver"
+      text: |
+        I'm sorry for the way my mother treated you.
+
+    - id: "maeve-one-more-drink"
+      speaker: "maeve"
+      ink: "rust"
+      text: |
+        One more drink now.
+
+    - id: "healer-potions"
+      speaker: "healer"
+      ink: "plain"
+      text: |
+        The potions aren't working.
+
+    - id: "rose-mother-good-enough"
+      speaker: "rose"
+      ink: "silver"
+      text: |
+        She wouldn't have thought anyone was good enough.
+
+    - id: "healer-rites-again"
+      speaker: "healer"
+      ink: "plain"
+      text: |
+        Maeve, I know you are devout, the rites are...
+
+    - id: "maeve-water"
+      speaker: "maeve"
+      ink: "rust"
+      text: |
+        There you are love. And I'll fetch some water to wash it down.
+
+    - id: "rose-look-shadow"
+      speaker: "rose"
+      ink: "silver"
+      text: |
+        My shadow! Please, look!
+
+    - id: "healer-delusion"
+      speaker: "healer"
+      ink: "plain"
+      text: |
+        The delusion is getting worse.
+
+    - id: "healer-ease-passing"
+      speaker: "healer"
+      ink: "plain"
+      text: |
+        I have something that would ease her passing.
+
+    - id: "maeve-strength-to-fight"
+      speaker: "maeve"
+      ink: "rust"
+      text: |
+        No, she needs her strength to fight.
+
+    - id: "healer-cannot-fight"
+      speaker: "healer"
+      ink: "plain"
+      text: |
+        She can't fight this.
+
+    - id: "maeve-getting-stronger-second"
+      speaker: "maeve"
+      ink: "rust"
+      text: |
+        She's strong, she's getting stronger.
+
+    - id: "rose-listen"
+      speaker: "rose"
+      ink: "silver"
+      text: |
+        Maeve! Listen to me!
+
+    - id: "rose-at-first"
+      speaker: "rose"
+      ink: "silver"
+      text: |
+        At first I thought...
+
+    - id: "maeve-fever"
+      speaker: "maeve"
+      ink: "rust"
+      text: |
+        It's just a fever.
+
+    - id: "rose-posh-accent"
+      speaker: "rose"
+      ink: "silver"
+      text: |
+        His accent is posh.
+
+    - id: "maeve-dreams"
+      speaker: "maeve"
+      ink: "rust"
+      text: |
+        Dreams, my love, you just need a few days.
+
+    - id: "rose-dont-let-him-take-you"
+      speaker: "rose"
+      ink: "silver"
+      text: |
+        Please Maeve, don't let him take you.

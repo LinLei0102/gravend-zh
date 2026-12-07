@@ -1,0 +1,40 @@
+key: "Philosopher"
+name: "Philosopher"
+type: "gathering"
+description: |
+  Says nothing with the most words posssible.
+abilities:
+  - id: "educatedMind"
+    type: "Passive"
+    cost: 100
+  - id: "orator"
+    type: "Passive"
+    cost: 100
+  - id: "listener"
+    type: "Passive"
+    cost: 100
+  - id: "philosopherWriteMetaphysics"
+    type: "Active"
+    cost: 500
+  - id: "philosophersAutoReality"
+    type: "Passive"
+    cost: 50000
+statGrowth:
+  str: 0
+  mag: 0
+  sta: 0
+  agi: 0
+  def: 0
+  mdef: 0
+  eva: 0
+  meva: 0
+
+realityGate:
+  mode: "consume"
+  blocksXP: true
+  blocksCombatAP: true
+  blocksNoncombatAP: true
+  spendPerXP: 1
+  spendPerAP: 1
+  maxSpendPerAward: 2000
+  logKey: "philosopherGate"

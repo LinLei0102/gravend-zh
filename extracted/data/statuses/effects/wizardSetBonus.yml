@@ -1,0 +1,15 @@
+id: wizardSetBonus
+label: Archwizard's Regalia
+description: >-
+  Restores 300 MP each second while you wear the full Wizard Regalia.
+duration: 0
+icon: ":wizardSetBonus:"
+isPositive: true
+isPersistent: true
+
+onApply:
+  - action: log
+    text: "Mana flares around your fancy outfit."
+onTick:
+  - action: restoreMP
+    amount: 300

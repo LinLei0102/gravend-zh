@@ -1,0 +1,478 @@
+[
+  {
+    "en": "Forges weapons and armor from metal.  Also makes building materials.",
+    "zh": "用金属锻造武器和护甲。  也制作建筑材料。"
+  },
+  {
+    "en": "Form pulp into a wet paper sheet.",
+    "zh": "把纸浆压成湿纸幅。"
+  },
+  {
+    "en": "Fresh woodchips for your decomposing needs.",
+    "zh": "新鲜木屑，满足你的腐解需求。"
+  },
+  {
+    "en": "Freshly moulded sheet, needs pressing and drying.",
+    "zh": "刚压模成型的纸幅，需要压榨和干燥。"
+  },
+  {
+    "en": "Frozen spacetime consumes 5% of current and maximum HP each second.",
+    "zh": "冻结的时空每秒消耗 5% 当前和最大 HP。"
+  },
+  {
+    "en": "Frozen spacetime prevents action and drains 5% current HP per second.",
+    "zh": "冻结的时空使你无法行动，并每秒流失 5% 当前 HP。"
+  },
+  {
+    "en": "Fuel for the overworked and underpaid.",
+    "zh": "给过度劳累且报酬微薄者的燃料。"
+  },
+  {
+    "en": "Gnats and mosquitoes find every gap. Your defense is nearly gone.",
+    "zh": "蚋虫和蚊子能找到每一处缝隙。你的防御几乎消失了。"
+  },
+  {
+    "en": "Good work if you can get it",
+    "zh": "能捞到就是好活"
+  },
+  {
+    "en": "Gravend will instead try to keep ticking in the background, when permitted by the browser.",
+    "zh": "Gravend 会改为在后台继续运行，前提是浏览器允许。"
+  },
+  {
+    "en": "Greatly lessens Aura penalties. A stepped monument built for climbing, watching, and waiting. Increases the Reality Cap by 5,000 and quintuples Command Tower limit.",
+    "zh": "大幅减轻光环惩罚。一座为攀爬、守望与等待而建的阶梯式纪念碑。现实上限提高 5,000，指挥塔上限变为五倍。"
+  },
+  {
+    "en": "Greaves you bought with your own silence.",
+    "zh": "用你自己的沉默换来的胫甲。"
+  },
+  {
+    "en": "Grey leather from a real elephant. A REAL elephant. You feel weaker just holding it, somehow.",
+    "zh": "来自真大象的灰色皮革。真的大象。不知为何，光是拿着它就让你觉得自己变弱了。"
+  },
+  {
+    "en": "Ground corn, used as a food ingredient.  I suppose you could eat it raw, but why would you want to?  Heals 2 HP.",
+    "zh": "磨碎的玉米，用作食材。  我猜你也可以生吃，但何必呢？  恢复 2 HP。"
+  },
+  {
+    "en": "Half of your actions turn against you, but of course the truth shall set you free.",
+    "zh": "你一半的行动会反噬自身，不过真相当然会让你自由。"
+  },
+  {
+    "en": "Handles the kind of procurement you never ask too many questions about. Converts obscene amounts of gold into fresh Blank Golems.",
+    "zh": "处理那种你从不多问的采购。把骇人听闻数量的金币转化为崭新的空白魔像。"
+  },
+  {
+    "en": "Hard stone from a real mine.  A REAL mine.  You feel weaker just holding it, somehow.",
+    "zh": "来自真矿场的硬石。  真的矿场。  不知为何，光是拿着它就让你觉得自己变弱了。"
+  },
+  {
+    "en": "Hardwood from a real forest. A REAL forest. You feel weaker just holding it, somehow.",
+    "zh": "来自真森林的硬木。真的森林。不知为何，光是拿着它就让你觉得自己变弱了。"
+  },
+  {
+    "en": "Harrumph.",
+    "zh": "哼。"
+  },
+  {
+    "en": "Harvests wood and maintains the forest. Gains AP from gathering, not battle.",
+    "zh": "采伐木材并维护森林。从采集而非战斗中获得 AP。"
+  },
+  {
+    "en": "Heal 10% of the damage you deal with killing blows. You are walking a fine line, aren't you?",
+    "zh": "你以致命一击造成的伤害的 10% 转化为治疗。你正走在一条细线上，不是吗？"
+  },
+  {
+    "en": "Heal for 10% of the damage you deal with killing blows.  You are walking a fine line, aren't you?",
+    "zh": "你以致命一击造成的伤害的 10% 转化为治疗。  你正走在一条细线上，不是吗？"
+  },
+  {
+    "en": "Heavy greaves that make every step sound like a verdict.",
+    "zh": "沉重的胫甲，让每一步听来都像一纸判决。"
+  },
+  {
+    "en": "Heavy is the head that wears the crown, and heavier still the one who must defend it.",
+    "zh": "戴王冠的头颅沉重，而必须守护它的人更沉重。"
+  },
+  {
+    "en": "Heavy timbers, iron braces, and reinforced gates. Whatever goes in here is not meant to leave.  Half of the Tier 7 arena, built with real materials.",
+    "zh": "沉重的木梁、铁箍和加固的大门。进去的东西就别打算出来。  7 阶竞技场的一半，以真正的材料建成。"
+  },
+  {
+    "en": "Heavy. Uncomfortable. It works.",
+    "zh": "沉重。不舒服。但管用。"
+  },
+  {
+    "en": "Home is where the Fungal Heart is.  Allows you to regrow yourself from the fungus at your Home Site, instead of the Nevergrave.",
+    "zh": "家就在真菌之心所在之处。  让你能在自家营地由真菌重生，而非在永墓重生。"
+  },
+  {
+    "en": "How these coats stay so white is a mystery.",
+    "zh": "这些外套怎能一直这么白，是个谜。"
+  },
+  {
+    "en": "Hunts down and eliminates magic users.",
+    "zh": "追猎并消灭施法者。"
+  },
+  {
+    "en": "Hunts down and harvests wild mycelium to repair ruined soil.",
+    "zh": "搜寻并采集野生菌丝体来修复荒毁的土壤。"
+  },
+  {
+    "en": "I couldn't feel, so I tried to touch",
+    "zh": "我感觉不到，所以我试着去触碰"
+  },
+  {
+    "en": "I'm not right, as you said. I'm not right, as you said. I'm not right, as you said. I'm not right, as you said. I'm not sure if I'll be able to do it.",
+    "zh": "我不正常，就像你说的。我不正常，就像你说的。我不正常，就像你说的。我不正常，就像你说的。我不确定自己能不能做到。"
+  },
+  {
+    "en": "I'm shocked you would wear that symbol.  Then again, nothing surprises me anymore.",
+    "zh": "你居然会戴那个符号，真让我震惊。  不过话说回来，我已经什么都不惊讶了。"
+  },
+  {
+    "en": "If a Positive Status effect would expire, there is a 50% chance an hour is added to its duration instead.  Take the Long Way Home.",
+    "zh": "若正面状态效果即将到期，则有 50% 几率改为延长其持续时间一小时。  走远路回家吧。"
+  },
+  {
+    "en": "If you can find a Post Box, perhaps at an actually CLEANSED Temple, you may be able to send one regret backward in time.",
+    "zh": "如果你能找到邮筒——也许在一座真正被净化的神殿里——你也许能把一份悔恨送回到过去。"
+  },
+  {
+    "en": "If you had enough of these, could you build a railway?",
+    "zh": "如果你有足够多这东西，能修一条铁路吗？"
+  },
+  {
+    "en": "If you look through it backwards, enemies appear smaller and weaker. Enemies have reduced maximum health.",
+    "zh": "若反向透过它看，敌人会显得更小更弱。敌人的最大生命值降低。"
+  },
+  {
+    "en": "If you would die, 10k Combat Golems are destroyed and you are restored to full. This effect has a 10 second cooldown.",
+    "zh": "若你将要死亡，10k 战斗魔像会被摧毁，而你恢复至满状态。此效果有 10 秒冷却。"
+  },
+  {
+    "en": "Impossible frost creeps across your body. Each second, it claims 5% of your current HP.",
+    "zh": "不可思议的寒霜爬满你的身体。每秒夺走你 5% 的当前 HP。"
+  },
+  {
+    "en": "Imprint Max is ready without ticking Arm first.",
+    "zh": "无需先运转 Arm 即可让 Imprint 达到满值。"
+  },
+  {
+    "en": "Incoming suppressing fire chips away at the enemy, dealing 1% of its CURRENT HP per second.",
+    "zh": "来袭的压制火力不断削磨敌人，每秒造成其当前 HP 的 1%。"
+  },
+  {
+    "en": "Incoming suppressing fire chips away at the enemy, dealing 2% of its CURRENT HP per second.",
+    "zh": "来袭的压制火力不断削磨敌人，每秒造成其当前 HP 的 2%。"
+  },
+  {
+    "en": "Incoming suppressing fire chips away at the enemy, dealing 3% of its CURRENT HP per second.",
+    "zh": "来袭的压制火力不断削磨敌人，每秒造成其当前 HP 的 3%。"
+  },
+  {
+    "en": "Incoming suppressing fire chips away at the enemy, dealing 4% of its CURRENT HP per second.",
+    "zh": "来袭的压制火力不断削磨敌人，每秒造成其当前 HP 的 4%。"
+  },
+  {
+    "en": "Increases your stamina by 10.",
+    "zh": "耐力提高 10。"
+  },
+  {
+    "en": "Increases your strength by 5.",
+    "zh": "力量提高 5。"
+  },
+  {
+    "en": "Incredibly soft. Painfully expensive.",
+    "zh": "柔软得难以置信。也贵得肉痛。"
+  },
+  {
+    "en": "Indeed, it is a heap of raw iron.  Perhaps too big to be called a sword.",
+    "zh": "的确，它就是一堆生铁。  也许大到不能称之为剑了。"
+  },
+  {
+    "en": "Ink, plates, and a quiet understanding. The guard takes a cut; you take the rest.",
+    "zh": "墨水、印版，以及一份心照不宣。守卫抽一成，你拿剩下的。"
+  },
+  {
+    "en": "Instantly lays a Planck Road on a cleansed tile.",
+    "zh": "在已净化的地块上立即铺设一条普朗克道。"
+  },
+  {
+    "en": "Insulated for blizzards.",
+    "zh": "足以抵御暴风雪的保温。"
+  },
+  {
+    "en": "Invisible filaments consume 5% of current and maximum HP each second.",
+    "zh": "无形丝线每秒消耗 5% 当前和最大 HP。"
+  },
+  {
+    "en": "Invisible filaments erode your attributes and consume 4% maximum HP every second.",
+    "zh": "无形丝线侵蚀你的属性，并每秒消耗 4% 最大 HP。"
+  },
+  {
+    "en": "Is this a sword?  It's sword shaped.",
+    "zh": "这是剑吗？  至少形状像剑。"
+  },
+  {
+    "en": "It is unfathomably dark in here, and you had to dig your way in. The air tastes of regret.",
+    "zh": "这里黑得深不可测，而你是挖进来的。空气里有一股悔恨的味道。"
+  },
+  {
+    "en": "It might not fire, but you can still pistol whip with it.",
+    "zh": "它也许打不出子弹，但你仍可以用它抡人。"
+  },
+  {
+    "en": "It smells like cheap cigarettes and stale beer.  At least when you get attacked you can burn them with your cigarettes, and poison them with your beer.  If you counterattack.",
+    "zh": "闻起来像廉价香烟和走了气的啤酒。  至少被袭击时你可以用香烟烧他们，用啤酒毒他们。  前提是你能反击。"
+  },
+  {
+    "en": "It smells like ginger, and a tropical island, and maybe a little bit of paralysis of the legs.",
+    "zh": "闻起来像姜，像热带岛屿，也许还带一点双腿麻痹。"
+  },
+  {
+    "en": "Joel insists the cup is full of coffee. It seems empty. It seems very empty. There is a little bit of dust at the bottom. It is not coffee. It is dust.",
+    "zh": "Joel 坚称杯子里装满了咖啡。它看起来是空的。看起来非常空。杯底有一点点灰。那不是咖啡。那是灰。"
+  },
+  {
+    "en": "Judged by divine authority, reducing physical DEF. (30% reduction)",
+    "zh": "受神权审判，物理 DEF 降低。（降低 30%）"
+  },
+  {
+    "en": "Knight golems provide twice their normal stat bonuses.",
+    "zh": "骑士魔像提供双倍的常规属性加成。"
+  },
+  {
+    "en": "Lay down rail tracks to enable faster travel. Movement Cost 20.",
+    "zh": "铺设铁轨以加快移动。移动消耗 20。"
+  },
+  {
+    "en": "Layered ant-silk and carapace plates that harden on impact.",
+    "zh": "层叠的蚁丝与甲壳板，受冲击时硬化。"
+  },
+  {
+    "en": "Leaky roof. Reliable rent.",
+    "zh": "屋顶漏水。租金稳定。"
+  },
+  {
+    "en": "Lessens Aura penalties. A tall, severe monument that teaches the land to whisper.  Increases the Reality Cap by 1000 and doubles Command Tower limit.",
+    "zh": "减轻光环惩罚。一座高耸而肃穆的纪念碑，教会大地低语。  现实上限提高 1000，指挥塔上限翻倍。"
+  },
+  {
+    "en": "Living roots entwine your body.",
+    "zh": "活着的根系缠绕着你的身体。"
+  },
+  {
+    "en": "Load saved active and passive ability loadouts.",
+    "zh": "载入已保存的主动与被动能力配置。"
+  },
+  {
+    "en": "MAG is increased by 25%. Chemist only.",
+    "zh": "MAG 提高 25%。仅限化学家。"
+  },
+  {
+    "en": "MAG is reduced by 90%.",
+    "zh": "MAG 降低 90%。"
+  },
+  {
+    "en": "MDEF increases by 10% for every 2,000 deaths (max +50%).",
+    "zh": "每死亡 2,000 次，MDEF 提高 10%（最高 +50%）。"
+  },
+  {
+    "en": "MEVA increases by 10% for every 2,000 deaths (max +50%).",
+    "zh": "每死亡 2,000 次，MEVA 提高 10%（最高 +50%）。"
+  },
+  {
+    "en": "Masters of numbers and ledgers, Accountants ensure the financial health of organizations through meticulous record-keeping and analysis.",
+    "zh": "会计是数字与账簿的大师，通过一丝不苟的记录与分析，确保组织的财务健康。"
+  },
+  {
+    "en": "Maybe if you cook it right…",
+    "zh": "也许你煮得对的话……"
+  },
+  {
+    "en": "Messy apron, clean sleeves.  That is the mark of a Chef! +20 Cooking Bonus.",
+    "zh": "围裙凌乱，袖口干净。  这才是厨师的标志！+20 烹饪加成。"
+  },
+  {
+    "en": "Meteor. The very best there is. When you absolutely, positively got to kill every enemy in the room, accept no substitutes.",
+    "zh": "陨石术。无可替代的最佳选择。当你必须绝对、肯定地干掉房间里每一个敌人时，不要接受替代品。"
+  },
+  {
+    "en": "Minimum Mug chance is 7%.  Mug and Pilfer give vigintuple loot. Be cunning and full of tricks and your people shall never be destroyed.",
+    "zh": "抢劫的最低几率为 7%。  抢劫与扒窃给予二十倍战利品。保持狡黠、满腹诡计，你的人民就永不灭亡。"
+  },
+  {
+    "en": "Monk golems provide twice their normal stat bonuses.",
+    "zh": "武僧魔像提供双倍的常规属性加成。"
+  },
+  {
+    "en": "Most of a page, but the top is torn off and missing.",
+    "zh": "大半页纸，但顶部被撕掉了。"
+  },
+  {
+    "en": "Most of the fleet is lost; salvage pays back very little.",
+    "zh": "舰队大部分已损失；打捞回报甚微。"
+  },
+  {
+    "en": "Multiplies normal attack damage by the number of Rail Roads built. At least the trains run on time.",
+    "zh": "普通攻击伤害乘以已建成的铁道数量。至少火车是准点的。"
+  },
+  {
+    "en": "Navigation, hunting, full map, teleport, and lurker shortcuts.",
+    "zh": "导航、狩猎、全图、传送与潜伏者快捷键。"
+  },
+  {
+    "en": "Needs boiling. Can also cool burns but may poison you.",
+    "zh": "需要煮沸。也能冷却灼伤，但可能让你中毒。"
+  },
+  {
+    "en": "Negates all Aura penalties. A monumental structure built to honor yourself. Increases the Reality Cap by 100,000 and vigintuples Command Tower limit.",
+    "zh": "消除所有光环惩罚。一座为纪念你自己而建的宏伟建筑。现实上限提高 100,000，指挥塔上限变为二十倍。"
+  },
+  {
+    "en": "Negates direct enemy attacks. Status/DoT and counters still deal damage. You die when Rage ends. You are also unable to cast spells while in Rage.",
+    "zh": "抵消敌人的直接攻击。状态/持续伤害与反击仍会造成伤害。怒火结束时你会死亡。处于怒火中时也无法施法。"
+  },
+  {
+    "en": "Ninety percent of the profit from your effort.  That's better than most. Can be consumed for 9K silver. (The Queen takes a 10% cut.)",
+    "zh": "你付出的努力带来九成利润。  这比多数人强。可消耗换取 9K 银币。（女王抽一成。）"
+  },
+  {
+    "en": "No one here seems to know how they got here. Good coffee, though.",
+    "zh": "这里似乎没人知道自己是怎么来的。不过咖啡不错。"
+  },
+  {
+    "en": "No one is even gonna notice you’re wearing this tiny earring.",
+    "zh": "没人会注意到你戴着这么小的耳环。"
+  },
+  {
+    "en": "Not a food desert anymore!",
+    "zh": "不再是食物荒漠了！"
+  },
+  {
+    "en": "Null out the kill goal for an area.",
+    "zh": "清除某区域的击杀目标。"
+  },
+  {
+    "en": "Off in Performance Mode and with reduced motion.",
+    "zh": "在性能模式下并减少动态效果时关闭。"
+  },
+  {
+    "en": "One side is a pickaxe, for the extraction of interesting minerals, and the other side is a war axe, because the people who own the land with the valuable minerals in it can be so unreasonable sometimes. +30 Mining Bonus.",
+    "zh": "一面是镐，用来开采有趣的矿物；另一面是战斧，因为那些拥有含矿土地的人有时实在不讲道理。+30 采矿加成。"
+  },
+  {
+    "en": "Only a self-righteous Paladin would wield such a blunt instrument.  No wonder it's so cheap.",
+    "zh": "只有自命正义的圣骑士才会用这么钝的武器。  难怪这么便宜。"
+  },
+  {
+    "en": "Only consequences occur here.",
+    "zh": "此处只发生后果。"
+  },
+  {
+    "en": "Only half of you made it through the door. All stats are halved.",
+    "zh": "只有一半的你穿过了门。所有属性减半。"
+  },
+  {
+    "en": "Ontologists specialize in the study and construction of structures that manipulate the fundamental properties of reality.",
+    "zh": "本体学家专精于研究与建造操纵现实基本属性的结构。"
+  },
+  {
+    "en": "Open main interface screens directly.",
+    "zh": "直接打开主界面各屏幕。"
+  },
+  {
+    "en": "Outdated issues full of arcane trivia. MAG increases by 0.5% per Waiting Room clear.",
+    "zh": "满是秘术冷知识的过期期刊。每通关一次候诊室，MAG 提高 0.5%。"
+  },
+  {
+    "en": "Paladin Only: Changing jobs will remove.  Heal 5% of your max HP every second. Bet you feel pretty smug, but it sort of seems like a substance abuse problem, doesn't it?",
+    "zh": "仅限圣骑士：转职将移除此效果。  每秒恢复 5% 最大 HP。敢打赌你现在挺得意，可这看起来有点像药物滥用问题，不是吗？"
+  },
+  {
+    "en": "Paladin golems provide twice their normal stat bonuses.",
+    "zh": "圣骑士魔像提供双倍的常规属性加成。"
+  },
+  {
+    "en": "Pants made from the discarded quills of stripped feathers.",
+    "zh": "用剥离羽毛后废弃的羽轴制成的裤子。"
+  },
+  {
+    "en": "Parasitic fungus feeds on the host, dealing 20% of CURRENT HP each second.",
+    "zh": "寄生真菌以宿主为食，每秒造成当前 HP 的 20%。"
+  },
+  {
+    "en": "Pave this tile with Planck length segments to enable near-instant travel. Movement Cost 1.",
+    "zh": "用普朗克长度段铺设此地块，以实现近乎瞬时移动。移动消耗 1。"
+  },
+  {
+    "en": "Pave this tile with cobblestones to speed travel.  Movement Cost 40.",
+    "zh": "用鹅卵石铺设此地块以加快移动。  移动消耗 40。"
+  },
+  {
+    "en": "Pave this tile with gravel to speed travel.  Movement Cost 60.",
+    "zh": "用砾石铺设此地块以加快移动。  移动消耗 60。"
+  },
+  {
+    "en": "Pave this tile with oak planks to speed travel.  Movement Cost 80.",
+    "zh": "用橡木板铺设此地块以加快移动。  移动消耗 80。"
+  },
+  {
+    "en": "Perfect for shoplifting.",
+    "zh": "非常适合顺手牵羊。"
+  },
+  {
+    "en": "Permanent prestige stat gains are multiplied before being added to your final stats.",
+    "zh": "永久声望属性收益在计入最终属性前会被乘算。"
+  },
+  {
+    "en": "Physical attacks are based on AGI instead of STR.",
+    "zh": "物理攻击改用 AGI 而非 STR 计算。"
+  },
+  {
+    "en": "Physical attacks are based on MAG instead of STR, does nothing for Witch Hunters, because they hate fun.",
+    "zh": "物理攻击改用 MAG 而非 STR 计算，对猎巫人无效，因为他们讨厌乐趣。"
+  },
+  {
+    "en": "Plant this tile with maple seeds to create a scenic nature trail. Movement Cost 1000.  Each Nature Trail doubles farming yield in adjacent farms, fishing speed for adjacent lakes, mining speed for adjacent mines, and scrounging speed for adjacent areas.",
+    "zh": "在此地块种下枫树种子，打造一条风景自然小径。移动消耗 1000。  每条自然小径使相邻农场的耕作产量、相邻湖泊的钓鱼速度、相邻矿场的采矿速度，以及相邻区域的搜刮速度翻倍。"
+  },
+  {
+    "en": "Pleasant dreams guaranteed, no nightmares!",
+    "zh": "保证好梦，绝无噩梦！"
+  },
+  {
+    "en": "Polished to a mirror finish.  So you can stare at yourself out in combat.",
+    "zh": "打磨至镜面光洁。  好让你在战斗中盯着自己。"
+  },
+  {
+    "en": "Power floods your body. Your hands, however, forget how to work. All stats are multiplied twentyfold, but your active abilities are suppressed.",
+    "zh": "力量涌入你的身体。然而你的双手忘了怎么工作。所有属性提高二十倍，但你的主动能力被压制。"
+  },
+  {
+    "en": "Powerful or risky actions that should require deliberate input.",
+    "zh": "需要刻意操作的有力或高风险行动。"
+  },
+  {
+    "en": "Prepares fields and sows crops once soil is ready.",
+    "zh": "整备田地，并在土壤就绪后播种作物。"
+  },
+  {
+    "en": "Preservation or deliverance from harm, ruin, or loss.  You should speak to someone Dead about this.",
+    "zh": "保全或免于伤害、毁灭与损失。  你该找个死者谈谈这事。"
+  },
+  {
+    "en": "Pretty hypocritical using magic to cast an anti-magic bomb.",
+    "zh": "用魔法来投掷反魔法炸弹，挺虚伪的。"
+  },
+  {
+    "en": "Prevents physical attacks from killing you instantly if you have full health, they will leave you with 1 percent HP instead.",
+    "zh": "若你处于满血，物理攻击无法将你瞬间击杀，而是会让你剩下 1% HP。"
+  },
+  {
+    "en": "Priest golems provide twice their normal stat bonuses.",
+    "zh": "祭司魔像提供双倍的常规属性加成。"
+  }
+]

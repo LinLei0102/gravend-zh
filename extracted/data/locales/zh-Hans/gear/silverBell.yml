@@ -1,0 +1,9 @@
+id: silverBell
+name: 银铃
+heartWeight: 99
+slot: weapon
+description: 一只保存在冰封沙漠之下的铃。它的音色带着旧钱币的份量。持有此铃时，挑战奖励乘以深度。
+grantsAbilities:
+- ringSilverBell
+grants:
+- depthChallengeScalesWithDepth

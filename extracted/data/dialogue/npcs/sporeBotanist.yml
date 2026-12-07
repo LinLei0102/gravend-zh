@@ -1,0 +1,514 @@
+npcId: sporeBotanist
+entries:
+  - topicId: background
+    text: |
+      "Life and death pull at each other, caressing and tearing."
+
+      "Though we do not worship the Questioned, we understand it here in Spore."
+
+      "We understand it better than those that bleed."
+
+  - topicId: quest:fungalSanctum
+    text: |
+      "The Web already sings again… that was your doing, wasn’t it?"
+
+      "I struggle so much to remember where I have been and what I have done."
+
+      "I know that you struggled too."
+    acceptButtonText: "It’s done."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: lurkerDefeated
+            args: { id: mycelialGuardian }
+          - name: questNotCompleted
+            args:
+              id: fungalSanctum
+              type: main
+    effect:
+      - name: addQuest
+        args:
+          id: fungalSanctum
+          suppressModal: true
+      - name: completeQuest
+        args:
+          id: fungalSanctum
+      - name: addStepLog
+        args:
+          msg: "You cleansed the Fungal Sanctum and reported back to Amber Morel."
+
+      - name: revealQuestStage
+        args: { id: fungalSanctum, stageId: reachSanctum }
+      - name: completeQuestStage
+        args: { id: fungalSanctum, stageId: reachSanctum }
+
+      - name: revealQuestStage
+        args: { id: fungalSanctum, stageId: cleanseAltar }
+      - name: completeQuestStage
+        args: { id: fungalSanctum, stageId: cleanseAltar }
+
+      - name: revealQuestStage
+        args: { id: fungalSanctum, stageId: reportBack }
+
+      - name: addStepLog
+        args: { msg: "You retroactively accepted ‘Purify the Fungal Sanctum.’" }
+  - topicId: quest:fungalSanctum
+    text: |
+      "The spores in the Web grow restless."  
+
+      "I sense a presence at the old shrine in the Fungal Bog,"  
+
+      "it once pulsed with life, now it’s silent."
+
+      "It is just South of here."
+    acceptButtonText: "I’ll investigate"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questNotActive
+            args:
+              id: fungalSanctum
+              type: main
+          - name: questNotCompleted
+            args:
+              id: fungalSanctum
+              type: main
+    effect:
+      - name: addQuest
+        args:
+          id: fungalSanctum
+      - name: revealQuestStage
+        args:
+          id: fungalSanctum
+          stageId: reachSanctum
+      - name: addStepLog
+        args:
+          msg: "You accepted the quest to purify the Fungal Sanctum."
+
+  - topicId: quest:fungalSanctum
+    text: "I will meet you at the shrine, it is just South of here."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: fungalSanctum
+              type: main
+          - name: questStageNotComplete
+            args:
+              id: fungalSanctum
+              stageId: reachSanctum
+
+  - topicId: quest:fungalSanctum
+    text: |
+      "You stand before the glowing mycelium altar,  
+      something’s warped its flow.  
+      Purge the corruption."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: fungalSanctum
+              type: main
+          - name: questStageComplete
+            args:
+              id: fungalSanctum
+              stageId: reachSanctum
+          - name: questStageNotComplete
+            args:
+              id: fungalSanctum
+              stageId: cleanseAltar
+
+  - topicId: quest:fungalSanctum
+    text: |
+      "The altar pulses with pure life once more."
+
+      "The bog will heal, thanks to you."
+    acceptButtonText: "Report Back"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: fungalSanctum
+              type: main
+          - name: questStageComplete
+            args:
+              id: fungalSanctum
+              stageId: cleanseAltar
+    effect:
+      - name: completeQuest
+        args:
+          id: fungalSanctum
+      - name: addStepLog
+        args:
+          msg: "You cleansed the Fungal Sanctum and reported back to Amber Morel."
+
+  - topicId: quest:fungalSanctum
+    text: |
+      "Your touch has awakened the Web’s true power."  
+
+      "Take this fungal spore pendant."
+
+      "It will allow you to understand the beauty of Decay, and protect you from its harm."
+    condition:
+      name: questCompleted
+      args:
+        id: fungalSanctum
+        type: main
+
+  - topicId: shareTrauma:amberMorel
+    condition:
+      name: hasActiveResonanceBattle
+    text: |
+      "The Web is already tangled in a game, lovely."
+
+      "Finish that dance, then we can share another."
+
+  - topicId: shareTrauma:amberMorel
+    condition:
+      name: hasPlayableResonanceDeck
+    text: |
+      "Oh, you brought your Trauma. How beautiful."
+
+      "Let us see how they Weave together."
+    acceptButtonText: "Share Trauma"
+    effect:
+      - name: startResonanceChallenge
+        args: { challengeId: amberMorel }
+
+  - topicId: shareTrauma:amberMorel
+    text: |
+      "Your threads aren't woven into a full deck."
+
+      "You need at least ten, seek more Trauma."
+
+      "It will come to you in time."
+
+      (You need a complete Trauma Game deck to Challenge Amber Morel, gather more Resonances.)
+
+  - topicId: diplomacy:spore
+    text: |
+      "There is a fine line between symbiosis and subjugation."
+
+      "If you wish to walk it, we can begin."
+    acceptButtonText: "Begin Negotiations"
+  - topicId: afflictionRewards
+    text: |
+      "You carry a lovely burden," Amber muses.
+
+      "The Web’s pain is your pain, and in return, I can offer you tools to manipulate it."
+
+      "You who have died and died and died again, choose one of these devices to aid you on your journey to die yet more."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -3, y: -2 }
+          - name: inventoryAtLeast
+            args: { item: affliction, count: 1 }
+          - name: flagFalse
+            args: { id: sporeBotanist.afflictionRewards.rewardClaimed }
+    choices:
+      - label: "Take the Pain Amplifier"
+        effect:
+          - name: removeItem
+            args: { item: affliction, count: 1 }
+          - name: giveGear
+            args: { gearId: painAmplifier }
+          - name: setFlag
+            args: { id: sporeBotanist.afflictionRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args:
+              msg: "You traded Affliction to Amber Morel for the Pain Amplifier."
+          - name: closeDialogue
+
+      - label: "Take the Pain Dampener"
+        effect:
+          - name: removeItem
+            args: { item: affliction, count: 1 }
+          - name: giveGear
+            args: { gearId: painDampener }
+          - name: setFlag
+            args: { id: sporeBotanist.afflictionRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args:
+              msg: "You traded Affliction to Amber Morel for the Pain Dampener."
+          - name: closeDialogue
+
+      - label: "Take the Pain Inverter"
+        effect:
+          - name: removeItem
+            args: { item: affliction, count: 1 }
+          - name: giveGear
+            args: { gearId: painInverter }
+          - name: setFlag
+            args: { id: sporeBotanist.afflictionRewards.rewardClaimed, value: true }
+          - name: addStepLog
+            args:
+              msg: "You traded Affliction to Amber Morel for the Pain Inverter."
+          - name: closeDialogue
+
+  - topicId: afflictionRewards
+    text: |
+      Amber Morel tilts her head, listening.
+
+      “No more bargains. The Web has already taken what it came for.”
+    condition:
+      name: flagTrue
+      args: { id: sporeBotanist.afflictionRewards.rewardClaimed }
+
+  - topicId: questOffer:fungalHearts
+    text: |
+      "The Web is quieter around you."
+
+      "A knot has already been cut."
+
+      "You found the beast before I could name it, didn’t you?"
+    acceptButtonText: "The possum is dead."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: fungalSanctum, type: main }
+          - name: lurkerDefeated
+            args: { id: cordycepsPossum }
+          - name: questNotActive
+            args: { id: fungalHearts, type: side }
+          - name: questNotCompleted
+            args: { id: fungalHearts, type: side }
+    effect:
+      - name: addQuest
+        args: { id: fungalHearts, suppressModal: true }
+
+      - name: revealQuestStage
+        args: { id: fungalHearts, stageId: defeatCordycepsPossum }
+      - name: completeQuestStage
+        args: { id: fungalHearts, stageId: defeatCordycepsPossum }
+
+      - name: revealQuestStage
+        args: { id: fungalHearts, stageId: reportBack }
+      - name: completeQuestStage
+        args: { id: fungalHearts, stageId: reportBack }
+
+      - name: giveItem
+        args: { item: ironIngot, count: 20 }
+
+      - name: completeQuest
+        args: { id: fungalHearts }
+
+      - name: addStepLog
+        args:
+          msg: "Amber Morel rewarded you with 20 Iron Ingots for killing the Cordyceps Possum."
+
+  - topicId: questOffer:fungalHearts
+    text: |
+      "The Cordyceps are a blight on the Web."
+
+      "They have twisted our ancient enemies into something worse."
+
+      "The Cordyceps Possum is the worst of the lot, a violent knot in the Web’s flow."
+
+      "I have given you Memories, I have given you power over life and death itself."
+
+      "I ask only that you use those tools to end this creature’s suffering, and the suffering it causes."
+
+    acceptButtonText: "I’ll hunt it."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: fungalSanctum, type: main }
+          - name: questNotActive
+            args: { id: fungalHearts, type: side }
+          - name: questNotCompleted
+            args: { id: fungalHearts, type: side }
+          - name: lurkerNotDefeated
+            args: { id: cordycepsPossum }
+    effect:
+      - name: addQuest
+        args: { id: fungalHearts }
+      - name: addStepLog
+        args:
+          msg: "Amber Morel asked you to kill the Cordyceps Possum."
+
+  - topicId: questOffer:fungalHearts
+    text: |
+      "Use the Mycologist gift I gave you."
+
+      "Set a Spore Anchor before you go East."
+
+      "If the Possum kills you, your body will try to regrow at that anchor instead of far away."
+
+      "Your form feeds on Mycelium when it does. Bring enough."
+
+      "Lay your spores well, then return to me when the Possum is dead."
+    acceptButtonText: "I’ll return when it’s done."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: fungalHearts, type: side }
+          - name: questStageNotComplete
+            args: { id: fungalHearts, stageId: defeatCordycepsPossum }
+    effect:
+      - name: closeDialogue
+
+  - topicId: quest:fungalHearts
+    text: |
+      "The Web still winces."
+
+      "The Cordyceps Possum feeds to the East of here, in the Mycelium Web."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: fungalHearts, type: side }
+          - name: questStageNotComplete
+            args: { id: fungalHearts, stageId: defeatCordycepsPossum }
+          - name: lurkerNotDefeated
+            args: { id: cordycepsPossum }
+
+  - topicId: quest:fungalHearts
+    text: |
+      "A perfect unravelling. The Web is grateful."
+    acceptButtonText: "It won’t trouble the Web again."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: fungalHearts, type: side }
+          - name: lurkerDefeated
+            args: { id: cordycepsPossum }
+          - name: questStageNotComplete
+            args: { id: fungalHearts, stageId: defeatCordycepsPossum }
+    effect:
+      - name: completeQuestStage
+        args: { id: fungalHearts, stageId: defeatCordycepsPossum }
+      - name: revealQuestStage
+        args: { id: fungalHearts, stageId: reportBack }
+
+  - topicId: questTurnIn:fungalHearts
+    text: |
+      "The strain is broken."
+
+      "Take this Iron, it is a small thing, given to me by my friend, The River Queen of Mist."
+
+      "She thinks only in metal and stone, but I accepted her gift as a symbol of our friendship."
+
+      "I have no use for it of course, but you might use it to build a Home for the captured Heart."
+
+      "And to regrow your own body, in your own home."
+    acceptButtonText: "Accept Amber’s reward"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: fungalHearts, type: side }
+          - name: questNotCompleted
+            args: { id: fungalHearts, type: side }
+          - name: or
+            args:
+              conditions:
+                - name: questStageComplete
+                  args: { id: fungalHearts, stageId: defeatCordycepsPossum }
+                - name: lurkerDefeated
+                  args: { id: cordycepsPossum }
+    effect:
+      - name: revealQuestStage
+        args: { id: fungalHearts, stageId: reportBack }
+      - name: completeQuestStage
+        args: { id: fungalHearts, stageId: defeatCordycepsPossum }
+
+      - name: giveItem
+        args: { item: ironIngot, count: 20 }
+      - name: completeQuestStage
+        args: { id: fungalHearts, stageId: reportBack }
+      - name: completeQuest
+        args: { id: fungalHearts }
+      - name: addStepLog
+        args:
+          msg: "Amber Morel rewarded you with 20 Iron Ingots for killing the Cordyceps Possum."
+
+  - topicId: questTurnIn:fungalHearts
+    text: |
+      "The Web remembers the shape of your violence."
+
+      "That is not condemnation. Merely memory."
+    acceptButtonText: "I understand."
+    condition:
+      name: questCompleted
+      args: { id: fungalHearts, type: side }
+    effect:
+      - name: closeDialogue
+
+  - topicId: questComplete:fungalHearts
+    text: |
+      "The Web remembers the shape of your violence."
+
+      "That is not condemnation. Merely memory."
+    condition:
+      name: questCompleted
+      args: { id: fungalHearts, type: side }
+
+  - topicId: questTurnIn:hollowThread
+    text: |
+      "Hollow did not care about the Web."
+
+      "He did not care about anything but answers."
+
+      "His insight was unmatched, but it was a cold light."
+
+      "He did help us though, Spore has always been under siege, and he turned tides and currents aside with his mind alone."
+
+      "It was as though he could not stop himself, if you nudged his attention to fall upon a problem, he had to solve it."
+
+      "But I knew what he was here for, our deal with the River Queen and with Kem was not a secret."
+
+      "Not here, the Church cannot touch us."
+
+      "Stealing what is discarded, how can something even be stolen if it is cast aside?"
+
+      "I cannot tell you where he went when he left here."
+
+      "This was found in his lodge after he was gone, but it cannot be opened in any way that I have discovered."
+
+      "Take it, it serves us no purpose."
+
+    acceptButtonText: "Take Hollow’s Journal"
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -3, y: -2 }
+          - name: questActive
+            args: { id: hollowThread, type: side }
+          - name: questStageComplete
+            args: { id: hollowThread, stageId: talkToAmie }
+          - name: questStageNotComplete
+            args: { id: hollowThread, stageId: talkToAmber }
+    effect:
+      - name: completeQuestStage
+        args: { id: hollowThread, stageId: talkToAmber }
+      - name: giveGear
+        args: { gearId: hollowJournal }
+      - name: completeQuest
+        args: { id: hollowThread }
+      - name: addStepLog
+        args:
+          msg: "Amber Morel gave you Hollow’s Journal."
+      - name: closeDialogue

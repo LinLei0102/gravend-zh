@@ -1,0 +1,15 @@
+id: slimecracker
+name: 史莱姆爆竹
+description: '一捆塞进一团剧毒粘液里的爆竹。
+
+  造成 25 点基础伤害。每点魔法额外增加 50 点伤害。
+
+  使敌人中毒，持续 5 秒。
+
+  正常情况下的最大伤害为 25M。
+
+  仅限化学家使用。'
+use:
+- message: 🧪🧨 史莱姆爆竹炸裂，造成 {damageCompact} 点伤害。
+  killMessage: 🧪🧨 史莱姆爆竹炸裂。敌人还没来得及后悔就已被溶解。（{damageCompact} 伤害）
+- message: ☠️ 有毒史莱姆附着在敌人身上。

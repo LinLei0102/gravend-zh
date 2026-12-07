@@ -1,0 +1,5 @@
+id: stoneBlock
+name: Stone Block
+description: A giant block of solid stone, quarried and ready for construction.
+category: material
+basePrice: 100000

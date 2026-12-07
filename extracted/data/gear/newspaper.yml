@@ -1,0 +1,10 @@
+id: newspaper
+name: "Newspaper"
+heartWeight: 6
+slot: shield
+description: >
+  You fold it just so and pretend nothing is urgent. Time Stop lasts 20 seconds. At least you have something to read.
+cosmicEffects:
+  - vaultSpecial
+grants:
+  - longerTimeStop

@@ -1,0 +1,10 @@
+topics:
+  - id: lastStop
+    label: "Who are you?"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -7, y: 7 }

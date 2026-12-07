@@ -1,0 +1,11 @@
+badges:
+  ultimate: 终极
+abilityTypes:
+  active: 主动
+  passive: 被动
+actions:
+  cancel: 取消
+pathChoice:
+  title: 前路已开……
+  description: 此选择将会造成长远的影响。
+  chosenLog: ✨ {baseJob} 已选择进阶：{chosenJob}

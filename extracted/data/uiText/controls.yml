@@ -1,0 +1,153 @@
+title: "Controls"
+tagKeyboardGamepad: "Keyboard + Gamepad"
+tagChordCapable: "Chord-capable"
+intro: "Rebind any action to a single input or a multi-input chord. Gameplay hotkeys are disabled while this screen is open."
+controllerInput:
+  label: "Controller input"
+  description: "Disable this if another game is also receiving controller input."
+controllerHint: "If your controller is not detected, press any controller button once, then try changing a binding again."
+resetAll: "Reset all"
+searchLabel: "Search controls"
+searchPlaceholder: "Search actions, keys, gamepad buttons, unassigned, disabled..."
+clear: "Clear"
+cancel: "Cancel"
+saveChord: "Save chord"
+nothingYet: "nothing yet"
+
+counts:
+  bindings: "{count} bindings"
+  chordOne: "{count} chord"
+  chordMany: "{count} chords"
+  custom: "{count} custom"
+  unassigned: "{count} unassigned"
+  disabled: "{count} disabled"
+
+capture:
+  capturingChord: "Capturing chord…"
+  listeningForInput: "Listening for input…"
+  listening: "Listening…"
+  chordHelp: "Press each key or gamepad button for the chord, then save. Press Esc to cancel."
+  singleHelp: "Press a key or gamepad button. Press Esc to cancel."
+  captured: "Captured:"
+  rowChordHelp: "Press each input for the chord. Current capture:"
+
+status:
+  disabled: "Disabled"
+  unassigned: "Unassigned"
+  custom: "Custom"
+  default: "Default"
+
+tags:
+  chord: "Chord"
+  conflict: "Conflict"
+  overlap: "Overlap"
+
+row:
+  defaultIs: "Default: {label}"
+  disabledNote: "This binding is disabled. Change it or reset it to enable it again."
+  sameInputAs: "Same input as: {actions}"
+  sharesInputWith: "Shares input with: {actions}"
+  assignSingle: "Assign Single"
+  single: "Single"
+  assignChord: "Assign Chord"
+  chord: "Chord"
+  reset: "Reset"
+  disable: "Disable"
+
+reserved:
+  title: "Reserved Controls"
+  description: "These controls are visible for reference, but cannot be edited."
+  disabled: "Disabled"
+
+searchWords:
+  disabled: "disabled"
+  unassigned: "unassigned unbound empty"
+  custom: "overridden custom changed"
+  default: "default"
+
+groups:
+  movement:
+    label: "Movement"
+    description: "Travel, directional movement, and movement pausing."
+  quickslots:
+    label: "Quick Slots"
+    description: "Use equipped quick slot items normally or at max quantity."
+  abilities:
+    label: "Abilities"
+    description: "Weapon actives and active ability hotbar shortcuts."
+  map-global:
+    label: "Map / Global"
+    description: "Navigation, hunting, full map, teleport, and lurker shortcuts."
+  gear:
+    label: "Favorite Gear"
+    description: "Apply or save favorite gear sets for the current job."
+  safety:
+    label: "Safety Chords"
+    description: "Powerful or risky actions that should require deliberate input."
+  screens:
+    label: "Screens"
+    description: "Open main interface screens directly."
+  ui:
+    label: "Interface"
+    description: "Clear notifications and toggle interface panels."
+  loadouts:
+    label: "Loadouts"
+    description: "Load saved active and passive ability loadouts."
+  progression:
+    label: "Progression"
+    description: "Toggle XP and AP gain behavior."
+  stats-golems:
+    label: "Stats & Golem Bonuses"
+    description: "Toggle optional stat sources on or off."
+  owned-tile:
+    label: "Owned Tile"
+    description: "Use ownership privileges on the current tile."
+
+directions:
+  North: "North"
+  South: "South"
+  East: "East"
+  West: "West"
+
+actions:
+  move: "Move {direction}"
+  pauseMovement: "Pause movement"
+  useQuickSlot: "Use quick slot {slot}"
+  useMaxQuickSlot: "Use max quick slot {slot}"
+  useWeaponActive: "Use weapon active"
+  useWeaponActiveAndQuickSlot: "Use weapon active + quick slot {slot}"
+  useActiveAbility: "Use active ability {slot}"
+  back: "Back / close"
+  loadActiveLoadout: "Load active loadout {slot}"
+  loadPassiveLoadout: "Load passive loadout {slot}"
+  clearToasts: "Clear Toasts"
+  toggleTopStatusBar: "Toggle Top Status Bar"
+  toggleLeftSidebar: "Toggle Left Sidebar"
+  toggleRightSidebar: "Toggle Right Sidebar"
+  cleanseOwnedTile: "Cleanse Current Owned Tile"
+  toggleVaultedStats: "Toggle Vaulted Gear Stats"
+  toggleXpGain: "Toggle XP Gain"
+  toggleApGain: "Toggle AP Gain"
+  toggleGolemStats: "Toggle {golem} Golem Stats"
+  dispatchWorkCrew: "Dispatch Work Crew: {project}"
+  toggleHunt: "Toggle hunt mode"
+  confrontLurker: "Confront Current Tile Lurker"
+  toggleFullMap: "Toggle full map"
+  openTeleportMap: "Open teleport map"
+  applyFavoriteGear: "Apply favorite gear"
+  setFavoriteGear: "Set favorite gear"
+  applyAuxFavoriteGear: "Apply auxiliary favorite gear"
+  setAuxFavoriteGear: "Set auxiliary favorite gear"
+  planckSkip: "Skip {ticks} ticks with Plancks"
+  openScreen:
+    map: "Open Map Screen"
+    character: "Open Character"
+    magic: "Open Magic"
+    unlockAbilities: "Open Abilities"
+    inventory: "Open Inventory"
+    gear: "Open Gear"
+    quest: "Open Quests"
+    settings: "Open Settings"
+    indexes: "Open Indexes"
+    golems: "Open Golems"
+    widgets: "Open HUD Widgets"

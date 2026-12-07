@@ -1,0 +1,9 @@
+id: emptyToxicNebula
+label: Toxic Nebula
+description: A toxic nebula burns 25% of maximum HP per second.
+duration: 1
+isPositive: false
+icon: ':milky_way:'
+onTick:
+  - action: percentHpDamage
+    percent: 25

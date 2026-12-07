@@ -1,0 +1,490 @@
+[
+  {
+    "en": "Truth like a blazing fire",
+    "zh": "真相如烈火"
+  },
+  {
+    "en": "An eternal flame",
+    "zh": "一簇永恒的火焰"
+  },
+  {
+    "en": "Find one song",
+    "zh": "找一首歌"
+  },
+  {
+    "en": "A song about love, glory",
+    "zh": "一首关于爱与荣耀的歌"
+  },
+  {
+    "en": "Devoutly religious.",
+    "zh": "虔诚地信教。"
+  },
+  {
+    "en": "Any you.",
+    "zh": "随便哪一个你。"
+  },
+  {
+    "en": "Ahhh.  Yes.",
+    "zh": "啊……是的。"
+  },
+  {
+    "en": "Pick one.",
+    "zh": "选一个。"
+  },
+  {
+    "en": "Fair enough.",
+    "zh": "有道理。"
+  },
+  {
+    "en": "So, Monica...",
+    "zh": "那么，莫妮卡……"
+  },
+  {
+    "en": "Go talk to the Night Owl, tell him, 'Anthony remembers his birthday.'",
+    "zh": "去找夜枭，告诉他：「安东尼记得自己的生日。」"
+  },
+  {
+    "en": "Actually, yes.  Offense.",
+    "zh": "其实，是的。冒犯。"
+  },
+  {
+    "en": "Do you ski?",
+    "zh": "你滑雪吗？"
+  },
+  {
+    "en": "Probably not.",
+    "zh": "大概不滑。"
+  },
+  {
+    "en": "It's funny.",
+    "zh": "挺可笑的。"
+  },
+  {
+    "en": "Take the Day Dream",
+    "zh": "拿走「白日梦」"
+  },
+  {
+    "en": "Oh my god.",
+    "zh": "老天。"
+  },
+  {
+    "en": "Another name.",
+    "zh": "另一个名字。"
+  },
+  {
+    "en": "He said this: 'Three lengths of the diameter, and a sliver more.  The first half first, then the second half for sure.'",
+    "zh": "他这样说：「三段直径，再加一丝。先前半段，后半段也跑不掉。」"
+  },
+  {
+    "en": "Accept the 30 Silver",
+    "zh": "收下三十枚银币"
+  },
+  {
+    "en": "Anyway, I think it's time for you to get a new face, one from Outside, that should help with the things you released trying to hunt you down.",
+    "zh": "总之，我觉得你该换张新脸了，从「外面」来的那种——这对那些被你放出来、正追着你咬的东西会有帮助。"
+  },
+  {
+    "en": "Don't you?",
+    "zh": "不是吗？"
+  },
+  {
+    "en": "I own you.",
+    "zh": "我拥有你。"
+  },
+  {
+    "en": "Eat the eye.",
+    "zh": "吃掉那只眼睛。"
+  },
+  {
+    "en": "Accept the doctrine",
+    "zh": "接受教义"
+  },
+  {
+    "en": "Two names.",
+    "zh": "两个名字。"
+  },
+  {
+    "en": "Barely names.",
+    "zh": "勉强算名字。"
+  },
+  {
+    "en": "They left.",
+    "zh": "他们走了。"
+  },
+  {
+    "en": "Intersection results could not be merged",
+    "zh": ""
+  },
+  {
+    "en": "Number must be finite",
+    "zh": ""
+  },
+  {
+    "en": "Validation failed but no issues detected.",
+    "zh": ""
+  },
+  {
+    "en": "Steel is only half the throat,",
+    "zh": "钢铁只是喉咙的一半，"
+  },
+  {
+    "en": "Ugly work, good work,",
+    "zh": "脏活，好活，"
+  },
+  {
+    "en": "Monica snorts.",
+    "zh": "莫妮卡嗤了一声。"
+  },
+  {
+    "en": "That was hopeful.  Maybe there is a chance for peace for someone, somewhere, or at least learning.  01110000 01100101 01100001 01100011 01100101",
+    "zh": "那句话里还有指望。也许某处某人仍有一线和解的机会，或者至少学会些什么。01110000 01100101 01100001 01100011 01100101"
+  },
+  {
+    "en": "A sign points you to Bohemia. 'Ask for Karen Smith.'",
+    "zh": "一块路牌指向波希米亚。「去找卡伦·史密斯。」"
+  },
+  {
+    "en": "Illuminated Scribing Desk",
+    "zh": "照明誊写台"
+  },
+  {
+    "en": "Draws continuous power to increase PERSONAL Accountant AP gain tenfold.",
+    "zh": "持续耗电，使个人会计师的 AP 获取量提升十倍。"
+  },
+  {
+    "en": "Concrete Mixer Line",
+    "zh": "混凝土搅拌线"
+  },
+  {
+    "en": "Electric Oven",
+    "zh": "电烤箱"
+  },
+  {
+    "en": "Ethanol Distillery Line",
+    "zh": "乙醇蒸馏线"
+  },
+  {
+    "en": "The Juicer",
+    "zh": "榨汁机"
+  },
+  {
+    "en": "Draws continuous power to increase Fleshsmith Blank production tenfold.",
+    "zh": "持续耗电，使血肉匠坯体的产量提升十倍。"
+  },
+  {
+    "en": "Metal Detector",
+    "zh": "金属探测器"
+  },
+  {
+    "en": "Mining Drill",
+    "zh": "采矿钻机"
+  },
+  {
+    "en": "Receipt Printer",
+    "zh": "收据打印机"
+  },
+  {
+    "en": "Rolling Mill Line",
+    "zh": "轧机生产线"
+  },
+  {
+    "en": "Nothing comes from nothing.  You died.  You are used to it.",
+    "zh": "无中不能生有。你死了。你已经习惯了。"
+  },
+  {
+    "en": "Give up, you cannot leave here without dying.",
+    "zh": "放弃吧，不先死一次，你走不出这里。"
+  },
+  {
+    "en": "Removed invalid abilities after gear/job change.",
+    "zh": ""
+  },
+  {
+    "en": "Nothing happens.",
+    "zh": "什么也没发生。"
+  },
+  {
+    "en": "Reality folds. A Planck Road forms beneath your feet.",
+    "zh": "现实折叠。一条普朗克之路在你脚下成形。"
+  },
+  {
+    "en": "That pet is already ready.",
+    "zh": "这只宠物已经就绪。"
+  },
+  {
+    "en": "That bomb",
+    "zh": "那颗炸弹"
+  },
+  {
+    "en": "Conversion complete.",
+    "zh": "转化完成。"
+  },
+  {
+    "en": "Driver Picks the Music: A Rail Road appears!",
+    "zh": "司机选曲：一条铁路出现！"
+  },
+  {
+    "en": "Missing ingredients.",
+    "zh": "缺少材料。"
+  },
+  {
+    "en": "Status/world death",
+    "zh": "状态／世界死亡"
+  },
+  {
+    "en": "It left something behind. Maybe it remembered being you.",
+    "zh": "它留下了点什么。也许它还记得自己曾是你。"
+  },
+  {
+    "en": "Catch-up failed.",
+    "zh": "补算失败。"
+  },
+  {
+    "en": "Only an Accountant can file this ledger.",
+    "zh": "只有会计师才能归档这本账簿。"
+  },
+  {
+    "en": "This sheet has already been filed.",
+    "zh": "这张表已经归档过了。"
+  },
+  {
+    "en": "Balance every entry before filing.",
+    "zh": "归档前须结平每一笔。"
+  },
+  {
+    "en": "Cosmic Mail claimed!",
+    "zh": "宇宙邮件已领取！"
+  },
+  {
+    "en": "Burglary failed.",
+    "zh": "入室行窃失败。"
+  },
+  {
+    "en": "M12 17V3",
+    "zh": ""
+  },
+  {
+    "en": "M19 21H5",
+    "zh": ""
+  },
+  {
+    "en": "M12 5v14",
+    "zh": ""
+  },
+  {
+    "en": "M12 7v14",
+    "zh": ""
+  },
+  {
+    "en": "M12 19V5",
+    "zh": ""
+  },
+  {
+    "en": "M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3",
+    "zh": ""
+  },
+  {
+    "en": "M12 17h.01",
+    "zh": ""
+  },
+  {
+    "en": "M7 10V7a5 5 0 0 1 10 0v3",
+    "zh": ""
+  },
+  {
+    "en": "M15 3h6v6",
+    "zh": ""
+  },
+  {
+    "en": "M9 21H3v-6",
+    "zh": ""
+  },
+  {
+    "en": "M15 3v18",
+    "zh": ""
+  },
+  {
+    "en": "M21 9V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10c0 1.1.9 2 2 2h4",
+    "zh": ""
+  },
+  {
+    "en": "M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7",
+    "zh": ""
+  },
+  {
+    "en": "M14 15H9v-5",
+    "zh": ""
+  },
+  {
+    "en": "M16 3h5v5",
+    "zh": ""
+  },
+  {
+    "en": "M21 3 9 15",
+    "zh": ""
+  },
+  {
+    "en": "M14 17H5",
+    "zh": ""
+  },
+  {
+    "en": "M19 7h-9",
+    "zh": ""
+  },
+  {
+    "en": "M18 6 6 18",
+    "zh": ""
+  },
+  {
+    "en": "Expand sidebar",
+    "zh": "展开侧边栏"
+  },
+  {
+    "en": "Replace Road",
+    "zh": "替换道路"
+  },
+  {
+    "en": "Drag widget",
+    "zh": "拖动组件"
+  },
+  {
+    "en": "Expand status bar",
+    "zh": "展开状态栏"
+  },
+  {
+    "en": "Collapse status bar",
+    "zh": "收起状态栏"
+  },
+  {
+    "en": "Unavailable in battle",
+    "zh": "战斗中不可用"
+  },
+  {
+    "en": "Already Fighting",
+    "zh": "已在战斗"
+  },
+  {
+    "en": "All slots full, unequip something first",
+    "zh": "栏位已满，请先卸下一件"
+  },
+  {
+    "en": "Favorite item",
+    "zh": "收藏物品"
+  },
+  {
+    "en": "Unfavorite item",
+    "zh": "取消收藏"
+  },
+  {
+    "en": "Overlay: Off",
+    "zh": "叠加层：关闭"
+  },
+  {
+    "en": "Overlay: Cleared",
+    "zh": "叠加层：已清除"
+  },
+  {
+    "en": "Delete Vanity Run",
+    "zh": "删除虚荣跑关"
+  },
+  {
+    "en": "Delete this Vanity run without awarding points",
+    "zh": "删除本次虚荣跑关，不发放积分"
+  },
+  {
+    "en": "Not Enough Vanity",
+    "zh": "虚荣不足"
+  },
+  {
+    "en": "Join the Gravend Discord",
+    "zh": "加入 Gravend 的 Discord"
+  },
+  {
+    "en": "View Gravend on Steam",
+    "zh": "在 Steam 上查看 Gravend"
+  },
+  {
+    "en": "M3.5 8.5l3 3 6-7",
+    "zh": ""
+  },
+  {
+    "en": "TextureStyle.wrapMode is now TextureStyle.addressMode",
+    "zh": ""
+  },
+  {
+    "en": "The supplied Container must be a child of the caller",
+    "zh": ""
+  },
+  {
+    "en": "Container.name property has been removed, use Container.label instead",
+    "zh": ""
+  },
+  {
+    "en": "Setting both a pivot and origin on a Container is not recommended. This can lead to unexpected behavior if not handled carefully.",
+    "zh": ""
+  },
+  {
+    "en": "Mask bounds, renderable is not inside the root container",
+    "zh": ""
+  },
+  {
+    "en": "Current environment does not allow unsafe-eval, please use pixi.js/unsafe-eval module to enable support.",
+    "zh": ""
+  },
+  {
+    "en": "WorkerManager has been reset before completion",
+    "zh": ""
+  },
+  {
+    "en": "Failed to get canvas 2D context",
+    "zh": ""
+  },
+  {
+    "en": "CanvasTextSystem.getTexture: Use object TextOptions instead of separate arguments",
+    "zh": ""
+  },
+  {
+    "en": "CanvasTextSystem.renderTextToCanvas: no longer supported, use CanvasTextSystem.getTexture instead",
+    "zh": ""
+  },
+  {
+    "en": "Opening memories cinematic",
+    "zh": "正在播放回忆过场"
+  },
+  {
+    "en": "Skip opening cinematic",
+    "zh": "跳过开场动画"
+  },
+  {
+    "en": "Only equippable",
+    "zh": "仅可装备"
+  },
+  {
+    "en": "Cannot bulk use during encounters",
+    "zh": "遭遇期间无法批量使用"
+  },
+  {
+    "en": "Bulk use disabled during Death Quest",
+    "zh": "死亡任务期间禁用批量使用"
+  },
+  {
+    "en": "Enable bulk use",
+    "zh": "启用批量使用"
+  },
+  {
+    "en": "Cannot use max during encounters",
+    "zh": "遭遇期间无法一次用至最大"
+  },
+  {
+    "en": "Use max disabled during Death Quest",
+    "zh": "死亡任务期间禁用「用至最大」"
+  },
+  {
+    "en": "Split the Use button into Use and Use Max",
+    "zh": "将「使用」按钮拆分为「使用」与「用至最大」"
+  },
+  {
+    "en": "Quickslot: use max",
+    "zh": "快捷栏：用至最大"
+  }
+]

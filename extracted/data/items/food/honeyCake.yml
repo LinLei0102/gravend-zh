@@ -1,0 +1,15 @@
+id: honeyCake
+name: Honey Cake
+description: >
+  A sweet cake made with honey and love. Restores 300 HP and applies a strong “fullness” buff.
+category: food
+basePrice: 15
+healAmount: 300
+nutritionValue: 2
+use:
+  - action: heal
+    amount: 300
+
+  - action: addStatus
+    statusId: sated3
+    message: "You eat the Honey Cake, you decadent thing! You feel well fed and a bit spoiled!"

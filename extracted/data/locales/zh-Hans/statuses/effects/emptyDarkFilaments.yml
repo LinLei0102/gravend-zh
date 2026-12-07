@@ -1,0 +1,8 @@
+id: emptyDarkFilaments
+label: 暗丝
+description: 看不见的丝线侵蚀你的属性，并每秒消耗 4% 最大生命。
+onExpire:
+- null
+onTick:
+- null
+- null

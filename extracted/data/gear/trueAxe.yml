@@ -1,0 +1,9 @@
+id: trueAxe
+name: Candid Axe
+heartWeight: 65
+slot: weapon
+description: >-
+  An axe with nothing to hide.
+
+grantsAbilities:
+  - berserkerShift

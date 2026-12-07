@@ -1,0 +1,14 @@
+{
+ "Multiplier from priest clears ({a}), Temple upgrades ({b}), and Resonance Mastery. Purchased ranks grant permanent bonuses multiplied by Recall power; other effects can alter your final stats.": "倍率来自祭司通关数（{a}）、神殿升级（{b}）与共鸣精通。已购买的排名提供永久加成，并按回溯之力相乘；其他效果也会改变你的最终属性。",
+ "Multiplier from priest clears ({a}), Temple upgrades ({b}), and Resonance Mastery.": "倍率来自祭司通关数（{a}）、神殿升级（{b}）与共鸣精通。",
+ "Purchased ranks grant permanent bonuses multiplied by Recall power; other effects can alter your final stats.": "已购买的排名提供永久加成，并按回溯之力相乘；其他效果也会改变你的最终属性。",
+ "Statuses active on death:": "死亡时生效的状态：",
+ "Statuses active on death": "死亡时生效的状态",
+ "{x} fades. Your stats return to normal.": "{x}消退了。你的属性恢复正常。",
+ "{x} fades.": "{x}消退了。",
+ "fades.": "消退。",
+ "Resonance Mastery": "共鸣精通",
+ "Recall power": "回溯之力",
+ "priest clears": "祭司通关数",
+ "Temple upgrades": "神殿升级"
+}

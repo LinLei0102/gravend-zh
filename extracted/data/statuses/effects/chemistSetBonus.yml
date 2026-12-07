@@ -1,0 +1,19 @@
+id: chemistSetBonus
+label: Experimental Regeneration
+description: "Restores 6% of your max HP per second while wearing the full Chemist Regalia."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: ":chemistSetBonus:"
+
+onApply:
+  - action: log
+    text: "You feel a suspiciously pleasant chemical warmth."
+
+onTick:
+  - action: healPercent
+    percent: 6
+
+onExpire:
+  - action: log
+    text: "The experimental formula wears off."

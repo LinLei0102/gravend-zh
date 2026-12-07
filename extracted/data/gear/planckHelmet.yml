@@ -1,0 +1,8 @@
+id: planckHelmet
+name: Planck Helmet
+heartWeight: 8
+slot: head
+description: You really have to squeeze into this helmet.
+setId: planckRegalia
+cosmicEffects:
+  - vaultSetPieces

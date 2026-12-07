@@ -1,0 +1,14 @@
+id: wizardRegaliaSlippers
+name: Wizard Regalia Slippers
+heartWeight: 18
+slot: legs
+description: You can call these slippers, but we know they're actually grippy socks.
+allowedJobs:
+  - Wizard
+statBonus:
+  mag: 50
+  def: 2000
+setId: wizardRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

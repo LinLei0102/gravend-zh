@@ -1,0 +1,18 @@
+id: sated3
+label: Well Fed
+description: "You feel well fed. (+900 HP per second.)"
+duration: 30
+isPositive: true
+icon: ":sated3:"
+
+onApply:
+  - action: log
+    text: "Your hunger eases."
+
+onTick:
+  - action: heal
+    amount: 900
+
+onExpire:
+  - action: log
+    text: "You no longer feel well fed."

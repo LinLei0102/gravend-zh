@@ -1,0 +1,490 @@
+[
+{
+"i": 0,
+"en": "Alias ending in : is ambiguous"
+},
+{
+"i": 1,
+"en": "Block collection cannot start on same line with directives-end marker"
+},
+{
+"i": 2,
+"en": "Missing directives-end/doc-start indicator line"
+},
+{
+"i": 3,
+"en": "Missing directives-end indicator line"
+},
+{
+"i": 4,
+"en": "The barrier rejects large armies. Bring no more than 1000 combat golems."
+},
+{
+"i": 5,
+"en": "Liminal Priest"
+},
+{
+"i": 6,
+"en": "Immutable Priest"
+},
+{
+"i": 7,
+"en": "What do you mean 'you people'?"
+},
+{
+"i": 8,
+"en": "An explosion of force rips through you as entering the dungeon.  Your shield arm joins your legs.  You didn't need them anyway.  Your MDEF is reduced to 1."
+},
+{
+"i": 9,
+"en": "Something clamps down and tears, you look down and see that your legs have been torn off.  You didn't need them anyway. Your EVA is reduced to 1."
+},
+{
+"i": 10,
+"en": "Dockward's guards eye you up. No papers? No entry...unless..."
+},
+{
+"i": 11,
+"en": "A Martyr Memory breaks open inside Rynn."
+},
+{
+"i": 12,
+"en": "Too fast. You attack every {current}; only hits {seconds} or slower count."
+},
+{
+"i": 13,
+"en": "Too dressed for the photo. Take off all your gear ({count} still on)."
+},
+{
+"i": 14,
+"en": "The Undeniable declares your equipment inadmissible."
+},
+{
+"i": 15,
+"en": "The Antiphonal Priest"
+},
+{
+"i": 16,
+"en": "The Authentic Priest"
+},
+{
+"i": 17,
+"en": "The Coal Toll Troll"
+},
+{
+"i": 18,
+"en": "The Cosmic Postmaster"
+},
+{
+"i": 19,
+"en": "The Nurse gives you a thorough sponge bath."
+},
+{
+"i": 20,
+"en": "The Iron Toll Troll"
+},
+{
+"i": 21,
+"en": "The Middle Manager"
+},
+{
+"i": 22,
+"en": "The Mother Troll"
+},
+{
+"i": 23,
+"en": "The Nuclear Troll"
+},
+{
+"i": 24,
+"en": "The Surgeon readies you for surgery."
+},
+{
+"i": 25,
+"en": "The Pontifical Dragon"
+},
+{
+"i": 26,
+"en": "The Pontifical Giant"
+},
+{
+"i": 27,
+"en": "The Pontifical Practitioner"
+},
+{
+"i": 28,
+"en": "Applies {confusion} for 5 seconds"
+},
+{
+"i": 29,
+"en": "Applies {reeling} for 10 seconds"
+},
+{
+"i": 30,
+"en": "The Steel Troll"
+},
+{
+"i": 31,
+"en": "The Stone Colossus"
+},
+{
+"i": 32,
+"en": "The Stone Guardian"
+},
+{
+"i": 33,
+"en": "The Stone Statue"
+},
+{
+"i": 34,
+"en": "Applies {slow} for 5 seconds"
+},
+{
+"i": 35,
+"en": "The Immutable High Priest"
+},
+{
+"i": 36,
+"en": "Causes {sterilize} for 15 seconds"
+},
+{
+"i": 37,
+"en": "Applies {deathCurse} for 5 seconds."
+},
+{
+"i": 38,
+"en": "The Liminal High Priest"
+},
+{
+"i": 39,
+"en": "Applies {bleed} for 60 seconds"
+},
+{
+"i": 40,
+"en": "The Mountain Troll"
+},
+{
+"i": 41,
+"en": "Causes {devoured} for 5 seconds"
+},
+{
+"i": 42,
+"en": "Applies {corpsed} for 5 seconds"
+},
+{
+"i": 43,
+"en": "Applies {bleed} for 8 seconds"
+},
+{
+"i": 44,
+"en": "In a flurry of hay, the mimic devours all of your equipped gear!"
+},
+{
+"i": 45,
+"en": "Applies {bleed} for 6 seconds"
+},
+{
+"i": 46,
+"en": "Applies {toxic} for 3 seconds"
+},
+{
+"i": 47,
+"en": "Applies {bleed} for 45 seconds"
+},
+{
+"i": 48,
+"en": "Applies {blindness} for 10 seconds"
+},
+{
+"i": 49,
+"en": "The Rail Rhino"
+},
+{
+"i": 50,
+"en": "Applies {memoryRobbed} for 1 second"
+},
+{
+"i": 51,
+"en": "The paths around you blur; it's harder to land a blow."
+},
+{
+"i": 52,
+"en": "Applies {blindness} for 6s."
+},
+{
+"i": 53,
+"en": "The Real Barn Owl"
+},
+{
+"i": 54,
+"en": "Applies {toxic} for 50 seconds"
+},
+{
+"i": 55,
+"en": "The Real Great Owl"
+},
+{
+"i": 56,
+"en": "The Real Honey Badger"
+},
+{
+"i": 57,
+"en": "The Real Horse"
+},
+{
+"i": 58,
+"en": "Applies {venom} for 50 seconds"
+},
+{
+"i": 59,
+"en": "Causes {confusion} for 30 seconds"
+},
+{
+"i": 60,
+"en": "Causes {corpsed} for 5 seconds"
+},
+{
+"i": 61,
+"en": "Causes {hemorrhage} for 50 seconds"
+},
+{
+"i": 62,
+"en": "Causes {memoryRobbed} for 5 seconds"
+},
+{
+"i": 63,
+"en": "Causes {perdition} for 25 seconds"
+},
+{
+"i": 64,
+"en": "Causes {poison} for 50 seconds"
+},
+{
+"i": 65,
+"en": "Causes {rabies} for 80 seconds"
+},
+{
+"i": 66,
+"en": "Causes {sterilize}"
+},
+{
+"i": 67,
+"en": "He inks a dead sigil onto your shadow. Your pulse forgets the rhythm..."
+},
+{
+"i": 68,
+"en": "Applies {deathCurse} for 4 seconds."
+},
+{
+"i": 69,
+"en": "They circle you with clean hands and cleaner intent. You are marked for sterilization."
+},
+{
+"i": 70,
+"en": "Applies {sterilize} for 25 seconds"
+},
+{
+"i": 71,
+"en": "And from your lips she drew the Hallelujah"
+},
+{
+"i": 72,
+"en": "A dead drop token clicks onto your collar. Your golems lose the signal."
+},
+{
+"i": 73,
+"en": "He snaps a stamped writ onto your chest! Your golems go silent."
+},
+{
+"i": 74,
+"en": "The Living Weeds"
+},
+{
+"i": 75,
+"en": "The Buttercup Briar"
+},
+{
+"i": 76,
+"en": "The Magnolia Briar"
+},
+{
+"i": 77,
+"en": "The Nightshade Briar"
+},
+{
+"i": 78,
+"en": "The Poppy Briar"
+},
+{
+"i": 79,
+"en": "Applies {rabies} for 8 seconds"
+},
+{
+"i": 80,
+"en": "Applies {devoured} for 15 seconds"
+},
+{
+"i": 81,
+"en": "The Acting General"
+},
+{
+"i": 82,
+"en": "The AntiAnt"
+},
+{
+"i": 83,
+"en": "The Bad Dream"
+},
+{
+"i": 84,
+"en": "The Nightmare"
+},
+{
+"i": 85,
+"en": "Applies {dazed} for 8 seconds."
+},
+{
+"i": 86,
+"en": "Applies {blindness} for 8 seconds."
+},
+{
+"i": 87,
+"en": "The Null Shadow"
+},
+{
+"i": 88,
+"en": "The Shadow Nothingness"
+},
+{
+"i": 89,
+"en": "Applies {poison} for 60 seconds"
+},
+{
+"i": 90,
+"en": "Applies {memoryRobbed} for 6 seconds"
+},
+{
+"i": 91,
+"en": "Applies {sterilize}"
+},
+{
+"i": 92,
+"en": "Applies {poison} for 70 seconds"
+},
+{
+"i": 93,
+"en": "Applies {memoryRobbed} for 8 seconds"
+},
+{
+"i": 94,
+"en": "The Fruiting Body"
+},
+{
+"i": 95,
+"en": "The Twisted Wraith"
+},
+{
+"i": 96,
+"en": "The Twisted Phantom"
+},
+{
+"i": 97,
+"en": "The UnWolf"
+},
+{
+"i": 98,
+"en": "The UnWolf Pack Leader"
+},
+{
+"i": 99,
+"en": "Usable anytime."
+},
+{
+"i": 100,
+"en": "Unreachable code"
+},
+{
+"i": 101,
+"en": "There is no current tile."
+},
+{
+"i": 102,
+"en": "Indisposed could not complete its respawn."
+},
+{
+"i": 103,
+"en": "Indisposed could not credit all tile kills."
+},
+{
+"i": 104,
+"en": "Missing items:"
+},
+{
+"i": 105,
+"en": "Only usable in dungeons."
+},
+{
+"i": 106,
+"en": "Cannot use this during combat."
+},
+{
+"i": 107,
+"en": "You need 10 Noncombat Scrolls."
+},
+{
+"i": 108,
+"en": "You need 10K Noncombat Scrolls."
+},
+{
+"i": 109,
+"en": "Only a Berserker can smile at the edge of death."
+},
+{
+"i": 110,
+"en": "Only a Blacksmith can cast Forge Spell."
+},
+{
+"i": 111,
+"en": "You need 2 Noncombat Scrolls."
+},
+{
+"i": 112,
+"en": "Only a Blacksmith can cast Industrial Forge."
+},
+{
+"i": 113,
+"en": "You need 2K Noncombat Scrolls."
+},
+{
+"i": 114,
+"en": "You need 10k Noncombat Scrolls, 100M Real Wood, 100M Oak Logs, and 100M Maple Logs."
+},
+{
+"i": 115,
+"en": "Only a Determinist can unmake traps."
+},
+{
+"i": 116,
+"en": "Only a Diplomat can promise that the checks are in the mail."
+},
+{
+"i": 117,
+"en": "You need 1 Diamond."
+},
+{
+"i": 118,
+"en": "Only an Engineer can cast Overclock."
+},
+{
+"i": 119,
+"en": "Only an Engineer can cast Industrial Revolution."
+},
+{
+"i": 120,
+"en": "You need 1 Noncombat Scroll."
+},
+{
+"i": 121,
+"en": "You need 100k Noncombat Scrolls and 27k Immutable Slabs."
+}
+]

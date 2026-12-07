@@ -1,0 +1,16 @@
+{
+ "Open the {a} and mark a quest as active to track it here and on the map.": "打开{a}，将任务标记为进行中，即可在此处与地图上追踪它。",
+ "Open the {a} and mark a quest as active to track it here and on the map": "打开{a}，将任务标记为进行中，即可在此处与地图上追踪它",
+ "{a} Missing {b}: needs {n}, 你有 {m}.": "{a} 缺少 {b}：需要 {n}，你有 {m}。",
+ "{a} Missing {b}: needs {n}, 你有 {m}": "{a} 缺少 {b}：需要 {n}，你有 {m}",
+ "Missing {b}: needs {n}, 你有 {m}.": "缺少 {b}：需要 {n}，你有 {m}。",
+ "Tough Skin": "坚韧皮肤",
+ "Sittin' on the Dock": "坐在码头上",
+ "Fast Recovery": "快速恢复",
+ "Push On": "坚持下去",
+ "Forest for the Trees": "见树不见林",
+ "Leave No Stone Unturned": "掘地三尺",
+ "Iron Lungs": "铁肺",
+ "{a}技能: {b}": "{a}技能：{b}",
+ "技能: {b}": "技能：{b}"
+}

@@ -1,0 +1,14 @@
+id: honey
+name: Honey
+description: Sweet and viscous liquid produced by bees. Restores 20 HP and applies a light “fullness” buff.
+category: food
+basePrice: 3000
+healAmount: 20
+
+use:
+  - action: heal
+    amount: 20
+
+  - action: addStatus
+    statusId: sated1
+    message: "You eat the honey, you feel lightly sated!"

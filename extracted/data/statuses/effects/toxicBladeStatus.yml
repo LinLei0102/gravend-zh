@@ -1,0 +1,16 @@
+id: toxicBladeStatus
+label: Toxic Glove
+description: "15% chance to apply Toxic on hit, you must penetrate enemy defense. Far deadlier than ordinary poison."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: "🗡️"
+
+onCombatTurn:
+  - action: chance
+    percent: 15
+    then:
+      - action: addEnemyStatus
+        statusId: toxicEnemy
+      - action: log
+        text: "The Enemy is afflicted by a toxic wound!"

@@ -1,0 +1,20 @@
+id: woodenGuard
+label: Wooden Guard
+description: "Your stance quickens, increasing AGI by 100."
+duration: 13
+isPositive: true
+icon: ":ironGuard:"
+
+onApply:
+  - action: modifyStats
+    deltas:
+      agi: 100
+  - action: log
+    text: ":ironGuard: You brace yourself behind an iron stance."
+
+onExpire:
+  - action: modifyStats
+    deltas:
+      agi: -100
+  - action: log
+    text: ":ironGuard: You relax your guard."

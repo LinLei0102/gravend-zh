@@ -1,0 +1,13 @@
+id: mapleDynamite
+name: 枫木炸药
+description: '炸药中塞入了一根精美的枫木。
+
+  造成 1000 点伤害，无视防御。
+
+  为当前职业提供 1000 技能点。
+
+  仅限化学家使用。'
+use:
+- message: 🧨 枫木炸药在 {enemyName} 身上炸开，造成 {damageCompact} 点伤害。
+  killMessage: 🧨 枫木炸药将 {enemyName} 炸成了工艺级碎片。（{damageCompact} 伤害）
+- message: 🧨 你研习了爆裂的纹路。（+1,000 技能点）

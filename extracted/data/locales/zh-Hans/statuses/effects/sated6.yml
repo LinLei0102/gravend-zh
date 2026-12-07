@@ -1,0 +1,7 @@
+id: sated6
+onApply:
+- text: 你感到彻底的满足。
+description: 你感到至福的满腹。（每秒恢复最大生命值的 25%。）
+onExpire:
+- text: 饱腹感逐渐消退了。
+label: 至福满腹

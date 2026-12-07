@@ -1,0 +1,15 @@
+id: antbladeWanderer
+name: Antblade
+heartWeight: 5
+slot: weapon
+description: A broad shard of fused carapace, edge set with serrated mandibles.
+allowedJobs:
+  - Wanderer
+statBonus:
+  str: 32
+grantsAbilities:
+  - antbladeToxicSlash
+setId: mycelialSeizureSet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

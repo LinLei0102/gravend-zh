@@ -1,0 +1,6 @@
+id: emptyVacuumExposure
+label: 真空暴露
+description: 暴露每秒消耗 5% 最大生命与 5% 当前生命。
+onTick:
+- null
+- null

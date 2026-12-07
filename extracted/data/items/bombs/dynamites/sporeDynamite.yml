@@ -1,0 +1,28 @@
+id: sporeDynamite
+name: Spore Dynamite
+description: >
+  Dynamite packed with fungal fish paste. Deals no direct damage, but inflicts Burning, Toxic, and Poisoned for 3 seconds. Chemists only.
+category: consumable
+basePrice: 100000
+
+allowedJobs:
+  - Chemist
+
+tags:
+  - bomb
+
+use:
+  - action: addEnemyStatus
+    statusId: burnEnemy
+    duration: 3
+    message: ":burn: The spore dynamite coats the enemy in burning fungal vapor."
+
+  - action: addEnemyStatus
+    statusId: toxicEnemy
+    duration: 3
+    message: ":toxic: Toxic spores seep into the enemy."
+
+  - action: addEnemyStatus
+    statusId: poisonEnemy
+    duration: 3
+    message: ":poison: Poisonous fungus takes root in the enemy."

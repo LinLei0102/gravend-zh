@@ -1,0 +1,12 @@
+topics:
+  - id: hollowPage5:nightOwl
+    label: "The Fifth Page"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -3, y: 0 }
+          - name: inventoryAtLeast
+            args: { item: hollowPage5, count: 1 }

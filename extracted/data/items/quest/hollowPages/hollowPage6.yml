@@ -1,0 +1,24 @@
+id: hollowPage6
+name: Hollow Page VI
+description: A page carefully ripped from a journal, the date is scribbled out.
+category: quest
+basePrice: 0
+consumeOnUse: false
+use:
+  - action: openItemNote
+    message: "You unfold the page."
+    title: "Hollow Page VI"
+    note: |
+      I was wrong about Anthony.
+
+      He is pained at his core. Perhaps I drank too much in their company again.
+
+      I am not as young as I once was. They never stop drinking, and they never stop complaining. Complaints founded on a bedrock of youthful righteousness.
+
+      In the weeks I've been here, I have come to believe that these children hold in their vision the right of the world. May it lead them out of the void I find myself mired in.
+
+      Monica has not joined us for the last three meetings. Anthony assures me she remains loyal and believes as we do. I would find more comfort on Monica's lips.
+
+      I reach for the pen again tonight to put to page the thoughts that we dare whisper in the darkness. From my bedroom I hear the hum of the electrical system. A constant litany of what success rests on.
+
+      This cannot remain. Every day they roll their dice against the universe. It always wins.

@@ -1,0 +1,11 @@
+id: deepBlessing
+label: Blessing of the Deep
+description: "The Deep has taken notice of you. Each second, it claims 5% of your current HP."
+duration: 5
+isPositive: true
+icon: ":drowning:"
+
+onTick:
+  - action: percentCurrentHpDamage
+    percent: 5
+    icon: ":drowning:"

@@ -1,0 +1,21 @@
+id: slow
+label: Slowed
+description: "Your agility is reduced by 40%."
+icon: ":slow:"
+duration: 8
+isPositive: false
+
+onApply:
+  - action: scaleStats
+    statusId: slow
+    stat: agi
+    factor: 0.6
+  - action: log
+    text: ":slow: Your movements feel sluggish."
+
+onExpire:
+  - action: restoreStats
+    statusId: slow
+    stat: agi
+  - action: log
+    text: "You regain your speed."

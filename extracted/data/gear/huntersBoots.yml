@@ -1,0 +1,16 @@
+id: huntersBoots
+name: Hunter's Boots
+heartWeight: 42
+slot: legs
+description: Sturdy boots, they even fit.
+statBonus:
+  str: 180000
+  agi: 180000
+  sta: 180000
+  mag: 180000
+  def: 180000
+  eva: 180000
+  mdef: 180000
+  meva: 180000
+cosmicEffects:
+  - vaultStats

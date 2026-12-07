@@ -1,0 +1,9 @@
+id: trueWraps
+name: True Wraps
+heartWeight: 65
+slot: weapon
+description: >-
+  Wrap your hands in the truth.
+
+grantsAbilities:
+  - monkShift

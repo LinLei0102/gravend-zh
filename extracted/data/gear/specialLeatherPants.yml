@@ -1,0 +1,9 @@
+id: specialLeatherPants
+name: Special Leather Pants
+heartWeight: 100
+slot: legs
+statBonus:
+  eva: 1
+description: The softest leather pants, tailored by you, of you.
+cosmicEffects:
+  - vaultStats

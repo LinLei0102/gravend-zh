@@ -1,0 +1,360 @@
+title: 一场仍在进行的对话
+eyebrow: 第三页
+speakers:
+  hollow: 霍洛
+  gradStudent: 那位研究生
+actions:
+  previous: 上一段
+  next: 聆听
+  skipToEnd: 跳到结尾
+  replay: 再听一次
+  close: 关闭
+progress:
+  fragment: 第 {current} 段，共 {total} 段
+scene:
+  id: hollow-professor-academia
+  completion:
+    flag: perk.welcomeToAcademia
+    effects:
+    - name: triggerScreenShatter
+      args:
+        variant: explosive
+        intensity: 3
+        durationMs: 1300
+    - name: addStepLog
+      args:
+        msg: 已解锁特长：欢迎来到学界。敌方的光环惩罚现在变为加成。
+    - name: grantPerk
+      args:
+        id: welcomeToAcademia
+  beats:
+  - id: academia-01
+    speaker: hollow
+    ink: shadow
+    text: '现实研究？
+
+      '
+  - id: academia-02
+    speaker: gradStudent
+    ink: silver
+    text: '这个领域似乎没被充分研究。
+
+      '
+  - id: academia-03
+    speaker: hollow
+    ink: shadow
+    text: '你是要转去商学院吗？
+
+      '
+  - id: academia-04
+    speaker: gradStudent
+    ink: silver
+    text: '问题就在这儿！我觉得它需要被更多地研究，而不是只被当成又一种……
+
+      '
+  - id: academia-05
+    speaker: hollow
+    ink: shadow
+    text: '危险的工作。你要自愿参加本真计划吗？
+
+      '
+  - id: academia-06
+    speaker: gradStudent
+    ink: silver
+    text: '我没想过这个。
+
+      '
+  - id: academia-07
+    speaker: hollow
+    ink: shadow
+    text: '先把论文题目定下来，也许是稳妥的第一步。
+
+      '
+  - id: academia-08
+    speaker: gradStudent
+    ink: silver
+    text: '我很确定，我不愿自愿参加那个。
+
+      '
+  - id: academia-09
+    speaker: hollow
+    ink: shadow
+    text: '很多时候，我们是被安排去「自愿」的；专长是一把没有柄的刀。
+
+      '
+  - id: academia-10
+    speaker: gradStudent
+    ink: silver
+    text: '我是认真的，教授。
+
+      '
+  - id: academia-11
+    speaker: hollow
+    ink: shadow
+    text: '你通常是认真的，这品质既令我钦佩，也同样刺耳。
+
+      '
+  - id: academia-12
+    speaker: gradStudent
+    ink: silver
+    text: '这正是我的意思。人人都关心现实能为自己做什么，或者能拿它做什么。很少有人关心它究竟是什么。
+
+      '
+  - id: academia-13
+    speaker: hollow
+    ink: shadow
+    text: '一个哲学问题。
+
+      '
+  - id: academia-14
+    speaker: gradStudent
+    ink: silver
+    text: '我认为，这是个实证问题。
+
+      '
+  - id: academia-15
+    speaker: hollow
+    ink: shadow
+    text: '无论语言学家怎么说，意见并不能重新定义语义的本质。
+
+      '
+  - id: academia-16
+    speaker: gradStudent
+    ink: silver
+    text: '但愿如此。
+
+      '
+  - id: academia-17
+    speaker: hollow
+    ink: shadow
+    text: '你想对一样正仓促变成经济基石的东西施用实证方法？在这儿？在这座城市？
+
+      '
+  - id: academia-18
+    speaker: gradStudent
+    ink: silver
+    text: '那你要我研究什么？
+
+      '
+  - id: academia-19
+    speaker: hollow
+    ink: shadow
+    text: '这不是我能决定的。
+
+      '
+  - id: academia-20
+    speaker: gradStudent
+    ink: silver
+    text: '可你是我的导师。
+
+      '
+  - id: academia-21
+    speaker: hollow
+    ink: shadow
+    text: '是研究方法论上的导师。
+
+      '
+  - id: academia-22
+    speaker: gradStudent
+    ink: silver
+    text: '那就在这上面给我建议。
+
+      '
+  - id: academia-23
+    speaker: hollow
+    ink: shadow
+    text: '你并没有提出什么方法论。你只是兴致不太足地提出了一个课题。
+
+      '
+  - id: academia-24
+    speaker: gradStudent
+    ink: silver
+    text: '我想我可以从本真计划的记录入手。
+
+      '
+  - id: academia-25
+    speaker: hollow
+    ink: shadow
+    text: '哈！教会可不会——怎么，就这么把它们交给你？我得喝一杯。
+
+      '
+  - id: academia-26
+    speaker: gradStudent
+    ink: silver
+    text: '如果我提交申请并提供同行评审，总该能弄到其中一些。
+
+      '
+  - id: academia-27
+    speaker: hollow
+    ink: shadow
+    text: '同行评审！你才需要喝一杯。
+
+      '
+  - id: academia-28
+    speaker: gradStudent
+    ink: silver
+    text: '那直接研究呢？
+
+      '
+  - id: academia-29
+    speaker: hollow
+    ink: shadow
+    text: '捉蝴蝶，然后空谈。也许吧，可谁去替你捉这些蝴蝶、送到你面前，好让你钉在软木板上？能击溃一个营、价值抵得上同等重量白银的蝴蝶？
+
+      '
+  - id: academia-30
+    speaker: gradStudent
+    ink: silver
+    text: '我本来希望在你这儿听到些建议。
+
+      '
+  - id: academia-31
+    speaker: hollow
+    ink: shadow
+    text: '对你来说最稳妥的路子，是纯数学的。离那些样本远远的。
+
+      '
+  - id: academia-32
+    speaker: gradStudent
+    ink: silver
+    text: '那么……我的论文将是纯理论的，没有任何证据？
+
+      '
+  - id: academia-33
+    speaker: hollow
+    ink: shadow
+    text: '靠臆测堆起来的论文又不是第一篇。物理系一半人都靠给谁也看不见的东西打结谋生。
+
+      '
+  - id: academia-34
+    speaker: gradStudent
+    ink: silver
+    text: '这对物理学家不太公平。
+
+      '
+  - id: academia-35
+    speaker: hollow
+    ink: shadow
+    text: '是不公平，但我们其他人听着很舒心。
+
+      '
+  - id: academia-36
+    speaker: gradStudent
+    ink: silver
+    text: '总该有种办法，能在不直接观察对象的情况下检验理论模型。
+
+      '
+  - id: academia-37
+    speaker: hollow
+    ink: shadow
+    text: '当然有。做个预测。
+
+      '
+  - id: academia-38
+    speaker: gradStudent
+    ink: silver
+    text: '预测？
+
+      '
+  - id: academia-39
+    speaker: hollow
+    ink: shadow
+    text: '最好是一个能被证伪的预测。否则，你不如去加入教会。
+
+      '
+  - id: academia-40
+    speaker: gradStudent
+    ink: silver
+    text: '我需要数据。
+
+      '
+  - id: academia-41
+    speaker: hollow
+    ink: shadow
+    text: '是的，一般认为那很有用。
+
+      '
+  - id: academia-42
+    speaker: gradStudent
+    ink: silver
+    text: '而这些数据，不进行你劝我不要做的田野调查，就弄不到。
+
+      '
+  - id: academia-43
+    speaker: hollow
+    ink: shadow
+    text: '你能接触到公开记录。交易、产量、消耗率。一整套经济都围着这东西冒出来了。总有人在数吧。
+
+      '
+  - id: academia-44
+    speaker: gradStudent
+    ink: silver
+    text: '问题正在于此！所有人都把现实当钱来数。
+
+      '
+  - id: academia-45
+    speaker: hollow
+    ink: shadow
+    text: '嗯，就实际用途而言，它就是钱。
+
+      '
+  - id: academia-46
+    speaker: gradStudent
+    ink: silver
+    text: '可这并没有告诉我们它是什么！
+
+      '
+  - id: academia-47
+    speaker: hollow
+    ink: shadow
+    text: '是没有。它告诉我们的是人们认为它值多少。
+
+      '
+  - id: academia-48
+    speaker: gradStudent
+    ink: silver
+    text: '你是建议我用那些数字？
+
+      '
+  - id: academia-49
+    speaker: hollow
+    ink: shadow
+    text: '我是在建议你去弄清楚，这些数字彼此是否吻合。
+
+      '
+  - id: academia-50
+    speaker: gradStudent
+    ink: silver
+    text: '如果吻合呢？
+
+      '
+  - id: academia-51
+    speaker: hollow
+    ink: shadow
+    text: '那你就是花了相当体面的一段时间，去验证一件人人早已相信的事，但这份验证会变成一份博士学位。
+
+      '
+  - id: academia-52
+    speaker: gradStudent
+    ink: silver
+    text: '如果不吻合呢？
+
+      '
+  - id: academia-53
+    speaker: hollow
+    ink: shadow
+    text: '那些失衡就会变成一份博士学位。
+
+      '
+  - id: academia-54
+    speaker: gradStudent
+    ink: silver
+    text: '这听着像骗局。
+
+      '
+  - id: academia-55
+    speaker: hollow
+    ink: shadow
+    text: '欢迎来到学界。
+
+      '

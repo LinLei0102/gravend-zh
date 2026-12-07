@@ -1,0 +1,7 @@
+id: dirtyWater
+name: 污水
+description: 需要煮沸。也可以冷却灼伤，但可能使你中毒。
+use:
+- message: 污水冷却了你的灼伤。这可能不值得。
+- message: 你喝下了污水。你中毒了！
+- message: 你喝下了污水。你已经中毒了。

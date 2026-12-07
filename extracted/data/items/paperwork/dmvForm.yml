@@ -1,0 +1,6 @@
+id: dmvForm
+paperworkTemplate: form
+name: "Form {code}"
+description: "A Form {code}."
+category: paperwork
+basePrice: 0

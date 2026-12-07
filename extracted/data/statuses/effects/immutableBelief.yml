@@ -1,0 +1,8 @@
+id: immutableBelief
+label: Immutable Belief
+description: "Your Job is carved into your very soul.  You cannot change Jobs. You are Immutable."
+duration: 1800
+isPositive: true
+icon: "·"
+tags:
+  - lockJob

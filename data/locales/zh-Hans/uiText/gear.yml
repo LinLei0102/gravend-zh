@@ -1,0 +1,7 @@
+slots:
+  head: "头部"
+  body: "身体"
+  legs: "腿部"
+  weapon: "武器"
+  shield: "盾牌"
+  accessory: "饰品"

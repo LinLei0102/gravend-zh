@@ -1,0 +1,5 @@
+id: immutableTrapSelfStrike
+label: 自我应验
+description: 你做了你一直注定要做的事。你的大部分攻击转而针对你自己。
+onBeforeAction:
+- null

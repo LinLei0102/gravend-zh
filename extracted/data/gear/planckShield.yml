@@ -1,0 +1,8 @@
+id: planckShield
+name: Planck Shield
+heartWeight: 8
+slot: shield
+description: This shield is impossibly small, but it offers decent protection.
+setId: planckRegalia
+cosmicEffects:
+  - vaultSetPieces

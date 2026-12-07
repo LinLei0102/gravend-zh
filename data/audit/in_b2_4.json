@@ -1,0 +1,546 @@
+[
+{
+"i": 0,
+"en": "He's like everyone else around here, speaking in riddles."
+},
+{
+"i": 1,
+"en": "If you can make sense of that, go look into it."
+},
+{
+"i": 2,
+"en": "My people tell me that the pattern is broken."
+},
+{
+"i": 3,
+"en": "Yeah, I heard, you broke the barrier.  Game's changed, now, huh?"
+},
+{
+"i": 4,
+"en": "That place is a cancer on the land.  A blight on the soul."
+},
+{
+"i": 5,
+"en": "Last time I was there, one of those schmucks sprayed perfume in my face."
+},
+{
+"i": 6,
+"en": "Oh, you're worried about what was released with the destruction of the barrier and the impending collapse of the Outside?"
+},
+{
+"i": 7,
+"en": "I'm worried about things that matter, like getting rid of that damn Mall."
+},
+{
+"i": 8,
+"en": "This here is a special receipt.  In fact, some people say it's not even a receipt. It's more like a... bomb."
+},
+{
+"i": 9,
+"en": "What does that tell me?  You stop scratching my back, I stop scratching yours."
+},
+{
+"i": 10,
+"en": "Go to the mall, and use that bomb I gave you to destroy it.  It's not a hard job, and you know how to do it.  Just go do it."
+},
+{
+"i": 11,
+"en": "Good.  You do good work."
+},
+{
+"i": 12,
+"en": "I don't have time for that, and honestly neither do you, if you wanted to waste time talking, you shouldn't murder people for me."
+},
+{
+"i": 13,
+"en": "Speaking of which, that last job was a doozy.  You never actually got paid did you."
+},
+{
+"i": 14,
+"en": "Here, don't spend this.  You're going to need it to go after our next target."
+},
+{
+"i": 15,
+"en": "And usually, you deliver."
+},
+{
+"i": 16,
+"en": "But this business with breaking the thirty-six barriers..."
+},
+{
+"i": 17,
+"en": "I'd keep it simple."
+},
+{
+"i": 18,
+"en": "This is all fluff, you'll never get a ransom with this."
+},
+{
+"i": 19,
+"en": "Things like you work for people like me."
+},
+{
+"i": 20,
+"en": "I've been very patient with you."
+},
+{
+"i": 21,
+"en": "I'm glad to see our business relationship is solidified."
+},
+{
+"i": 22,
+"en": "These are for you."
+},
+{
+"i": 23,
+"en": "Get out there and get me some fingers."
+},
+{
+"i": 24,
+"en": "This is why I keep you around, you get the job done."
+},
+{
+"i": 25,
+"en": "And there's no rest for my wicked dogs."
+},
+{
+"i": 26,
+"en": "One of my more useful agents managed to break the lock on a Lab."
+},
+{
+"i": 27,
+"en": "Problem is, that agent can't work without a body."
+},
+{
+"i": 28,
+"en": "But you can."
+},
+{
+"i": 29,
+"en": "Get in there and send a message."
+},
+{
+"i": 30,
+"en": "Can't actually destroy a place like that."
+},
+{
+"i": 31,
+"en": "That's why they built it in the first place, but I think we're getting through to them."
+},
+{
+"i": 32,
+"en": "At least I have plans."
+},
+{
+"i": 33,
+"en": "Well, it's raw, but I don't think that matters to you."
+},
+{
+"i": 34,
+"en": "This is the eye of a MycoFolk."
+},
+{
+"i": 35,
+"en": "And do a quiet job for me."
+},
+{
+"i": 36,
+"en": "They can replace bodies. They can replace memories. They can't replace ideas that never happened."
+},
+{
+"i": 37,
+"en": "Eat the eye, and go to the Death of Dreams, this will allow you access."
+},
+{
+"i": 38,
+"en": "Every idea they will ever have, will be in there.  Good or bad, it doesn't matter."
+},
+{
+"i": 39,
+"en": "End the ideas, and they won't be able to innovate."
+},
+{
+"i": 40,
+"en": "I own yesterday.  I own today.  I own tomorrow."
+},
+{
+"i": 41,
+"en": "Let us keep going through the motions."
+},
+{
+"i": 42,
+"en": "It changed nothing, yet."
+},
+{
+"i": 43,
+"en": "Do you accept it?"
+},
+{
+"i": 44,
+"en": "Validation failed but no issues detected."
+},
+{
+"i": 45,
+"en": "Synchronous parse encountered promise."
+},
+{
+"i": 46,
+"en": "Asynchronous transform encountered during synchronous parse operation. Use .parseAsync instead."
+},
+{
+"i": 47,
+"en": "Amber Morel rewards you for destroying the Cordyceps Possum."
+},
+{
+"i": 48,
+"en": "Accepted: Collective Bargaining. Bring Baby Girl and Blue Boy 100 of every Job Token."
+},
+{
+"i": 49,
+"en": "Completed: Collective Bargaining. Job Tokens now redeem for 200 Combat Golems each."
+},
+{
+"i": 50,
+"en": "Accepted: Do It Up Big. Bring Blue Boy 1,000 Steel Plates."
+},
+{
+"i": 51,
+"en": "Unlocked: Do It Up Big. You use their design to improve your Command Tower. Command Tower casualties are halved."
+},
+{
+"i": 52,
+"en": "That was somewhat uncomfortable in a rather domestic way. Not your problem."
+},
+{
+"i": 53,
+"en": "Completed: Feather Bed. Baby Girl kept the feathers. You got the quills."
+},
+{
+"i": 54,
+"en": "Accepted: Held Space. The Stranger wants the Traitors dead."
+},
+{
+"i": 55,
+"en": "Completed: Held Space. Unlocked: Fused Feathers perk."
+},
+{
+"i": 56,
+"en": "Accepted quest: A Heart That Holds."
+},
+{
+"i": 57,
+"en": "Accepted quest: Uranium Fuel Rods (Arnie wants a letter delivered to Amie first)."
+},
+{
+"i": 58,
+"en": "Kem and Kern beg for steel. The River Queen might be the only one who can restore it."
+},
+{
+"i": 59,
+"en": "You agreed to find the old Carpenter a ruby. For everyone."
+},
+{
+"i": 60,
+"en": "You agreed to help the old Carpenter, which will apparently help a lot of people."
+},
+{
+"i": 61,
+"en": "Accepted: A Deeper Death. The Elder sent you to the Temple District in the Silver City."
+},
+{
+"i": 62,
+"en": "If you want to survive the West, you need to become Real."
+},
+{
+"i": 63,
+"en": "A memory sharpens. The mountain barrier must fall."
+},
+{
+"i": 64,
+"en": "A memory stirs. The swamp barrier must fall."
+},
+{
+"i": 65,
+"en": "Bring 1,000,000 Noncombat Scrolls to the Gutter Prophet at home."
+},
+{
+"i": 66,
+"en": "Anthony, Monica and Maeve have gone to Collapsed Dreams."
+},
+{
+"i": 67,
+"en": "The Hunter asked you to deal with the Phantom near Threshold."
+},
+{
+"i": 68,
+"en": "The Phantom is gone, and the Hunter gives you plans for a place where meals can be shared."
+},
+{
+"i": 69,
+"en": "You told the Hunter you'd kill the Walking Roots."
+},
+{
+"i": 70,
+"en": "The Hunter gave you a slightly better stick."
+},
+{
+"i": 71,
+"en": "Is that what hunting is?  What did it solve?"
+},
+{
+"i": 72,
+"en": "You told Joel you'd bring him coffee ingredients.  100 Rail Horns."
+},
+{
+"i": 73,
+"en": "You gave Joel 100 Rail Horns.  He gave you an empty cup."
+},
+{
+"i": 74,
+"en": "At least you got an empty cup out of the deal?"
+},
+{
+"i": 75,
+"en": "Joel told you to relax, drink coffee, and fish the three interior lakes."
+},
+{
+"i": 76,
+"en": "Perk gained: Hypothetical Coffee."
+},
+{
+"i": 77,
+"en": "Accepted quest: Stolen Valor."
+},
+{
+"i": 78,
+"en": "The 0 stays with the Professor."
+},
+{
+"i": 79,
+"en": "Received the Professor's gift."
+},
+{
+"i": 80,
+"en": "Diplomat Golem imprinting is now authorized. They will attempt contact with the beings beyond the fracture."
+},
+{
+"i": 81,
+"en": "The Professor records your first diplomatic expedition. The emissaries continue their work."
+},
+{
+"i": 82,
+"en": "The Professor asked you to study the Real Elephant."
+},
+{
+"i": 83,
+"en": "The Professor asked you to study the Real Great Owl."
+},
+{
+"i": 84,
+"en": "The Professor asked you to study the Real Grizzly."
+},
+{
+"i": 85,
+"en": "The Professor asked you to study the Real Honey Badger."
+},
+{
+"i": 86,
+"en": "The Professor asked you to study the Real Horse."
+},
+{
+"i": 87,
+"en": "The Professor asked you to study the Real Hound."
+},
+{
+"i": 88,
+"en": "The Professor asked you to study the Real Raven."
+},
+{
+"i": 89,
+"en": "The Professor asked you to study the Real Spider."
+},
+{
+"i": 90,
+"en": "The Professor asked you to study the Real Viper."
+},
+{
+"i": 91,
+"en": "The Professor asked you to study the Real Wolf."
+},
+{
+"i": 92,
+"en": "Rynn sent you back to Joel to find where the roots end and the dust begins."
+},
+{
+"i": 93,
+"en": "You followed Joel's lead to Mother and returned with more questions than answers."
+},
+{
+"i": 94,
+"en": "Rynn asked you to speak with the other healers and discover why her magic can no longer feel the source of life within you."
+},
+{
+"i": 95,
+"en": "You told Rynn that her healing magic is not broken, it is searching for something within you that is no longer there."
+},
+{
+"i": 96,
+"en": "Rynn asked for 10 Memory Fragments to weave a healing hymn."
+},
+{
+"i": 97,
+"en": "Accepted: Follow the Song. Rynn sent you to the Silver City to find her sister."
+},
+{
+"i": 98,
+"en": "Accepted: Follow the Song. Rynn sent you to the Silver City to find the Prophet and recover more of her past."
+},
+{
+"i": 99,
+"en": "Bring the Martyr's Tears to Rynn. They belong to her, damn the law."
+},
+{
+"i": 100,
+"en": "Accepted: Tears in Heaven. Rynn asked for 10 Martyr's Tears while you are Real."
+},
+{
+"i": 101,
+"en": "Rynn has something to ask you after the Prophet's final spell."
+},
+{
+"i": 102,
+"en": "Accepted: Terms of Survival. The Scarecrow told you to speak with the Elder."
+},
+{
+"i": 103,
+"en": "Accepted: Across the River. The Scarecrow marked a drowned temple across the river."
+},
+{
+"i": 104,
+"en": "Well, easy enough."
+},
+{
+"i": 105,
+"en": "Accepted: Measure Twice. The Scarecrow marked a silent temple to the northeast."
+},
+{
+"i": 106,
+"en": "Accepted: Collections. The Scarecrow sent you to Monica in the Ski Town."
+},
+{
+"i": 107,
+"en": "Interest in a woman does not mean I want to buy her meals."
+},
+{
+"i": 108,
+"en": "Oh, for your trouble, you can use these to build a better Arena."
+},
+{
+"i": 109,
+"en": "Punch someone else for a while."
+},
+{
+"i": 110,
+"en": "Accepted: The Previous Tenant. The Elder told you to speak to the Scarecrow."
+},
+{
+"i": 111,
+"en": "The Scarecrow warned you about a buzzing nest north of your land. He said to wear your Spore Pendant if you have one."
+},
+{
+"i": 112,
+"en": "The Scarecrow asked you to check on Monica in Mirage."
+},
+{
+"i": 113,
+"en": "Monica thanks you for quieting the Oasis."
+},
+{
+"i": 114,
+"en": "Accepted: A Knife in a Dream. The Scarecrow says the Night Owl is hiding in Collapsed Dreams."
+},
+{
+"i": 115,
+"en": "The Scarecrow wants a little company: 30 of each basic worker golem, including Accountants."
+},
+{
+"i": 116,
+"en": "You learned how a worker pipeline can feed itself once Accountants enter the loop."
+},
+{
+"i": 117,
+"en": "The Stranger said you need a new look."
+},
+{
+"i": 118,
+"en": "The Stranger helped you fade into the background."
+},
+{
+"i": 119,
+"en": "Starting Out is complete! You can now explore the world."
+},
+{
+"i": 120,
+"en": "All of your gold has been surrendered."
+},
+{
+"i": 121,
+"en": "Draws continuous power to speed up manual scribing."
+},
+{
+"i": 122,
+"en": "Draws continuous power to speed up scribing Noncombat Scrolls."
+},
+{
+"i": 123,
+"en": "Draws continuous power to craft Reinforced Concrete."
+},
+{
+"i": 124,
+"en": "Draws continuous power to superheat your kitchen, greatly speeding up cooking."
+},
+{
+"i": 125,
+"en": "Draws continuous power to produce Ethanol from Corn Cobs."
+},
+{
+"i": 126,
+"en": "Draws continuous power to craft steel ingots into steel plates."
+},
+{
+"i": 127,
+"en": "Draws continuous power to craft iron and coal into steel."
+},
+{
+"i": 128,
+"en": "The Tier 7 Arena hums with power. A new class of challengers awaits."
+},
+{
+"i": 129,
+"en": "Find the ones who sent you the Treaty."
+},
+{
+"i": 130,
+"en": "Magnate converts 1 Corruption into 17 Legitimacy."
+},
+{
+"i": 131,
+"en": "Auto Heal triggered!"
+},
+{
+"i": 132,
+"en": "Mega Auto Heal triggered!"
+},
+{
+"i": 133,
+"en": "Negative effects fade as you steel yourself."
+},
+{
+"i": 134,
+"en": "Challenge Mode: Sanctifying your passive abilities is disabled.  You made this choice!"
+},
+{
+"i": 135,
+"en": "Cannot escape while inside a dungeon."
+}
+]

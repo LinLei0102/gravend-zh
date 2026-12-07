@@ -1,0 +1,5 @@
+id: neutronLattice
+name: Neutron Lattice
+description: A stabilized lattice of impossible density, suitable for structures that must not fail.
+category: material
+basePrice: 1000000000000000000

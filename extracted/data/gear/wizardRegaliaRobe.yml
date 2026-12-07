@@ -1,0 +1,14 @@
+id: wizardRegaliaRobe
+name: Wizard Regalia Robe
+heartWeight: 18
+slot: body
+description: This robe doesn't even close in the front.
+allowedJobs:
+  - Wizard
+statBonus:
+  mag: 50
+  def: 2000
+setId: wizardRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

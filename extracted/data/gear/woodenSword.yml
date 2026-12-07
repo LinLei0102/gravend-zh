@@ -1,0 +1,11 @@
+id: woodenSword
+name: Wooden Sword
+heartWeight: 2
+slot: weapon
+description: Is this a sword?  It's sword shaped.
+statBonus:
+  str: 4
+grantsAbilities:
+  - woodenStance
+cosmicEffects:
+  - vaultStats

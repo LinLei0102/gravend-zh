@@ -1,0 +1,10 @@
+id: chefHat
+name: Chef's Hat
+heartWeight: 2
+slot: head
+description: A crisp white hat that says 'I know what I'm doing.' +10 Cooking Bonus.
+allowedJobs:
+  - Chef
+cookingBonus: 10
+cosmicEffects:
+  - vaultBonuses

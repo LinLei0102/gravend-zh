@@ -1,0 +1,10 @@
+id: pillboxSuppression3
+label: Brutally Suppressed
+description: "Incoming suppressing fire chips away at the enemy, dealing 3% of its CURRENT HP per second."
+duration: 9999
+isPositive: false
+icon: "🎯"
+onTick:
+  - action: percentHpDamage
+    target: enemy
+    percent: 3

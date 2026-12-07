@@ -1,0 +1,7 @@
+id: liminalMisfiled
+label: 归档错误
+description: 你被重新分配了。有一段时间，你在做另一份工作。
+onApply:
+- text: 你被误归档为 {job}。
+onExpire:
+- text: 文书工作赶上来了。你又变回你自己。

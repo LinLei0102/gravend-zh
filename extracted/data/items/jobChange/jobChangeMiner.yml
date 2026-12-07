@@ -1,0 +1,11 @@
+id: jobChangerMiner
+name: Memory of Deep Ore
+description: A memory that reminds you of dark tunnels, ringing picks, and riches hidden under stone. It feels like it could help you become a Miner, regardless of whether you've unlocked the job or not.
+category: consumable
+basePrice: 0
+use:
+  - action: switchJob
+    job: Miner
+    requireUnlocked: false
+    message: "You become a Miner."
+    lockedMessage: "You don't yet understand the sigil's meaning."

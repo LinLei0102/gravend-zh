@@ -1,0 +1,541 @@
+npcId: blueBoy
+entries:
+  - topicId: background
+    text: |-
+      Blue Boy mumbles something incoherent.
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: doItUpBig, type: side }
+          - name: questCompleted
+            args: { id: lowPriestKillStranger, type: side }
+          - name: flagFalse
+            args: { id: heldSpace.left }
+          - name: flagFalse
+            args: { id: elder.crackdownAssassinations }
+
+  - topicId: background
+    text: |-
+      Baby Girl is a languid presence on the bed.
+
+      "It's hard on her, you know."
+
+      You don't.
+
+      "Life, I mean, it can be cruel."
+
+      "I try to let her sleep when she needs it."
+    condition:
+      name: questCompleted
+      args: { id: collectiveBargaining, type: side }
+
+  - topicId: background
+    text: |
+      The couple rearranges themselves as you approach.
+
+      You feel watched, as if by a dark mirror that absorbs the world and robs everyone of their privacy.
+
+      But it feels worth it, because being seen is everything, right?
+
+      "We're artists," Blue Boy says.
+
+      Baby Girl looks at him.
+
+      "Creators," he corrects.
+
+      She continues looking at him.
+
+      "Survivors."
+
+      "Tell them about the fundraiser," she says.
+
+      "Right. We're raising money to escape a deeply unsafe living situation."
+
+      Behind them, the Stranger's people move purposefully through the Den.
+
+      Crates come in. Lists are checked. Names are exchanged in low voices.
+
+      Blue Boy and Baby Girl are diligently not helping.
+
+      Baby Girl smiles.
+
+      "Every little bit helps."
+
+  - topicId: questOffer:doItUpBig
+    text: |-
+      Blue Boy looks uneasy.
+
+      It is a look that comes to him easily.
+
+      His eyes keep darting to Baby Girl.
+
+      She is still spilled onto the bed like a bottle of syrup.
+
+      Her eyes do not open.
+
+      "Don't worry about her, we speak for each other."
+
+      He keeps sneaking glances at her while she sleeps. If she is, in fact, sleeping.
+
+      "Negotiations went exceedingly well, she is quite convincing."
+
+      His voice drops to a whisper.
+
+      "For the next stage..."
+
+      He stops, and waits. No one finishes his sentence.
+
+      His body sags.
+
+      He sits on the edge of the bed. She does not stir.
+
+      "We need to build a Command Tower."
+
+      "But we want to do it up big."
+
+      His hand moves towards hers, and she curls into a tight ball.
+
+      "She said we needed to make one out of steel, and I was saying to her, that's not something that exists. But she thinks if we had a thousand steel plates, we could build a better Command Tower."
+
+      Her fists clench.
+
+      "I trust her. You should too."
+
+      "I just don't know where you're going to get steel. It doesn't exist, but I didn't think you'd be able to get the feathers either."
+    acceptButtonText: Impossible is just a word
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: collectiveBargaining, type: side }
+          - name: questNotActive
+            args: { id: doItUpBig, type: side }
+          - name: questNotCompleted
+            args: { id: doItUpBig, type: side }
+    effect:
+      - name: addQuest
+        args: { id: doItUpBig }
+      - name: revealQuestStage
+        args: { id: doItUpBig, stageId: gatherSteelPlates }
+      - name: closeDialogue
+
+  - topicId: quest:doItUpBig
+    text: |-
+      "Don't worry, you won't wake her up like this."
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: doItUpBig, type: side }
+          - name: inventoryLessThan
+            args: { item: steelPlate, count: 1000 }
+
+  - topicId: questTurnIn:doItUpBig
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: doItUpBig, type: side }
+          - name: questNotCompleted
+            args: { id: doItUpBig, type: side }
+          - name: inventoryAtLeast
+            args: { item: steelPlate, count: 1000 }
+    sequence:
+      - id: blueBoySeesSteel
+        speaker: blueBoy
+        text: |-
+          Blue Boy sees the steel before he sees you.
+
+          His mouth opens. Nothing comes out.
+
+          He reaches toward the nearest plate, slowly, like it might not be real.
+        buttonText: Let him look
+      - id: strangerArrives
+        speaker: stranger
+        text: |-
+          "Did I authorize this."
+
+          It isn't a question.
+
+          The Stranger is standing behind you.
+
+          And then in front of you.
+
+          You did not hear him arrive.
+
+          You did not see him move.
+        buttonText: Take a few steps back
+      - id: blueBoyPitches
+        speaker: blueBoy
+        text: |-
+          "It's for a project, it's STEEL."
+
+          He sounds like a child hoping for a crayon drawing to wind up on the wall.
+
+          "It's going to make things better."
+      - id: strangerWakeHer
+        speaker: stranger
+        text: |-
+          The Stranger isn't smoking.
+
+          "Wake her up."
+      - id: blueBoyCant
+        speaker: blueBoy
+        text: |-
+          "I can't, you know how she..."
+      - id: strangerWakeHerAgain
+        speaker: stranger
+        text: |-
+          "Wake her up."
+      - id: blueBoyWakesHer
+        speaker: blueBoy
+        text: |-
+          Blue Boy rifles around under the bed, and stands between you and whatever it is he does.
+
+          There is a scream.
+      - id: babyGirlWakes
+        speaker: babyGirl
+        text: |-
+          "What! What?"
+      - id: strangerPlate
+        speaker: stranger
+        text: |-
+          He tosses a steel plate onto the bed next to her.
+
+          "Did I authorize this."
+
+          It still isn't a question.
+
+          He lights a cigarette.
+      - id: babyGirlDenies
+        speaker: babyGirl
+        text: |-
+          She shrinks from the plate, as if it were a venomous snake.
+
+          "I don't know anything about that."
+      - id: blueBoyKneels
+        speaker: blueBoy
+        text: |-
+          Blue Boy kneels at the edge of the bed.
+      - id: strangerVerdict
+        speaker: stranger
+        text: |-
+          "Shame. Seems like it might have been useful for something."
+
+          He turns to you, his back to Blue Boy and Baby Girl.
+
+          "At least, you'll probably have a use for that."
+
+          "Seems like something someone could use, best not to let it go to waste."
+
+          He tosses his cigarette over his shoulder.
+        buttonText: Do It Up Big
+    effect:
+      - name: removeItems
+        args:
+          items:
+            - item: steelPlate
+              count: 1000
+      - name: completeQuestStage
+        args: { id: doItUpBig, stageId: gatherSteelPlates }
+      - name: revealQuestStage
+        args: { id: doItUpBig, stageId: returnToBlueBoy }
+      - name: completeQuestStage
+        args: { id: doItUpBig, stageId: returnToBlueBoy }
+      - name: setFlag
+        args: { id: perk.doItUpBig, value: true }
+      - name: completeQuest
+        args: { id: doItUpBig }
+      - name: closeDialogue
+      - name: grantPerk
+        args: { id: doItUpBig }
+
+  - topicId: questComplete:doItUpBig
+    text: |-
+      "I don't think he was really mad per se."
+
+      "Just, surprised?"
+
+      "It was a surprise."
+    condition:
+      name: questCompleted
+      args: { id: doItUpBig, type: side }
+
+  - topicId: heldSpace:bohemia
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: heldSpace, type: side }
+          - name: flagFalse
+            args: { id: heldSpace.escapedBohemia }
+    sequence:
+      - id: bohemiaOpening
+        speaker: blueBoy
+        text: |-
+          The Traitors have set up a folding table outside the Bodega.
+
+          A collection jar. A hand-lettered sign.
+
+          Baby Girl is wearing sunglasses. Blue Boy is wearing a scarf he did not own last week.
+
+          He sees you first.
+
+          His smile slips and catches itself like a cat on ice.
+
+          Baby Girl doesn't look up.
+
+          "You found us." She is affecting an accent.
+
+          "We're so glad you found us," Blue Boy says.
+        buttonText: Kill them
+      - id: bohemiaEscape
+        speaker: blueBoy
+        text: |-
+          Baby Girl tips the collection jar into the street.
+
+          Bohemians dive for the Silver.
+
+          Blue Boy tosses a Steamcracker.
+
+          The crowd clears.
+
+          The steam clears.
+
+          The table is still there.
+
+          The Traitors aren't.
+
+          The sign has been turned face down. On the back, in looping cursive:
+
+          Every little bit helps.
+        buttonText: Where would scum settle?
+    effect:
+      - name: setFlag
+        args: { id: heldSpace.escapedBohemia, value: true }
+      - name: addStepLog
+        args:
+          msg: "The Traitors got away in Bohemia."
+      - name: closeDialogue
+
+  - topicId: heldSpace:slums
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: heldSpace, type: side }
+          - name: flagTrue
+            args: { id: heldSpace.escapedBohemia }
+          - name: flagFalse
+            args: { id: heldSpace.escapedSlums }
+    sequence:
+      - id: slumsOpening
+        speaker: blueBoy
+        text: |-
+          There is a corner in the Slums where nobody stands anymore.
+
+          Somebody is standing there now.
+
+          Baby Girl sits on an overturned crate. Someone has given her a blanket. Someone has given her soup.
+
+          A small crowd has gathered. They are listening.
+
+          Blue Boy stands behind her, nodding at the right moments.
+
+          "...and we didn't have words for it at the time," she is saying. "We just knew it wasn't safe."
+
+          The crowd murmurs.
+
+          "We had to leave everything behind."
+
+          She did not leave the bottles behind.
+
+          "Sometimes surviving looks like running," Blue Boy offers.
+
+          "Sometimes surviving is running," she corrects.
+
+          Then she sees you.
+        buttonText: Continue
+      - id: slumsSeesYou
+        speaker: blueBoy
+        text: |-
+          She doesn't flinch. She has been waiting for this part.
+
+          "Oh."
+
+          "Oh, it's you."
+
+          Blue Boy steps half behind her. Then, slowly, half in front of her.
+
+          "You look different," he says.
+
+          "It suits you," Baby Girl says.
+
+          She looks at your face for a long time.
+
+          "We're not going to let you make this about you."
+
+          "This is a safe space," Blue Boy adds.
+
+          "For them," she says.
+
+          She turns back to the crowd.
+
+          "This is the one we told you about."
+        buttonText: Kill them
+      - id: slumsEscape
+        speaker: blueBoy
+        text: |-
+          The crowd doesn't part.
+
+          A woman with a bucket. A man missing two fingers. A kid in gray.
+
+          They've lost a lot of people.
+
+          They don't know your face. Not the one you're wearing.
+
+          But they've heard about you.
+
+          Someone throws the soup.
+
+          Someone throws the bucket.
+
+          No one on the street is left alive.
+
+          But the Traitors are gone.
+
+          The blanket is still warm.
+
+          Under it, a single bottle, a fistful of feathers stuffed in its neck.
+        buttonText: If I wanted to hide from the world...
+    effect:
+      - name: setFlag
+        args: { id: heldSpace.escapedSlums, value: true }
+      - name: addStepLog
+        args:
+          msg: "The Traitors got away in the Slums."
+      - name: closeDialogue
+
+  - topicId: heldSpace:spore
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: heldSpace, type: side }
+          - name: flagTrue
+            args: { id: heldSpace.escapedSlums }
+          - name: questStageNotComplete
+            args: { id: heldSpace, stageId: killTraitors }
+    sequence:
+      - id: sporeOpening
+        speaker: blueBoy
+        text: |-
+          Among the red caps, there is a place where the healer used to sit.
+
+          The Traitors are sitting there now.
+
+          Baby Girl is gray. Her hands won't stay still. The carpet bag is much lighter than it was.
+
+          Blue Boy holds a cup of water out to her. She doesn't take it. He keeps holding it.
+
+          "We were told someone here could help us," he says, to no one in particular. "A healer."
+        buttonText: Continue
+      - id: sporeAmberKneels
+        speaker: sporeBotanist
+        text: |-
+          Amber Morel kneels beside them.
+
+          "The Red Cap returned to the Web."
+
+          She glances at you.
+
+          "Someone helped them."
+        buttonText: Continue
+      - id: sporeCommunity
+        speaker: blueBoy
+        text: |-
+          Baby Girl straightens. Some of the old voice comes back.
+
+          "We're looking for a community that aligns with our values."
+
+          "Somewhere we can heal," Blue Boy says.
+
+          "Somewhere we can grow."
+        buttonText: Continue
+      - id: sporeDecay
+        speaker: sporeBotanist
+        text: |-
+          Amber smiles.
+
+          "Things grow well from decay."
+        buttonText: Continue
+      - id: sporeOffer
+        speaker: blueBoy
+        text: |-
+          "We have a lot to offer," Baby Girl says. "We're very good at—"
+
+          "Holding space," Blue Boy says.
+        buttonText: Continue
+      - id: sporeSymbiosis
+        speaker: sporeBotanist
+        text: |-
+          Amber nudges the carpet bag. Glass shifts inside it.
+
+          "There is a fine line between symbiosis and subjugation."
+
+          She looks from one of them to the other.
+
+          "Which of you is feeding, and which of you is fed upon?"
+
+          For the first time, neither of them answers for the other.
+
+          Then they see you.
+        buttonText: Continue
+      - id: sporeNotHere
+        speaker: blueBoy
+        text: |-
+          Baby Girl doesn't move. Her voice cracks.
+
+          "Not here."
+
+          She looks at Amber.
+
+          "Please, they said even the Church can't reach inside Spore."
+        buttonText: Continue
+      - id: sporeRemember
+        speaker: sporeBotanist
+        text: |-
+          Amber stands, and brushes away soil.
+
+          "The Web will not stop you."
+
+          "It will only remember."
+        buttonText: Continue
+      - id: sporeNotFair
+        speaker: blueBoy
+        text: |-
+          "It isn't fair."
+
+          Baby Girl whispers the words.
+
+          "It isn't fair."
+
+          Blue Boy agrees.
+        buttonText: Kill them
+    effect:
+      - name: completeQuestStage
+        args: { id: heldSpace, stageId: killTraitors }
+      - name: revealQuestStage
+        args: { id: heldSpace, stageId: returnToStranger }
+      - name: addStepLog
+        args:
+          msg: "The Traitors are dead. Report back to the Stranger."
+      - name: closeDialogue

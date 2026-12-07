@@ -1,0 +1,54 @@
+header:
+  gameTitle: "Gravend"
+  byline: "by FootoftheHare"
+  buildLabel: "Build"
+  blurb: "Sneak peek at the game in development."
+
+controller:
+  label: "Controller input?"
+  title: "Disable this if another game is also receiving controller input."
+
+settings: "Settings"
+controls: "Controls"
+
+language:
+  title: "Reloads the game to apply available translated YAML."
+  english: "Language: English"
+  zhHans: "Language: 中文"
+
+intro:
+  chooseSlot: "Choose a slot to start a new game, continue, or manage saves."
+
+slots:
+  title: "Slot {slotNumber}"
+  existingSaveAlert: "Slot {slotNumber} already has a save. Delete it first before starting a new game."
+  existingSaveNewGameBlocked: "Delete this save first to start a new game"
+  noSaveData: "No save data"
+  noSaveFound: "No save found in that slot!"
+  deletePrompt: "Type {token} to permanently delete save in slot {slotNumber}."
+  noSaveToExport: "No save to export"
+  noSaveToDelete: "No save to delete"
+  saveSummary: "{timestamp} — {job} — Lv {level}{ngPlus} — {tileName}"
+  ngPlusSuffix: " — NG+{runs}"
+
+buttons:
+  newGame: "New Game"
+  continue: "Continue"
+  export: "Export"
+  import: "Import"
+  delete: "Delete"
+
+vanity:
+  title: "Vanity Mode"
+  viewPoints: "View Vanity Points"
+  shop: "Vanity Shop"
+  continueRun: "Continue Vanity Run"
+  cashOutAndDelete: "Cash Out & Delete"
+  chooseCombatJob: "Choose a combat job"
+  startRun: "Start Vanity Run"
+  noRunActive: "No vanity run active"
+  description: >
+    Vanity runs use a separate challenge slot and cannot be imported or exported. Pick one combat job and stay with it: other jobs cannot be unlocked during the run, and job switching is normally unavailable. Cashing out deletes the run and awards Vanity for the chosen job only. Vanity will eventually be used to buy cosmetics, but for now it's just for bragging rights!
+
+errors:
+  importFailed: "Import failed – invalid code."

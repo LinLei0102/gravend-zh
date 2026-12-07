@@ -1,0 +1,24 @@
+id: trumpetInstrument
+name: Trumpet
+heartWeight: 76
+slot: weapon
+isInstrument: true
+description: This is an excellent device for making a lot of noise in a short amount of time.
+statBonus:
+  str: 2000
+grantsAbilities:
+  - trumpetBlast
+combatMods:
+  procs:
+    - trigger: onHit
+      chance: 1
+      label: Blasting Note
+      effect:
+        kind: dealScaledDamage
+        stat: sta
+        mult: 100
+        flat: 0
+        min: 1
+        label: Concussive Resonance
+cosmicEffects:
+  - vaultStats

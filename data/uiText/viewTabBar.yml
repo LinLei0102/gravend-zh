@@ -1,0 +1,45 @@
+activeReturnToWorld: "↩︎ Click again to return to world"
+
+tabs:
+  character:
+    label: "Character"
+
+  inventory:
+    label: "Inventory"
+
+  unlockAbilities:
+    label: "Abilities"
+    tooltip: "Manage abilities"
+
+  gear:
+    label: "Gear"
+
+  quest:
+    label: "Quests"
+
+  golems:
+    label: "Golems"
+    tooltip: "Golem bonuses"
+
+  widgets:
+    label: "HUD"
+    tooltip: "HUD widget controls"
+
+  map:
+    label: "Map"
+    tooltip: "Open the map"
+
+  magic:
+    label: "Magic"
+
+  settings:
+    label: "Menu"
+
+  indexes:
+    label: "Indexes"
+
+dock:
+  toBottomTitle: "Dock to bottom"
+  toTopTitle: "Dock to top"
+  toBottomLabel: "⇩ Dock"
+  toTopLabel: "⇧ Dock"

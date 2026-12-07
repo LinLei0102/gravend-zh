@@ -1,0 +1,304 @@
+topics:
+  - id: questOffer:professorRealWolf
+    label: "Study the Real Wolf"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questNotActive
+            args: { id: professorRealWolf, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealWolf, type: side }
+
+  - id: questTurnIn:professorRealWolf
+    label: "Real Wolf Study"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorRealWolf, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealWolf, type: side }
+          - name: lurkerDefeated
+            args: { id: realWolf }
+
+  - id: questOffer:professorRealViper
+    label: "Study the Real Viper"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealWolf, type: side }
+          - name: questNotActive
+            args: { id: professorRealViper, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealViper, type: side }
+
+  - id: questTurnIn:professorRealViper
+    label: "Real Viper Study"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorRealViper, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealViper, type: side }
+          - name: lurkerDefeated
+            args: { id: realViper }
+
+  - id: questOffer:professorRealGrizzly
+    label: "Study the Real Grizzly"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealViper, type: side }
+          - name: questNotActive
+            args: { id: professorRealGrizzly, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealGrizzly, type: side }
+
+  - id: questTurnIn:professorRealGrizzly
+    label: "Real Grizzly Study"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorRealGrizzly, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealGrizzly, type: side }
+          - name: lurkerDefeated
+            args: { id: realGrizzly }
+
+  - id: questOffer:professorRealHound
+    label: "Study the Real Hound"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealGrizzly, type: side }
+          - name: questNotActive
+            args: { id: professorRealHound, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealHound, type: side }
+
+  - id: questTurnIn:professorRealHound
+    label: "Real Hound Study"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorRealHound, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealHound, type: side }
+          - name: lurkerDefeated
+            args: { id: realHound }
+
+  - id: questOffer:professorRealSpider
+    label: "Study the Real Spider"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealHound, type: side }
+          - name: questNotActive
+            args: { id: professorRealSpider, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealSpider, type: side }
+
+  - id: questTurnIn:professorRealSpider
+    label: "Real Spider Study"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorRealSpider, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealSpider, type: side }
+          - name: lurkerDefeated
+            args: { id: realSpider }
+
+  - id: questOffer:professorRealElephant
+    label: "Study the Real Elephant"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealSpider, type: side }
+          - name: questNotActive
+            args: { id: professorRealElephant, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealElephant, type: side }
+
+  - id: questTurnIn:professorRealElephant
+    label: "Real Elephant Study"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorRealElephant, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealElephant, type: side }
+          - name: lurkerDefeated
+            args: { id: realElephant }
+
+  - id: questOffer:professorRealRaven
+    label: "Study the Real Raven"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealElephant, type: side }
+          - name: questNotActive
+            args: { id: professorRealRaven, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealRaven, type: side }
+
+  - id: questTurnIn:professorRealRaven
+    label: "Real Raven Study"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorRealRaven, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealRaven, type: side }
+          - name: lurkerDefeated
+            args: { id: realRaven }
+
+  - id: questOffer:professorRealHorse
+    label: "Study the Real Horse"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealRaven, type: side }
+          - name: questNotActive
+            args: { id: professorRealHorse, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealHorse, type: side }
+
+  - id: questTurnIn:professorRealHorse
+    label: "Real Horse Study"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorRealHorse, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealHorse, type: side }
+          - name: lurkerDefeated
+            args: { id: realHorse }
+
+  - id: questOffer:professorRealHoneyBadger
+    label: "Study the Real Honey Badger"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealHorse, type: side }
+          - name: questNotActive
+            args: { id: professorRealHoneyBadger, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealHoneyBadger, type: side }
+
+  - id: questTurnIn:professorRealHoneyBadger
+    label: "Real Honey Badger Study"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorRealHoneyBadger, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealHoneyBadger, type: side }
+          - name: lurkerDefeated
+            args: { id: realHoneyBadger }
+
+  - id: questOffer:professorRealGreatOwl
+    label: "Study the Real Great Owl"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealHoneyBadger, type: side }
+          - name: questNotActive
+            args: { id: professorRealGreatOwl, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealGreatOwl, type: side }
+
+  - id: questTurnIn:professorRealGreatOwl
+    label: "Real Great Owl Study"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorRealGreatOwl, type: side }
+          - name: questNotCompleted
+            args: { id: professorRealGreatOwl, type: side }
+          - name: lurkerDefeated
+            args: { id: realGreatOwl }
+
+  - id: questOffer:professorFractureDiplomacy
+    label: "Ambassadors to the Fracture"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args: { id: professorRealGreatOwl, type: side }
+          - name: questNotActive
+            args: { id: professorFractureDiplomacy, type: side }
+          - name: questNotCompleted
+            args: { id: professorFractureDiplomacy, type: side }
+
+  - id: questTurnIn:professorFractureDiplomacy
+    label: "Report on the Diplomat Golems"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args: { id: professorFractureDiplomacy, type: side }
+          - name: allGolemSpecsAtLeast
+            args: { specs: [ Diplomat ], amount: 10000 }

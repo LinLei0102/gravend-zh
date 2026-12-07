@@ -1,0 +1,16 @@
+id: knightRegaliaWeapon_tier2
+name: Knight Regalia Sword
+heartWeight: 32
+slot: weapon
+description: A sword imbued with the cowardice of knights.
+allowedJobs:
+  - Knight
+statBonus:
+  def: 4000
+  str: 100
+setId: knightRegalia
+grantsAbilities:
+  - knightDefenseUp
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

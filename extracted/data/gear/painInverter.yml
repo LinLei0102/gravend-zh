@@ -1,0 +1,8 @@
+id: painInverter
+name: "Pain Inverter"
+heartWeight: 48
+slot: shield
+description: >
+  Reverses the damage you take from certain status effects into healing.
+grants:
+  - invertStatusHpDamage

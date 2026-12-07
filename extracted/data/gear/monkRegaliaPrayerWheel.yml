@@ -1,0 +1,15 @@
+id: monkRegaliaPrayerWheel
+name: Monk Regalia Prayer Wheel
+heartWeight: 18
+slot: shield
+description: >-
+  You're edging close to a dangerous reality carrying something like this, but at least you're not a Paladin.
+allowedJobs:
+  - Monk
+statBonus:
+  sta: 10
+  def: 2000
+setId: monkRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

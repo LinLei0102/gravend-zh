@@ -1,0 +1,14 @@
+id: wandererRegaliaHat
+name: Wanderer Regalia Hat
+heartWeight: 18
+slot: head
+description: A weather-beaten hat that has seen more sunsets than most people.
+allowedJobs:
+  - Wanderer
+statBonus:
+  str: 100
+  def: 2000
+setId: wandererRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

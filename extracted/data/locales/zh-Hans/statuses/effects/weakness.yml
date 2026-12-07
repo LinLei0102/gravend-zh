@@ -1,0 +1,9 @@
+id: weakness
+onExpire:
+- text: 你的力量恢复了。
+description: 你的力量与防御降低 30%。
+onApply:
+- null
+- null
+- text: 你感到虚弱……
+label: 虚弱

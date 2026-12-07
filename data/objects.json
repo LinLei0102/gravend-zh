@@ -1,0 +1,2963 @@
+{
+"enemies": [
+{
+"id": "scarecrow",
+"name": "Scarecrow",
+"desc": "It must have been left here by the previous farmer."
+},
+{
+"id": "forestWolf",
+"name": "The Hunger in the Trees",
+"desc": "It watched your every step. Now it pounces."
+},
+{
+"id": "lakeSlime",
+"name": "The Drowned One",
+"desc": "Applies {slow} for 3 seconds"
+},
+{
+"id": "phantom",
+"name": "The Phantom",
+"desc": "It does not walk. It simply appears. Cold and ancient and filled with judgment.  It looks vaguely delicious, maybe an expert Chef could learn a recipe."
+},
+{
+"id": "roots",
+"name": "Walking Roots",
+"desc": "You pulled something out of the earth. Now it wants it back."
+},
+{
+"id": "slime",
+"name": "Slime",
+"desc": "It's full of goo."
+},
+{
+"id": "wolf",
+"name": "Wolf",
+"desc": "A lean, growling predator. Attacks when struck."
+},
+{
+"id": "wraith",
+"name": "Wraith",
+"desc": "A ghostly figure that shrugs off physical blows."
+},
+{
+"id": "authenticUndeniableGuardian",
+"name": "The Undeniable",
+"desc": "Applies corpsed for 50 seconds."
+},
+{
+"id": "emptyVoidGuardian",
+"name": "The Void",
+"desc": "Unmitigatable: 95% Max HP + 30% Current HP."
+},
+{
+"id": "theEnchanting",
+"name": "The Enchanting",
+"desc": "Unmitigatable: 5% Max HP + 5% Current HP."
+},
+{
+"id": "theEnchantingLurker",
+"name": "The Spellbound",
+"desc": "Unmitigatable: 5% Max HP + 7% Current HP."
+},
+{
+"id": "theFurtive",
+"name": "The Furtive",
+"desc": "You don't really need to see this coming."
+},
+{
+"id": "theFurtiveLurker",
+"name": "The Wanted",
+"desc": "Unmitigatable: 65% Max HP + 10% Current HP."
+},
+{
+"id": "theGrim",
+"name": "The Grim",
+"desc": "Sometimes you just die."
+},
+{
+"id": "theGrimLurker",
+"name": "The Unapproachable",
+"desc": "Applies {deathCurse} for 1 seconds"
+},
+{
+"id": "theLost",
+"name": "The Lost",
+"desc": "Where you going to run to?"
+},
+{
+"id": "theLostLurker",
+"name": "The Found",
+"desc": "Unmitigatable: 10% Max HP + 5% Current HP."
+},
+{
+"id": "theMiserable",
+"name": "The Miserable",
+"desc": "This is one of those situations you should probably just walk away from.  But you don't.  You can't."
+},
+{
+"id": "theMiserableLurker",
+"name": "The Unbearable",
+"desc": "Unmitigatable: 10% Max HP + 75% Current HP."
+},
+{
+"id": "theReactive",
+"name": "The Reactive",
+"desc": "For every action, there is an equal and opposite reaction."
+},
+{
+"id": "theReactiveLurker",
+"name": "The Catalyst",
+"desc": "Unmitigatable: 25% Max HP + 10% Current HP."
+},
+{
+"id": "theSerene",
+"name": "The Serene",
+"desc": "Action without attachment."
+},
+{
+"id": "theSereneLurker",
+"name": "The Detached",
+"desc": "Unmitigatable: 60% Max HP + 20% Current HP."
+},
+{
+"id": "theVain",
+"name": "The Vain",
+"desc": "A representation of lost potential."
+},
+{
+"id": "theVainLurker",
+"name": "The Hollow",
+"desc": "Unmitigatable: 95% Max HP + 30% Current HP."
+},
+{
+"id": "theVexing",
+"name": "The Vexing",
+"desc": "Mildly annoying, to say the least."
+},
+{
+"id": "theVexingLurker",
+"name": "The Incensed",
+"desc": "Unmitigatable: 50% Max HP + 70% Current HP."
+},
+{
+"id": "theVirtuous",
+"name": "The Virtuous",
+"desc": "Right and wrong are just social constructs."
+},
+{
+"id": "theVirtuousLurker",
+"name": "The Sanctimonious",
+"desc": "Unmitigatable: 1% Max HP + 5% Current HP."
+},
+{
+"id": "antiphonalPriest",
+"name": "Antiphonal Priest",
+"desc": "Magic damage reduced by MDEF"
+},
+{
+"id": "atrophicPriest",
+"name": "Atrophic Priest",
+"desc": "Applies {wither}, a stacking stat-drain over 20 seconds."
+},
+{
+"id": "authenticPriest",
+"name": "Authentic Priest",
+"desc": "Applies {corpsed} for 50 seconds"
+},
+{
+"id": "bodySmith",
+"name": "The Body Smith",
+"desc": ""
+},
+{
+"id": "bravePeasant",
+"name": "Brave Peasant",
+"desc": "He doesn't do much but he keeps standing.  He always keeps standing."
+},
+{
+"id": "coalTroll",
+"name": "Coal Toll Troll",
+"desc": "It looks like a regular troll, but its skin is made of coal. It radiates an intense heat that can melt steel."
+},
+{
+"id": "corruptedPriest",
+"name": "Corrupted Priest",
+"desc": "The priest's flesh bubbles with plague. His prayers curdle the air."
+},
+{
+"id": "cosmicPostman",
+"name": "Cosmic Postman",
+"desc": "Unmitigatable: 8% Max HP + 35% Current HP."
+},
+{
+"id": "cosmicPostmaster",
+"name": "Cosmic Postmaster",
+"desc": "Magic damage reduced by MDEF."
+},
+{
+"id": "crackedEmbodimentFire",
+"name": "Embodiment of Fire",
+"desc": ""
+},
+{
+"id": "desertEmbodimentIce",
+"name": "Embodiment of Ice",
+"desc": "Applies {burn} for 10 seconds"
+},
+{
+"id": "desertedPriest",
+"name": "Deserted Priest",
+"desc": "Applies {burn} for 10 seconds"
+},
+{
+"id": "destroyingAngel",
+"name": "Destroying Angel",
+"desc": "Applies {anesthetization} for 1 second"
+},
+{
+"id": "bsHoard",
+"name": "Body Smith Hoard",
+"desc": "A Fraction of the Hoard of the Body Smith."
+},
+{
+"id": "dmvEnemy01",
+"name": "Clerk A",
+"desc": "This Clerk asks for a small application fee.  Again, and again, and again."
+},
+{
+"id": "dmvEnemy02",
+"name": "Clerk B",
+"desc": "This Clerk does not seem to be in a hurry.  And does not respect your hurry."
+},
+{
+"id": "dmvEnemy03",
+"name": "Clerk C",
+"desc": "This Clerk is very polite and is making sure to serve everyone in the correct order."
+},
+{
+"id": "dmvEnemy04",
+"name": "Clerk D",
+"desc": "This Clerk seems to be taking an awful lot of breaks."
+},
+{
+"id": "dmvEnemy05",
+"name": "Clerk E",
+"desc": "This Clerk seems to want you to test your vision.  By closing both eyes."
+},
+{
+"id": "dmvEnemy06",
+"name": "Clerk F",
+"desc": "This Clerk needs to take your picture, and demands you be identifiable for the photo."
+},
+{
+"id": "dmvEnemy07",
+"name": "Clerk G",
+"desc": "This Clerk is convinced that whatever you are asking is not their department."
+},
+{
+"id": "dmvEnemy08",
+"name": "Clerk H",
+"desc": "This Clerk is very helpfully trying to make sure you are filed correctly."
+},
+{
+"id": "dmvEnemy09",
+"name": "Clerk I",
+"desc": "This Clerk is just waiting out their retirement."
+},
+{
+"id": "dmvEnemy10",
+"name": "Clerk J",
+"desc": "This Clerk seems to want to argue with you about everything you say."
+},
+{
+"id": "dmvEnemy11",
+"name": "Clerk K",
+"desc": "This Clerk seems to get a sick thrill out of denying applicants."
+},
+{
+"id": "drownedKraken",
+"name": "Kraken",
+"desc": "Applies {slow} for 20 seconds"
+},
+{
+"id": "drownedPriest",
+"name": "Drowned Priest",
+"desc": "Applies {slow} for 20 seconds"
+},
+{
+"id": "ecclesialLoyalist",
+"name": "Ecclesial Loyalist",
+"desc": "Magic damage reduced by your MDEF."
+},
+{
+"id": "ecclesialScientist",
+"name": "Ecclesial Scientist",
+"desc": "Applies {anesthetization} for 1 second"
+},
+{
+"id": "emptyPriest",
+"name": "Empty Priest",
+"desc": "Applies {dazed} for 20 seconds"
+},
+{
+"id": "nurse",
+"name": "Nurse",
+"desc": "Physical damage reduced by your DEF."
+},
+{
+"id": "fungalEmbodimentMycelium",
+"name": "Embodiment of Mycelium",
+"desc": ""
+},
+{
+"id": "ghostMallAttendant",
+"name": "Spectre of Dying Retail",
+"desc": ""
+},
+{
+"id": "immutableEntranceGuardian",
+"name": "Canon",
+"desc": "Unmitigatable: 45% Max HP + 45% Current HP."
+},
+{
+"id": "ironTroll",
+"name": "Iron Toll Troll",
+"desc": "You can't tell whether that is a heartbeat or an engine.  Will it bleed blood or oil?  It's pretty sure you'll bleed ichor."
+},
+{
+"id": "labGiant",
+"name": "Lab Giant",
+"desc": ""
+},
+{
+"id": "liminalHypnagogia",
+"name": "Hypnagogia",
+"desc": "Unmitigatable: 60% Max HP + 60% Current HP."
+},
+{
+"id": "mallKioskAttendant",
+"name": "Enthusiastic Kiosk Attendant",
+"desc": ""
+},
+{
+"id": "martyrFragment",
+"name": "Martyr Fragment",
+"desc": "A fragment of a martyr, aching to be whole again."
+},
+{
+"id": "middleManager",
+"name": "Middle Manager",
+"desc": "The source of the line. Reality buckles around her presence."
+},
+{
+"id": "motherTroll",
+"name": "Mother Troll",
+"desc": "The source of the line. Reality buckles around her presence."
+},
+{
+"id": "mycelialGuardian",
+"name": "Mycelial Guardian",
+"desc": "Glowing with radioactive energy."
+},
+{
+"id": "nuclearTroll",
+"name": "Nuclear Troll",
+"desc": "Glowing with radioactive energy."
+},
+{
+"id": "operatingRoomSurgeon",
+"name": "Surgeon",
+"desc": "Applies {sterilize} for 30 seconds"
+},
+{
+"id": "peasant",
+"name": "Peasant",
+"desc": "Must have lost his job at the factory."
+},
+{
+"id": "planckDragon",
+"name": "Planck Dragon",
+"desc": "Physical damage reduced by your DEF."
+},
+{
+"id": "pontificalDragon",
+"name": "Pontifical Dragon",
+"desc": "Applies {dragonBurn} for 20 seconds"
+},
+{
+"id": "pontificalGiant",
+"name": "Pontifical Giant",
+"desc": ""
+},
+{
+"id": "pontificalGuard",
+"name": "Pontifical Guard",
+"desc": "Unmitigatable: 10% Max HP + 80% Current HP."
+},
+{
+"id": "pontificalMage",
+"name": "Pontifical Mage",
+"desc": "Heavy magic burst with limited charges."
+},
+{
+"id": "pontificalMartyr",
+"name": "Pontifical Martyr",
+"desc": "Applies {burn} for 7 seconds"
+},
+{
+"id": "pontificalPractitioner",
+"name": "Pontifical Practitioner",
+"desc": "Applies {anesthetization} for 1 second"
+},
+{
+"id": "pontificalSeraph",
+"name": "Pontifical Seraph",
+"desc": "Unmitigatable: 8% Max HP + 12% Current HP."
+},
+{
+"id": "seventhGate",
+"name": "Seventh Gate",
+"desc": ""
+},
+{
+"id": "soldierAnt",
+"name": "Soldier Ant",
+"desc": "This particular ant does not seem in the least bit apologetic for trying to eat you.  Fungus or not."
+},
+{
+"id": "steelTroll",
+"name": "Steel Troll",
+"desc": "No rust on this one."
+},
+{
+"id": "stoneColossus",
+"name": "Stone Colossus",
+"desc": "Apparently you're committed to the destruction of art.  I see how it is."
+},
+{
+"id": "stoneGuardian",
+"name": "Stone Guardian",
+"desc": "Honestly, this really just seems like vandalism."
+},
+{
+"id": "stoneStatue",
+"name": "Stone Statue",
+"desc": "Why are you going around smashing statues? They didn't do anything to you."
+},
+{
+"id": "townGuard",
+"name": "Town Guard",
+"desc": "An unstoppable wall of law and punishment."
+},
+{
+"id": "turboSlime",
+"name": "Wraith Slime",
+"desc": "Is that a Wraith or a Slime? Yes."
+},
+{
+"id": "tutorialSlime",
+"name": "Slow Slime",
+"desc": "It's full of goo... and something else?"
+},
+{
+"id": "vanquishedAtrophicPriest",
+"name": "Vanquished Atrophic Priest",
+"desc": "Applies {wither}, a stacking stat-drain over 20 seconds."
+},
+{
+"id": "vanquishedAuthenticPriest",
+"name": "Vanquished Authentic Priest",
+"desc": "Applies {corpsed} for 50 seconds"
+},
+{
+"id": "vanquishedCorruptedPriest",
+"name": "Vanquished Corrupted Priest",
+"desc": ""
+},
+{
+"id": "vanquishedDesertedPriest",
+"name": "Vanquished Deserted Priest",
+"desc": ""
+},
+{
+"id": "vanquishedDrownedPriest",
+"name": "Vanquished Drowned Priest",
+"desc": "Applies {slow} for 20 seconds"
+},
+{
+"id": "vanquishedEmptyPriest",
+"name": "Vanquished Empty Priest",
+"desc": "Applies {dazed} for 20 seconds"
+},
+{
+"id": "vanquishedImmutablePriest",
+"name": "Vanquished Immutable High Priest",
+"desc": "Causes {devoured} for 1 second"
+},
+{
+"id": "vanquishedLiminalPriest",
+"name": "Vanquished Liminal High Priest",
+"desc": "Causes {devoured} for 1 second"
+},
+{
+"id": "waitingRoomSoldier",
+"name": "Echo of a Soldier",
+"desc": "Physical damage reduced by your DEF."
+},
+{
+"id": "waitingRoomWizard",
+"name": "Echo of a Wizard",
+"desc": "Magic damage reduced by your MDEF."
+},
+{
+"id": "bank",
+"name": "Frozen Bank",
+"desc": "It is a bank, frozen in time, and frozen in ice."
+},
+{
+"id": "gull",
+"name": "Gull",
+"desc": "Pesky seagulls, they love to steal"
+},
+{
+"id": "harnessedOne",
+"name": "The Harnessed One",
+"desc": ""
+},
+{
+"id": "iceSlime",
+"name": "Ice Slime",
+"desc": "It jiggles with frost. You can see your breath."
+},
+{
+"id": "mountainGoat",
+"name": "Mountain Goat",
+"desc": "A sure-footed goat with razor-sharp horns, if it connects, you’ll be bleeding."
+},
+{
+"id": "mountainTroll",
+"name": "Mountain Troll",
+"desc": "A hulking troll that regenerates each round."
+},
+{
+"id": "sandworm",
+"name": "Sandworm",
+"desc": "You should have walked without rhythm."
+},
+{
+"id": "splinteredSteed",
+"name": "Splintered Steed",
+"desc": "Causes {fear} for 10 seconds"
+},
+{
+"id": "slimeHoard",
+"name": "Hoard Slime",
+"desc": ""
+},
+{
+"id": "wolfPack",
+"name": "Wolf Pack",
+"desc": ""
+},
+{
+"id": "wraithHoard",
+"name": "Hoard Wraith",
+"desc": "Apparently there is always a bigger fish.  Hopefully you're an expert in dealing with fish-related problems."
+},
+{
+"id": "biggerFungalFishEnemy",
+"name": "Bigger Fungal Fish",
+"desc": "Apparently there is always a bigger fish.  Hopefully you're an expert in dealing with fish-related problems."
+},
+{
+"id": "combinedHarvester",
+"name": "The Combined Harvester",
+"desc": "It seems to be gathering the hay. It seems like if you were a farmer, you might have something to say about that."
+},
+{
+"id": "cordycepsAnt",
+"name": "Cordyceps Ant",
+"desc": "You can't speak ant.  But if you could, this ant would be apologizing for trying to eat you.  It has only lost control of its body, now it only has possession of its soul."
+},
+{
+"id": "cordycepsPossum",
+"name": "Cordyceps Possum",
+"desc": "This possum appreciates the power that it has been gifted.  It would be trying to eat you regardless of the fungal infection."
+},
+{
+"id": "cornstalker",
+"name": "The Cornstalker",
+"desc": "Applies {toxic} for 5 seconds"
+},
+{
+"id": "corpseFly",
+"name": "Corpse Fly",
+"desc": "They don't seek corpses, they create them."
+},
+{
+"id": "eastFlyNest",
+"name": "East Fly Nest",
+"desc": "A buzzing mound of wings and rot, quivering with dormant hunger."
+},
+{
+"id": "flannelMan",
+"name": "The Flannel Man",
+"desc": "Applies {fear} for 5 seconds"
+},
+{
+"id": "fungalFishEnemy",
+"name": "Big Fungal Fish",
+"desc": "Some of the fish in these waters are really big aren't they?"
+},
+{
+"id": "generalWoundwort",
+"name": "Hazel",
+"desc": "A seemingly innocuous haybale."
+},
+{
+"id": "haybale",
+"name": "Haybale",
+"desc": "A seemingly innocuous haybale."
+},
+{
+"id": "hogweedMatron",
+"name": "Hogweed Matron",
+"desc": "Applies {toxic} for 6 seconds"
+},
+{
+"id": "northFlyNest",
+"name": "North Fly Nest",
+"desc": "The flies drift lazily above a heap of forgotten flesh."
+},
+{
+"id": "pebbles",
+"name": "Pebbles",
+"desc": "Some of these pebbles seem to be moving on their own..."
+},
+{
+"id": "rabbit",
+"name": "Rabbit",
+"desc": "A cute rabbit. Wait, why is it biting you?"
+},
+{
+"id": "weedHog",
+"name": "Weed Hog",
+"desc": "Either the weeds have come to life or you're hallucinating."
+},
+{
+"id": "westFlyNest",
+"name": "West Fly Nest",
+"desc": "A trembling cocoon of carrion and larvae, strangely still."
+},
+{
+"id": "abyssalMagus",
+"name": "Abyssal Magus",
+"desc": "A scholar who learned to breathe salt and speak to pressure."
+},
+{
+"id": "deepSorcerer",
+"name": "Deep Sorcerer",
+"desc": "Applies {slow} for 10s"
+},
+{
+"id": "eastTentacle",
+"name": "Eastern Tentacle",
+"desc": "It carves ripples through the current, striking with unnerving precision."
+},
+{
+"id": "northEastTentacle",
+"name": "Northeastern Tentacle",
+"desc": "It coils in the eddies, striking faster than the eye can follow."
+},
+{
+"id": "northTentacle",
+"name": "Northern Tentacle",
+"desc": "One limb of a vast river-dwelling horror. It thrashes with crushing strength."
+},
+{
+"id": "northWestTentacle",
+"name": "Northwestern Tentacle",
+"desc": "A heavy limb that batters anything daring the shallows."
+},
+{
+"id": "piranha",
+"name": "School of Piranha",
+"desc": "A ravenous school of piranha that shreds flesh and metal alike. Their frenzy never ends."
+},
+{
+"id": "southEastTentacle",
+"name": "Southeastern Tentacle",
+"desc": "It darts from dark water, all speed and impact."
+},
+{
+"id": "southTentacle",
+"name": "Southern Tentacle",
+"desc": "A slick, sinewy limb sweeping up from the depths to drag you under."
+},
+{
+"id": "southWestTentacle",
+"name": "Southwestern Tentacle",
+"desc": "A dragging sweep that churns silt and bones alike."
+},
+{
+"id": "westTentacle",
+"name": "Western Tentacle",
+"desc": "Knotted muscle beneath slick skin, simple, brutal, inevitable."
+},
+{
+"id": "archWizard",
+"name": "Arch Wizard",
+"desc": "You realize now the other wizards were simply golems.  This one seems like maybe he's a golem too, but a different kind?  An Officer?"
+},
+{
+"id": "bullRhino",
+"name": "The Bull on the Line",
+"desc": "Is that rhino some sort of police officer for railways?  You better hope you don't have any contraband chemicals on you."
+},
+{
+"id": "general",
+"name": "Veteran General",
+"desc": "You realize now the other soldiers were simply golems.  This one seems real.  His sword is massive."
+},
+{
+"id": "mother",
+"name": "Mother",
+"desc": "She doesn't seem to need to speak, but you can hear her voice in your mind."
+},
+{
+"id": "nomad",
+"name": "Nomad",
+"desc": "She doesn't seem to want to talk to you."
+},
+{
+"id": "railRhino",
+"name": "Rail Rhino",
+"desc": "Does he work on railways?"
+},
+{
+"id": "soldier",
+"name": "Veteran Soldier",
+"desc": "Did he retain his shape?  The way you did, why doesn't he want to talk to you?  Why does it have to be this way?"
+},
+{
+"id": "trashGull",
+"name": "Trash Gull",
+"desc": "What an angry bird.  It seems like it's more interested in eating your most precious memories than your flesh."
+},
+{
+"id": "voidAcolyte",
+"name": "Void Acolyte",
+"desc": "You didn't realize any of the priests still had followers."
+},
+{
+"id": "wizard",
+"name": "Veteran Wizard",
+"desc": "What's going on with these things?  Why do they walk in circles?  Why do they attack you on sight?"
+},
+{
+"id": "assassinLurker_6_2",
+"name": "The Eternal Rest",
+"desc": ""
+},
+{
+"id": "assassinLurker_6_3",
+"name": "The Eternal Rest",
+"desc": ""
+},
+{
+"id": "assassinShadow",
+"name": "Death's Shadow",
+"desc": ""
+},
+{
+"id": "berserkerLurker_0_4",
+"name": "The Howling",
+"desc": ""
+},
+{
+"id": "berserkerLurker_1_4",
+"name": "The Howling",
+"desc": ""
+},
+{
+"id": "berserkerLurker_2_4",
+"name": "The Howling",
+"desc": ""
+},
+{
+"id": "berserkerShadow",
+"name": "Shadow of Rage",
+"desc": ""
+},
+{
+"id": "chemicalShadow",
+"name": "Chemical Shadow",
+"desc": "Applies {wither} for 5s, reducing all stats each second."
+},
+{
+"id": "hypocriticalShadow",
+"name": "Hypocritical Shadow",
+"desc": "A relentless holy fire, reduced only by MDEF."
+},
+{
+"id": "knightsShadow",
+"name": "Pompous Squire",
+"desc": ""
+},
+{
+"id": "paladinLurker_6_0",
+"name": "The Fallen Beacon",
+"desc": ""
+},
+{
+"id": "paladinLurker_6_1",
+"name": "The Fallen Beacon",
+"desc": ""
+},
+{
+"id": "paladinShadow",
+"name": "Light's Shadow",
+"desc": ""
+},
+{
+"id": "shadyShadow",
+"name": "Shady Shadow",
+"desc": "Applies {burn} for 1 second."
+},
+{
+"id": "stillnessShadow",
+"name": "Stillness Shadow",
+"desc": "Applies {fear} for 4 seconds."
+},
+{
+"id": "wanderingShadow",
+"name": "Wandering Shadow",
+"desc": "Applies {dazed} for 5s."
+},
+{
+"id": "wizardLurker_3_4",
+"name": "The Unfinished Spell",
+"desc": ""
+},
+{
+"id": "wizardLurker_4_4",
+"name": "The Unfinished Spell",
+"desc": ""
+},
+{
+"id": "wizardLurker_5_4",
+"name": "The Unfinished Spell",
+"desc": ""
+},
+{
+"id": "wizardLurker_6_4",
+"name": "The Unfinished Spell",
+"desc": ""
+},
+{
+"id": "wizardShadow",
+"name": "Arcane Shadow",
+"desc": ""
+},
+{
+"id": "realBarnOwl",
+"name": "Real Barn Owl",
+"desc": ""
+},
+{
+"id": "realBear",
+"name": "Real Bear",
+"desc": ""
+},
+{
+"id": "realBees",
+"name": "Real Bees",
+"desc": "Applies {corpsed} for 50 seconds"
+},
+{
+"id": "realElephant",
+"name": "Real Elephant",
+"desc": ""
+},
+{
+"id": "realElephantCalf",
+"name": "Real Elephant Calf",
+"desc": ""
+},
+{
+"id": "realGreatOwl",
+"name": "Real Great Owl",
+"desc": ""
+},
+{
+"id": "realGrizzly",
+"name": "Real Grizzly",
+"desc": ""
+},
+{
+"id": "realHoneyBadger",
+"name": "Real Honey Badger",
+"desc": ""
+},
+{
+"id": "realHorse",
+"name": "Real Horse",
+"desc": ""
+},
+{
+"id": "realHound",
+"name": "Real Hound",
+"desc": "Applies {rabies}, causing a chance to strike yourself."
+},
+{
+"id": "realPony",
+"name": "Real Pony",
+"desc": ""
+},
+{
+"id": "realRabbit",
+"name": "Real Rabbit",
+"desc": ""
+},
+{
+"id": "realRaccoon",
+"name": "Real Raccoon",
+"desc": "Applies {rabies} for 12 seconds"
+},
+{
+"id": "realRat",
+"name": "Real Rat",
+"desc": "Applies {wither} for 12 seconds"
+},
+{
+"id": "realRaven",
+"name": "Real Raven",
+"desc": "Applies {wither} for 50 seconds"
+},
+{
+"id": "realSnake",
+"name": "Real Snake",
+"desc": "Applies {venom} for 1 second"
+},
+{
+"id": "realSpider",
+"name": "Real Spider",
+"desc": "Applies {corpsed} for 50 seconds"
+},
+{
+"id": "realViper",
+"name": "Real Viper",
+"desc": "Hopefully you are an expert in poisons and perhaps antipoison?  This viper is definitely real, and very dangerous."
+},
+{
+"id": "realWeasel",
+"name": "Real Weasel",
+"desc": ""
+},
+{
+"id": "realWolf",
+"name": "Real Wolf",
+"desc": "You know, it doesn't seem much bigger than wolves you've fought before.  But something about it feels... different."
+},
+{
+"id": "accountingBird",
+"name": "The Accounting Bird",
+"desc": ""
+},
+{
+"id": "acornMan",
+"name": "The Man with Acorns in His Hat",
+"desc": ""
+},
+{
+"id": "aggressiveHiker",
+"name": "Inconsiderate Hiker",
+"desc": ""
+},
+{
+"id": "aggressiveHikerLurker",
+"name": "Hiking Club",
+"desc": ""
+},
+{
+"id": "aggressiveSquirrel",
+"name": "Aggressive Squirrel",
+"desc": "Chitterchatterchitter."
+},
+{
+"id": "airboatDriver",
+"name": "Airboat Driver",
+"desc": ""
+},
+{
+"id": "airboatDriverLurker",
+"name": "Bayou Reality Crew",
+"desc": ""
+},
+{
+"id": "alligator",
+"name": "Alligator",
+"desc": ""
+},
+{
+"id": "apprenticeWitch",
+"name": "Apprentice Witch",
+"desc": "Applies {deathCurse} for 5 seconds.  You should probably leave her alone."
+},
+{
+"id": "bareOwl",
+"name": "Bare Owl",
+"desc": ""
+},
+{
+"id": "bountyHunter",
+"name": "Bounty Hunter",
+"desc": "Causes {devoured} for 15 seconds"
+},
+{
+"id": "bountyHunterLurker",
+"name": "Strike Team",
+"desc": "Causes {devoured} for 15 seconds"
+},
+{
+"id": "cougar",
+"name": "Cougar",
+"desc": ""
+},
+{
+"id": "crocoGator",
+"name": "Croco Gator",
+"desc": ""
+},
+{
+"id": "cruelMagi",
+"name": "Cruel Magi",
+"desc": "Causes {burn} for 60 seconds"
+},
+{
+"id": "cruelMagiLurker",
+"name": "Cruelty Embodied",
+"desc": "Causes {burn} for 60 seconds"
+},
+{
+"id": "deer",
+"name": "Deer",
+"desc": "A wary deer watches you cautiously.  Wait, no it's charging!"
+},
+{
+"id": "drownedPatriarch",
+"name": "The Drowned Patriarch",
+"desc": ""
+},
+{
+"id": "egret",
+"name": "Egret",
+"desc": "A white blur with a needle beak. It watches you like you owe it something."
+},
+{
+"id": "fisherman",
+"name": "Fisherman",
+"desc": "Let him think that I am more man than I am and I will be so."
+},
+{
+"id": "greenwoodWarden",
+"name": "The Greenwood Warden",
+"desc": ""
+},
+{
+"id": "hemorrhageHorse",
+"name": "Hemorrhage Horse",
+"desc": "Applies {hemorrhage} for 10 seconds"
+},
+{
+"id": "hitman",
+"name": "Hitman",
+"desc": "Causes {devoured} for 15 seconds"
+},
+{
+"id": "hitManLurker",
+"name": "Cleanup Crew",
+"desc": "Causes {devoured} for 15 seconds"
+},
+{
+"id": "inquisitorWitchHunterLurker",
+"name": "Grand Inquisitor",
+"desc": "Causes {isolated} for 20 seconds"
+},
+{
+"id": "loungeLizard",
+"name": "Lounge Lizard",
+"desc": ""
+},
+{
+"id": "lumberjack",
+"name": "Lumberjack",
+"desc": "He's a lumberjack, and he's okay.  He sleeps all night and he works all day."
+},
+{
+"id": "mercifulMagi",
+"name": "Merciful Magi",
+"desc": "A cleansing heat is applied too generously. Causes {burn} for 60 seconds"
+},
+{
+"id": "mercifulMagiLurker",
+"name": "Mercy Embodied",
+"desc": "A cleansing heat is applied too generously. Causes {burn} for 60 seconds"
+},
+{
+"id": "mireElder",
+"name": "Elder of the Many Mire",
+"desc": "Applies {venom} for 4 seconds"
+},
+{
+"id": "mountainDevout",
+"name": "Mountain Devout",
+"desc": "Seems to be devoted to punching you in the face."
+},
+{
+"id": "mountainDevoutLurker",
+"name": "Master of Monastery",
+"desc": ""
+},
+{
+"id": "mutantFrog",
+"name": "Mire-Swollen Mutant Frog",
+"desc": "Applies {venom} for 15 seconds"
+},
+{
+"id": "mutantFrogLurker",
+"name": "Chemical Toad",
+"desc": "Applies {venom} for 40 seconds"
+},
+{
+"id": "owlBear",
+"name": "Owl Bear",
+"desc": "There is some really strange stuff coming out of the holes ripped in the fabric of reality.  Oh well."
+},
+{
+"id": "perditionPony",
+"name": "Perdition Pony",
+"desc": "Applies {perdition} for 6 seconds"
+},
+{
+"id": "professionalAssassin",
+"name": "Professional Assassin",
+"desc": "Causes {isolated} for 15 seconds"
+},
+{
+"id": "professionalAssassinLurker",
+"name": "Black Ledger",
+"desc": "Causes {isolated} for 15 seconds"
+},
+{
+"id": "professionalWitchHunter",
+"name": "Professional Witch Hunter",
+"desc": "Causes {isolated} for 15 seconds"
+},
+{
+"id": "professionalWitchHunterLurker",
+"name": "Inquisition",
+"desc": "Causes {isolated} for 15 seconds"
+},
+{
+"id": "regrowthBriar",
+"name": "Living Weeds",
+"desc": ""
+},
+{
+"id": "regrowthButtercupLurker",
+"name": "Buttercup Briar",
+"desc": ""
+},
+{
+"id": "regrowthMagnoliaLurker",
+"name": "Magnolia Briar",
+"desc": ""
+},
+{
+"id": "regrowthNightshadeLurker",
+"name": "Nightshade Briar",
+"desc": ""
+},
+{
+"id": "regrowthPoppyLurker",
+"name": "Poppy Briar",
+"desc": ""
+},
+{
+"id": "skyHarpy",
+"name": "Sky Harpy",
+"desc": "Causes {devoured} for 15 seconds"
+},
+{
+"id": "skyHarpyLurker",
+"name": "Harpy Queen",
+"desc": "Causes {devoured} for 1 seconds"
+},
+{
+"id": "snappingTurtle",
+"name": "Snapping Turtle",
+"desc": ""
+},
+{
+"id": "sniperLurker",
+"name": "Sniper",
+"desc": "Causes {devoured} for 1 seconds"
+},
+{
+"id": "swampEntSage",
+"name": "Mirebound Venom-Sage",
+"desc": "Applies {venom} for 2 seconds"
+},
+{
+"id": "swampShadow",
+"name": "Swamp Shade",
+"desc": "Applies {venom} for 15 seconds"
+},
+{
+"id": "swampShadowLurker",
+"name": "Heart Swamp Shadow",
+"desc": "Applies {venom} for 40 seconds"
+},
+{
+"id": "traineeWitchHunter",
+"name": "Trainee Witch Hunter",
+"desc": "Applies {burn} for 100 seconds"
+},
+{
+"id": "witchLurker",
+"name": "Granny",
+"desc": "Applies {deathCurse} for 3 seconds."
+},
+{
+"id": "immutablePriest",
+"name": "Immutable High Priest",
+"desc": ""
+},
+{
+"id": "liminalPriest",
+"name": "Liminal High Priest",
+"desc": ""
+},
+{
+"id": "plagueSpiderHoard",
+"name": "Plague Spider Hoard",
+"desc": "Applies {hoardRot} for 5 seconds"
+},
+{
+"id": "silverCityBoss",
+"name": "The Silver City Kingpin",
+"desc": "Primary spell attack (reduced by MDEF)."
+},
+{
+"id": "silverCityBrute",
+"name": "Silver City Brute",
+"desc": ""
+},
+{
+"id": "silverCityEnforcer",
+"name": "Silver City Enforcer",
+"desc": ""
+},
+{
+"id": "silverCityThug",
+"name": "Silver City Thug",
+"desc": "He's not waiting anymore."
+},
+{
+"id": "actingSoldier",
+"name": "Acting Soldier",
+"desc": "He's not waiting anymore."
+},
+{
+"id": "actingSoldierLurker",
+"name": "Acting General",
+"desc": "He seems to have decided."
+},
+{
+"id": "antiAnt",
+"name": "AntiAnt",
+"desc": ""
+},
+{
+"id": "antiAntLurker",
+"name": "The Anti Ant Queen",
+"desc": ""
+},
+{
+"id": "badDream",
+"name": "Bad Dream",
+"desc": "Magic damage reduced by MDEF"
+},
+{
+"id": "badDreamLurker",
+"name": "Nightmare",
+"desc": "Magic damage reduced by MDEF"
+},
+{
+"id": "clericalError",
+"name": "Clerical Error",
+"desc": "Magic damage reduced by MDEF"
+},
+{
+"id": "clericalErrorLurker",
+"name": "The Filing Cabinet",
+"desc": "Magic damage reduced by MDEF"
+},
+{
+"id": "disenfranchisement",
+"name": "Disenfranchisement",
+"desc": ""
+},
+{
+"id": "disenfranchisementLurker",
+"name": "The Inert Majority",
+"desc": ""
+},
+{
+"id": "northShadowLurker",
+"name": "The Choir of Harmony",
+"desc": "A crushing physical strike."
+},
+{
+"id": "nullShadow",
+"name": "Null Shadow",
+"desc": "Magic damage reduced by MDEF"
+},
+{
+"id": "nullShadowLurker",
+"name": "Shadow Nothingness",
+"desc": "Magic damage reduced by MDEF"
+},
+{
+"id": "rotMind",
+"name": "Rot Mind",
+"desc": "Magic damage reduced by MDEF"
+},
+{
+"id": "rotMindLurker",
+"name": "Rot Mind, Fruiting Body",
+"desc": "Magic damage reduced by MDEF"
+},
+{
+"id": "southShadowLurker",
+"name": "The Choir of Discord",
+"desc": "A crushing physical strike."
+},
+{
+"id": "twistedWraith",
+"name": "Twisted Wraith",
+"desc": "The event did not go well. But he kept going. He still refused to give. There is no place for you here. You shouldn’t be here."
+},
+{
+"id": "twistedWraithLurker",
+"name": "Twisted Phantom",
+"desc": ""
+},
+{
+"id": "unWolf",
+"name": "UnWolf",
+"desc": ""
+},
+{
+"id": "unWolfLurker",
+"name": "UnWolf Pack Leader",
+"desc": ""
+}
+],
+"items": [
+{
+"id": "acousticInstrument",
+"name": "Acoustic Guitar",
+"desc": "Some college kids think they can change the world with this thing.  It makes an awful racket."
+},
+{
+"id": "ampouleOfVows",
+"name": "Ampoule of Vows",
+"desc": "A sealed ampoule etched with a vow on one side and a formula on the other. It begs your followers to lay down their lives for you. On critical hits, it shatters in your veins and forces your body to persist."
+},
+{
+"id": "anglerCharm",
+"name": "Lure of the Depths",
+"desc": "Very sturdy cap, made of Chitin."
+},
+{
+"id": "antCap",
+"name": "Ant Cap",
+"desc": "Very sturdy cap, made of Chitin."
+},
+{
+"id": "antPants",
+"name": "Ant Pants",
+"desc": "Very sturdy pants, made of Chitin."
+},
+{
+"id": "antStrap",
+"name": "Ant Strap",
+"desc": "Very sturdy belt, made of Chitin."
+},
+{
+"id": "antWrap",
+"name": "Ant Wrap",
+"desc": "Very sturdy shawl, made of Chitin."
+},
+{
+"id": "antbladeWanderer",
+"name": "Antblade",
+"desc": "A broad shard of fused carapace, edge set with serrated mandibles."
+},
+{
+"id": "assassinRegaliaCoat",
+"name": "Assassin Regalia Coat",
+"desc": "You could be hiding anything under a coat like that."
+},
+{
+"id": "assassinRegaliaHood",
+"name": "Assassin Regalia Hood",
+"desc": "A hood that hides your face and your intentions."
+},
+{
+"id": "assassinRegaliaMainGauche",
+"name": "Assassin Regalia Main Gauche",
+"desc": "Because you can't stab people with a shield."
+},
+{
+"id": "assassinRegaliaRing",
+"name": "Assassin Regalia Ring",
+"desc": "A simple band that always feels a size too tight, like a guilty conscience."
+},
+{
+"id": "assassinRegaliaTrousers",
+"name": "Assassin Regalia Trousers",
+"desc": "There are no pockets to interfere with your seams."
+},
+{
+"id": "assassinRegaliaSpiderMainGauche",
+"name": "Spider Venom Main Gauche",
+"desc": "This dagger is imbued with venom, and yet the effect is that you drink your opponent's life."
+},
+{
+"id": "bagOfPowder",
+"name": "Bag of Mysterious Powder",
+"desc": "Be unapologetically yourself, no matter who that might happen to be.  Your Job cannot change."
+},
+{
+"id": "base",
+"name": "Base",
+"desc": "Be unapologetically yourself, no matter who that might happen to be.  Your Job cannot change."
+},
+{
+"id": "berserkerBadgerAxe",
+"name": "Badger Axe",
+"desc": "So, the Honey Badger, is still alive?  And you strapped it to a stick to make... what you're calling an axe?"
+},
+{
+"id": "bigSword",
+"name": "Sword of a Hundred Slayings",
+"desc": "Indeed, it is a heap of raw iron.  Perhaps too big to be called a sword."
+},
+{
+"id": "blackHoleSun",
+"name": "Black Hole Sun",
+"desc": "A shadowy hood that conceals the wearer's identity."
+},
+{
+"id": "blackHoodThief",
+"name": "Black Hood",
+"desc": "A shadowy hood that conceals the wearer's identity."
+},
+{
+"id": "bookmark",
+"name": "Bookmark",
+"desc": "An old-school portable stereo system. It plays loud music that nobody asked for."
+},
+{
+"id": "boombox",
+"name": "Boombox",
+"desc": "An old-school portable stereo system. It plays loud music that nobody asked for."
+},
+{
+"id": "borrowedLungs",
+"name": "Borrowed Lungs",
+"desc": "A living mask stitched from a healthy set of lungs. It flexes faintly as you breathe. The right kind of person could probably breathe and even build things underwater with these."
+},
+{
+"id": "burner",
+"name": "Burner",
+"desc": "It might not fire, but you can still pistol whip with it."
+},
+{
+"id": "burningBook",
+"name": "Burning Book",
+"desc": "Whether you want to burn books, or burn your enemies with fiery spells, this tome has got you covered.  This book sets you on fire, and yet your enemies are the ones who burn."
+},
+{
+"id": "camelPack",
+"name": "Camel Pack",
+"desc": ""
+},
+{
+"id": "cameraRig",
+"name": "Camera Rig",
+"desc": "Incredibly soft. Painfully expensive."
+},
+{
+"id": "cashmereScarf",
+"name": "Cashmere Scarf",
+"desc": "Incredibly soft. Painfully expensive."
+},
+{
+"id": "catalystPestle",
+"name": "Catalyst Pestle",
+"desc": "A tool that turns intent into mixture."
+},
+{
+"id": "chainBelt",
+"name": "Chain Belt",
+"desc": "This is a chain.  You can wear it around your waist, and attach two large dogs to the ends.  You can wear it like that to a funeral."
+},
+{
+"id": "chefApron",
+"name": "Chef's Apron",
+"desc": "Messy apron, clean sleeves.  That is the mark of a Chef! +20 Cooking Bonus."
+},
+{
+"id": "chefHat",
+"name": "Chef's Hat",
+"desc": "A crisp white hat that says 'I know what I'm doing.' +10 Cooking Bonus."
+},
+{
+"id": "chemicalPatch",
+"name": "Chemical Patch",
+"desc": "This is a large chemical patch.  You wear it glued to your skin.  Doubles your STR."
+},
+{
+"id": "chemistRegaliaCatalyst",
+"name": "Chemist Regalia Bag",
+"desc": "A huge sack of who knows what."
+},
+{
+"id": "chemistRegaliaCoat",
+"name": "Chemist Regalia Coat",
+"desc": "How these coats stay so white is a mystery."
+},
+{
+"id": "chemistRegaliaGoggles",
+"name": "Chemist Regalia Goggles",
+"desc": "Because safe fun, is the most fun fun."
+},
+{
+"id": "chemistRegaliaTrousers",
+"name": "Chemist Regalia Trousers",
+"desc": "Approved for use in laboratories and workshops alike."
+},
+{
+"id": "chemistRegaliaVialBand",
+"name": "Chemist Regalia Vial-Band",
+"desc": "A belt lined with tiny vials that clink ominously with each step."
+},
+{
+"id": "fangNecklace",
+"name": "Fang Necklace",
+"desc": "This doesn't look very scientific at all, but somehow you make it work with the outfit. 15% chance to afflict the enemy with venom each combat turn."
+},
+{
+"id": "chitinBulwarkPaladin",
+"name": "Chitin Bulwark",
+"desc": "A door-sized slab of lacquered carapace. Excellent at blocking attacks, views, and nuanced discussion.  It is large enough to fit two, but it never will."
+},
+{
+"id": "chitinCrownPaladin",
+"name": "Ant Skull",
+"desc": "I'd hate for anything to ruffle your pretty hair.   And we both know ants don't actually have skulls, but as a Paladin, you say what you want anyway."
+},
+{
+"id": "chitinCuirassKnight",
+"name": "Chitin Cuirass",
+"desc": "The atelier called it a “masterwork,” which is Spore code for “we saw you coming.”"
+},
+{
+"id": "chitinCuirassPaladin",
+"name": "Sprouting Carapace",
+"desc": "No one else would be able to wear this without becoming infected by the cordyceps fungus growing on it. But as a Paladin, your righteous indignation has already made you insane.  So it works out."
+},
+{
+"id": "chitinGreathelmKnight",
+"name": "Chitin Greathelm",
+"desc": "The merchant insisted it was an “heirloom-grade” helm and doubled the price when they saw your crest."
+},
+{
+"id": "chitinGreavesKnight",
+"name": "Chitin Greaves",
+"desc": "The seller claimed they were “Knight-exclusive” and raised the price every time you nodded."
+},
+{
+"id": "chitinKiteShieldKnight",
+"name": "Chitin Kite Shield",
+"desc": "The artisan swore it took “three whole colonies” to make and charged accordingly."
+},
+{
+"id": "chitinMask",
+"name": "Chitin Mask",
+"desc": "A mask made from the chitinous shell of a giant ant. It pulses with a faint, toxic energy."
+},
+{
+"id": "chitinSignetKnight",
+"name": "Chitin Signet",
+"desc": "The artist named it a “noble’s indulgence” right before tripling the asking price."
+},
+{
+"id": "chitinTorchWitchHunter",
+"name": "Chitin Fungal Torch",
+"desc": "You can see the light of your own hypocrisy."
+},
+{
+"id": "chitinWrapsMonk",
+"name": "Chitin Wraps",
+"desc": "Layered ant-silk and carapace plates that harden on impact."
+},
+{
+"id": "conductorsCup",
+"name": "Conductor's Cup",
+"desc": "A legal document that authorizes you to seize items from your foes. With this warrant, you can claim a portion of your enemy's belongings upon landing a critical hit, providing you deal at least 5% of their max HP in damage."
+},
+{
+"id": "confiscationWarrant",
+"name": "Confiscation Warrant",
+"desc": "A legal document that authorizes you to seize items from your foes. With this warrant, you can claim a portion of your enemy's belongings upon landing a critical hit, providing you deal at least 5% of their max HP in damage."
+},
+{
+"id": "constructionApron",
+"name": "Construction Apron",
+"desc": "A small, well-worn apron used by expert builders.  Doubles build speed when worn."
+},
+{
+"id": "crackedFlask",
+"name": "Cracked Flask",
+"desc": "A flask containing a volatile, magical liquid. It spills flames that damage enemies over time."
+},
+{
+"id": "crown",
+"name": "Crown",
+"desc": "Heavy is the head that wears the crown, and heavier still the one who must defend it."
+},
+{
+"id": "cutpursePurseThief",
+"name": "Cutpurse's Purse",
+"desc": "A small, well-worn purse used by expert thieves."
+},
+{
+"id": "dagger",
+"name": "Dagger",
+"desc": "A lightweight blade."
+},
+{
+"id": "deathPhotograph",
+"name": "Death Photograph",
+"desc": "DEF increases by 10 for every 10% HP missing."
+},
+{
+"id": "deathRootArmor",
+"name": "Death Root Armor",
+"desc": "DEF increases by 10 for every 10% HP missing."
+},
+{
+"id": "deathWarrant",
+"name": "Death Warrant",
+"desc": "A narrow white blade grown from the flesh of a Destroying Angel. Its edge carries no rust and sheds no blood of its own. When pressed into the earth, pale threads spread beneath the soil and remember the shape of the hand holding it."
+},
+{
+"id": "deathcapLancet",
+"name": "Deathcap Lancet",
+"desc": "A narrow white blade grown from the flesh of a Destroying Angel. Its edge carries no rust and sheds no blood of its own. When pressed into the earth, pale threads spread beneath the soil and remember the shape of the hand holding it."
+},
+{
+"id": "dirtyLeatherJacket",
+"name": "Dirty Leather Jacket",
+"desc": "It smells like cheap cigarettes and stale beer.  At least when you get attacked you can burn them with your cigarettes, and poison them with your beer.  If you counterattack."
+},
+{
+"id": "dirtySneakers",
+"name": "Dirty Sneakers",
+"desc": "All the other kids with the pumped up kicks, you better run, better run..."
+},
+{
+"id": "dirtyWorkGlove",
+"name": "Dirty Work Glove",
+"desc": "A glove crusted with rot and blood."
+},
+{
+"id": "dustBox",
+"name": "Dust Box",
+"desc": "A tiny box of dust."
+},
+{
+"id": "dustShield",
+"name": "Dust Shield",
+"desc": "A shield made of Dust."
+},
+{
+"id": "dwarfGreaves",
+"name": "Monster Greaves",
+"desc": "This should help stack carcasses higher when you're trying to make a pile."
+},
+{
+"id": "dwarfHelmet",
+"name": "Monster Helmet",
+"desc": "This should help stack carcasses higher when you're trying to make a pile."
+},
+{
+"id": "dwarfPlatemail",
+"name": "Monster Platemail",
+"desc": "This should help stack carcasses higher when you're trying to make a pile."
+},
+{
+"id": "earPlugs",
+"name": "Ear Plugs",
+"desc": "A grisly trophy of river limbs, woven into a charm of dreadful power."
+},
+{
+"id": "eightArms",
+"name": "Eight Arms",
+"desc": "A grisly trophy of river limbs, woven into a charm of dreadful power."
+},
+{
+"id": "eightHundredArms",
+"name": "Eight Hundred Arms",
+"desc": "A reminder of the Depth of the River."
+},
+{
+"id": "eightyArms",
+"name": "Eighty Arms",
+"desc": "She said that it washed up from the river.  Hopefully nothing is coming to claim it soon."
+},
+{
+"id": "eyepatch",
+"name": "Eyepatch",
+"desc": "You're used to turning a blind eye to things. This eyepatch helps you focus your vision and sharpen your reflexes."
+},
+{
+"id": "fieldWardCloak",
+"name": "Field Ward Cloak",
+"desc": "A cloak woven from cursed burlap and corn husk."
+},
+{
+"id": "flexibleScythe",
+"name": "Flexible Scythe",
+"desc": "For those with flexible morals."
+},
+{
+"id": "flowerCrown",
+"name": "Flower Crown",
+"desc": "A delicate wreath of living blooms that turns hostile magic aside.  You always dodge magic attacks while wearing this, unless the attacker is accurate."
+},
+{
+"id": "fluteInstrument",
+"name": "Flute",
+"desc": "Do you know why they call it a woodwind.  Because it's wooden and it makes wind."
+},
+{
+"id": "furHat",
+"name": "Fur Hat",
+"desc": "A brutal relic that turns a single target into a statistic."
+},
+{
+"id": "fusionCannon",
+"name": "Fusion Cannon",
+"desc": "A brutal relic that turns a single target into a statistic."
+},
+{
+"id": "ghillieSuit",
+"name": "Ghillie Suit",
+"desc": "A dense camouflage wrap that blends perfectly into the surroundings. You always dodge physical attacks while wearing this, unless the attacker is accurate."
+},
+{
+"id": "ghostHood",
+"name": "Ghost Hood",
+"desc": "What's the point in a transparent hood?  It definitely won't help you hide your sins."
+},
+{
+"id": "ghostPants",
+"name": "Ghost Pants",
+"desc": "The Stranger said to wear these and remember who you belong to.  At least they're comfortable."
+},
+{
+"id": "ghostShirt",
+"name": "Ghost Shirt",
+"desc": "The Stranger said he wanted to see you in this.  At least it's comfortable."
+},
+{
+"id": "goggles",
+"name": "Goggles",
+"desc": "An incredibly ostentatious and gaudy testament to having more money than sense.  Why would a ski shop even sell this?"
+},
+{
+"id": "goldSword",
+"name": "Gold Sword",
+"desc": "An incredibly ostentatious and gaudy testament to having more money than sense.  Why would a ski shop even sell this?"
+},
+{
+"id": "goldWatch",
+"name": "Gold Watch",
+"desc": ""
+},
+{
+"id": "grovewalkerBeanie",
+"name": "Reclaimed Wool Beanie",
+"desc": ""
+},
+{
+"id": "grovewalkerCharm",
+"name": "Puka Shell Necklace",
+"desc": ""
+},
+{
+"id": "grovewalkerPoncho",
+"name": "Hemp Hoodie",
+"desc": ""
+},
+{
+"id": "grovewalkerSandals",
+"name": "Ridiculously Expensive Skater Shoes",
+"desc": ""
+},
+{
+"id": "grovewalkerTote",
+"name": "Droopy Backpack",
+"desc": "Unreal Enemies in the West are Half as Strong.  Or perhaps less Strong than that."
+},
+{
+"id": "halfTruth",
+"name": "Half-Truth",
+"desc": "Unreal Enemies in the West are Half as Strong.  Or perhaps less Strong than that."
+},
+{
+"id": "handWraps",
+"name": "Hand Wraps",
+"desc": "Simple wraps that let you strike fast."
+},
+{
+"id": "harmonica",
+"name": "Harmonica",
+"desc": "Come writers and critics who prophesize with your pen."
+},
+{
+"id": "harpoon",
+"name": "Harpoon",
+"desc": "How have you been fishing?  With your bare hands? That's pretty hardcore, like a bear or something. You should probably use tools though, like something that walks on two legs.  Grants 10 loot rolls when fishing."
+},
+{
+"id": "harpyAxe",
+"name": "Harpy Axe",
+"desc": "So, the Harpy Queen, is still alive?  And you strapped her to a stick to make... you know I can't with you."
+},
+{
+"id": "hayShirt",
+"name": "Hay Shirt",
+"desc": "A shirt woven from hay. This shirt feels awful on your skin.  Just horrible. But it provides excellent camouflage, strangely enough."
+},
+{
+"id": "helloMyNameIs",
+"name": "Hello My Name Is",
+"desc": ""
+},
+{
+"id": "hemorrhageAmulet",
+"name": "Hemorrhage Amulet",
+"desc": "A last resort, strapped where nobody looks."
+},
+{
+"id": "holdout",
+"name": "Holdout",
+"desc": "A last resort, strapped where nobody looks."
+},
+{
+"id": "hollowJournal",
+"name": "Hollow's Journal",
+"desc": "You can't open it, but even if you could, you wouldn't be able to read it.  Maybe you should be grateful for that.  Enemy passive abilities have a 50% chance to fail."
+},
+{
+"id": "horseBoneScythe",
+"name": "Horse Bone Scythe",
+"desc": "A scythe hewn from the femur of The Harnessed One."
+},
+{
+"id": "huntersBoots",
+"name": "Hunter's Boots",
+"desc": "Sturdy boots, they even fit."
+},
+{
+"id": "huntersCloak",
+"name": "Hunter's Cloak",
+"desc": ""
+},
+{
+"id": "huntersHat",
+"name": "Hunter's Hat",
+"desc": "A basic but reliable sword."
+},
+{
+"id": "ironSword",
+"name": "Iron Sword",
+"desc": "A basic but reliable sword."
+},
+{
+"id": "kevlarVest",
+"name": "Kevlar Vest",
+"desc": "A sturdy vest made from layers of kevlar fiber. It offers solid protection against ballistic attacks."
+},
+{
+"id": "knightRegaliaBreastplate",
+"name": "Knight Regalia Breastplate",
+"desc": "A suit of plate polished to a mirror sheen."
+},
+{
+"id": "knightRegaliaGreaves",
+"name": "Knight Regalia Greaves",
+"desc": "Armor for those who expect the road to bow before them."
+},
+{
+"id": "knightRegaliaHelm",
+"name": "Knight Regalia Helm",
+"desc": "A crested helm that announces your status long before you speak."
+},
+{
+"id": "knightRegaliaShield",
+"name": "Knight Regalia Shield",
+"desc": "A shield large enough to hide you from the peasantry."
+},
+{
+"id": "knightRegaliaSignet",
+"name": "Knight Regalia Signet",
+"desc": "A jeweled ring bearing a suspicious crest. Merchants see this before they see you."
+},
+{
+"id": "knightRegaliaWeapon_tier2",
+"name": "Knight Regalia Sword",
+"desc": "A sword imbued with the cowardice of knights."
+},
+{
+"id": "largeDog",
+"name": "Two Huge Dogs",
+"desc": "You wouldn't think two large dogs could be useful to an assassin.  Or maybe you would."
+},
+{
+"id": "leatherCap",
+"name": "Leather Cap",
+"desc": "A simple cap that offers light protection."
+},
+{
+"id": "lifeRootArmor",
+"name": "Life Root Armor",
+"desc": "Living roots entwine your body."
+},
+{
+"id": "littleRedBook",
+"name": "REDACTED",
+"desc": "REDACTED. Your spells have a 33% chance to consume no MP or fuel."
+},
+{
+"id": "livingLine",
+"name": "Living Line",
+"desc": "This is a length of fishing line that seems to pulse with a life of its own."
+},
+{
+"id": "livingWedge",
+"name": "Living Wedge",
+"desc": "This is a wedge of heartwood that seems to pulse with a life of its own."
+},
+{
+"id": "longBelt",
+"name": "Long Belt",
+"desc": "This is a belt, it has a long, piebald side."
+},
+{
+"id": "longHat",
+"name": "Long Hat",
+"desc": "This is a hat, it has a long, piebald side."
+},
+{
+"id": "longPants",
+"name": "Long Pants",
+"desc": "These are pants, they have a long, piebald side."
+},
+{
+"id": "longShirt",
+"name": "Long Shirt",
+"desc": "This is a shirt, it has a long, piebald side."
+},
+{
+"id": "mace",
+"name": "Mace",
+"desc": "Only a self-righteous Paladin would wield such a blunt instrument.  No wonder it's so cheap."
+},
+{
+"id": "mainGauche",
+"name": "Main Gauche",
+"desc": "Smells vaguely of coffee.  Not a shield, but it sure helps stabbing people in the back."
+},
+{
+"id": "mandibleDirkThief",
+"name": "Mandible Dirk",
+"desc": "A razor-edged dirk carved from titan ant mandibles."
+},
+{
+"id": "mattock",
+"name": "Mattock",
+"desc": "One side is a pickaxe, for the extraction of interesting minerals, and the other side is a war axe, because the people who own the land with the valuable minerals in it can be so unreasonable sometimes. +30 Mining Bonus."
+},
+{
+"id": "memoryJournal",
+"name": "Memory Journal",
+"desc": "You don't look weird with a light strapped to your head.  Don't let anyone ever tell you that. +10 Mining Bonus."
+},
+{
+"id": "miningHelmet",
+"name": "Miner's Helmet",
+"desc": "You don't look weird with a light strapped to your head.  Don't let anyone ever tell you that. +10 Mining Bonus."
+},
+{
+"id": "miningLantern",
+"name": "Miner's Lantern",
+"desc": "Being able to see what you're mining might help. 10 loot rolls per cracked vein while mining."
+},
+{
+"id": "misalignedCompass",
+"name": "Misaligned Compass",
+"desc": "This compass allegedly points the way to one's true desires, but it seems to be a bit... off. Every step counts for 1000 towards the Wanderer Step Count. Deals 100x Wanderer Step Bonus Damage on glances (hits that don't penetrate)."
+},
+{
+"id": "monkRegaliaBearhideSash",
+"name": "Monk Regalia Bearhide Sash",
+"desc": "A heavy sash made from the Real Grizzly's hide.  It does not make you any wiser, but it does make you a lot harder to knock down.  Increases the Monk multiplier cap to 1000."
+},
+{
+"id": "monkRegaliaGi",
+"name": "Monk Regalia Gi",
+"desc": "Some of the people wearing these look like they know what they're doing.  Some of them."
+},
+{
+"id": "monkRegaliaHeadband",
+"name": "Monk Regalia Headband",
+"desc": "You'd think rolling up a bandana and wearing it on your head would make you look tough, you'd be wrong."
+},
+{
+"id": "monkRegaliaPrayerWheel",
+"name": "Monk Regalia Prayer Wheel",
+"desc": "You're edging close to a dangerous reality carrying something like this, but at least you're not a Paladin."
+},
+{
+"id": "monkRegaliaSandals",
+"name": "Monk Regalia Sandals",
+"desc": "As long as you're not wearing socks with these, you're doing great."
+},
+{
+"id": "monkRegaliaSash",
+"name": "Monk Regalia Sash",
+"desc": "You can't help but brag about what color your belt is.  It's embarrassing."
+},
+{
+"id": "mortar",
+"name": "Mortar",
+"desc": "A sturdy mortar, you could use it to hit things."
+},
+{
+"id": "mountainHat",
+"name": "Mountain Hat",
+"desc": "Durable and warm, perfect for high altitudes."
+},
+{
+"id": "mountainPants",
+"name": "Mountain Pants",
+"desc": "Durable and warm, perfect for high altitudes."
+},
+{
+"id": "mountainShirt",
+"name": "Mountain Shirt",
+"desc": "Durable and warm, perfect for high altitudes."
+},
+{
+"id": "murderCloak",
+"name": "Blood Stained Cloak",
+"desc": "Heal 10% of the damage you deal with killing blows. You are walking a fine line, aren't you?"
+},
+{
+"id": "newspaper",
+"name": "Newspaper",
+"desc": ""
+},
+{
+"id": "painAmplifier",
+"name": "Pain Amplifier",
+"desc": ""
+},
+{
+"id": "painDampener",
+"name": "Pain Dampener",
+"desc": "This armor is the shining example of a haughty self righteous...  Well it's shiny anyway."
+},
+{
+"id": "painInverter",
+"name": "Pain Inverter",
+"desc": "This armor is the shining example of a haughty self righteous...  Well it's shiny anyway."
+},
+{
+"id": "paladinRegaliaArmor",
+"name": "Paladin Regalia Armor",
+"desc": "This armor is the shining example of a haughty self righteous...  Well it's shiny anyway."
+},
+{
+"id": "paladinRegaliaCharm",
+"name": "Paladin Regalia Charm",
+"desc": "I'm shocked you would wear that symbol.  Then again, nothing surprises me anymore."
+},
+{
+"id": "paladinRegaliaGreaves",
+"name": "Paladin Regalia Greaves",
+"desc": "These greaves aren't very flexible.  Neither is the kind of person who would wear them."
+},
+{
+"id": "paladinRegaliaHelm",
+"name": "Paladin Regalia Helm",
+"desc": "Surprised your head can fit in this helmet."
+},
+{
+"id": "paladinRegaliaMace_tier3",
+"name": "Absolute Mace",
+"desc": "And unto their deaths we die together."
+},
+{
+"id": "paladinRegaliaShield",
+"name": "Paladin Regalia Shield",
+"desc": "Polished to a mirror finish.  So you can stare at yourself out in combat."
+},
+{
+"id": "paladinRegaliaMace_tier2",
+"name": "Paladin Mace",
+"desc": "Awfully bold, and perhaps foolish. Not only are you wearing that symbol, but now you're swinging it around as a weapon?"
+},
+{
+"id": "pestle",
+"name": "Pestle",
+"desc": "A sturdy pestle, you could use it to hit things."
+},
+{
+"id": "phariseeTorch",
+"name": "Pharisee Torch",
+"desc": "The light does not seek guilt, it only seeks."
+},
+{
+"id": "pickAxe",
+"name": "Miner's Pickaxe",
+"desc": "A sturdy pickaxe for mining. +10 Mining Bonus."
+},
+{
+"id": "pinchedPantsThief",
+"name": "Pinched Pants",
+"desc": "A pair of pants with deep pockets, perfect for hiding stolen goods, believe it or not, these were pickpocketed.   While the mark was wearing them."
+},
+{
+"id": "planckChestplate",
+"name": "Planck Chestplate",
+"desc": "You really have to squeeze into this chestplate."
+},
+{
+"id": "planckGreaves",
+"name": "Planck Greaves",
+"desc": "You really have to squeeze into these greaves."
+},
+{
+"id": "planckHelmet",
+"name": "Planck Helmet",
+"desc": "You really have to squeeze into this helmet."
+},
+{
+"id": "planckShield",
+"name": "Planck Shield",
+"desc": "This shield is impossibly small, but it offers decent protection."
+},
+{
+"id": "planckStud",
+"name": "Planck Stud",
+"desc": "No one is even gonna notice you’re wearing this tiny earring."
+},
+{
+"id": "plasticWatch",
+"name": "Plastic Watch",
+"desc": "A tainted glove that inflicts poison."
+},
+{
+"id": "plumbLine",
+"name": "Plumb Line",
+"desc": "A tainted glove that inflicts poison."
+},
+{
+"id": "poisonGlove",
+"name": "Poison Glove",
+"desc": "A tainted glove that inflicts poison."
+},
+{
+"id": "pumpkinHelmet",
+"name": "Pumpkin Helmet",
+"desc": "And you're wearing a pumpkin on your head?"
+},
+{
+"id": "pumpkinPants",
+"name": "Pumpkin Pants",
+"desc": "Spicy pumpkin-themed pants.  Wait, no, they're actually made of pumpkin."
+},
+{
+"id": "pumpkinVest",
+"name": "Pumpkin Vest",
+"desc": "You just, crawled into a pumpkin, didn't you?"
+},
+{
+"id": "quillPants",
+"name": "Quill Pants",
+"desc": "Pants made from the discarded quills of stripped feathers."
+},
+{
+"id": "quiltedTunic",
+"name": "Quilted Tunic",
+"desc": "A padded tunic stitched for both comfort and protection."
+},
+{
+"id": "readingGlasses",
+"name": "Reading Glasses",
+"desc": "A scepter forged from the stolen valor of fallen knights and peasants."
+},
+{
+"id": "regalScepter",
+"name": "Regal Scepter",
+"desc": "A scepter forged from the stolen valor of fallen knights and peasants."
+},
+{
+"id": "rifle",
+"name": "Rifle",
+"desc": "This is my rifle, and this is my gun."
+},
+{
+"id": "riotShield",
+"name": "Riot Shield",
+"desc": "Heavy. Uncomfortable. It works."
+},
+{
+"id": "scarecrowApron",
+"name": "Maple Apron",
+"desc": "Something about this little knife just feels wrong. While wielding it, anything you kill, gets killed twice. Good thing you're not worried about the ethics of killing things, right? Or killing things twice."
+},
+{
+"id": "scaryKnife",
+"name": "Scary Knife",
+"desc": "Something about this little knife just feels wrong. While wielding it, anything you kill, gets killed twice. Good thing you're not worried about the ethics of killing things, right? Or killing things twice."
+},
+{
+"id": "sermonInAFlask",
+"name": "Sermon in a Flask",
+"desc": "A cheap bottle with an expensive lesson. On critical hits, it breaks your mind open for 200 seconds."
+},
+{
+"id": "serviceRevolver",
+"name": "Service Revolver",
+"desc": "Who needs courage when you have a gun?"
+},
+{
+"id": "severancePackage",
+"name": "Severance Package",
+"desc": ""
+},
+{
+"id": "shadyKnife",
+"name": "Shady Knife",
+"desc": "A lightweight shirt designed for stealthy movements."
+},
+{
+"id": "shadyShirtThief",
+"name": "Shady Shirt",
+"desc": "A lightweight shirt designed for stealthy movements."
+},
+{
+"id": "silverBell",
+"name": "Silver Bell",
+"desc": "A bell preserved beneath the frozen desert. Its note carries the weight of old coin. Holding this bell multiplies Challenge awards by Depth."
+},
+{
+"id": "silverWatch",
+"name": "Silver Watch",
+"desc": ""
+},
+{
+"id": "slimeEggHelmet",
+"name": "Slime Egg Helmet",
+"desc": "A bouncy green cap made from a slime."
+},
+{
+"id": "slimeHat",
+"name": "Slime Hat",
+"desc": "A bouncy green cap made from a slime."
+},
+{
+"id": "specialLeatherHood",
+"name": "Special Leather Hood",
+"desc": "The softest leather hood, tailored by you, of you."
+},
+{
+"id": "specialLeatherPants",
+"name": "Special Leather Pants",
+"desc": "The softest leather pants, tailored by you, of you."
+},
+{
+"id": "specialLeatherShirt",
+"name": "Special Leather Shirt",
+"desc": "The softest leather shirt, tailored by you, of you."
+},
+{
+"id": "spectralKnife",
+"name": "Spectral Knife",
+"desc": ""
+},
+{
+"id": "sporePendant",
+"name": "Spore Pendant",
+"desc": "The Wizard's Staff has a knob on the end."
+},
+{
+"id": "staff",
+"name": "Wizard's Staff",
+"desc": "The Wizard's Staff has a knob on the end."
+},
+{
+"id": "stasisField",
+"name": "Stasis Field",
+"desc": ""
+},
+{
+"id": "steelWatch",
+"name": "Steel Watch",
+"desc": "This is a pretty beret made of stone. It is far heavier than it has any right to be."
+},
+{
+"id": "stoneHelmet",
+"name": "Stone Beret",
+"desc": "This is a pretty beret made of stone. It is far heavier than it has any right to be."
+},
+{
+"id": "stoneLeggings",
+"name": "Stone Leggings",
+"desc": "So, some people call these yoga pants, and some call them leggings.  You keep stopping to look at yourself in every mirror you pass.  Oh, and they're made of stone."
+},
+{
+"id": "stoneShirt",
+"name": "Stone Shirt",
+"desc": "This is a very revealing tank top made of stone.  Spaghettini straps and all.  It doesn't leave much to the imagination."
+},
+{
+"id": "stoneWrapsMonk",
+"name": "Stone Wraps",
+"desc": "Stone hand wraps.  You heard me."
+},
+{
+"id": "straightRazor",
+"name": "Straight Razor",
+"desc": "These are my friends, see how they glisten."
+},
+{
+"id": "swampHat",
+"name": "Swamp Hat",
+"desc": "Treated fabric and wide brims keep the worst of the swamp at bay."
+},
+{
+"id": "swampPants",
+"name": "Swamp Pants",
+"desc": "Reinforced and sealed to withstand mud and crawling water."
+},
+{
+"id": "swampShirt",
+"name": "Swamp Shirt",
+"desc": "Waxed and layered to keep damp rot away from the skin."
+},
+{
+"id": "tatteredPants",
+"name": "Tattered Pants",
+"desc": "Worn but functional."
+},
+{
+"id": "tatteredShirt",
+"name": "Tattered Shirt",
+"desc": "Worn but functional."
+},
+{
+"id": "teapot",
+"name": "Teapot",
+"desc": "A battered teapot, I suppose you could hit someone with it.  You could also brew a nice cup of Death."
+},
+{
+"id": "telescope",
+"name": "Telescope",
+"desc": "Insulated for blizzards."
+},
+{
+"id": "thermalPants",
+"name": "Thermal Pants",
+"desc": "Insulated for blizzards."
+},
+{
+"id": "thermosOfCocoa",
+"name": "Thermos of Cocoa",
+"desc": "A warm thermos filled with rich, expensive cocoa. It has a small compartment for marshmallows."
+},
+{
+"id": "thiefRegaliaGloves",
+"name": "Thief Regalia Gloves",
+"desc": "Fingerless. Of course. It's the law."
+},
+{
+"id": "thiefRegaliaHood",
+"name": "Thief Regalia Hood",
+"desc": "Did you cut the hood off of a hoody?  That's weird.  I like it, but it's weird."
+},
+{
+"id": "thiefRegaliaJacket",
+"name": "Thief Regalia Jacket",
+"desc": "Perfect for shoplifting."
+},
+{
+"id": "thiefRegaliaPurse",
+"name": "Thief Regalia Purse",
+"desc": "Did you really snatch this purse?"
+},
+{
+"id": "thiefRegaliaSatchel",
+"name": "Thief Regalia Satchel",
+"desc": "This satchel is very clearly not stolen. Absolutely legitimate.  Conveniently doubles loot drop rates for the wearer."
+},
+{
+"id": "thiefRegaliaTrousers",
+"name": "Thief Regalia Jeans",
+"desc": "The bottoms of your pants legs are touching the ground.  Don't step in a puddle."
+},
+{
+"id": "thousandEnemyEars",
+"name": "Thousand-Enemy Ears",
+"desc": "Whenever they catch you, they will kill you. But first, they must catch you."
+},
+{
+"id": "thousandEnemyLegs",
+"name": "Thousand-Enemy Legs",
+"desc": "Bottom, be strength and warning and speed forever and save the life of your master."
+},
+{
+"id": "thousandEnemyTail",
+"name": "Thousand-Enemy Tail",
+"desc": "Shining white and flashing like a star."
+},
+{
+"id": "timeCard",
+"name": "Time Card",
+"desc": ""
+},
+{
+"id": "trollClub",
+"name": "Troll Club",
+"desc": "An axe with nothing to hide."
+},
+{
+"id": "trollSkinHat",
+"name": "Troll Skin Hat",
+"desc": "An axe with nothing to hide."
+},
+{
+"id": "trueAxe",
+"name": "Candid Axe",
+"desc": "An axe with nothing to hide."
+},
+{
+"id": "trueKnife",
+"name": "Knife of Truth",
+"desc": "A knife that cuts through illusions to reveal reality."
+},
+{
+"id": "trueMace",
+"name": "Empirical Mace",
+"desc": "The force of evidence."
+},
+{
+"id": "trueScythe",
+"name": "Verifiable Scythe",
+"desc": "Sometimes you need to reap."
+},
+{
+"id": "trueSword",
+"name": "Honest Blade",
+"desc": "A sword to know thine own self."
+},
+{
+"id": "trueTorch",
+"name": "Beacon of Truth",
+"desc": "A torch that shines light on your own delusions."
+},
+{
+"id": "trueWalkingStick",
+"name": "True Walking Stick",
+"desc": "A stick for every road you may walk."
+},
+{
+"id": "trueWand",
+"name": "Convincing Wand",
+"desc": "It's obviously not just a stick. It's as magic as you believe it to be."
+},
+{
+"id": "trueWraps",
+"name": "True Wraps",
+"desc": "Wrap your hands in the truth."
+},
+{
+"id": "trumpetInstrument",
+"name": "Trumpet",
+"desc": "This is an excellent device for making a lot of noise in a short amount of time."
+},
+{
+"id": "vellCape",
+"name": "Vell's Cape",
+"desc": "A cape you bought with your own silence."
+},
+{
+"id": "vellGreaves",
+"name": "Vell's Greaves",
+"desc": "Greaves you bought with your own silence."
+},
+{
+"id": "vellHelmet",
+"name": "Vell's Helmet",
+"desc": "A helmet you bought with your own silence."
+},
+{
+"id": "vellShield",
+"name": "Vell's Shield",
+"desc": "A shield you bought with your own silence."
+},
+{
+"id": "venomStilettoAssassin",
+"name": "Venom Stiletto",
+"desc": "A Chitin stiletto, hollowed to a capillary edge."
+},
+{
+"id": "violinInstrument",
+"name": "Violin",
+"desc": "They say playing a violin can help you think.  Some detectives swear by it."
+},
+{
+"id": "waitingRoomHeadphones",
+"name": "Noise-Cancelling Headphones",
+"desc": "Block out the endless announcements. STR increases by 0.5% per Waiting Room clear."
+},
+{
+"id": "waitingRoomMagazine",
+"name": "Waiting Room Magazine",
+"desc": "Outdated issues full of arcane trivia. MAG increases by 0.5% per Waiting Room clear."
+},
+{
+"id": "waitingRoomRobe",
+"name": "Waiting Room Robe",
+"desc": "A comfy robe for sitting around in while you wait. DEF increases by 0.5% per Waiting Room clear."
+},
+{
+"id": "waitingRoomSlippers",
+"name": "Waiting Room Slippers",
+"desc": "Hospital slippers, grippy socks if we're honest, that soak up stray magic. MDEF increases by 0.5% per Waiting Room clear."
+},
+{
+"id": "waitingRoomSweatpants",
+"name": "Waiting Room Sweatpants",
+"desc": "Soft, worn sweats for endless pacing. AGI increases by 0.5% per Waiting Room clear."
+},
+{
+"id": "wand",
+"name": "Arch Wand",
+"desc": "This wand once belonged to a powerful wizard.  It still does, in a way."
+},
+{
+"id": "wandererBuckler",
+"name": "Wanderer's Buckler",
+"desc": "A lightweight buckler."
+},
+{
+"id": "wandererRegaliaBoots",
+"name": "Wanderer Regalia Boots",
+"desc": "Boots that never quite seem to wear out, no matter how far you go."
+},
+{
+"id": "wandererRegaliaBuckler",
+"name": "Wanderer Regalia Buckler",
+"desc": "A scarred buckler that turns aside good decisions as well as blows."
+},
+{
+"id": "wandererRegaliaCloak",
+"name": "Wanderer Regalia Cloak",
+"desc": "A long, heavy cloak feels like the home you never had."
+},
+{
+"id": "wandererRegaliaHat",
+"name": "Wanderer Regalia Hat",
+"desc": "A weather-beaten hat that has seen more sunsets than most people."
+},
+{
+"id": "wandererRegaliaTrousers",
+"name": "Wanderer Regalia Trousers",
+"desc": "These trousers are more patchwork than fabric."
+},
+{
+"id": "wandererRegalia_tier2_body",
+"name": "Wolf Rib Vest",
+"desc": "A vest stitched from the rib bones of a Real Wolf. Wearing it makes you feel terrifyingly alive."
+},
+{
+"id": "wardOfConscience",
+"name": "Ward of Conscience",
+"desc": "A simple wooden shield etched with a prayer of protection."
+},
+{
+"id": "witchHunterRegaliaBulwark",
+"name": "Witch Hunter Regalia Bulwark",
+"desc": "A blackened shield that turns aside spells and nuance alike."
+},
+{
+"id": "witchHunterRegaliaCharm",
+"name": "Witch Hunter Regalia Charm",
+"desc": "A charm etched with a dozen tiny prohibitions. You agree with all of them, loudly."
+},
+{
+"id": "witchHunterRegaliaCoat",
+"name": "Witch Hunter Regalia Coat",
+"desc": "A long, black coat that smells faintly of smoke and bad decisions."
+},
+{
+"id": "witchHunterRegaliaGreaves",
+"name": "Witch Hunter Regalia Greaves",
+"desc": "Heavy greaves that make every step sound like a verdict."
+},
+{
+"id": "witchHunterRegaliaHat",
+"name": "Witch Hunter Regalia Hat",
+"desc": "A tall, severe hat that blocks the sun and most reasonable opinions."
+},
+{
+"id": "witchHunterRegaliaTorch_tier2",
+"name": "Witch Hunter Regalia Torch",
+"desc": "A torch to light your way to the cruelest places."
+},
+{
+"id": "witchfinderBulwark",
+"name": "Witchfinder's Bulwark",
+"desc": "A buckler engraved with binding runes.  Forged to turn sorcery aside."
+},
+{
+"id": "wizardRegaliaBook",
+"name": "Wizard Regalia Grimoire",
+"desc": "Carrying around a blank notebook isn't weird at all."
+},
+{
+"id": "wizardRegaliaHat",
+"name": "Wizard Regalia Hat",
+"desc": "This is a rather tall hat.  Some might think it was overcompensating for the size of the wand."
+},
+{
+"id": "wizardRegaliaOwl_tier2",
+"name": "Owl Wizard Hat",
+"desc": "This is a hat made out of Owl Feathers."
+},
+{
+"id": "wizardRegaliaRing",
+"name": "Wizard Regalia Ring",
+"desc": "This is the one piece of the outfit that might actually be magic.  At least that's what the ring told you."
+},
+{
+"id": "wizardRegaliaRobe",
+"name": "Wizard Regalia Robe",
+"desc": "This robe doesn't even close in the front."
+},
+{
+"id": "wizardRegaliaSlippers",
+"name": "Wizard Regalia Slippers",
+"desc": "You can call these slippers, but we know they're actually grippy socks."
+},
+{
+"id": "wolfBoneWalkingStick",
+"name": "Wolf Bone Walking Stick",
+"desc": "Crafted from the remains of a predator."
+},
+{
+"id": "wolfSkinRobe",
+"name": "Wolfskin Robe",
+"desc": "A heavy robe lined with fur."
+},
+{
+"id": "woodAxe",
+"name": "Woodcutter's Axe",
+"desc": "A sturdy axe for chopping wood. +10 Woodcutting Bonus."
+},
+{
+"id": "woodenStick",
+"name": "Wooden Stick",
+"desc": "Barely better than nothing."
+},
+{
+"id": "woodenSword",
+"name": "Wooden Sword",
+"desc": "Is this a sword?  It's sword shaped."
+},
+{
+"id": "woolCoat",
+"name": "Wool Coat",
+"desc": "Thick, scratchy, and lined with down."
+},
+{
+"id": "wraithWard",
+"name": "Wraith Ward",
+"desc": "A wooden sphere that wards off evil spirits. Allows you to damage intangible enemies."
+}
+],
+"others": [
+{
+"id": "tarnishedCity",
+"name": "Tarnished City",
+"desc": "Rusted gates, rain slick streets, and everything for sale."
+},
+{
+"id": "gryphon",
+"name": "Storm Gull Gryphon",
+"desc": "A dirty trash gull, fused with the spirit of a storm gryphon. It flaps its wings and stirs the wind around you."
+},
+{
+"id": "fish",
+"name": "Fungal Friend Fish",
+"desc": "A small fish that has a symbiotic relationship with bioluminescent fungi. It glows softly in the dark."
+},
+{
+"id": "giantSlime",
+"name": "Giant Slime",
+"desc": "Whether you are within or without, you are always of the Slime."
+},
+{
+"id": "spider",
+"name": "Plague Spider",
+"desc": "It crawls the edge of your thoughts, spinning a veil between memory and meaning."
+},
+{
+"id": "dragon",
+"name": "Planck Dragon",
+"desc": "A tiny dragon, imperceptible to the eye, but not to scritches."
+},
+{
+"id": "penguin",
+"name": "Penguin Pal",
+"desc": "A small penguin that waddles around you, bringing a chill of joy."
+},
+{
+"id": "default",
+"name": "Default Theme",
+"desc": "The original Gravend palette."
+},
+{
+"id": "assassin",
+"name": "Assassin Theme",
+"desc": "For those that see the world in black and white."
+},
+{
+"id": "bard",
+"name": "Bard Theme",
+"desc": "Art is supposed to be happy and fun, and everyone knows that."
+},
+{
+"id": "berserker",
+"name": "Berserker Theme",
+"desc": "When you're wearing rose colored glasses, the red flags just look like flags."
+},
+{
+"id": "chemist",
+"name": "Chemist Theme",
+"desc": "Wouldn't anything be a better battery than a human?  Like a potato, or a battery ?"
+},
+{
+"id": "knight",
+"name": "Knight Theme",
+"desc": "WARNING:  These are all identical to the default theme until the artist has time to pick new colors for them.  You can still buy them, but they won't change anything until a future update."
+},
+{
+"id": "monk",
+"name": "Monk Theme",
+"desc": "WARNING:  These are all identical to the default theme until the artist has time to pick new colors for them.  You can still buy them, but they won't change anything until a future update."
+},
+{
+"id": "officer",
+"name": "Officer Theme",
+"desc": "WARNING:  These are all identical to the default theme until the artist has time to pick new colors for them.  You can still buy them, but they won't change anything until a future update."
+},
+{
+"id": "paladin",
+"name": "Paladin Theme",
+"desc": "WARNING:  These are all identical to the default theme until the artist has time to pick new colors for them.  You can still buy them, but they won't change anything until a future update."
+},
+{
+"id": "priest",
+"name": "Priest Theme",
+"desc": "WARNING:  These are all identical to the default theme until the artist has time to pick new colors for them.  You can still buy them, but they won't change anything until a future update."
+},
+{
+"id": "thief",
+"name": "Thief Theme",
+"desc": "When the accumulation of wealth is no longer of high social importantance, there will be great changes in the code of morals."
+},
+{
+"id": "wanderer",
+"name": "Wanderer Theme",
+"desc": "The dust of the road never washes off."
+},
+{
+"id": "witchHunter",
+"name": "Witch Hunter Theme",
+"desc": "WARNING:  These are all identical to the default theme until the artist has time to pick new colors for them.  You can still buy them, but they won't change anything until a future update."
+},
+{
+"id": "spore",
+"name": "Spore",
+"desc": ""
+},
+{
+"id": "threshold",
+"name": "Threshold",
+"desc": ""
+},
+{
+"id": "dreams",
+"name": "Dreams",
+"desc": ""
+},
+{
+"id": "mirage",
+"name": "Mirage",
+"desc": ""
+},
+{
+"id": "chiWave",
+"name": "Chi Wave",
+"desc": "Release a focused wave of chi."
+},
+{
+"id": "kindleFist",
+"name": "Kindle Fist",
+"desc": "Inflict Burn with a flame-threaded strike."
+},
+{
+"id": "thousandHands",
+"name": "Thousand Hands",
+"desc": "Strike with a hand for every enemy."
+},
+{
+"id": "mendingBreath",
+"name": "Mending Breath",
+"desc": "Strike with breath-centered chi and recover vitality."
+},
+{
+"id": "thirtySixChambers",
+"name": "Thirty-Six Chambers",
+"desc": "Pass through the chambers and strike with body, breath, and speed."
+},
+{
+"id": "tenThousandSteps",
+"name": "Ten Thousand Steps",
+"desc": "Walk the tile in a perfect circuit."
+},
+{
+"id": "stillMind",
+"name": "Still Mind",
+"desc": "Become briefly immune to negative status effects."
+},
+{
+"id": "healer",
+"name": "Acolyte Rynn",
+"desc": ""
+},
+{
+"id": "gutterProphet",
+"name": "The Gutter Prophet",
+"desc": ""
+},
+{
+"id": "rogerPetCat",
+"name": "Roger's Cat",
+"desc": ""
+},
+{
+"id": "rogerPetDog",
+"name": "Roger's Dog",
+"desc": ""
+},
+{
+"id": "rogerPetBird",
+"name": "Roger's Bird",
+"desc": ""
+},
+{
+"id": "shadowKnife",
+"name": "Shadow Knife",
+"desc": ""
+},
+{
+"id": "acidSplash",
+"name": "Acid Splash",
+"desc": ""
+},
+{
+"id": "explosiveCocktail",
+"name": "Explosive Cocktail",
+"desc": ""
+},
+{
+"id": "taxTime",
+"name": "Tax Time",
+"desc": ""
+},
+{
+"id": "soulBomb",
+"name": "Soul Bomb",
+"desc": ""
+},
+{
+"id": "preach",
+"name": "Preach",
+"desc": ""
+},
+{
+"id": "coinTrap",
+"name": "Coin Trap",
+"desc": ""
+},
+{
+"id": "surge",
+"name": "Surge",
+"desc": ""
+},
+{
+"id": "antiMagicBomb",
+"name": "Anti-Magic Bomb",
+"desc": ""
+},
+{
+"id": "ember",
+"name": "Ember",
+"desc": ""
+},
+{
+"id": "fireball",
+"name": "Fireball",
+"desc": ""
+},
+{
+"id": "meteor",
+"name": "Meteor",
+"desc": ""
+}
+]
+}

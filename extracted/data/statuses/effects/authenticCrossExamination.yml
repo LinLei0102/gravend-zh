@@ -1,0 +1,10 @@
+id: authenticCrossExamination
+label: Cross-Examination
+description: Half of your actions turn against you, but of course the truth shall set you free.
+duration: 5
+isPositive: true
+isPersistent: false
+icon: ":confused:"
+onBeforeAction:
+  - action: confusionAction
+    percent: 50

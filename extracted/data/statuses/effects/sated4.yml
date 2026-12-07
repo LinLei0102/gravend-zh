@@ -1,0 +1,18 @@
+id: sated4
+label: So Full
+description: "You feel so full. (+50k HP per second.)"
+duration: 30
+isPositive: true
+icon: ":sated4:"
+
+onApply:
+  - action: log
+    text: "Your hunger eases."
+
+onTick:
+  - action: heal
+    amount: 50000
+
+onExpire:
+  - action: log
+    text: "You no longer feel so full."

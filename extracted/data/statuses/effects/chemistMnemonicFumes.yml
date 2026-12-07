@@ -1,0 +1,22 @@
+id: chemistMnemonicFumes
+label: Mnemonic Fumes
+description: "MAG is increased by 25%. Chemist only."
+duration: 60
+isPositive: true
+icon: "🧠"
+
+allowedJobs:
+  - Chemist
+
+onApply:
+  - action: scaleStats
+    stat: mag
+    factor: 1.25
+  - action: log
+    text: "Mnemonic fumes sharpen your thoughts. MAG x1.25."
+
+onExpire:
+  - action: restoreStats
+    stat: mag
+  - action: log
+    text: "The mnemonic fumes fade."

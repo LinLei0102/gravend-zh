@@ -1,0 +1,11 @@
+id: crackedFire
+label: Cracked Fire
+description: "Flames from the Cracked Flask spill forth. Deals 1% CURRENT HP to enemies per second."
+duration: 0
+isPositive: true
+isPersistent: true
+icon: ":burn:"
+onTick:
+  - action: percentHpDamage
+    target: enemy
+    percent: 1

@@ -1,0 +1,17 @@
+id: serviceRevolver
+name: Service Revolver
+heartWeight: 18
+slot: weapon
+description: Who needs courage when you have a gun?
+allowedJobs:
+  - Officer
+grantsAbilities:
+  - deadeyeShot
+combatMods:
+  extraAttacks:
+    count: 5
+    damageMult: 0.05
+    label: Fan the Hammer
+setId: riotGearSet
+cosmicEffects:
+  - vaultSetPieces

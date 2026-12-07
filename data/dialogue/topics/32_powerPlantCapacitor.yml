@@ -1,0 +1,64 @@
+topics:
+  - id: powerPlant:capacitorOffer
+    label: "Capacity for Violence"
+    unlockedByDefault: true
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: 5 }
+          - name: flagTrue
+            args: { id: construction.powerPlant.unlocked }
+
+          - name: questNotActive
+            args: { id: powerPlantCapacitor, type: side }
+          - name: questNotCompleted
+            args: { id: powerPlantCapacitor, type: side }
+
+          - name: inventoryLessThan
+            args: { item: unchargedCapacitor, count: 1 }
+          - name: inventoryLessThan
+            args: { item: chargedCapacitor, count: 1 }
+
+  - id: powerPlant:capacitorTurnIn_amie
+    label: "Deliver the charged capacitor"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: -5 }
+          - name: questActive
+            args: { id: powerPlantCapacitor, type: side }
+          - name: questNotCompleted
+            args: { id: powerPlantCapacitor, type: side }
+          - name: questStageNotComplete
+            args: { id: powerPlantCapacitor, stageId: deliverCapacitor }
+          - name: inventoryAtLeast
+            args: { item: chargedCapacitor, count: 1 }
+
+          - name: flagFalse
+            args: { id: powerPlantCapacitor.turnedIn.arnie }
+
+  - id: powerPlant:capacitorTurnIn_arnie
+    label: "Return the charged capacitor"
+    unlockedByDefault: false
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: atPosition
+            args: { x: -4, y: 5 }
+          - name: questActive
+            args: { id: powerPlantCapacitor, type: side }
+          - name: questNotCompleted
+            args: { id: powerPlantCapacitor, type: side }
+          - name: questStageNotComplete
+            args: { id: powerPlantCapacitor, stageId: deliverCapacitor }
+          - name: inventoryAtLeast
+            args: { item: chargedCapacitor, count: 1 }
+
+          - name: flagFalse
+            args: { id: powerPlantCapacitor.turnedIn.amie }

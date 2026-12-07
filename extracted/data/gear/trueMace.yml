@@ -1,0 +1,9 @@
+id: trueMace
+name: Empirical Mace
+heartWeight: 65
+slot: weapon
+description: >-
+  The force of evidence.
+
+grantsAbilities:
+  - paladinShift

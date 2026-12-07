@@ -1,0 +1,8 @@
+id: stolenAGIAura
+name: Aura of Agility
+description: An aura of agility.  Stolen or farmed, it doesn't matter.  It just makes you more agile.
+category: aura
+basePrice: 2
+
+ownedStatBonus:
+  agi: 1000000

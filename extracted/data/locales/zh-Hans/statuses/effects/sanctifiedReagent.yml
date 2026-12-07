@@ -1,0 +1,7 @@
+id: sanctifiedReagent
+onApply:
+- text: 温暖在你体内蔓延——精准、无情、纯净。
+onExpire:
+- text: 试剂燃烧殆尽。只剩下你自己挣得的一切。
+label: 圣化试剂
+description: 一种神圣的稳定剂以有序的生命充盈你的血液。每秒恢复最大生命值的 50%。

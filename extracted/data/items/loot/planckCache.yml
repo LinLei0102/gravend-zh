@@ -1,0 +1,57 @@
+id: planckCache
+name: Planck Cache
+description: >
+  A very small box. Some might say the smallest box possible. [Loot Possible: Real Stone, Wood, or Fish [1-100], Length [40-400] (odds 20/10000), Planck Egg (odds 1/10000), Planck Gear Piece (odds 2/10000 each)]
+category: loot
+basePrice: 0
+use:
+  - action: rollLoot
+    rolls: 1
+    dryProtection: true
+    maxRerollsPerPick: 20
+    banner: ":sparkles: Impossibly small things spill out of the box."
+    table:
+      - kind: item
+        id: realStone
+        weight: 3323
+        qty: { min: 1, max: 100 }
+
+      - kind: item
+        id: realWood
+        weight: 3323
+        qty: { min: 1, max: 100 }
+
+      - kind: item
+        id: realRawFish
+        weight: 3323
+        qty: { min: 1, max: 100 }
+
+      - kind: item
+        id: length
+        weight: 20
+        qty: { min: 40, max: 400 }
+
+      - kind: item
+        id: planckEgg
+        weight: 1
+        qty: 1
+
+      - kind: gear
+        id: planckChestplate
+        weight: 2
+
+      - kind: gear
+        id: planckHelmet
+        weight: 2
+
+      - kind: gear
+        id: planckGreaves
+        weight: 2
+
+      - kind: gear
+        id: planckShield
+        weight: 2
+
+      - kind: gear
+        id: planckStud
+        weight: 2

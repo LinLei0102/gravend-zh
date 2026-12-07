@@ -1,0 +1,6 @@
+id: immutableSlab
+name: Immutable Slab
+description: >
+  A slab made from the opposite of entropy, it cannot be altered or damaged by any means.
+category: material
+basePrice: 0

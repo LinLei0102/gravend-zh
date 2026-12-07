@@ -1,0 +1,6 @@
+key: WitchHunter
+name: 猎巫者
+description: 追猎并消灭施法者。
+upgrades:
+- label: 审判官
+- label: 治安官

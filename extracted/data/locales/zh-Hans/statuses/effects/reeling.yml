@@ -1,0 +1,9 @@
+id: reeling
+description: 你的闪避降低 99.9%。
+onExpire:
+- null
+- text: 你的速度恢复了。
+label: 摇摇欲坠
+onApply:
+- null
+- text: ':slow: 你摇摇欲坠。你的闪避大幅降低。'

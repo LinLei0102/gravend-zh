@@ -1,0 +1,15 @@
+id: memoryCracker
+name: 记忆爆竹
+description: '一枚塞满记忆的爆竹，你可以吸入其中的一部分。
+
+  造成 5 点基础伤害。每点魔法额外增加 10 点伤害。
+
+  正常情况下的最大伤害为 5M。
+
+  在 60 秒内提高 25% 的魔法。
+
+  仅限化学家使用。'
+use:
+- message: 记忆烟雾淬炼了你的思维。
+- message: 🧠🧨 记忆爆竹炸响，造成 {damageCompact} 点伤害。
+  killMessage: 🧠🧨 记忆爆竹炸响。{enemyName} 的最后一个念头支离破碎。（{damageCompact} 伤害）

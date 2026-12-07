@@ -1,0 +1,8 @@
+id: telescope
+name: "Telescope"
+heartWeight: 72
+slot: shield
+description: >
+  If you look through it backwards, enemies appear smaller and weaker. Enemies have reduced maximum health.
+grants:
+  - halveEnemyMaxHp

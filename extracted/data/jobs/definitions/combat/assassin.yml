@@ -1,0 +1,70 @@
+key: "Assassin"
+name: "Assassin"
+type: "combat"
+description: |
+  A killer in the shadows. Strikes swiftly and vanishes before retaliation.
+abilities:
+  - id: "firstStrike"
+    type: "Passive"
+    cost: 25
+  - id: "shadowstep"
+    type: "Active"
+    cost: 250
+  - id: "smokeBomb"
+    type: "Active"
+    cost: 150
+  - id: "quietWork"
+    type: "Active"
+    cost: 500000
+  - id: "goodWork"
+    type: "Active"
+    cost: 500000
+  - id: "worksAlone"
+    type: "Passive"
+    cost: 250000000
+  - id: "keepItCasual"
+    type: "Passive"
+    cost: 500000000
+  - id: "urbanLegend"
+    type: "Passive"
+    cost: 50000000
+statGrowth:
+  str: 0
+  mag: 1
+  sta: 0
+  agi: 10
+  def: 0
+  mdef: 0
+  eva: 10
+  meva: 0
+canPickLocks: true
+
+upgrades:
+  - to: Ghost
+    label: Ghost
+    statGrowthDelta:
+      eva: 9990
+    grantsAbility: "ghostUltimate"
+
+    realityGateOverride:
+      mode: "consume"
+      blocksXP: true
+      blocksCombatAP: false
+      blocksNoncombatAP: false
+      spendPerXP: 1
+      maxSpendPerAward: 2000
+      logKey: "assassinGhostGate"
+
+  - to: Reaper
+    label: Reaper
+    statGrowthDelta:
+      agi: 9990
+    grantsAbility: "reaperUltimate"
+    realityGateOverride:
+      mode: "consume"
+      blocksXP: true
+      blocksCombatAP: false
+      blocksNoncombatAP: false
+      spendPerXP: 1
+      maxSpendPerAward: 2000
+      logKey: "assassinReaperGate"

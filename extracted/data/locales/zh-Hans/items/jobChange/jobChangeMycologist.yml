@@ -1,0 +1,6 @@
+id: jobChangerMycologist
+name: 孢子记忆
+description: 一段让你回忆起腐朽之重要性与菌网的记忆。它似乎能帮助你成为真菌学者，无论你是否已解锁该职业。
+use:
+- message: 你成为了真菌学者。
+  lockedMessage: 你还无法理解那道符印的含义。

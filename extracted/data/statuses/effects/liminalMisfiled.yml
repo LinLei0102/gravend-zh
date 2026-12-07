@@ -1,0 +1,14 @@
+id: liminalMisfiled
+label: Misfiled
+description: "You've been reassigned. For a while, you're working a different job."
+duration: 15
+isPositive: true
+icon: "¿"
+
+onApply:
+  - action: misfileJob
+    text: "You've been misfiled as a {job}."
+
+onExpire:
+  - action: restoreMisfiledJob
+    text: "The paperwork catches up. You're yourself again."

@@ -1,0 +1,26 @@
+name: 崩塌之梦
+description: 这里异常黑暗，你不得不费力地挖开地面才得以进入。空气中弥漫着悔恨的味道。
+exits:
+  East:
+    unlockedLabel: 前往萨菲尔德
+  South:
+    unlockedLabel: 前往梦之丘
+  North:
+    unlockedLabel: 前往候诊室
+npcs:
+- name: 夜猫子
+- name: 安东尼
+- name: 莫妮卡
+- name: 长老梅芙
+shops:
+- name: 看守人的补给
+- name: 梦魇
+- name: 静默交易所
+  offers:
+  - name: 以金换银
+    description: 50,000 金币 → 1 银币
+  - name: 以银换金
+    description: 1 银币 → 20,000 金币
+propertiesForSale:
+- name: 捕梦网
+  description: 保证好梦，绝无噩梦！

@@ -1,0 +1,193 @@
+npcId: destroyingAngel
+entries:
+  - topicId: background
+    text: |
+      "Wherever I am, by my presence alone, death follows."
+
+      The battle-mage lets out a deep chuckle.
+
+      "The mushrooms that crawl into the flesh and control the mind, are spoiled."
+
+      "I remain pure, and in my purity, I am death."
+
+  - topicId: questOffer:destroyingAngelDreamHill
+    text: |
+      "The ants beneath Dream Hill are an older enemy than the Spoiled Ones, and they fought with no honor."
+
+      "But the cordyceps that infest their bodies have changed the balance."
+
+      "The Ants do not hate us. They would strip every thread from this soil without ever knowing that we lived."
+
+      The Destroying Angel turns toward the sealed gate.
+
+      "Government officials have locked the gate to Dream Hill."
+
+      "It would be wrong for me to pick that lock, and fight my ancient enemy."
+
+      "Of course, it wouldn't be a problem for a shady criminal like you."
+
+      "I will make it worth your while if you make an impression for me."
+
+      "Slap the Cordyceps around a bit, there is no winning, but there is joy in the struggle."
+
+    acceptButtonText: "I’ll teach them."
+
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questCompleted
+            args:
+              id: fungalSanctum
+              type: main
+
+          - name: questNotActive
+            args:
+              id: destroyingAngelDreamHill
+              type: side
+
+          - name: questNotCompleted
+            args:
+              id: destroyingAngelDreamHill
+              type: side
+
+    effect:
+      - name: addQuest
+        args:
+          id: destroyingAngelDreamHill
+
+      - name: addStepLog
+        args:
+          msg: >
+            The Destroying Angel ordered you to attack Dream Hill, 100 times should make an impression.
+
+  - topicId: quest:destroyingAngelDreamHill
+    text: |
+      "Do not count the ants."
+
+      "They are legion, but the cordyceps that infest them shift the balance."
+
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: destroyingAngelDreamHill
+              type: side
+
+          - name: questStageNotComplete
+            args:
+              id: destroyingAngelDreamHill
+              stageId: scourDreamHill
+
+  - topicId: questTurnIn:destroyingAngelDreamHill
+    text: |
+      The Destroying Angel is silent for a long time.
+
+      "I am jealous of you, acting without the burden of law and morality."
+
+      "Take this, it is a gift from me to you."
+
+    acceptButtonText: "Take the Deathcap Lancet"
+
+    condition:
+      name: and
+      args:
+        conditions:
+          - name: questActive
+            args:
+              id: destroyingAngelDreamHill
+              type: side
+
+          - name: deathQuestClearsAtLeast
+            args:
+              id: dreamHill
+              clears: 100
+
+          - name: questStageNotComplete
+            args:
+              id: destroyingAngelDreamHill
+              stageId: returnToDestroyingAngel
+
+    effect:
+      - name: revealQuestStage
+        args:
+          id: destroyingAngelDreamHill
+          stageId: scourDreamHill
+
+      - name: completeQuestStage
+        args:
+          id: destroyingAngelDreamHill
+          stageId: scourDreamHill
+
+      - name: revealQuestStage
+        args:
+          id: destroyingAngelDreamHill
+          stageId: returnToDestroyingAngel
+
+      - name: completeQuestStage
+        args:
+          id: destroyingAngelDreamHill
+          stageId: returnToDestroyingAngel
+
+      - name: completeQuest
+        args:
+          id: destroyingAngelDreamHill
+
+      - name: addStepLog
+        args:
+          msg: >
+            The Destroying Angel gave you the Deathcap Lancet.
+
+      - name: closeDialogue
+
+  - topicId: friendlySparring
+    text: |
+      "You want to die?"
+
+      "You can die."
+
+      "Not here though, we can’t fight here, but I can take you to a place where you can die."
+
+    acceptButtonText: "Follow him to the Nevergrave"
+
+    condition:
+      name: lacksPerk
+      args:
+        id: pureAnchor
+
+    effect:
+      - name: teleportToCoord
+        args:
+          coord: "0,0"
+
+      - name: startEncounter
+        args:
+          enemyId: "destroyingAngel"
+
+  - topicId: friendlySparring
+    text: |
+      The Destroying Angel studies you for a long moment.
+
+      "You came back."
+
+      "The anchor remembers you now. It does not need feeding."
+
+      "Shall one of us die again?"
+
+    acceptButtonText: "Follow him to the Nevergrave"
+
+    condition:
+      name: hasPerk
+      args:
+        id: pureAnchor
+
+    effect:
+      - name: teleportToCoord
+        args:
+          coord: "0,0"
+
+      - name: startEncounter
+        args:
+          enemyId: "destroyingAngel"

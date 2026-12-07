@@ -1,0 +1,17 @@
+id: chemistRegaliaCatalyst
+name: Chemist Regalia Bag
+heartWeight: 18
+slot: shield
+description: A huge sack of who knows what.
+allowedJobs:
+  - Chemist
+statBonus:
+  mag: 10
+  def: 2000
+setId: chemistRegalia
+grantsImmunities:
+  - fear
+cosmicEffects:
+  - vaultStats
+  - vaultImmunities
+  - vaultSetPieces

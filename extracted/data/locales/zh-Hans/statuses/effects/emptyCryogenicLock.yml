@@ -1,0 +1,7 @@
+id: emptyCryogenicLock
+label: 低温锁
+description: 冻结的时空阻止行动，并每秒抽取 5% 当前生命。
+onTick:
+- null
+onBeforeAction:
+- null

@@ -1,0 +1,25 @@
+id: divineSerpent
+name: Divine Serpent
+description: |
+  ¿¿¿¿¿¿¿
+npcs: []
+shops:
+  - id: potionShop
+    name: Serpent's Venom
+    type: item
+    inventory:
+      - healingPotion
+      - megaPotion
+      - gigaPotion
+      - teraPotion
+      - petaPotion
+      - memoryFragment
+      - memoryShard
+      - wizardFocus
+exits:
+  - direction: South
+    unlockedLabel: To the Seventh Pass
+    destinationCoord: "-7,-6"
+  - direction: North
+    lockedLabel: To the Sixth Pass
+    destinationCoord: "-7,-4"

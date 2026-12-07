@@ -1,0 +1,9 @@
+id: steelWatch
+name: 钢表
+heartWeight: 59
+slot: accessory
+description: 普通攻击伤害乘以已建成的铁道数量。至少火车还准点运行。
+cosmicEffects:
+- vaultSpecial
+grants:
+- railRoadDamageMultiplier

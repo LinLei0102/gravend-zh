@@ -1,0 +1,10 @@
+id: pumpkinPants
+name: Pumpkin Pants
+heartWeight: 6
+slot: legs
+description: Spicy pumpkin-themed pants.  Wait, no, they're actually made of pumpkin.
+statBonus:
+  sta: 40
+  def: 250
+cosmicEffects:
+  - vaultStats

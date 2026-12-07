@@ -1,0 +1,17 @@
+id: shadyKnife
+name: Shady Knife
+heartWeight: 24
+slot: weapon
+description: |
+  A damp, translucent blade pulled from the swamp’s shadowy depths.
+allowedJobs:
+  - Thief
+statBonus:
+  agi: 200
+  str: 200
+grantsAbilities:
+  - shadyStrike
+setId: shadySet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

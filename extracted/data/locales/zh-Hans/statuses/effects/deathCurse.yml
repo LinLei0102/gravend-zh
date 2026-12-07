@@ -1,0 +1,5 @@
+id: deathCurse
+onExpire:
+- text: 💀 死亡诅咒降临了……
+description: 诅咒结束时你会死亡。这道诅咒可以绕过一切防护，因为它伪装成一种祝福。
+label: 死亡诅咒

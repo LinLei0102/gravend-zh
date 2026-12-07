@@ -1,0 +1,11 @@
+id: jobChangerScribe
+name: Memory of Ink
+description: A memory that reminds you where you store your memories. It feels like it could help you become a Scribe, regardless of whether you've unlocked the job or not.
+category: consumable
+basePrice: 0
+use:
+  - action: switchJob
+    job: Scribe
+    requireUnlocked: false
+    message: "You become a Scribe."
+    lockedMessage: "You don't yet understand the sigil's meaning."

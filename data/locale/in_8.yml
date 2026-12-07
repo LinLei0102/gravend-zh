@@ -1,0 +1,773 @@
+screen:
+  searchPlaceholder: 搜索设置……
+  clearSearch: Clear
+  noMatchesTitle: 无匹配项
+  noMatchesBody: 没有匹配「{query}」的设置。试试更短的关键词。
+  jumpTo: 跳转至
+  wiki: Wiki
+  discord: Discord
+  support: Support
+  experimental: Experimental
+  dangerous: Dangerous
+  scopeGlobal: 一旦你更改，本设备上的每个存档都会共用这些设置。
+  scopeSavePref: 仅随此存档保存。
+  scopeMixed: 其中一部分由本设备所有存档共用，其余随此存档保存。
+  sharedNoticeTitle: 部分设置现已共享
+  sharedNoticeBody: 当你更改「显示」「界面」「通知」「操作」「系统」或「旧版界面」中的设置时，本设备上的每个存档都会使用该设置。你没有更改的设置仍来自各自的存档。你自己的存档文件不会被改动。
+  sharedNoticeDismiss: 知道了
+categories:
+  display: Display
+  interface: Interface
+  notifications: Notifications
+  system: System
+  gameplay: Gameplay
+  logs: Logs
+  catchup: Catch-up
+  legacy: 旧版界面
+sections:
+  scale:
+    title: 缩放
+  dimmer:
+    title: 遮暗
+  graphics:
+    title: 画面与性能
+  motion:
+    title: 动效
+  hud:
+    title: HUD
+  legacyHud:
+    title: HUD
+  screenLayouts:
+    title: 屏幕布局
+  widgetControls:
+    title: 组件控制
+    description: 开关 HUD 组件并重置组件布局。
+  widgetLayoutBackup:
+    title: 保存与备份 HUD／组件
+    description: 将当前 HUD／组件布局保存为本设备的默认布局。
+  popups:
+    title: 通知与弹窗
+    description: 控制 Gravend 何时显示提示弹窗／日志。
+  autosave:
+    title: 自动保存
+    description: 选择 Gravend 自动保存的频率。间隔越短越稳妥，但在较慢的设备上负担更重。
+  refocusCatchup:
+    title: 回焦
+  sharedSettings:
+    title: 共享设置
+  survival:
+    title: 自动生存技能
+    description: 开关部分被动技能是否可在战斗中自动消耗物品。这些设置按存档分别生效。
+  jobGear:
+    title: 职业与装备行为
+    description: 控制职业／装备行为以及部分战斗收益偏好。
+  towns:
+    title: 城镇与制作
+  dungeons:
+    title: 地牢
+  warnings:
+    title: 警告
+  encounterLogs:
+    title: 日志
+  logMessages:
+    title: 日志消息
+  stepLogFilters:
+    title: 步数日志筛选
+    description: 选择哪些消息记入步数日志。
+  offlineCatchup:
+    title: 追赶
+settings:
+  uiGameplayScalePercent:
+    label: 玩法内容缩放
+    description: 缩放五个桌面玩法界面，含其罗盘与控件。HUD、侧栏、背景与移动端布局保持不变。
+    keywords:
+    - gameplay
+    - stage
+    - scale
+    - size
+    - compass
+    - layout
+    - 4k
+  uiHudScalePercent:
+    label: 顶部 HUD 缩放
+    description: 缩放生命／魔力、属性、标签页与顶部停靠的动作栏，同时不改变 HUD 与侧栏之间的全宽对齐。
+    keywords:
+    - top
+    - hud
+    - bars
+    - status
+    - navigation
+    - scale
+  uiSidebarScalePercent:
+    label: 侧栏缩放
+    description: 缩放两侧停靠侧栏、组件及其控件。拖动或输入百分比，再点「应用」一次性调整停靠区尺寸。停靠区越大，占用的宽度越多。
+    keywords:
+    - sidebar
+    - dock
+    - widget
+    - panel
+    - scale
+  screenDimOverlayEnabled:
+    label: 启用遮暗
+    keywords:
+    - dim
+    - overlay
+    - darken
+    - brightness
+    - accessibility
+  screenDimOverlayOpacity:
+    label: 遮暗叠加强度：{percent}%
+    keywords:
+    - dim
+    - overlay
+    - opacity
+    - darkness
+    - brightness
+    - strength
+  performanceMode:
+    label: 性能模式（减少持续视觉效果）
+    keywords:
+    - performance
+    - gpu
+    - battery
+    - animations
+    - effects
+    - visuals
+  ambientFogEnabled:
+    label: 地点插画上偶尔飘过的雾
+    description: 在性能模式与减弱动效下关闭。
+    keywords:
+    - fog
+    - mist
+    - atmosphere
+    - art
+    - ambient
+    - background
+  disableTabGlow:
+    label: 关闭标签页辉光效果
+    keywords:
+    - tabs
+    - glow
+    - attention
+    - visuals
+    - flashing
+  showAttackTimers:
+    label: 显示战斗攻击计时条（若在你的设备上出问题请关闭）
+    keywords:
+    - combat
+    - timers
+    - bars
+    - performance
+  disableTooltips:
+    label: 关闭提示框（可提升旧设备性能）
+    keywords:
+    - tooltip
+    - tooltips
+    - hover
+    - performance
+    - old
+    - slow
+  toastEffectsEnabled:
+    label: 弹窗提示与教学提示的烟雾与碎片动画
+    keywords:
+    - toast
+    - tutorial
+    - joyride
+    - smoke
+    - animation
+    - fragments
+    - effects
+    - motion
+  modalEffectsEnabled:
+    label: 模态窗口过渡动画
+    keywords:
+    - modal
+    - dialog
+    - opening
+    - closing
+    - melt
+    - liquid
+    - animation
+    - effects
+    - motion
+  upgradeFanfareEnabled:
+    label: 职业升级庆祝动画
+    keywords:
+    - job
+    - upgrade
+    - fanfare
+    - ascension
+    - animation
+    - effects
+    - motion
+    - flash
+  showWidgetsTab:
+    label: 在顶部导航栏显示「组件」标签页
+    keywords:
+    - widgets
+    - tab
+    - top bar
+    - navigation
+    - hud
+  showAutosaveStatus:
+    label: 在动作栏显示自动保存状态文字
+    keywords:
+    - autosave
+    - status
+    - action bar
+  showStandaloneAbilitiesBar:
+    label: 显示独立的横向能力栏（仅限新版标签式界面）
+    keywords:
+    - abilities
+    - ability
+    - hotbar
+    - horizontal
+    - bar
+    - standalone
+    - action bar
+    - view tab bar
+    - mmo
+  useLegacyActionBarUi:
+    label: 使用旧版动作栏（替代标签式 ViewTabBar）
+    keywords:
+    - action bar
+    - legacy
+    - tab bar
+    - view tabs
+    - hud
+  isWidgetLayoutLocked:
+    label: 锁定 HUD 布局（禁止拖动、停靠组件）
+    keywords:
+    - hud
+    - layout
+    - lock
+    - widgets
+    - dragging
+    - docking
+  miniMapUseImages:
+    label: 在小地图上显示图像（而非文字）
+    keywords:
+    - minimap
+    - images
+    - visuals
+  useWalkingTravelFigure:
+    label: 赶路进度显示行走小人动画（关闭后恢复进度条）
+    keywords:
+    - walking
+    - walker
+    - travel
+    - movement
+    - progress
+    - animation
+    - steps
+    - bar
+  preferDesktopEncounterOnMobile:
+    label: 始终使用桌面版遭遇面板
+    description: 在手机与窄分屏窗口上跳过紧凑的标签式遭遇布局。其他移动端布局不变。
+    keywords:
+    - encounter
+    - combat
+    - desktop
+    - mobile
+    - split-screen
+    - compact
+    - tabbed
+    - layout
+    - scale
+  useTabbedHomeUi:
+    label: 使用标签式主页（关闭后恢复旧版主页）
+    keywords:
+    - home
+    - legacy
+    - tabs
+    - tabbed
+    - layout
+    - experimental
+  useTabbedInventoryUi:
+    label: 使用标签式物品栏界面（关闭后恢复旧版物品栏界面）
+    keywords:
+    - inventory
+    - tabs
+    - tabbed
+    - ui
+    - layout
+    - experimental
+    - legacy
+  useInventoryGridUi:
+    label: 使用物品栏网格视图（关闭后恢复旧版列表视图）
+    keywords:
+    - inventory
+    - grid
+    - list
+    - legacy
+    - items
+    - item cards
+    - ui
+    - layout
+  useTabbedAbilitiesUi:
+    label: 使用标签式能力界面（关闭后恢复旧版能力界面）
+    keywords:
+    - abilities
+    - tabs
+    - tabbed
+    - ui
+    - layout
+    - experimental
+    - legacy
+  useTabbedQuestUi:
+    label: 使用标签式任务界面（关闭后恢复旧版任务界面）
+    keywords:
+    - quest
+    - quests
+    - tabs
+    - tabbed
+    - ui
+    - layout
+    - experimental
+    - legacy
+  useTabbedWorldUi:
+    label: 使用标签式世界界面（关闭后恢复旧版世界界面）
+    keywords:
+    - world
+    - tabs
+    - tabbed
+    - ui
+    - layout
+    - experimental
+    - legacy
+  useSlotGearUi:
+    label: 使用按槽位的装备界面（关闭后恢复标签式或旧版装备界面）
+    keywords:
+    - gear
+    - slots
+    - doll
+    - compare
+    - ui
+    - layout
+    - legacy
+  useTabbedGearUi:
+    label: 使用标签式装备界面（关闭后恢复旧版装备界面）
+    keywords:
+    - gear
+    - tabs
+    - tabbed
+    - ui
+    - layout
+    - experimental
+    - legacy
+  useNewCharacterUi:
+    label: 使用单页角色界面（关闭后恢复标签式或旧版角色界面）
+    keywords:
+    - character
+    - single page
+    - ui
+    - layout
+    - legacy
+  useTabbedCharacterUi:
+    label: 使用标签式角色界面（关闭后恢复旧版角色界面）
+    keywords:
+    - character
+    - tabs
+    - tabbed
+    - ui
+    - layout
+    - experimental
+    - legacy
+  disableLegacyUi:
+    label: 关闭旧版界面面板（仅使用新版 HUD 布局）
+    keywords:
+    - legacy
+    - ui
+    - hud
+  widgetControls:
+    label: 组件控制
+    keywords:
+    - widgets
+    - hud
+    - layout
+    - mini map
+    - step log
+    - compass
+    - quick slots
+    - stats
+    - abilities
+    - active quest
+    - location
+  widgetLayoutDefaults:
+    label: 保存与备份（组件布局默认值）
+    keywords:
+    - widgets
+    - hud
+    - layout
+    - dock
+    - backup
+    - save
+    - default
+    saveAsDefault: 保存为默认
+    applyDefault: 应用默认
+    clearDefault: 清除默认
+    exportImport: 导出 / 导入……
+    noSavedLayout: 没有找到已保存的组件布局。
+  toastsEnabled:
+    label: 启用弹窗提示
+    keywords:
+    - toast
+    - popups
+    - notifications
+    - messages
+  disableOfflineCatchupModal:
+    label: 回到游戏时关闭离线汇总弹窗
+    keywords:
+    - offline
+    - summary
+    - popup
+    - modal
+    - catchup
+    - refocus
+    - afk
+  showLevelLockToast:
+    label: 达到当前上限时显示等级锁定弹窗
+    keywords:
+    - toast
+    - popup
+    - cap
+    - level
+  disableGearUnlockModal:
+    label: 获得新装备时关闭装备解锁弹窗
+    keywords:
+    - gear
+    - unlock
+    - modal
+    - popup
+    - equipment
+    - new gear
+  autosaveIntervalMs:
+    label: 自动保存频率：{interval}
+    keywords:
+    - autosave
+    - auto save
+    - save
+    - frequency
+    - interval
+    - performance
+    - backup
+    seconds: '{seconds} 秒'
+    default: Default
+    defaultNote: 默认为 {interval}。允许时，手动存档仍会立即执行。
+  disableAutomaticCatchup:
+    label: 关闭回焦追赶
+    description: Gravend 将改为在浏览器允许时，尝试于后台继续运行。
+    keywords:
+    - offline
+    - catchup
+    - refocus
+    - background
+    - tab
+    - focus
+    - afk
+    - experimental
+  applySaveSettingsToAll:
+    label: 将此存档的设置应用到所有存档
+    description: 复制此存档在载入时的显示、界面、通知、操作与系统设置。此后本设备上的所有存档都会使用这些设置。
+    keywords:
+    - copy
+    - sync
+    - shared
+    - global
+    - device
+    - all saves
+    - slot
+    review: 以下内容将在你的存档中改变：
+    slot: 存档 {slot}
+    vanitySlot: 虚荣存档
+    confirm: 应用到所有存档
+    cancel: Cancel
+    nothingToApply: 每个存档都已经在使用这些设置。
+    notLoaded: 载入一个存档以复制它的设置。
+    applied: 完成。本设备上每个存档现在都使用这些设置。
+    'on': 'On'
+    'off': 'Off'
+    keybindsOne: '{count} 个按键绑定'
+    keybindsMany: '{count} 个按键绑定'
+  useSlotSettings:
+    label: 使用某个存档的设置
+    description: 复制某个存档的显示、界面、通知、操作与系统设置。此后本设备上的所有存档都会使用这些设置。该存档本身不会改变。
+    keywords:
+    - copy
+    - sync
+    - shared
+    - global
+    - device
+    - all saves
+    - slot
+    slotButton: 使用存档 {slot} 的设置
+    vanityButton: 使用虚荣存档的设置
+    noSaves: 还没有存档。
+  enableEmergencyMeal:
+    label: 启用应急餐
+    keywords:
+    - meal
+    - emergency
+    - auto
+    - survival
+  enableDefensiveMeal:
+    label: 启用防御餐
+    keywords:
+    - meal
+    - defensive
+    - auto
+    - survival
+  enableAutoHeal:
+    label: 启用自动治疗（治疗药水）
+    keywords:
+    - heal
+    - healing
+    - potion
+    - auto
+    - survival
+  enableMegaAutoHeal:
+    label: 启用超级自动治疗（超级药水）
+    keywords:
+    - heal
+    - mega
+    - potion
+    - auto
+    - survival
+  enableManaShield:
+    label: 启用魔力护盾
+    keywords:
+    - mana
+    - shield
+    - auto
+    - survival
+  survivalUnlockHint:
+    label: 解锁偏向生存的被动技能后，即可在此配置。
+    keywords:
+    - unlock
+    - survival
+    - passive
+  autoReequipGearOnJobChange:
+    label: 回到某职业时自动重新装备先前的装备
+    keywords:
+    - gear
+    - job
+    - reequip
+    - equipment
+  activeBatchUse10:
+    label: 主动技能：点击施放 ×10（适用时）
+    description: 适用于：{abilities}
+    keywords:
+    - abilities
+    - hotbar
+    - batch
+    - x10
+    - rage
+    - multicast
+  autoEquipGearGrantedActives:
+    label: 自动装备新换上装备所赋予的主动技能
+    keywords:
+    - auto equip
+    - actives
+    - abilities
+    - gear
+  golemImprintMaxAlwaysArmed:
+    label: 始终预备魔像刻印·极
+    description: 无需先勾选「预备」，刻印·极即可用。
+    keywords:
+    - golem
+    - imprint
+    - imprint max
+    - imprint all
+    - arm
+    - armed
+    - blank
+    - fleshsmith
+  allowPushOnNoOp:
+    label: 允许「强行推进」在未移动时也消耗生命（空转自伤）
+    keywords:
+    - push on
+    - hp
+    - no-op
+    - self-damage
+  disableXpGain:
+    label: 关闭 XP 获取
+    keywords:
+    - xp
+  disableApGain:
+    label: 关闭 AP 获取
+    keywords:
+    - ap
+  hideVaultedStats:
+    label: 关闭封存属性
+    description: 不计入封存装备提供的属性
+    keywords:
+    - vault
+    - vaulted
+    - gear
+    - stats
+    - bank
+    - storage
+    - hide
+  enableTownUpkeepFromInventory:
+    label: 魔像产出不足时，允许城镇自动从你的物品栏补足欠缺的维护费
+    keywords:
+    - town
+    - upkeep
+    - inventory
+    - golem
+  preferLakeWater:
+    label: 在湖泊制作时自动取用湖水
+    keywords:
+    - water
+    - lake
+    - crafting
+  skipNormalDungeonPendingEntry:
+    label: 地牢通行证
+    description: 自动进入普通地牢，不显示进入提示。
+    keywords:
+    - dungeon
+    - dungeons
+    - normal dungeon
+    - entry
+    - auto enter
+    - skip
+    - prompt
+    - passes
+    - dungeon passes
+  deathQuestAutoEnterEnabled:
+    label: 存在已保存的携带偏好时，自动进入死亡任务地牢
+    keywords:
+    - death quest
+    - dungeon
+    - auto enter
+    - carry
+  showRealModeWarning:
+    label: 进入西境时显示现实模式警告
+    keywords:
+    - real mode
+    - warning
+    - west
+  warnOnGolemSacrificeTiles:
+    label: 进入魔像会先于你受伤的地块时显示警告
+    keywords:
+    - warning
+    - golem
+    - damage
+    - tiles
+  showEncounterLogs:
+    label: 遭遇期间显示战斗／步数日志（关闭可减少闪烁或提升性能）
+    keywords:
+    - combat
+    - step
+    - logs
+    - flashing
+    - performance
+  logNoncombatApGain:
+    label: 在步数日志中记录非战斗的 AP 获取
+    keywords:
+    - ap
+    - log
+    - steps
+  fleshMerchantGolemNotifications:
+    label: 血肉商人魔像购买空白魔像，或因金币不足而失败时显示日志／提示
+    keywords:
+    - flesh
+    - merchant
+    - golem
+    - blank
+    - gold
+    - toast
+    - log
+  logTownUpkeepInventoryWithdrawals:
+    label: 城镇从你的物品栏补足维护费时记录日志
+    keywords:
+    - town
+    - upkeep
+    - inventory
+    - log
+    - withdraw
+    - golem
+  logBrokerHirelingAssignments:
+    label: 记录经纪雇佣工分配的消息
+    keywords:
+    - broker
+    - hireling
+    - assignment
+    - log
+    - golem
+    - steps
+  logRealityCapMessage:
+    label: 记录「现实已满」消息
+    keywords:
+    - reality
+    - log
+    - message
+    - full
+  stepLogFilters:
+    label: 步数日志筛选
+    keywords:
+    - step log
+    - log
+    - categories
+    - filters
+    - movement
+    - job
+    enableAll: Enable all
+    disableAll: Disable all
+    categories:
+      quest: Quest
+      dialogue: Dialogue
+      ability: Ability
+      movement: Movement
+      combat: Combat
+      golems: Golems
+      loot: Loot
+      status: Status
+      inventory: Inventory
+      system: System
+      diplomacy: Diplomacy
+      activity: Activity
+      job: Job
+  allowOfflineCombat:
+    label: 离线时继续战斗
+    description: 允许进行中的战斗在完全离线的追赶期间被保存并继续。这会改变传统的刷新行为：战斗中重新载入或退回标题界面，将不再回到开战之前。此功能为实验性，自动战斗可能出现边缘情况。
+    warning: DOES NOT WORK WITH DUNGEONS. There is no saving in the middle of a dungeon.
+    keywords:
+    - combat
+    - offline
+    - save
+    - saving
+    - reload
+    - refresh
+    - encounter
+    - catchup
+    - catch-up
+    - dangerous
+    - experimental
+  enableCombatCatchupFastPath:
+    label: 使用快速战斗追赶
+    description: 通过跳过完整的战斗模拟，加快普通竞技场与自有地块上重复的安全胜利。关闭此项后，这些战斗中的法术施放、魔力消耗、战斗触发与状态效果将正常结算，追赶可能因此变慢。
+    keywords:
+    - combat
+    - catchup
+    - catch-up
+    - fast path
+    - arena
+    - offline
+    - timeskip
+    - time skip
+    - spells
+    - status effects
+    - mp
+    - procs
+    - simulation
+    - safe fights
+scaleControl:
+  heading: '{label}：{percent}%'
+  headingPending: '{label}：{percent}%（未应用）'
+  percentageLabel: '{label} percentage'
+  tick: '{percent}%'
+  reset: 重置为 100%
+  apply: 应用侧栏缩放
+  cancel: 取消
+  pendingNote: 当前：{percent}%。在点击「应用」之前，更改不会影响布局。

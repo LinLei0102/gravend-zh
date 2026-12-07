@@ -1,0 +1,7 @@
+id: forbiddenManual
+name: 禁忌手册
+description: '一本在巷弄阴影中手手相传的禁书。
+
+  阅读后为当前职业提供 10,000 点技能点。'
+use:
+- message: 你吸收了禁忌知识，感受到自己的技艺正在加深。

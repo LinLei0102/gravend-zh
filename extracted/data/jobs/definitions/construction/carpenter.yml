@@ -1,0 +1,18 @@
+key: "Carpenter"
+name: "Carpenter"
+type: "construction"
+description: |
+  Builds structures and shelters from raw wood.
+abilities:
+  - id: "risen"
+    type: "Active"
+    cost: 100
+statGrowth:
+  str: 0
+  mag: 0
+  sta: 0
+  agi: 0
+  def: 0
+  mdef: 0
+  eva: 0
+  meva: 0

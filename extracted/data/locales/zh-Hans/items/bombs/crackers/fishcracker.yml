@@ -1,0 +1,12 @@
+id: fishcracker
+name: 鱼爆爆竹
+description: '一条塞满爆竹的鳟鱼，以令人担忧的自信抛出。
+
+  造成 50 点基础伤害。每点敏捷额外增加 25 点伤害。
+
+  正常情况下的最大伤害为 50M。
+
+  仅限化学家使用。'
+use:
+- message: 🐟🧨 鱼爆爆竹猛击 {enemyName}，造成 {damageCompact} 点伤害。
+  killMessage: 🐟🧨 鱼爆爆竹以终极速度击中 {enemyName}。（{damageCompact} 伤害）

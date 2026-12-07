@@ -1,0 +1,13 @@
+id: chitinCuirassKnight
+name: Chitin Cuirass
+heartWeight: 8
+slot: body
+description: The atelier called it a “masterwork,” which is Spore code for “we saw you coming.”
+allowedJobs:
+  - Knight
+statBonus:
+  def: 1000
+setId: mycelialSeizureSet
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

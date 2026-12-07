@@ -1,0 +1,14 @@
+id: wandererRegaliaCloak
+name: Wanderer Regalia Cloak
+heartWeight: 18
+slot: body
+description: A long, heavy cloak feels like the home you never had.
+allowedJobs:
+  - Wanderer
+statBonus:
+  str: 100
+  def: 2000
+setId: wandererRegalia
+cosmicEffects:
+  - vaultStats
+  - vaultSetPieces

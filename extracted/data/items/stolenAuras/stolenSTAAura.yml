@@ -1,0 +1,8 @@
+id: stolenSTAAura
+name: Aura of Stamina
+description: An aura of stamina.  Stolen or farmed, it doesn't matter.  It just makes you more resilient.
+category: aura
+basePrice: 2
+
+ownedStatBonus:
+  sta: 1000000

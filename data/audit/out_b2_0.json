@@ -1,0 +1,546 @@
+[
+  {
+    "en": "This should not happen: Alias anchor was not resolved?",
+    "zh": ""
+  },
+  {
+    "en": "This should not happen, please report a bug.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid Reality cap boost amount.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid Reality cap boost duration.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid tile kill quantity.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid movement step count.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid chance percent.",
+    "zh": ""
+  },
+  {
+    "en": "There is no current tile.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid Martyris death count.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid Martyris kill count.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid healing amount.",
+    "zh": ""
+  },
+  {
+    "en": "Indisposed could not complete its respawn.",
+    "zh": ""
+  },
+  {
+    "en": "Indisposed could not credit all tile kills.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid combo hit count.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid combo visible hit count.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid combo roll multiplier.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid combo minimum damage.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid combo chain configuration.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid Influence value.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid telemetry damage.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid MP cost.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid treasure quantity.",
+    "zh": ""
+  },
+  {
+    "en": "Invalid steal quantity.",
+    "zh": ""
+  },
+  {
+    "en": "But in some sicknesses, there can only be a remedy that comes from inside the mind.",
+    "zh": "但有些病，药只能从心里长出来。"
+  },
+  {
+    "en": "Bring him here, and we shall see what the mind can reveal.",
+    "zh": "把他带来，我们便看看这颗心能揭出什么。"
+  },
+  {
+    "en": "He does not know himself, and I did not...",
+    "zh": "他认不清自己，而我也没能……"
+  },
+  {
+    "en": "No, I still don't really know myself either, but we're getting closer, and we're not the only ones that deserve to be saved.",
+    "zh": "不，我自己也还没真正认清自己，但我们在靠近了——而且该被救的，不止我们。"
+  },
+  {
+    "en": "He is still there, and he will still be here when he is there and there when he is here.",
+    "zh": "他还在那儿。等他在那儿时，他也仍会在这儿；等他在此时，他又在那儿了。"
+  },
+  {
+    "en": "Bring this to him, and him to me.",
+    "zh": "把这个带给他，再把他带给我。"
+  },
+  {
+    "en": "He is a rich man, bathing in silver, but don't let that stench of opulence fool you.  He is pious.",
+    "zh": "他是个富人，泡在白银里洗澡，可别让那股富贵气骗了你。他虔诚得很。"
+  },
+  {
+    "en": "Rynn, are you all right?",
+    "zh": "琳恩，你还好吗？"
+  },
+  {
+    "en": "But there may have been a time I could have been?",
+    "zh": "但也许曾经有那么一段时候，我本来是能的？"
+  },
+  {
+    "en": "Will you honor all the Vows of the past and all the Vows of the future, on my behalf?",
+    "zh": "你愿意代我，守住过去所有的誓约，和未来所有的誓约吗？"
+  },
+  {
+    "en": "I have asked so much of you, and yet and I continue to ask more.",
+    "zh": "我已向你索求太多，却仍在继续索求。"
+  },
+  {
+    "en": "But I hope you won't.",
+    "zh": "但我希望你不会。"
+  },
+  {
+    "en": "But I can't feel the Web within you.  I can't feel the source.",
+    "zh": "可我在你体内感觉不到蛛网。感觉不到源头。"
+  },
+  {
+    "en": "I should be able to restore your will, I should be able to.  I know there was a time when I could.",
+    "zh": "我本该能重塑你的意志，我本该能。我知道曾经有一度，我确实能。"
+  },
+  {
+    "en": "But I can't, and I don't know why.",
+    "zh": "可现在不能了，我也不知道为什么。"
+  },
+  {
+    "en": "Seek an old acquaintance of mine, Joel.  He is in Mirage.",
+    "zh": "去找我的一位旧识，乔尔。他在蜃景。"
+  },
+  {
+    "en": "Ask him if his holy malediction is bereft as well.",
+    "zh": "问问他，他那道神圣的诅咒是否也已失落。"
+  },
+  {
+    "en": "Knowledge is a powerful thing, but it does not help me.",
+    "zh": "知识是件有力之物，可它救不了我。"
+  },
+  {
+    "en": "If Dust falling between our fingers is all we are to be offered, then let it shield us.",
+    "zh": "若落进我们指缝的尘埃就是我们所能得到的一切，那就让它护住我们。"
+  },
+  {
+    "en": "Dust is not a lie, but it can cover them.  But we will follow the traces it leaves behind.",
+    "zh": "尘埃不是谎言，但它能盖住它们。不过我们会循着它留下的痕迹走。"
+  },
+  {
+    "en": "Oh, sinnerman, where you gonna run to?",
+    "zh": "哦，罪人啊，你要往哪里逃？"
+  },
+  {
+    "en": "Well got to run to the rock...",
+    "zh": "总得逃到那岩石上去……"
+  },
+  {
+    "en": "You ready to die, Sinnerman?",
+    "zh": "你准备好死了吗，罪人？"
+  },
+  {
+    "en": "And I'm feeling good.",
+    "zh": "而我感觉很好。"
+  },
+  {
+    "en": "Those slimes are getting bold.",
+    "zh": "那些史莱姆越来越嚣张了。"
+  },
+  {
+    "en": "Bring me 10 slime balls, you'll be doing us all a favor.",
+    "zh": "给我带十个史莱姆球来，算是帮了我们所有人的忙。"
+  },
+  {
+    "en": "And I might have a reward for you to help with the wraiths.",
+    "zh": "说不定我还会给你一份报酬，好去对付那些幽魂。"
+  },
+  {
+    "en": "Still working on it?",
+    "zh": "还在忙那件事？"
+  },
+  {
+    "en": "Slimes won't run off on their own.",
+    "zh": "史莱姆可不会自己跑掉。"
+  },
+  {
+    "en": "Come with purpose to the forest, or wander there.",
+    "zh": "去森林，要么带着目的，要么就随便游荡。"
+  },
+  {
+    "en": "I don't judge.",
+    "zh": "我不评价。"
+  },
+  {
+    "en": "Some people are a lot like ghosts, you know.",
+    "zh": "有些人其实很像鬼魂，你知道的。"
+  },
+  {
+    "en": "Sometimes all I need to clear the ghosts is a good meal.",
+    "zh": "有时候，我只需要一顿好饭，就能把鬼魂驱散。"
+  },
+  {
+    "en": "I can't tell you much about the Corpse Flies.",
+    "zh": "尸蝇的事，我知道的不多。"
+  },
+  {
+    "en": "They make corpses, I've heard that the Mushrooms know how to ward them off.",
+    "zh": "它们制造尸体。听说那些蘑菇知道怎么把它们挡开。"
+  },
+  {
+    "en": "If I knew, I would have done it myself, but those fields to the north are crawling with them.",
+    "zh": "我要是知道，早就自己动手了。可北边那些田里，到处都是它们。"
+  },
+  {
+    "en": "Keep your charm close, things like that remember blood.",
+    "zh": "把护符带在身上，那种东西记得血味。"
+  },
+  {
+    "en": "Well I'll be. You wrestled one of those river limbs off the beast.",
+    "zh": "真没想到。你从那畜生身上掰下了一条河肢。"
+  },
+  {
+    "en": "Think you can bring me eight of them? I've got a trophy that belongs with someone who earns it.",
+    "zh": "能给我带八条来吗？我有个战利品，该归配得上它的人。"
+  },
+  {
+    "en": "Eight slimy arms. Disgusting, and impressive.",
+    "zh": "八条黏糊糊的胳膊。恶心，也了不起。"
+  },
+  {
+    "en": "Things that are quite what they seem.",
+    "zh": "有些东西，倒是表里如一。"
+  },
+  {
+    "en": "It's beyond me and my abilities as a hunter, but maybe if you made it to the Silver City.",
+    "zh": "这超出我，也超出我作为猎人的本事。不过，要是你能到白银之城。"
+  },
+  {
+    "en": "Allegedly, there are people there who understand everything.",
+    "zh": "据说那里有人什么都懂。"
+  },
+  {
+    "en": "Only one though, I couldn't stand to part with more than that for sentimental reasons.",
+    "zh": "不过只有一个。出于感情，我舍不得拿出更多。"
+  },
+  {
+    "en": "We already made that trade.",
+    "zh": "那笔交易我们已经做过了。"
+  },
+  {
+    "en": "And dead fish.",
+    "zh": "还有死鱼。"
+  },
+  {
+    "en": "Fishing is a lot different than hunting, but there are still big things in the water that need taking care of.",
+    "zh": "钓鱼和狩猎大不相同，但水里照样有大东西需要收拾。"
+  },
+  {
+    "en": "Now, you could kill it any old way, but to respect the fish as though he were your brother, you'd kill it as an Angler.",
+    "zh": "你大可以用随便什么法子弄死它，但若要把这鱼当作兄弟来敬，你就得按钓者的方式杀它。"
+  },
+  {
+    "en": "Then the Fish is too.",
+    "zh": "那这鱼也是你的兄弟。"
+  },
+  {
+    "en": "Bigger fish are funny things.",
+    "zh": "大一点的鱼，是些古怪的东西。"
+  },
+  {
+    "en": "But I doubt it, lurkers are often hard to find, you need to draw them out by making them feel safe and secure.",
+    "zh": "不过我怀疑。潜伏者往往很难找，你得让它们觉得安全、踏实，才能把它们引出来。"
+  },
+  {
+    "en": "Then I think you'll know what to do.  Just south of here, it'd make the town a lot safer.",
+    "zh": "那我想你就知道该怎么做了。就在这儿南边，办成了，镇上会安全得多。"
+  },
+  {
+    "en": "Just south of here, there's something crawling beneath the surface.  You might have to kill ALL the slimes first to find it though.",
+    "zh": "就在这儿南边，地表下面有东西在爬。不过你可能得先把史莱姆全部杀光，才能找到它。"
+  },
+  {
+    "en": "Keep fighting the good fights.",
+    "zh": "继续打那些该打的仗。"
+  },
+  {
+    "en": "But you already dealt with it.",
+    "zh": "可你已经把它解决了。"
+  },
+  {
+    "en": "Seems like the sort of thing a Chef would've taken an interest in.",
+    "zh": "这倒像是厨师会感兴趣的那种事。"
+  },
+  {
+    "en": "Either way, remember the importance of good food. Take this blueprint.",
+    "zh": "不管怎样，记住好饭食有多要紧。这份图纸拿去。"
+  },
+  {
+    "en": "Not close enough that Maeve cares yet.",
+    "zh": "还没近到让梅芙在意的地步。"
+  },
+  {
+    "en": "These days, Maeve doesn't care about much.",
+    "zh": "这年头，梅芙在意的东西不多了。"
+  },
+  {
+    "en": "Not my business, but someone needs to care.",
+    "zh": "不关我的事，可总得有人在意。"
+  },
+  {
+    "en": "Bring that ward I gave you. Some things don't respect ordinary violence as much as they ought.",
+    "zh": "带上我给你的那道护符。有些东西，并不像它们该有的那样敬畏寻常的暴力。"
+  },
+  {
+    "en": "A thief knows what the dead forgot to put down.",
+    "zh": "贼知道死人忘了放下什么。"
+  },
+  {
+    "en": "And a good cook can make a meal out of nearly anything.",
+    "zh": "而一个好厨子，几乎什么都能做成一顿饭。"
+  },
+  {
+    "en": "Still seeing ghosts?",
+    "zh": "还看得见鬼魂？"
+  },
+  {
+    "en": "Keep the ward close.",
+    "zh": "护符别离身。"
+  },
+  {
+    "en": "And remember, sometimes the way you kill a thing matters more than killing it.",
+    "zh": "记住，有时候你怎么杀一样东西，比杀它本身更要紧。"
+  },
+  {
+    "en": "Food is important, but having somewhere to share it is important too.",
+    "zh": "饭食要紧，可有个地方能一起分着吃，也一样要紧。"
+  },
+  {
+    "en": "Ghosts are easier to deal with once they're gone.",
+    "zh": "鬼魂一旦走了，就好对付了。"
+  },
+  {
+    "en": "Charity for a war veteran?",
+    "zh": "给退伍老兵施舍一点？"
+  },
+  {
+    "en": "Do you have any idea what it's like?",
+    "zh": "你知道那是什么滋味吗？"
+  },
+  {
+    "en": "Can't leave here, there's nowhere to go. Can't find work, can't find food. Just trying to get by.",
+    "zh": "走不了，也没地方可去。找不到活干，找不到吃的。只想勉强活下去。"
+  },
+  {
+    "en": "West of here, used to be a land of opportunity.",
+    "zh": "这儿往西，从前是片机会之地。"
+  },
+  {
+    "en": "Now it's just UnWolves.  East is nothing, I tried going that way, but I heard gunfire.",
+    "zh": "现在只剩非狼。东边什么都没有，我试过往那边走，可听见了枪声。"
+  },
+  {
+    "en": "North?  Nothing but beggars, and you can't beg from beggars.  Those saps are worse off than I am.",
+    "zh": "北边？只有乞丐，可你没法向乞丐讨饭。那些可怜虫比我还惨。"
+  },
+  {
+    "en": "Yeah, I guess you could call me a lurker.  I don't have anywhere to go friend, there's no work, no food, no hope.",
+    "zh": "是啊，你要叫我潜伏者也行。我没地方可去，朋友——没活干，没吃的，没指望。"
+  },
+  {
+    "en": "Hi! Karen Smith. Licensed, bonded, and aggressively available.",
+    "zh": "你好！凯伦·史密斯。持证、担保，随叫随到，热情得很。"
+  },
+  {
+    "en": "But if you just murd...",
+    "zh": "可要是你直接杀……"
+  },
+  {
+    "en": "Anyway, the price is dirt cheap! One trillion GOLD, if you can believe it, you should sign here!",
+    "zh": "总之，价钱便宜得像土！一万亿金币，你敢信吗，在这儿签字吧！"
+  },
+  {
+    "en": "Okay. So. Good news: the land exists.",
+    "zh": "好。那么。好消息：那块地是存在的。"
+  },
+  {
+    "en": "Bohemia! Yes! You're in the right place.",
+    "zh": "波希米亚！对！你来对地方了。"
+  },
+  {
+    "en": "Composure. Love it.",
+    "zh": "镇定。我喜欢。"
+  },
+  {
+    "en": "Sign here, here and here.",
+    "zh": "签这儿、这儿，还有这儿。"
+  },
+  {
+    "en": "This almost counts as a sale.",
+    "zh": "这差不多算成一单了。"
+  },
+  {
+    "en": "We've already done this.",
+    "zh": "这个我们已经做过了。"
+  },
+  {
+    "en": "If you're trying to get a Death Warrant lifted, you'll have to talk to the Bishop.",
+    "zh": "你要是想撤销一张死刑令，得去跟主教谈。"
+  },
+  {
+    "en": "But you ain't going to make it out West unless you're Real.",
+    "zh": "可你要不是真实者，就别想走到西边去。"
+  },
+  {
+    "en": "And I see no reason to help you.",
+    "zh": "我也看不出有什么理由帮你。"
+  },
+  {
+    "en": "That son of a pony's uncle is calling in his chip for you?",
+    "zh": "那个混蛋的叔叔，为你把人情都兑现了？"
+  },
+  {
+    "en": "What even are you?  Do you know?",
+    "zh": "你到底是个什么东西？你自己知道吗？"
+  },
+  {
+    "en": "Sometimes you do know, but you ain't getting out West like that, I thought you were dumb.  But now I think you might just be forgetful.",
+    "zh": "有时候你确实知道，可那样你是走不出西边的。我原以为你蠢。现在看，你也许只是健忘。"
+  },
+  {
+    "en": "She used to claim she was Real.  Real big shot she was, too.",
+    "zh": "她从前总说自己是真实者。她也确实是个大人物。"
+  },
+  {
+    "en": "She lives out in the Mountains now.  A hermit.",
+    "zh": "她现在住到山里去了。一个隐士。"
+  },
+  {
+    "en": "She's not going to help you unless you offer her something.",
+    "zh": "除非你拿出点东西给她，否则她不会帮你。"
+  },
+  {
+    "en": "And tell Maeve I don't owe him anything anymore.  A debt for a debt.",
+    "zh": "还有，告诉梅芙，我不欠他什么了。一债抵一债。"
+  },
+  {
+    "en": "Why do you even care, we're both of the same mind about power, aren't we?",
+    "zh": "你何必在意？我们对力量的看法本就一致，不是吗？"
+  },
+  {
+    "en": "Some orphan wretch snaps her fingers and expects the world to bend?",
+    "zh": "一个孤儿贱种弹个响指，就指望世界为她弯腰？"
+  },
+  {
+    "en": "Whatever they used her for is built and crawling, means nothing to give you her Name back.",
+    "zh": "他们拿她做成的那个东西已经成形，正在爬行；把她的名字还给你，毫无意义。"
+  },
+  {
+    "en": "But nothing comes from nothing, and we all have needs.",
+    "zh": "可无中不能生有，我们都有各自的需求。"
+  },
+  {
+    "en": "If you want ink to move, it costs.",
+    "zh": "想让墨动起来，是要付代价的。"
+  },
+  {
+    "en": "But you're a worldly fool.",
+    "zh": "可你是个世故的蠢货。"
+  },
+  {
+    "en": "Bring me Cruelty.",
+    "zh": "把「残忍」带来给我。"
+  },
+  {
+    "en": "Oh you were expecting something else?",
+    "zh": "哦，你还指望是别的什么？"
+  },
+  {
+    "en": "I only want one thing from you.",
+    "zh": "我只向你要一样东西。"
+  },
+  {
+    "en": "Look, I know you're on the run, or chasing something, or whatever. I don't care.",
+    "zh": "听着，我知道你在逃亡，或者在追什么，随便吧。我不在乎。"
+  },
+  {
+    "en": "But we have a rogue operator.",
+    "zh": "可我们这儿有个失控的操作者。"
+  },
+  {
+    "en": "Sure, I love killing people.",
+    "zh": "当然，我喜欢杀人。"
+  },
+  {
+    "en": "Someone needs to die, might as well be you.",
+    "zh": "总得有人死，那就你吧。"
+  },
+  {
+    "en": "It seems like no matter where we go, we end up in places best left forgotten.",
+    "zh": "好像无论我们走到哪儿，最后都会落进那些最好被忘掉的地方。"
+  },
+  {
+    "en": "They say to the far Northeast, beyond the frozen deserts and scorching tundras, lies a Silver City.",
+    "zh": "他们说，在极远的东北方，越过冻结的荒漠与灼热的冻原，有一座白银之城。"
+  },
+  {
+    "en": "They're probably lying.  Like the City.",
+    "zh": "他们多半在撒谎。就像那座城一样。"
+  },
+  {
+    "en": "Influence?  In the Collapsed Dreams?",
+    "zh": "影响力？在崩溃的梦里？"
+  },
+  {
+    "en": "I guess I could set you an impossible task, be impressed when you do it, and let you get in on some of my secrets.",
+    "zh": "我想我可以给你派个不可能的任务，等你办成了再表示佩服，然后让你听我几分秘密。"
+  },
+  {
+    "en": "Just to buy a song?",
+    "zh": "就为了买一首歌？"
+  }
+]
