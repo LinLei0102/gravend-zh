@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-import io, os, re, shutil
+import io, os, re, shutil, glob
 BASE = r"D:/自制产物/Gravend 汉化"
 DIST = os.path.join(BASE, "dist")
 DOCS = os.path.join(BASE, "docs")
@@ -14,6 +14,12 @@ h = re.sub(r'href="/(pwa-[^"]+)"', r'href="\1"', h)
 h = re.sub(r'href="/(favicon\.ico)"', r'href="\1"', h)
 h = h.replace('src="/assets/zh-dialogue-patch', 'src="assets/zh-dialogue-patch')
 io.open(idx, "w", encoding="utf-8", newline="").write(h)
+# 删掉未打版本号的补丁副本（index.html 只引用带 stamp 的）
+stamped = glob.glob(os.path.join(DOCS, "assets", "zh-dialogue-patch.*.js"))
+plain = os.path.join(DOCS, "assets", "zh-dialogue-patch.js")
+if stamped and os.path.exists(plain):
+    os.remove(plain)
+
 # SPA 回退
 io.open(os.path.join(DOCS, "404.html"), "w", encoding="utf-8", newline="").write(h)
 # 关闭 Jekyll
