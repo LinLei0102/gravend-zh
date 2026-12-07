@@ -24,6 +24,9 @@ if stamped and os.path.exists(plain):
 io.open(os.path.join(DOCS, "404.html"), "w", encoding="utf-8", newline="").write(h)
 # 关闭 Jekyll
 io.open(os.path.join(DOCS, ".nojekyll"), "w", encoding="utf-8").write("")
+# 相对路径改写（GitHub Pages 子路径部署）
+os.system('python "%s/tools/relpath.py"' % BASE)
+
 print("DOCS_OK", os.path.isdir(DOCS))
 print("ABS_LEFT", len(re.findall(r'="/', h)))
 print("SIZE_MB", round(sum(os.path.getsize(os.path.join(dp, f)) for dp, _, fs in os.walk(DOCS) for f in fs) / 1048576, 1))
