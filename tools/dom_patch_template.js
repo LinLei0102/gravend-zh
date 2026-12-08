@@ -228,6 +228,8 @@ try { console.log("[zh-patch] " + window.__zhPatchVersion + " loaded @ " + locat
   }
 
   var LOG_RULES = [
+    [/Baseline Tier (\d+) \(([^()]*?) kills\)\./gi, "基准 $1 阶（$2 次击杀）。"],    [/(.+?) from your inventory, severed at Depth (-?\d+)\./gi, "$1（来自你的背包），于深度 $2 处被割断。"],    [/(.+?) from the Cosmic Vault, severed at Depth (-?\d+)\./gi, "$1（来自宇宙金库），于深度 $2 处被割断。"],    [/Your (.+?) weakens the foe.s defenses \((.+?) → (.+?)\)\./gi, "你的$1削弱敌人防御（$2 → $3）。"],    [/The enemy takes (.+?) damage!/gi, "敌人受到 $1 点伤害！"],    [/\(Offline catchup\) Suppressed (\d+) combat log lines\./gi, "（离线补算）已省略 $1 条战斗日志。"],    [/You resist the trap: (.+)!/gi, "你抵抗了陷阱：$1！"],
+    [/Your (.+?) slows the foe \((.+?)s → (.+?)s\)\./gi, "你的$1使敌人减速（$2 秒 → $3 秒）。"],    [/Your (.+?) weakens the foe\\x27s defenses \((.+?) → (.+?)\)\./gi, "你的$1削弱敌人防御（$2 → $3）。"],    [/Shakedown: You shake loose (.+?) gold from the enemy\./gi, "搜刮：你从敌人身上抖落 $1 金币。"],    [/The enemy takes (.+?) damage!/gi, "敌人受到 $1 点伤害！"],    [/\(Offline catchup\) Suppressed (\\d+) combat log lines\./gi, "（离线追赶）已折叠 $1 条战斗日志。"],    [/You resist the trap: (.+)!/gi, "你抵抗了陷阱：$1！"],    [/You resist (.+)!/gi, "你抵抗了：$1！"],    [/You slip through the world to (.+?)\./gi, "你滑过世界，抵达 $1。"],    [/^(.+?): you escaped\.?$/i, "$1：你逃脱了。"],    [/(.+?) from your inventory, severed at Depth (-?\\d+)\./gi, "$1（来自你的背包），于深度 $2 处被割断。"],    [/(.+?) from the Cosmic Vault, severed at Depth (-?\\d+)\./gi, "$1（来自宇宙金库），于深度 $2 处被割断。"],    [/Baseline Tier (\\d+) \\((.+?) kills\\)\./gi, "基准 $1 阶（$2 次击杀）。"],
     [/^Your wandering adds \+?(\d+(?:\.\d+)?) damage\.?$/i, "你的游荡额外造成 +$1 点伤害。"],
     [/^You hit (.+?) for (\d+(?:\.\d+)?) damage\.?$/i, "你击中$1，造成 $2 点伤害。"],
     [/^(.+?) hits you for (\d+(?:\.\d+)?) damage\.?$/i, "$1 击中你，造成 $2 点伤害。"],
