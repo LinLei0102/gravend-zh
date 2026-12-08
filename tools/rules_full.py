@@ -1,0 +1,55 @@
+# -*- coding: utf-8 -*-
+import io
+p = r'D:/自制产物/Gravend 汉化/tools/dom_patch_template.js'
+s = io.open(p, encoding='utf-8').read()
+a = s.index('  var ABIL_RULES = [')
+b = s.index('  ];', a) + len('  ];')
+r = [
+r'    [/(\d+(?:\.\d+)?)-second cooldown\.?/gi, "$1 秒冷却。"],'
+r'    [/(\d+)-minute cooldown\.?/gi, "$1 分钟冷却。"],'
+r'    [/(\d+) minute cooldown\.?/gi, "$1 分钟冷却。"],'
+r'    [/Requires proving your (.+?) and having (\d+) combat golems\./gi, "需要证明你的$1，且战斗魔像数为 $2。"],'
+r'    [/Instantly finish off any enemy, including (.+?), if they have (\d+)% or less of their max (.+?) remaining\./gi, "若敌人的$3不高于其上限的 $2%，立即将其击杀（包括$1）。"],'
+r'    [/Instantly finish off an? non-(.+?) enemy if they have (\d+)% or less of their max (.+?) remaining\./gi, "若非$1敌人的$3不高于其上限的 $2%，立即将其击杀。"],'
+r'    [/Instantly finish off an? (.+?) enemy if they have (\d+)% or less of their max (.+?) remaining\./gi, "若$1敌人的$3不高于其上限的 $2%，立即将其击杀。"],'
+r'    [/Awards (\d+) (.+?) Tokens?\.?/gi, "获得 $1 枚$2代币。"],'
+r'    [/Deal damage equal to (\d+(?:\.\d+)?)% of your (STR|AGI|MAG|DEF|STA|MDEF|HP|MP|EVA)\.?/gi, "造成相当于你 $2 的 $1% 伤害。"],'
+r'    [/Deal (\d+(?:\.\d+)?)% of your (STR|AGI|MAG|DEF|STA)\.?/gi, "造成你 $2 的 $1% 伤害"],'
+r'    [/Deal damage equal to (.+?)\./gi, "造成相当于$1的伤害。"],'
+r'    [/Deal (\d+) flat damage/gi, "造成 $1 点固定伤害"],'
+r'    [/Become an? ([A-Za-z ]{3,20})\./gi, "化身为$1。"],'
+r'    [/and apply ([A-Za-z ]+?) to the enemy for (\d+) seconds/gi, "并对敌人施加$1，持续 $2 秒"],'
+r'    [/apply ([A-Za-z ]+?) for (\d+) seconds/gi, "施加$1，持续 $2 秒"],'
+r'    [/reduced by enemy DEF/gi, "再减去敌人防御"],'
+r'    [/then gain ([A-Za-z ]+?)\./gi, "随后获得$1。"],'
+r'    [/stunning the enemy for (\d+) seconds/gi, "使敌人眩晕 $1 秒"],'
+r'    [/stunning the enemy/gi, "使敌人眩晕"],'
+r'    [/Recover (\d+)% of your max (HP|MP)/gi, "恢复你 $1% 的最大 $2"],'
+r'    [/Restore your MP to full/gi, "将 MP 回满"],'
+r'    [/Spend (\d+)% of your max (HP|MP)/gi, "消耗你 $1% 的最大 $2"],'
+r'    [/Spend (\d+) (MP|gold)/gi, "消耗 $1 点 $2"],'
+r'    [/Costs (\d+) Power/gi, "消耗 $1 点能量"],'
+r'    [/Instantly slays the enemy/gi, "立即击杀敌人"],'
+r'    [/Cannot be used on Lurkers/gi, "无法对潜行者使用"],'
+r'    [/Cannot be used in combat/gi, "战斗中无法使用"],'
+r'    [/Only usable on ([A-Za-z ]+?) tiles/gi, "仅可在$1地块使用"],'
+r'    [/Requires at least (\d+) kill/gi, "需要至少 $1 次击杀"],'
+r'    [/Requires a mining tile/gi, "需要矿场地块"],'
+r'    [/Wanderer only/gi, "仅限旅者"],'
+r'    [/^([A-Za-z\u4e00-\u9fff ]{3,20}) Only:/i, "仅限$1："],'
+r'    [/Usable only in combat,? (?:and )?only in dungeons\.?/gi, "仅战斗中、仅地牢内可用。"],'
+r'    [/Usable only in combat\.?/gi, "仅战斗中可用。"],'
+r'    [/Usable anytime\.?/gi, "随时可用。"],'
+r'    [/Usable only on (.+?)\./gi, "仅在$1可用。"],'
+r'    [/Ignores enemy defen[cs]e\.?/gi, "无视敌人防御。"],'
+r'    [/ignoring enemy (?:DEF|defen[cs]e)/gi, "无视敌人防御"],'
+r'    [/Ignores DEF\.?/gi, "无视防御。"],'
+r'    [/Requires ([A-Za-z ]+?) to be unlocked\.?/gi, "需要已解锁$1。"],'
+r'    [/Requires power\.?/gi, "需要电力。"],'
+r'    [/ Costs (\d+) MP\.?/gi, " 消耗 $1 点 MP。"],'
+r'    [/No cooldown\.?/gi, "无冷却。"],'
+]
+block = '  var ABIL_RULES = [' + chr(10) + chr(10).join(r) + chr(10) + '  ];'
+s = s[:a] + block + s[b:]
+io.open(p, 'w', encoding='utf-8').write(s)
+print('RULES_WRITTEN', len(r))

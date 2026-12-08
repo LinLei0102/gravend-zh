@@ -9990,8 +9990,8 @@
 "As an Ontologist, consume 100k Noncombat Scrolls and 27k Immutable Slabs to become Immutable for 30 minutes. While Immutable, you cannot change Jobs.": "作为存在论者，消耗 100k 非战斗卷轴与 27k 不变石板，成为「不变者」30 分钟。不变期间，你不可更换职业。",
 "Ascetic: Perfect Discipline": "苦行者：完美戒律",
 "Assassin Only: Every 100 kills recorded on town tiles increases your Contract Reward stats by 10%. The cities remember you.": "仅刺客：城镇地块上每记录 100 次击杀，你的契约报酬属性提高 10%。城市记得你。",
-"Assassin Only: Requires proving your Cruelty and having 0 combat golems. 10-second cooldown. Instantly finish off a non-Lurker enemy if they have 50% or less of their max HP remaining. Awards 1 Assassin Token.": "仅刺客：需证明你的「残酷」且战斗魔像为 0。10 秒冷却。若非潜伏者敌人的剩余生命不多于其最大生命的 50%，立即处决。奖励 1 枚刺客代币。",
-"Assassin Only: Requires proving your Cruelty and having 0 combat golems. Instantly finish off any enemy, including Lurkers, if they have 10% or less of their max HP remaining. Awards 100 Assassin Tokens.": "仅刺客：需证明你的「残酷」且战斗魔像为 0。若任意敌人（包括潜伏者）的剩余生命不多于其最大生命的 10%，立即处决。奖励 100 枚刺客代币。",
+"Assassin Only: Requires proving your Cruelty and having 0 combat golems. 10-second cooldown. Instantly finish off a non-Lurker enemy if they have 50% or less of their max HP remaining. Awards 1 Assassin Token.": "仅限刺客：需要证明你的残酷，且战斗魔像数为 0。冷却 10 秒。若非潜行者敌人的生命不高于其上限的 50%，立即将其击杀。获得 1 枚刺客代币。",
+"Assassin Only: Requires proving your Cruelty and having 0 combat golems. Instantly finish off any enemy, including Lurkers, if they have 10% or less of their max HP remaining. Awards 100 Assassin Tokens.": "仅限刺客：需要证明你的残酷，且战斗魔像数为 0。若敌人的生命不高于其上限的 10%，立即将其击杀（包括潜行者）。获得 100 枚刺客代币。",
 "Assassin Only: When you kill an enemy, you occasionally manage to walk away nonchalantly. 5% chance of gaining 5 seconds of Wraith’s Embrace after each kill.": "仅限刺客：击杀敌人时，你偶尔能若无其事地走开。每次击杀后有 5% 概率获得 5 秒的幽魂之拥。",
 "Assassin Only: While you have 0 combat golems, gain +100 Crit Mult Bonus, and ignore tile attack speed rules. No witnesses, no survivors, no mistakes.": "仅限刺客：当你有 0 个战斗魔像时，获得 +100 暴击倍率加成，并无视地块攻击速度规则。没有目击者，没有幸存者，没有失误。",
 "Assassin Only: Your first actions happen immediately at the start of combat. Disabled on tiles with special combat timing.": "仅限刺客：你的首个行动在战斗开始时立即发生。在具有特殊战斗时序的地块上失效。",
@@ -18146,5 +18146,7 @@
 "Gravend": "墓终",
 "GRAVEND": "墓终",
 "Gravened": "墓终",
-"Gravend —": "墓终 —"
+"Gravend —": "墓终 —",
+"仅限刺客: 需要 proving your Cruelty and having 0 combat golems. 10-second cooldown. Instantly finish off a non-潜行者 enemy if they have 50% or less of their max 生命 remaining. Awards 1 刺客 Token.": "仅限刺客：需要证明你的残酷，且战斗魔像数为 0。冷却 10 秒。若非潜行者敌人的生命不高于其上限的 50%，立即将其击杀。获得 1 枚刺客代币。",
+"仅限刺客: 需要 proving your Cruelty and having 0 combat golems. Instantly finish off any enemy, including 潜行者, if they have 10% or less of their max 生命 remaining. Awards 100 刺客 Tokens.": "仅限刺客：需要证明你的残酷，且战斗魔像数为 0。若敌人的生命不高于其上限的 10%，立即将其击杀（包括潜行者）。获得 100 枚刺客代币。"
 }

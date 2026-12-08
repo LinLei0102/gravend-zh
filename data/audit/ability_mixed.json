@@ -1,0 +1,14 @@
+[
+ "activeReturnToWorld: ↩︎ 再次点击以返回世界\ntabs:\n  character:\n    label: 角色\n  inventory:\n    label: 物品\n  unlockAbilities:\n    label: 技能\n    tooltip: 管理技能\n  gear:\n    label: 装备\n  quest:\n    label: 任务\n  golems:\n    label: 魔像\n    tooltip: 魔像加成\n  widgets:\n    label: HUD\n    tooltip: HUD 组件控制\n  map:\n    label: 地图\n    tooltip: 打开地图\n  magic:\n    label: 魔法\n  settings:\n    label: 设置\n  indexes:\n    label: 索引\ndock:\n  toBottomTitle: 停靠到底部\n  toTopTitle: 停靠到顶部\n  toBottomLabel: ⇩ 停靠\n  toTopLabel: ⇧ 停靠",
+ "header:\n  acquired: 已获得\n  unknownGearId: （未知装备 ID：{gearId}）\n  slotOnly: 【{slot}】\n  slotAndJobs: 【{slot}｜{jobs}】\nlabels:\n  setFallback: 套装\nrestrictions:\n  cannotEquipAs: 当前职业为 {job}，无法装备。\n  cannotEquipAsRequires: 当前职业为 {job}，无法装备 · 需要职业：{allowedJobs}\n  diamondOverride: 💎 钻石可无视职业限制。\nactions:\n  equipNow: 立即装备\n  equipped: 已装备\n  wrongJob: 职业不符\n  close: 关闭",
+ "id: assassinToken\nname: 刺客代币\ndescription: 一种授予那些从阴影中出击、不留痕迹之人的代币。可在奖品兑换处兑换。",
+ "id: berserkerToken\nname: 狂战士代币\ndescription: 一种授予那些完全臣服于战斗狂怒之人的代币。可在奖品兑换处兑换。",
+ "id: chemistToken\nname: 化学家代币\ndescription: 一种授予那些掌握了化学战争艺术之人的代币。可在奖品兑换处兑换。",
+ "id: knightToken\nname: 骑士代币\ndescription: 一种授予那些在面对不可能胜算时仍坚守誓言——或者至少对这套说法表示过口头支持——之人的代币。可在奖品兑换处兑换。",
+ "id: monkToken\nname: 武僧代币\ndescription: 一种授予那些将身心淬炼为单一武器之人的代币。可在奖品兑换处兑换。",
+ "id: paladinToken\nname: 圣骑士代币\ndescription: 一种授予那些……你知道的，圣骑士做的那套东西——自以为是、诛灭邪恶之类的事。可在奖品兑换处兑换。",
+ "id: thiefToken\nname: 盗贼代币\ndescription: 一种授予那些能够突破任何锁具——无论是可见还是不可见——之人的代币。可在奖品兑换处兑换。",
+ "id: wandererToken\nname: 旅者代币\ndescription: 一种授予那些行遍四方之人的代币。可在奖品兑换处兑换。",
+ "id: witchHunterToken\nname: 猎巫者代币\ndescription: 一种授予那些铲除藏匿于任何角落的禁忌魔法之人的代币。可在奖品兑换处兑换。",
+ "id: wizardToken\nname: 巫师代币\ndescription: 一种授予那些让原始的奥术力量屈服于自我意志之人的代币。可在奖品兑换处兑换。"
+]

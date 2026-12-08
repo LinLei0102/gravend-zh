@@ -239,6 +239,24 @@ try { console.log("[zh-patch] " + window.__zhPatchVersion + " loaded @ " + locat
     [/^You gain (\d+(?:\.\d+)?) XP\.?$/i, "你获得 $1 点经验。"],
     [/^Level up!$/i, "升级了！"]
   ];
+  // —— 技能/状态描述：英文骨架（可夹杂已译中文词）→ 中文 ——
+  var ABIL_RULES = [
+    [/(\d+(?:\.\d+)?)-second cooldown\.?/gi, "$1 秒冷却。"],    [/(\d+)-minute cooldown\.?/gi, "$1 分钟冷却。"],    [/(\d+) minute cooldown\.?/gi, "$1 分钟冷却。"],    [/Requires proving your (.+?) and having (\d+) combat golems\./gi, "需要证明你的$1，且战斗魔像数为 $2。"],    [/Instantly finish off any enemy, including (.+?), if they have (\d+)% or less of their max (.+?) remaining\./gi, "若敌人的$3不高于其上限的 $2%，立即将其击杀（包括$1）。"],    [/Instantly finish off an? non-(.+?) enemy if they have (\d+)% or less of their max (.+?) remaining\./gi, "若非$1敌人的$3不高于其上限的 $2%，立即将其击杀。"],    [/Instantly finish off an? (.+?) enemy if they have (\d+)% or less of their max (.+?) remaining\./gi, "若$1敌人的$3不高于其上限的 $2%，立即将其击杀。"],    [/Awards (\d+) (.+?) Tokens?\.?/gi, "获得 $1 枚$2代币。"],    [/Deal damage equal to (\d+(?:\.\d+)?)% of your (STR|AGI|MAG|DEF|STA|MDEF|HP|MP|EVA)\.?/gi, "造成相当于你 $2 的 $1% 伤害。"],    [/Deal (\d+(?:\.\d+)?)% of your (STR|AGI|MAG|DEF|STA)\.?/gi, "造成你 $2 的 $1% 伤害"],    [/Deal damage equal to (.+?)\./gi, "造成相当于$1的伤害。"],    [/Deal (\d+) flat damage/gi, "造成 $1 点固定伤害"],    [/Become an? ([A-Za-z ]{3,20})\./gi, "化身为$1。"],    [/and apply ([A-Za-z ]+?) to the enemy for (\d+) seconds/gi, "并对敌人施加$1，持续 $2 秒"],    [/apply ([A-Za-z ]+?) for (\d+) seconds/gi, "施加$1，持续 $2 秒"],    [/reduced by enemy DEF/gi, "再减去敌人防御"],    [/then gain ([A-Za-z ]+?)\./gi, "随后获得$1。"],    [/stunning the enemy for (\d+) seconds/gi, "使敌人眩晕 $1 秒"],    [/stunning the enemy/gi, "使敌人眩晕"],    [/Recover (\d+)% of your max (HP|MP)/gi, "恢复你 $1% 的最大 $2"],    [/Restore your MP to full/gi, "将 MP 回满"],    [/Spend (\d+)% of your max (HP|MP)/gi, "消耗你 $1% 的最大 $2"],    [/Spend (\d+) (MP|gold)/gi, "消耗 $1 点 $2"],    [/Costs (\d+) Power/gi, "消耗 $1 点能量"],    [/Instantly slays the enemy/gi, "立即击杀敌人"],    [/Cannot be used on Lurkers/gi, "无法对潜行者使用"],    [/Cannot be used in combat/gi, "战斗中无法使用"],    [/Only usable on ([A-Za-z ]+?) tiles/gi, "仅可在$1地块使用"],    [/Requires at least (\d+) kill/gi, "需要至少 $1 次击杀"],    [/Requires a mining tile/gi, "需要矿场地块"],    [/Wanderer only/gi, "仅限旅者"],    [/^([A-Za-z\u4e00-\u9fff ]{3,20}) Only:/i, "仅限$1："],    [/Usable only in combat,? (?:and )?only in dungeons\.?/gi, "仅战斗中、仅地牢内可用。"],    [/Usable only in combat\.?/gi, "仅战斗中可用。"],    [/Usable anytime\.?/gi, "随时可用。"],    [/Usable only on (.+?)\./gi, "仅在$1可用。"],    [/Ignores enemy defen[cs]e\.?/gi, "无视敌人防御。"],    [/ignoring enemy (?:DEF|defen[cs]e)/gi, "无视敌人防御"],    [/Ignores DEF\.?/gi, "无视防御。"],    [/Requires ([A-Za-z ]+?) to be unlocked\.?/gi, "需要已解锁$1。"],    [/Requires power\.?/gi, "需要电力。"],    [/ Costs (\d+) MP\.?/gi, " 消耗 $1 点 MP。"],    [/No cooldown\.?/gi, "无冷却。"],
+  ];
+  function abilityZh(t) {
+    if (!/(cooldown|Usable|Awards|Requires|Only:|finish off)/i.test(t)) return null;
+    var x = t, hit = false;
+    for (var i = 0; i < ABIL_RULES.length; i++) {
+      var before = x;
+      x = x.replace(ABIL_RULES[i][0], ABIL_RULES[i][1]);
+      if (x !== before) hit = true;
+    }
+    if (!hit) return null;
+    x = x.replace(/([\u4e00-\u9fff]) +(?=[\u4e00-\u9fff])/g, "$1");
+    x = x.replace(/\s+([，。：；])/g, "$1");
+    return x;
+  }
+
   function translate(raw) {
     var t = raw.trim();
     if (!t) return null;
@@ -338,6 +356,10 @@ try { console.log("[zh-patch] " + window.__zhPatchVersion + " loaded @ " + locat
       }
     }
     // 已被语言包译成中文名的情形："旅者 (on penetration): +8"
+    var ezA = EXACT[t] || LOWER[t.toLowerCase()];
+    if (ezA) { stats.exact++; return ezA; }
+    var az = abilityZh(t);
+    if (az) { stats.template++; return az; }
     var mpen2 = t.match(/^([\u4e00-\u9fff]{1,12})\s*\(on penetration\)\s*[:：]\s*(.+)$/i);
     if (mpen2) { stats.template++; return mpen2[1] + "（穿透时）：" + mpen2[2]; }
     var mpen = t.match(/^([A-Za-z][\w' ]{2,20})\s*\(on penetration\)\s*[:：]\s*(.+)$/i);
