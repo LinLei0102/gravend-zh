@@ -635,6 +635,17 @@ try { console.log("[zh-patch] " + window.__zhPatchVersion + " loaded @ " + locat
   function swapText(node) {
     var raw = node.nodeValue;
     if (!raw || !node.parentNode) return;
+    // 含短码的中文节点：即使没有译文也去掉短码
+    if (/:[a-z0-9_]{2,}:/i.test(raw) && /[一-鿿]/.test(raw)) {
+      var sc2 = raw.replace(/[ 	]*:[a-z0-9_]{2,}:[ 	]*/gi, " ").replace(/[ 	]{2,}/g, " ").trim();
+      if (sc2 !== raw.trim()) { node.nodeValue = sc2; stats.exact++; return; }
+    }
+    // 独立 emoji 短码节点（:xxx:）+ 相邻中文 → 清空
+    if (/^:[a-z0-9_]{2,}:$/i.test(raw.trim())) {
+      var nb2 = (node.nextSibling && node.nextSibling.nodeValue) || "";
+      var pb2 = (node.previousSibling && node.previousSibling.nodeValue) || "";
+      if (/[一-鿿]/.test(nb2 + pb2)) { node.nodeValue = ""; stats.exact++; return; }
+    }
     // 独立的图标短码节点（如 milky_way）+ 相邻中文 → 清空
     if (/^:?[a-z0-9]+(?:_[a-z0-9]+)+:?$/i.test(raw.trim())) {
       var nb = (node.nextSibling && node.nextSibling.nodeValue) || "";
@@ -868,6 +879,10 @@ try { console.log("[zh-patch] " + window.__zhPatchVersion + " loaded @ " + locat
   }
 
   function polish(s) {
+    // 中文文本里的 emoji 短码（:milky_way: 等）直接去掉
+    if (/[一-鿿]/.test(s) && /:[a-z0-9_]{2,}:/.test(s)) {
+      s = s.replace(/[ 	]*:[a-z0-9_]{2,}:[ 	]*/gi, " ").replace(/[ 	]{2,}/g, " ").trim();
+    }
     // 图标短码残留："milky_way_日光辐照" → "日光辐照"
     s = s.replace(/^(?:[a-z0-9]+_){1,4}(?=[\u4e00-\u9fff])/i, "");
     return s.replace(/。。+/g, "。")
