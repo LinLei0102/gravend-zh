@@ -635,6 +635,17 @@ try { console.log("[zh-patch] " + window.__zhPatchVersion + " loaded @ " + locat
   function swapText(node) {
     var raw = node.nodeValue;
     if (!raw || !node.parentNode) return;
+    // 独立的图标短码节点（如 milky_way）+ 相邻中文 → 清空
+    if (/^:?[a-z0-9]+(?:_[a-z0-9]+)+:?$/i.test(raw.trim())) {
+      var nb = (node.nextSibling && node.nextSibling.nodeValue) || "";
+      var pb = (node.previousSibling && node.previousSibling.nodeValue) || "";
+      if (/[\u4e00-\u9fff]/.test(nb + pb)) { node.nodeValue = ""; stats.exact++; return; }
+    }
+    // 图标短码残留："milky_way_日光辐照" → "日光辐照"（纯中文节点也要处理）
+    if (/^(?:[a-z0-9]+_){1,4}(?=[\u4e00-\u9fff])/i.test(raw.trim())) {
+      var cleaned = raw.replace(/^(?:[a-z0-9]+_){1,4}(?=[\u4e00-\u9fff])/i, "");
+      if (cleaned !== raw) { node.nodeValue = cleaned; stats.exact++; return; }
+    }
     // 英文复数后缀："战斗卷轴" + "s" 两个节点 → 后缀节点清空
     if (/^[sS]$/.test(raw.trim())) {
       var pv = (node.previousSibling && node.previousSibling.nodeValue) || "";
@@ -857,6 +868,8 @@ try { console.log("[zh-patch] " + window.__zhPatchVersion + " loaded @ " + locat
   }
 
   function polish(s) {
+    // 图标短码残留："milky_way_日光辐照" → "日光辐照"
+    s = s.replace(/^(?:[a-z0-9]+_){1,4}(?=[\u4e00-\u9fff])/i, "");
     return s.replace(/。。+/g, "。")
             .replace(/，。/g, "。")
             .replace(/([\u4e00-\u9fff])[:：](?=[0-9A-Za-z])/g, "$1：")
