@@ -285,6 +285,25 @@ try { console.log("[zh-patch] " + window.__zhPatchVersion + " loaded @ " + locat
         return lz;
       }
     }
+    // 「你有 + 英文」的半译态
+    var yh = t.match(/^你有\s*([A-Z][\s\S]*)$/);
+    if (yh) { var yhr = translate(yh[1]); if (yhr) return "你" + yhr; }
+    // 多句段落：逐句翻译后拼接（每句都有译文才算成功）
+    if (t.indexOf(". ") > 0 && t.length < 600) {
+      var parts = t.split(". ");
+      if (parts.length <= 8) {
+        var outs = [], allOk = true;
+        for (var pi = 0; pi < parts.length; pi++) {
+          var seg = parts[pi].trim();
+          if (!seg) continue;
+          if (!/[.;!?。]$/.test(seg)) seg += ".";
+          var sz = translate(seg);
+          if (!sz) { allOk = false; break; }
+          outs.push(sz);
+        }
+        if (allOk && outs.length) return outs.join("");
+      }
+    }
     var nrm = normLookup(t);
     if (nrm) return nrm;
     if (/^[.。]\s+/.test(t)) {
@@ -752,7 +771,7 @@ try { console.log("[zh-patch] " + window.__zhPatchVersion + " loaded @ " + locat
       if (lat < cjk * 2) return;            // 以中文为主的行不整体重写
     }
     if (el.querySelector && el.querySelector("p,h1,h2,h3,h4,li,table,ul,ol,section,div")) return;  // 含块级子元素则逐行处理
-    if (el.querySelectorAll("*").length > 10) return;  // 只处理单行级元素
+    if ((el.childElementCount || 0) > 10) return;  // 只处理单行级元素（低成本判据）
     // 含数字胶囊（tabular-nums）的行不做整体重写：数字块与单位会被挤在一起
     // 例外：战斗日志类句式（含数值的动态句）仍要整句重写，否则会出现半句英文
     var logHit = false;
@@ -1022,6 +1041,8 @@ try { console.log("[zh-patch] " + window.__zhPatchVersion + " loaded @ " + locat
 
   var sweepTimer = null;
   var sweepAt = 0;
+  var sweepDirty = true;
+  var lastSweep = 0;
   // Service Worker 保持原样：删掉 navigator.serviceWorker 会让游戏里未做空判的调用抛错，
   // 进而触发它自己的错误边界重载页面（实测进存档必刷）。
   // —— 刷新诊断：记录上次会话最后动作，重载后读回 ——
@@ -1060,6 +1081,7 @@ try { console.log("[zh-patch] " + window.__zhPatchVersion + " loaded @ " + locat
     } catch (x) {}
   } catch (e) {}
   var sweepSkip = 0;
+  var sweepBackoff = 0;
   function allTextNodes() {
     var list = [];
     for (var r = 0; r < ROOTS.length; r++) {
@@ -1072,7 +1094,10 @@ try { console.log("[zh-patch] " + window.__zhPatchVersion + " loaded @ " + locat
   }
 
   function sweep() {
-    if (sweepSkip) return;
+    if (sweepSkip) { sweepSkip--; return; }
+    if (!sweepDirty && Date.now() - lastSweep < 3000) { return; }   // 无变动时不重复全表扫描
+    sweepDirty = false;
+    lastSweep = Date.now();
     var list = [], all = allTextNodes();
     for (var j = 0; j < all.length; j++) {
       var v = all[j].nodeValue;
@@ -1121,13 +1146,22 @@ try { console.log("[zh-patch] " + window.__zhPatchVersion + " loaded @ " + locat
   function bootInner() {
     push(document.body);
     schedule();
-    if (!sweepTimer) sweepTimer = setInterval(function () {
-      var t0 = (window.performance && performance.now) ? performance.now() : Date.now();
-      try { sweep(); } catch (e) {}
-      var dt = ((window.performance && performance.now) ? performance.now() : Date.now()) - t0;
-      if (dt > 120) sweepSkip = 1;           // 太慢就跳过一个周期，避免卡顿
-      else if (sweepSkip) sweepSkip--;
-    }, 500);
+    if (!sweepTimer) {
+      // 空闲时扫描：避免与存档/战斗等长任务抢主线程
+      var tick = function () {
+        var t0 = (window.performance && performance.now) ? performance.now() : Date.now();
+        try { sweep(); } catch (e) {}
+        var dt = ((window.performance && performance.now) ? performance.now() : Date.now()) - t0;
+        window.__zhSweepMs = dt;
+        if (dt > 60) sweepBackoff = Math.min(6, sweepBackoff + 1);
+        else if (dt < 20 && sweepBackoff > 0) sweepBackoff--;
+        if (sweepBackoff) sweepSkip = sweepBackoff;
+        setTimeout(tick, 600 + sweepBackoff * 400);
+      };
+      sweepTimer = 1;
+      if (window.requestIdleCallback) requestIdleCallback(function () { tick(); }, { timeout: 1500 });
+      else setTimeout(tick, 600);
+    }
     moHandler = function (muts) {
       var touched = false;
       for (var i = 0; i < muts.length; i++) {
@@ -1157,6 +1191,7 @@ try { console.log("[zh-patch] " + window.__zhPatchVersion + " loaded @ " + locat
           }
         }
       }
+      sweepDirty = true;
       if (queue.length) {
         if (queue.length <= 12) { queued = false; try { flush(); } catch (e) { schedule(); } }
         else schedule();
