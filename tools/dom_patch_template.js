@@ -228,7 +228,8 @@ try { console.log("[zh-patch] " + window.__zhPatchVersion + " loaded @ " + locat
   }
 
   var LOG_RULES = [
-    [/Cosmic Vault \((\d+)% of sealed gear\)/gi, "宇宙金库（封印装备的 $1%）"],    [/Golem \(([A-Za-z ]+)\)/g, "魔像（$1）"],    [/AP cost increases by (\d+)%.*?every (\d+) (.+?) 魔像 you own \((.+?), \+([\d.]+k?%)\)\./gi, "AP 费用每拥有 $2 个$3魔像增加 $1%（当前 $4，+$5）。"],    [/you own \((.+?)\)\./gi, "你所拥有的（$1）。"],    [/([\d.]+k?) (AP|items|Plancks|Reality)\/hr\b/g, "$1 $2/小时"],
+    [/(\d+) cards shown/gi, "$1 张卡牌"],    [/(\d+) card shown/gi, "$1 张卡牌"],
+    [/Cosmic Vault \((\d+)% of sealed gear\)/gi, "宇宙金库（封印装备的 $1%）"],    [/AP cost increases by (\d+)%.*?every (\d+) (.+?) 魔像 you own \((.+?), \+([\d.]+k?%)\)\./gi, "AP 费用每拥有 $2 个$3魔像增加 $1%（当前 $4，+$5）。"],    [/you own \((.+?)\)\./gi, "你所拥有的（$1）。"],    [/([\d.]+k?) (AP|items|Plancks|Reality)\/hr\b/g, "$1 $2/小时"],
     [/Baseline Tier (\d+) \(([^()]*?) kills\)\./gi, "基准 $1 阶（$2 次击杀）。"],    [/(.+?) from your inventory, severed at Depth (-?\d+)\./gi, "$1（来自你的背包），于深度 $2 处被割断。"],    [/(.+?) from the Cosmic Vault, severed at Depth (-?\d+)\./gi, "$1（来自宇宙金库），于深度 $2 处被割断。"],    [/Your (.+?) weakens the foe.s defenses \((.+?) → (.+?)\)\./gi, "你的$1削弱敌人防御（$2 → $3）。"],    [/The enemy takes (.+?) damage!/gi, "敌人受到 $1 点伤害！"],    [/\(Offline catchup\) Suppressed (\d+) combat log lines\./gi, "（离线补算）已省略 $1 条战斗日志。"],    [/You resist the trap: (.+)!/gi, "你抵抗了陷阱：$1！"],
     [/Your (.+?) slows the foe \((.+?)s → (.+?)s\)\./gi, "你的$1使敌人减速（$2 秒 → $3 秒）。"],    [/Your (.+?) weakens the foe\\x27s defenses \((.+?) → (.+?)\)\./gi, "你的$1削弱敌人防御（$2 → $3）。"],    [/Shakedown: You shake loose (.+?) gold from the enemy\./gi, "搜刮：你从敌人身上抖落 $1 金币。"],    [/The enemy takes (.+?) damage!/gi, "敌人受到 $1 点伤害！"],    [/\(Offline catchup\) Suppressed (\\d+) combat log lines\./gi, "（离线追赶）已折叠 $1 条战斗日志。"],    [/You resist the trap: (.+)!/gi, "你抵抗了陷阱：$1！"],    [/You resist (.+)!/gi, "你抵抗了：$1！"],    [/You slip through the world to (.+?)\./gi, "你滑过世界，抵达 $1。"],    [/^(.+?): you escaped\.?$/i, "$1：你逃脱了。"],    [/(.+?) from your inventory, severed at Depth (-?\\d+)\./gi, "$1（来自你的背包），于深度 $2 处被割断。"],    [/(.+?) from the Cosmic Vault, severed at Depth (-?\\d+)\./gi, "$1（来自宇宙金库），于深度 $2 处被割断。"],    [/Baseline Tier (\\d+) \\((.+?) kills\\)\./gi, "基准 $1 阶（$2 次击杀）。"],
     [/^Your wandering adds \+?(\d+(?:\.\d+)?) damage\.?$/i, "你的游荡额外造成 +$1 点伤害。"],
@@ -260,6 +261,17 @@ try { console.log("[zh-patch] " + window.__zhPatchVersion + " loaded @ " + locat
     return x;
   }
 
+  function normLookup(t) {
+    var v = t.replace(/\s+/g, " ").trim();
+    var w = v.replace(/\.(?=[A-Z])/g, ". ");
+    var cands = [v, w, v.replace(/\.$/, ""), w.replace(/\.$/, "")];
+    for (var i = 0; i < cands.length; i++) {
+      var c = cands[i];
+      var hit = EXACT[c] || LOWER[c.toLowerCase()];
+      if (hit) { stats.exact++; return hit; }
+    }
+    return null;
+  }
   function translate(raw) {
     var t = raw.trim();
     if (!t) return null;
@@ -273,6 +285,8 @@ try { console.log("[zh-patch] " + window.__zhPatchVersion + " loaded @ " + locat
         return lz;
       }
     }
+    var nrm = normLookup(t);
+    if (nrm) return nrm;
     if (/^[.。]\s+/.test(t)) {
       var lead = t.charAt(0) === "." ? "。" : "。";
       var rest0 = t.replace(/^[.。]\s+/, "");
@@ -348,6 +362,9 @@ try { console.log("[zh-patch] " + window.__zhPatchVersion + " loaded @ " + locat
       });
       if (skOut !== t) { stats.template++; return skOut; }
     }
+    // "Golem (Job)"：括号内职业名也要译
+    var mg = t.match(/^Golems? \((.+?)\)$/i);
+    if (mg) { var mz = EXACT[mg[1]] || LOWER[mg[1].toLowerCase()] || mg[1]; return "魔像（" + mz + "）"; }
     // 通用：任意形态的 "(on penetration)" 标签
     if (/\(on penetration\)/i.test(t)) {
       var mp3 = t.match(/^(.*?)\s*\(on penetration\)\s*[:：]?\s*(.*)$/i);
