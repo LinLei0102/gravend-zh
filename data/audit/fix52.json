@@ -1,0 +1,21 @@
+{
+ "Jump to deck": "跳转到牌组",
+ "This deck is in the active battle.": "该牌组正参与当前战斗。",
+ "Finish or abandon the current battle first.": "请先结束或放弃当前战斗。",
+ "This deck already has a Location. Remove it first.": "该牌组已有地点，请先移除。",
+ "once each": "各一次",
+ "once, free": "一次，免费",
+ "once, shared": "一次，共享",
+ "Once each": "各一次",
+ "once": "一次",
+ "Deck": "牌组",
+ "Deck full": "牌组已满",
+ "The deck is full": "牌组已满",
+ "Draw": "抽牌",
+ "Discard": "弃牌",
+ "Graveyard": "弃牌堆",
+ "Hand": "手牌",
+ "Filters": "筛选",
+ "Deck list": "牌组列表",
+ "Copy limit reached": "已达副本上限"
+}
