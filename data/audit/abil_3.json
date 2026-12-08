@@ -1,0 +1,23 @@
+{
+ "20-second cooldown. Blast a brutal note, stunning the enemy and denying its next action. Usable only in combat.": "冷却 20 秒。炸出一记残暴的音符，使敌人眩晕并失去下一次行动。仅战斗中可用。",
+ "20-second cooldown. Charm the enemy with music and steal 10 of a random item from its drop table. Usable only in combat.": "冷却 20 秒。以乐声魅惑敌人，并从其掉落表中窃取 10 件随机物品。仅战斗中可用。",
+ "20-second cooldown. Deal 10 flat damage, ignoring enemy DEF, and apply Armor Break to the enemy for 6 seconds, reducing their DEF by 100%. Usable only in combat.": "冷却 20 秒。造成 10 点固定伤害，无视敌人防御，并对敌人施加护甲破坏 6 秒，使其防御降低 100%。仅战斗中可用。",
+ "20-second cooldown. Smash the enemy with righteous force, dealing damage equal to 140% of your STR, reduced by enemy DEF, and applying Judged for 8 seconds. Usable only in combat.": "冷却 20 秒。以正义之力重击敌人，造成相当于你 STR 140% 的伤害，再减去敌人防御，并施加「受审」8 秒。仅战斗中可用。",
+ "20-second cooldown. Spend 1% of your max MP to rise above the battlefield for 5 seconds. While Flying, physical attacks struggle to reach you. Usable anytime.": "冷却 20 秒。消耗你 1% 的最大 MP，升到战场之上 5 秒。飞行期间物理攻击难以命中你。随时可用。",
+ "20-second cooldown. Strike with measured force, dealing damage equal to 120% of your STR, reduced by enemy DEF, then gain Iron Guard. Usable only in combat.": "冷却 20 秒。以有度的力道出击，造成相当于你 STR 120% 的伤害，再减去敌人防御，随后获得「铁卫」。仅战斗中可用。",
+ "20-second cooldown. Swing with surprising force, dealing damage equal to 130% of your STR, reduced by enemy DEF, then gain Wooden Guard. Usable only in combat.": "冷却 20 秒。以出人意料的力道挥击，造成相当于你 STR 130% 的伤害，再减去敌人防御，随后获得「木卫」。仅战斗中可用。",
+ "20-second cooldown. Your dogs distract the enemy, stealing 1 enemy drop and digging up 1 tile treasure while you exploit the opening to deal 500% EVA damage, ignoring DEF. Usable only in combat.": "冷却 20 秒。你的犬群分散敌人注意，窃取 1 件敌方掉落并挖出 1 件地块宝物，同时你抓住空档造成 500% EVA 的伤害，无视防御。仅战斗中可用。",
+ "25-second cooldown. Recover 10% of your max HP. Usable anytime.": "冷却 25 秒。恢复你 10% 的最大生命。随时可用。",
+ "25-second cooldown. Strike in a 2-hit combo, then may chain into extra hits with a sharply diminishing chance. Each hit deals damage based on STR+AGI and Monk Multiplier, rolls 75%–150%, then − enemy DEF (min 1). Usable only in combat.": "冷却 25 秒。打出 2 连击，之后有骤减的几率继续追加。每次打击伤害基于 STR+AGI 与武僧倍率，浮动 75%–150%，再减去敌人防御（最低 1）。仅战斗中可用。",
+ "28-second cooldown. Strike from the shadows, dealing normal attack damage and always critically striking. Usable only in combat.": "冷却 28 秒。自阴影中出击，造成普通攻击伤害且必定暴击。仅战斗中可用。",
+ "3-second cooldown. Attempt to steal 1 random item from the enemy's drop table. Success chance depends on enemy tier. Usable only in combat.": "冷却 3 秒。尝试从敌人的掉落表中窃取 1 件随机物品。成功率取决于敌人阶级。仅战斗中可用。",
+ "3-second cooldown. Deal damage equal to 100% of your DEF (min 1). You know you're supposed to hit them with the sword, right?": "冷却 3 秒。造成相当于你 DEF 100% 的伤害（最低 1）。你知道该用剑砍他们吧？",
+ "3-second cooldown. Deal damage equal to 100% of your MAG (min 1). Costs no MP. Usable only in combat. Anyone can trip, the trick is learning to land on your feet.": "冷却 3 秒。造成相当于你 MAG 100% 的伤害（最低 1）。不消耗 MP。仅战斗中可用。谁都会跌倒，关键是学会站稳。",
+ "3-second cooldown. Hammer the enemy with 3 heavy hits. Each hit deals damage based on STR+AGI and Monk Multiplier, rolls 80%–130%, then − enemy DEF (min 1). Usable only in combat.": "冷却 3 秒。以 3 记重击捶打敌人。每次打击伤害基于 STR+AGI 与武僧倍率，浮动 80%–130%，再减去敌人防御（最低 1）。仅战斗中可用。",
+ "3-second cooldown. Remove up to 100 kills from a random tile you've visited and gain 100 of a random combat golem. If it has no kills, nothing happens. Will not remove kills from the Underpit. Usable anytime.": "冷却 3 秒。从你去过的一个随机地块上移除至多 100 次击杀，并获得 100 个随机战斗魔像。若该地块没有击杀则无事发生。不会从深坑移除击杀。随时可用。",
+ "30-second cooldown. Become a Berserker. Usable anytime. Requires Berserker to be unlocked.": "冷却 30 秒。化身为狂战士。随时可用。需要已解锁狂战士。",
+ "30-second cooldown. Become a Chemist. Usable anytime. Requires Chemist to be unlocked.": "冷却 30 秒。化身为化学家。随时可用。需要已解锁化学家。",
+ "30-second cooldown. Become a Knight. Usable anytime. Requires Knight to be unlocked.": "冷却 30 秒。化身为骑士。随时可用。需要已解锁骑士。",
+ "30-second cooldown. Become a Monk. Usable anytime. Requires Monk to be unlocked.": "冷却 30 秒。化身为武僧。随时可用。需要已解锁武僧。",
+ "30-second cooldown. Become a Paladin. Usable anytime. Requires Paladin to be unlocked.": "冷却 30 秒。化身为圣骑士。随时可用。需要已解锁圣骑士。"
+}

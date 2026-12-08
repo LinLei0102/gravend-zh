@@ -1,0 +1,21 @@
+{
+ "0.1-second cooldown. Spend 1 MP to strike with the rhythm of the water. Only usable on lake tiles; performs a quick basic strike.": "冷却 0.1 秒。消耗 1 点 MP，随水之节律出击。仅在湖泊地块可用；发动一次快速普通攻击。",
+ "0.5-second cooldown. Add +1 kill to a random tile you've previously visited. Usable anytime.": "冷却 0.5 秒。在你去过的一个随机地块上 +1 击杀。随时可用。",
+ "1-minute cooldown. Attempt a ritual execution with the Flexible Scythe. Instantly slays the enemy. Cannot be used on Lurkers. Usable only in combat.": "冷却 1 分钟。用柔韧之镰执行仪式处决。立即击杀敌人。无法对潜行者使用。仅战斗中可用。",
+ "1-second cooldown. Become a random job, any job at all, unlocked or not. Usable anytime.": "冷却 1 秒。变身为随机职业，任何职业皆可，无论是否已解锁。随时可用。",
+ "1-second cooldown. Berserker-only dungeon technique. At exactly 1 HP, unleash 15 guaranteed brutal hits, then possibly chain into more. Each hit deals 50× STR damage, rolls 75%–150%, ignores defense. Usable only in combat, only in dungeons.": "冷却 1 秒。狂战士专属地牢技法。生命恰好为 1 时，释放 15 次必定命中的残暴打击，之后可能继续连击。每次打击造成 50× STR 伤害，浮动 75%–150%，无视防御。仅战斗中、仅地牢内可用。",
+ "1-second cooldown. Berserker-only dungeon technique. At exactly 1 HP, unleash seven guaranteed brutal hits, then possibly chain into more. Each hit deals 15× STR damage, rolls 75%–150%, ignores defense. Usable only in combat, only in dungeons.": "冷却 1 秒。狂战士专属地牢技法。生命恰好为 1 时，释放 7 次必定命中的残暴打击，之后可能继续连击。每次打击造成 15× STR 伤害，浮动 75%–150%，无视防御。仅战斗中、仅地牢内可用。",
+ "1-second cooldown. Brew Death Tea from flowers (10 each → 10 Death Tea). Usable anytime.": "冷却 1 秒。用花卉煮制死亡茶（每种各 10 朵 → 10 份死亡茶）。随时可用。",
+ "1-second cooldown. Deal damage equal to 1000% of your STR to the enemy. Usable only in combat. Ignores enemy defense.": "冷却 1 秒。对敌人造成相当于你 STR 1000% 的伤害。仅战斗中可用。无视敌人防御。",
+ "1-second cooldown. The troll takes Plancks and Reality and stretches them into Lengths. Spend 100 Reality and 100 Plancks to gain 100 Lengths. Usable anytime.": "冷却 1 秒。巨魔取来普朗克与现实，把它们抻成长度。消耗 100 现实与 100 普朗克，获得 100 长度。随时可用。",
+ "10 minute cooldown. Temporarily expand your Reality Cap. Usable anytime.": "冷却 10 分钟。暂时提高你的现实上限。随时可用。",
+ "10-minute cooldown. Deal damage equal to (STR × MDEF) ÷ 1000 (min 1), ignoring enemy DEF. Usable only in combat.": "冷却 10 分钟。造成相当于 (STR × MDEF) ÷ 1000 的伤害（最低 1），无视敌人防御。仅战斗中可用。",
+ "10-minute cooldown. Deal damage equal to STR × MDEF (min 1), ignoring enemy DEF. Usable only in combat.": "冷却 10 分钟。造成相当于 STR × MDEF 的伤害（最低 1），无视敌人防御。仅战斗中可用。",
+ "10-second cooldown. Deal (STR×1.2 + MAG×1.2) damage, multiplied by (1 + 10×number of enemy statuses), then reduced by enemy DEF. Usable only in combat.": "冷却 10 秒。造成 (STR×1.2 + MAG×1.2) 伤害，再乘以（1 + 10×敌人身上的状态数量），最后减去敌人防御。仅战斗中可用。",
+ "10-second cooldown. Deal damage equal to 200% of your STR to the enemy. Usable only in combat. Ignores enemy defense.": "冷却 10 秒。对敌人造成相当于你 STR 200% 的伤害。仅战斗中可用。无视敌人防御。",
+ "10-second cooldown. Invoke a random weapon ability from any installed Temple Armory imprint. Priest only.": "冷却 10 秒。从任意已安装的神殿军械库印记中随机唤起一项武器能力。仅限祭司。",
+ "10-second cooldown. Spend 10% of your max HP to strike a vital point with your chi, stunning the enemy for 2 seconds. Usable only in combat.": "冷却 10 秒。消耗你 10% 的最大生命，以气劲击打要害，使敌人眩晕 2 秒。仅战斗中可用。",
+ "10-second cooldown. Witch Hunter only. Requires Define the Out Group and exactly 0 MP. Deal damage equal to 4800% of STR plus 4800% of MDEF.": "冷却 10 秒。仅限猎巫人。需要「划定异类」与恰好 0 点 MP。造成相当于 STR 4800% 加 MDEF 4800% 的伤害。",
+ "12-second cooldown. Jab the enemy with a venomous mandible, dealing damage based on STR and AGI, reduced by enemy DEF, and inflicting Toxic for 2 seconds. Usable only in combat.": "冷却 12 秒。以毒颚刺击敌人，伤害基于 STR 与 AGI，再减去敌人防御，并施加中毒 2 秒。仅战斗中可用。",
+ "12-second cooldown. Slice with surgical precision, dealing 10–50% of your STR, scaled by AGI. Ignores enemy DEF. Usable only in combat.": "冷却 12 秒。以外科手术般的精准切割，造成你 STR 的 10–50%，受 AGI 加成。无视敌人防御。仅战斗中可用。"
+}

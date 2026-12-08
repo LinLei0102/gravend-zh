@@ -1,0 +1,23 @@
+{
+ "8-second cooldown. Smash the enemy with a cheap handgun, dealing damage equal to 170% of your STR, reduced by enemy DEF, and stunning it for 2 seconds. Usable only in combat.": "冷却 8 秒。用一把廉价手枪猛击敌人，造成相当于你 STR 170% 的伤害，再减去敌人防御，并使其眩晕 2 秒。仅战斗中可用。",
+ "9-second cooldown. Rewind time around your abilities: instantly clear the longest remaining active ability cooldown. Usable anytime.": "冷却 9 秒。围绕你的能力回溯时间：立即清除剩余时间最长的一项主动能力冷却。随时可用。",
+ "All active ability cooldowns are reduced by 20%. You steal moments nobody noticed losing.": "所有主动能力冷却缩短 20%。你偷走了没人察觉失去的那些瞬间。",
+ "All active ability cooldowns are reduced by an additional 30%, up to 50% total.": "所有主动能力冷却再缩短 30%，最多合计 50%。",
+ "All active ability cooldowns are reduced by an additional 30%, up to 80% total. Time was the final vault.": "所有主动能力冷却再缩短 30%，最多合计 80%。时间才是最后的金库。",
+ "Bind 1000 Blank Scrolls and 100 Special Leather into a Metaphysical Tome. Requires 100 Philosopher Golems to assist in writing, but they are not consumed. Using the tome grants +2500 Reality Cap for a short time; additional tomes stack duration.": "将 1000 张空白卷轴与 100 张特殊皮革装订成《形而上学典籍》。需要 100 个哲人魔像协助书写，但它们不会被消耗。使用典籍可在短时间内获得 +2500 现实上限；多本典籍可叠加持续时间。",
+ "Bomb cooldowns are 15 ticks (1.5 seconds) shorter. You're allowed to take up space.": "炸弹冷却缩短 15 刻（1.5 秒）。你有权占据空间。",
+ "Execute your combat golems to instantly kill the current enemy. The required number of combat golems doubles each time this ability is used. Does not work on Lurkers. Officer only. Usable only in combat. No cooldown. It's a sacrifice you are willing to make.": "处决你的战斗魔像，立即击杀当前敌人。每次使用后所需战斗魔像数量翻倍。对潜行者无效。仅限军官。仅战斗中可用。无冷却。这是你愿意做出的牺牲。",
+ "Ferment and distill Corn Cobs into Ethanol. Requires power.": "将玉米芯发酵蒸馏成乙醇。需要电力。",
+ "Highly compress living coolant cells to reset all pet cooldowns when consumed.": "高度压缩活体冷却单元，服用后重置所有宠物冷却。",
+ "Internal Monk combo technique. Requires at least 1 kill on the current tile. Spend 90% of your max HP to add kills to the current tile.": "武僧内部连击技法。需要当前地块至少有 1 次击杀。消耗你 90% 的最大生命，为当前地块增加击杀数。",
+ "It's easier to argue when you've been around.  Deals 2X STR + 3X STA + 2X AGI + Wanderer Flat Bonus damage. Ignores defense. Requires a mining tile.": "见过世面的人说起话来更有底气。造成 2×STR + 3×STA + 2×AGI + 游者固定加成的伤害。无视防御。需要矿场地块。",
+ "Mix materials into reinforced concrete. Requires power.": "将材料混合成钢筋混凝土。需要电力。",
+ "Paladin Only: Requires Proving Your Faith. Consume 100 Giga Potions at once, that seems safe. Your flesh is anointed, healing 5% of your max HP every second for 10 minutes. Or maybe it's just an overdose. Status lost on Job Change.": "仅限圣骑士：需要「证明你的信仰」。一次性饮下 100 瓶巨型药水，看起来挺安全。你的血肉受膏，10 分钟内每秒恢复 5% 的最大生命。也可能只是用药过量。转职后此状态消失。",
+ "Puts all currently equipped active abilities on cooldown when combat begins.": "战斗开始时，将当前装备的所有主动能力置入冷却。",
+ "Remove ALL status effects, positive and negative. Costs 20 MP. (2s cooldown)": "移除所有状态效果，无论正面还是负面。消耗 20 点 MP。（冷却 2 秒）",
+ "Roll steel ingots into plates. Requires power to operate.": "将钢锭轧制成板材。运作需要电力。",
+ "Shotgun shuts their cakehole. When you defeat a Lurker for the first time on a buildable tile other than Home, instantly build a Rail Road there. Requires no Engineer job, materials, or construction time.": "霰弹枪让他们闭嘴。当你首次在「家」以外的可建造地块击败潜行者时，立即在该处建成一条铁轨。无需工程师职业、材料或建造时间。",
+ "Unlocks the Monk combo technique Ten Thousand Steps: North, East, South, West, North, East, South, West. Adds 10 kills to your current tile. Costs 90% of your max HP. Requires at least one kill on the tile to use, walk the path you've walked before.": "解锁武僧连击技法「万里之行」：北、东、南、西、北、东、南、西。为当前地块增加 10 次击杀。消耗你 90% 的最大生命。需该地块至少 1 次击杀方可使用——走你曾走过的路。",
+ "When you annihilate an enemy far beyond its max HP in a single blow (Physical, not Magical), you gain bonus gold based on the overkill (Requires minimum 100x the enemy's max HP).": "当你以一击（物理，非常法术）摧毁远超其最大生命的敌人时，按溢出伤害获得额外金币（需至少达到敌人最大生命的 100 倍）。",
+ "You slip with the knife and 'accidentally' cut the thread of your life. Causes you to respawn. 1-second cooldown. Usable anytime.": "你的刀一滑，「不小心」割断了自己的生命之线。使你重生。冷却 1 秒。随时可用。"
+}

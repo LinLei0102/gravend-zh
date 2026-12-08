@@ -1,0 +1,23 @@
+{
+ "12-second cooldown. Smash the enemy with wolfbone force, dealing damage based on your STA. Bonus damage from Wanderer steps. Reduced by enemy DEF. Usable only in combat.": "冷却 12 秒。以狼骨之力重击敌人，伤害基于你的 STA。游者步伐可提供额外伤害。再减去敌人防御。仅战斗中可用。",
+ "12-second cooldown. Strike from the swamp's shade, dealing damage equal to 2500% of your AGI, ignoring enemy DEF, and inflicting Toxic for 2 seconds. Usable only in combat.": "冷却 12 秒。自沼泽阴影中出击，造成相当于你 AGI 2500% 的伤害，无视敌人防御，并施加中毒 2 秒。仅战斗中可用。",
+ "120-second cooldown. Deal damage equal to 50 times your STR, ignoring enemy DEF, and apply Armor Break for 30 seconds. Usable only in combat.": "冷却 120 秒。造成相当于你 STR 50 倍的伤害，无视敌人防御，并施加护甲破坏 30 秒。仅战斗中可用。",
+ "14-second cooldown. Drive the Venom Stiletto into the enemy, dealing damage based on STR and AGI, reduced by enemy DEF, and inflicting Toxic for 3 seconds. Usable only in combat.": "冷却 14 秒。将毒刃刺入敌人，伤害基于 STR 与 AGI，再减去敌人防御，并施加中毒 3 秒。仅战斗中可用。",
+ "15-second cooldown. Deal damage equal to 180% of your STR (min 1), ignoring enemy DEF, then inflict Toxic for 2 seconds. Usable only in combat.": "冷却 15 秒。造成相当于你 STR 180% 的伤害（最低 1），无视敌人防御，随后施加中毒 2 秒。仅战斗中可用。",
+ "16-second cooldown. Play a strange, reedy refrain; deal damage equal to 50% of your STR, MAG, and AGI combined, ignoring enemy DEF. Usable only in combat.": "冷却 16 秒。吹奏一段古怪的簧音；造成相当于你 STR、MAG 与 AGI 之和 50% 的伤害，无视敌人防御。仅战斗中可用。",
+ "18-second cooldown. Fire a measured shot dealing damage equal to 260% of your AGI (min 1), ignoring enemy DEF. If the enemy is below 25% HP, deal 2× damage. Usable only in combat.": "冷却 18 秒。射出经过校准的一枪，造成相当于你 AGI 260% 的伤害（最低 1），无视敌人防御。若敌人生命低于 25%，伤害翻倍。仅战斗中可用。",
+ "18-second cooldown. Make an awful racket; deal damage equal to 120% of your STR, ignoring enemy DEF, and apply Armor Break for 10 seconds. Usable only in combat.": "冷却 18 秒。制造刺耳噪音；造成相当于你 STR 120% 的伤害，无视敌人防御，并施加护甲破坏 10 秒。仅战斗中可用。",
+ "18-second cooldown. Witch Hunter only. Requires Ignorance, Define the Out Group, and exactly 0 MP. Deal damage equal to 9600% of STR plus 9600% of MDEF.": "冷却 18 秒。仅限猎巫人。需要「无知」、「划定异类」与恰好 0 点 MP。造成相当于 STR 9600% 加 MDEF 9600% 的伤害。",
+ "180-second cooldown. Attempt a ritual execution with the Horse Bone Scythe. On success, the enemy is instantly slain. On failure, nothing happens. (3% chance to succeed.) Cannot execute enemies in Authentic Basement. Usable only in combat.": "冷却 180 秒。以马骨之镰执行仪式处决。成功则敌人立即被击杀；失败则无事发生。（成功率 3%。）无法在正统地窖中处决敌人。仅战斗中可用。",
+ "2-second cooldown. Berserker-only dungeon technique. At exactly 1 HP, deal STR × STR damage and  ignore defense. Usable only in combat and only in dungeons.": "冷却 2 秒。狂战士专属地牢技法。生命恰好为 1 时，造成 STR × STR 伤害并忽视防御。仅战斗中、仅地牢内可用。",
+ "2-second cooldown. Berserker-only dungeon technique. At exactly 1 HP, unleash 20 guaranteed brutal hits, then possibly chain into more. Each hit deals 500× STR damage, rolls 75%–150%, ignores defense. Usable only in combat, only in dungeons.": "冷却 2 秒。狂战士专属地牢技法。生命恰好为 1 时，释放 20 次必定命中的残暴打击，之后可能继续连击。每次打击造成 500× STR 伤害，浮动 75%–150%，无视防御。仅战斗中、仅地牢内可用。",
+ "2-second cooldown. Berserker-only dungeon technique. At exactly 1 HP, unleash three guaranteed brutal hits, then possibly chain into more. Each hit deals 5× STR damage, rolls 75%–150%, ignores defense. Usable only in combat, only in dungeons.": "冷却 2 秒。狂战士专属地牢技法。生命恰好为 1 时，释放 3 次必定命中的残暴打击，之后可能继续连击。每次打击造成 5× STR 伤害，浮动 75%–150%，无视防御。仅战斗中、仅地牢内可用。",
+ "2-second cooldown. During combat, steal 1 treasure item from the current tile's Treasure pool.": "冷却 2 秒。战斗中从当前地块的宝物池中窃取 1 件宝物。",
+ "2-second cooldown. Spend 10% of your max MP to vanish through the trees and strike three times for STR times 1.5 damage. Only usable on forest tiles.": "冷却 2 秒。消耗你 10% 的最大 MP，隐入林间并攻击三次，每次造成 STR 的 1.5 倍伤害。仅在森林地块可用。",
+ "2-second cooldown. Witch Hunter only. Requires Define the Out Group and exactly 0 MP. Deal damage equal to 300% of STR plus 300% of MDEF.": "冷却 2 秒。仅限猎巫人。需要「划定异类」与恰好 0 点 MP。造成相当于 STR 300% 加 MDEF 300% 的伤害。",
+ "20-minute cooldown. Accept the Death Warrant, gaining Rage and Rage Fueled for 60 seconds. Usable anytime.": "冷却 20 分钟。接受死亡令状，获得「狂怒」与「狂怒燃动」60 秒。随时可用。",
+ "20-minute cooldown. Assume a defensive stance for 5 minutes, increasing DEF. Usable anytime.": "冷却 20 分钟。摆出防御架势 5 分钟，提升防御。随时可用。",
+ "20-minute cooldown. Become the badger for 5 minutes: you resist all negative status effects. Usable anytime.": "冷却 20 分钟。化身獾 5 分钟：你免疫所有负面状态。随时可用。",
+ "20-minute cooldown. Drink the Sermon in a Flask for 5 minutes: you resist all negative status effects. Usable anytime.": "冷却 20 分钟。饮下瓶中布道 5 分钟：你免疫所有负面状态。随时可用。",
+ "20-minute cooldown. For 10 minutes The Harpy Queen will not be ignored and neither will you, no enemy immunities apply and your attacks bypass enemy DEF. Usable anytime.": "冷却 20 分钟。持续 10 分钟，鹰身女王不容忽视，你也是——敌人的免疫失效，你的攻击无视敌人防御。随时可用。"
+}
